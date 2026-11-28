@@ -1,13 +1,41 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T16:26:50.836Z",
+  "generatedAt": "2026-11-28T18:27:57.790Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم رفض معظم الفرص الوظيفية اليوم بسبب متطلبات الخبرة العالية، أو العمل في الموقع، أو طلب مهام خارج نطاق خدمات Moe مثل التسويق وإنشاء المحتوى. تم قبول فرصة واحدة لنشر تطبيق على متجري Google Play وApple App Store.",
-    "en": "Most job leads today were rejected due to high experience requirements, on-site work, or tasks outside Moe's service scope like marketing and content creation. One lead for app publishing on Google Play and Apple App Store was accepted."
+    "ar": "تم قبول مشروع واحد لنشر التطبيقات على Google Play. تم رفض ستة مشاريع بسبب متطلبات الخبرة العالية، العمل الهجين، لغات غير الإنجليزية أو العربية، أو لأنها خارج نطاق عمل Moe (مثل Flutter، ASP.NET، أو طلب مختبرين للتطبيقات).",
+    "en": "One project for Google Play publishing was accepted. Six projects were rejected due to high experience requirements, hybrid work, non-English/Arabic languages, or being outside Moe's scope (e.g., Flutter, ASP.NET, or requesting app testers)."
   },
   "fresh": 1,
   "leads": [
+    {
+      "title": "App Store & Play Upload Support",
+      "url": "https://www.freelancer.com/projects/app-development/App-Store-Play-Upload-Support-40840450",
+      "platform": "Freelancer",
+      "market": "",
+      "country": "",
+      "budget": "30-250 USD",
+      "posted": "less than an hour ago",
+      "proposals": "26",
+      "flId": 40840450,
+      "postedAt": 1795889923,
+      "bidsAt": "2026-11-28T18:24:04.078Z",
+      "language": "en",
+      "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
+      "fit": 8,
+      "why": {
+        "ar": "لديه عدة تطبيقات منشورة على Google Play.",
+        "en": "This project is a strong fit for Moe as it seeks assistance with uploading an app to Google Play and validating store requirements, which is a core service Moe offers for Google Play publishing and rejection fixes. He has multiple apps live on Google Play."
+      },
+      "watch": {
+        "ar": "التأكد من أن العميل لا يتوقع خدمات تحسين متجر التطبيقات (ASO) أو نشر على Apple App Store ضمن هذا السعر المنخفض، حيث أن الطلب الأساسي هو لـ Google Play.",
+        "en": "Ensure the client does not expect App Store Optimization (ASO) or Apple App Store publishing services within this low budget, as the primary request is for Google Play."
+      },
+      "proposal": "I can help you with uploading your app to Google Play and ensuring it meets all console requirements, which can indeed be time-consuming with the new system. I regularly publish and manage Android apps on Google Play, handling the entire process from submission to policy compliance. For example, my app Peace & Conflict 24 is live on Google Play, along with several others. I build native Kotlin Android apps with AI-assisted development.\n\nYou can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\n\nCould you tell me if there are any specific policy issues or rejections you've encountered so far, or if this is a first-time submission?",
+      "prime": false,
+      "foundAt": "2026-11-28T18:27:57.605Z",
+      "fresh": true
+    },
     {
       "title": "إنشاء حساب وتسجيل تطبيق تجاري على متجر أبل والاندرويد",
       "url": "https://mostaql.com/project/1295801",
@@ -31,7 +59,7 @@
       "proposal": "مرحباً،\nأهلاً بك أستاذ محمد. بخصوص طلبك لرفع تطبيق تجاري على متجري Google Play وApple App Store، يمكنني مساعدتك في هذه المهمة.\nأنا أتولى رفع تطبيقات الأندرويد على Google Play وأضمن استيفاء جميع المتطلبات لضمان الموافقة والنشر. أما بالنسبة لنسخة iOS، فيقوم شريكي المتخصص برفعها ونشرها على حساب المطور الخاص بك في Apple. سأكون نقطة اتصالك الوحيدة لكلتا المنصتين.\nلدي خبرة في التعامل مع سياسات المتاجر، وقد قمت بنشر العديد من التطبيقات بنجاح، مثل تطبيق \"Islam Rising\" الذي يستخدم في 177 دولة.\nيرجى العلم أن رسوم حساب مطور Apple Developer (99 دولار سنوياً) يدفعها العميل.\nهل التطبيق جاهز للنشر تماماً، وهل لديك كل المواد المطلوبة مثل وصف التطبيق ولقطات الشاشة وسياسة الخصوصية؟\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.",
       "prime": false,
       "foundAt": "2026-11-28T16:26:50.664Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "Simple Notes & Checklist App",
@@ -44,7 +72,7 @@
       "proposals": "37",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-28T16:26:50.836Z",
+      "bidsAt": "2026-11-28T18:27:57.790Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -114,6 +142,54 @@
     }
   ],
   "rejected": [
+    {
+      "title": "رفع تطبيق ASP.NET ونشره على متجر Google Play",
+      "url": "https://mostaql.com/project/1295829",
+      "reason": {
+        "ar": "المشروع يتطلب التعامل مع كود Flutter ورفع ASP.NET Core Web API وإعداد سيرفر ونطاق و HTTPS، وهي تقنيات ومهام لا يعمل بها Moe (لا Flutter ولا إدارة خوادم أو ASP.NET). الميزانية المقترحة منخفضة جداً بالنسبة للنطاق المطلوب.",
+        "en": "The project requires working with Flutter code and deploying ASP.NET Core Web API, setting up a server, domain, and HTTPS, which are technologies and tasks Moe does not handle (neither Flutter nor general server management or ASP.NET). The proposed budget is also very low for the requested scope."
+      }
+    },
+    {
+      "title": "الاختبار المغلق لجوجل بلاي",
+      "url": "https://mostaql.com/project/1295848",
+      "reason": {
+        "ar": "المشروع يطلب توفير مختبرين حقيقيين لاجتياز الاختبار المغلق لتطبيق على Google Play، وهذا يقع ضمن خدمات اختبار التطبيقات أو الترويج لها، وليس ضمن خدمات Moe لنشر التطبيقات أو إصلاح مشاكل الرفض.",
+        "en": "The project requests providing real testers to pass the closed test for an app on Google Play. This falls under app testing or promotion services, which are outside Moe's scope of app publishing and rejection fixes."
+      }
+    },
+    {
+      "title": "Android Utvecklare till B3 Mobile",
+      "url": "https://www.linkedin.com/jobs/view/3826346570/",
+      "reason": {
+        "ar": "يتطلب هذا الدور خبرة لا تقل عن 6 سنوات، وهو أعلى من مستوى Moe. الوظيفة هجينة (تتطلب الحضور للمكتب يوماً في الأسبوع)، وMoe يبحث عن عمل عن بعد فقط. كما تتطلب إتقان اللغة السويدية، وMoe يتحدث العربية والإنجليزية فقط.",
+        "en": "This role requires a minimum of 6 years of experience, which is too senior for Moe. It is a hybrid job (requiring one day a week in the office), and Moe only accepts fully remote positions. It also requires fluency in Swedish, and Moe only speaks Arabic and English."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4496032834/",
+      "reason": {
+        "ar": "يتطلب هذا الدور خبرة تتراوح بين 5 و 8 سنوات، وهو أعلى من مستوى Moe. الوصف الوظيفي لا يذكر صراحة أن الوظيفة عن بعد بالكامل، وMoe يبحث عن عمل عن بعد فقط. كما يتضمن العمل على صيانة وتطوير منصات موجودة، مما يعني العمل ضمن قاعدة كود كبيرة موجودة.",
+        "en": "This role requires 5 to 8 years of professional experience, which is too senior for Moe. The job description does not explicitly state that it is a fully remote position, and Moe only seeks fully remote work. It also involves maintaining and enhancing existing platforms, implying work within a large existing codebase."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4496030759/",
+      "reason": {
+        "ar": "النص المتوفر هو مقتطف من نتائج البحث فقط ولا يحتوي على تفاصيل كافية (مثل متطلبات الخبرة أو حالة العمل عن بعد) لتقييم مدى ملاءمة المشروع لـ Moe.",
+        "en": "The provided text is only a search result snippet and does not contain sufficient details (such as experience requirements or remote status) to properly evaluate the project for Moe."
+      }
+    },
+    {
+      "title": "Ingénieur en développement Android KMP (H/F/X)",
+      "url": "https://www.linkedin.com/jobs/view/4443145695/",
+      "reason": {
+        "ar": "يتطلب هذا الدور خبرة لا تقل عن 5 سنوات، وهو أعلى من مستوى Moe. الوصف الوظيفي باللغة الفرنسية، وMoe يعمل فقط مع المشاريع باللغتين العربية أو الإنجليزية. كما أن الوظيفة لا تذكر صراحة أنها عن بعد بالكامل.",
+        "en": "This role requires a minimum of 5 years of experience, which is too senior for Moe. The job description is in French, and Moe only works with projects in Arabic or English. Additionally, the job does not explicitly state that it is fully remote."
+      }
+    },
     {
       "title": "Low-Budget Camverz User Acquisition",
       "url": "https://www.freelancer.com/projects/digital-marketing/Low-Budget-Camverz-User-Acquisition",
@@ -306,7 +382,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work)"
+        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (338 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -322,79 +398,119 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 0 sent (HTTP 200 158410ch 33 links; HTTP 200 159401ch 27 links; HTTP 200 163861ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 1 sent (HTTP 200 158178ch 32 links; HTTP 200 159399ch 27 links; HTTP 200 162460ch 29 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "18 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "20 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "5 new Mostaql projects added from the phone"
+        "msg": "4 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 4 (open 3, alarm 1), longest gap 20 min, last 1 hours ago (open, v1.9.7)"
+        "msg": "phone checks in last 12h: 11 (open 7, alarm 1, start 3), longest gap 64 min, last less than an hour ago (open, v1.9.8)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 18:01*open! 18:01! 18:03*open 18:23*open"
+        "msg": "times (Amman): 18:01*open! 18:01! 18:03*open 18:23*open 19:27*start! 19:27*open 20:22*start! 20:22*open 20:22*open 20:31*start! 21:14*open!"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 18:01 🔷 وظيفة Remote جديدة على LinkedIn (+4) | 🔵 مشروع تطبيق جديد على مستقل (+2) || 18:01 🔵 مشروع تطبيق جديد على مستقل (+2)"
+        "msg": "alerts posted: 18:01 🔵 مشروع تطبيق جديد على مستقل (+2) || 19:27 💼 Mostaql: فرصة جديدة | 💼 1 فرص شغل جديدة || 20:22 🔵 مشروع تطبيق جديد على مستقل || 20:31 🔷 وظيفة Remote جديدة على LinkedIn (+3) || 21:14 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133032ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133213ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 5 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "224 jobs from Gmail alerts (last 5 days)"
+        "msg": "193 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer II - Android"
+        "msg": "skipped (title): Android Lead Software Engineer (Consumer & Community Banking - Chase Android Authentication)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer (AI Focus)"
+        "msg": "skipped (title): Senior Software Engineer II, Mobile (Android), Revenue Experimentation (AI Native)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Product Engineer (CMH Health)"
+        "msg": "skipped (title): Senior Java / Kotlin Developer - Prime Brokerage"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Application Software Engineer - TS/SCI Poly (Ft. Meade)"
+        "msg": "post 4496030759: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Full Stack Developer"
+        "msg": "skipped (title): Lead Software Engineer - Client Onboarding"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer III - AI/ML Engineer"
+        "msg": "skipped (title): Member of Technical Staff (Android Engineer, Computer Growth)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4488464158: HTTP 429"
+        "msg": "skipped (title): Senior Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Development Engineer II"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer (f/m/x)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior JAVA Software Engineer, Ads"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer, Frontend Technologies"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer (Java)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Next Gen DLP"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – AIUC Group"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4461641856: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "7 of 13 new LinkedIn jobs added"
+        "msg": "8 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -402,35 +518,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+        "msg": "skipped (not an app or AI agent project): LLMOps Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Compliance Technology Specialist"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Digital Analyst - UAE National"
+        "msg": "skipped (not an app or AI agent project): AI Platform Engineer (Serverless Training and Inference)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): IT Graduate Programme - Emiratisation"
+        "msg": "skipped (not an app or AI agent project): #Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (design only (not development)): مطلوب مصمم تطبيقات"
+        "msg": "skipped (mentoring (not a delivered app)): مستقل يعلمني كيف اربط الواتس آب بكلود"
       },
       {
         "step": "filter",
-        "msg": "skipped (automation (not an app)): بناء نظام متكامل لإنتاج المحتوى باستخدام AI Agents وAI Automation"
+        "msg": "skipped (design only (not development)): تصميم فيديو من 30 إلى 50 ثانية موشن جرافيك لشرح تطبيق وطريقة التسجيل"
       },
       {
         "step": "filter",
-        "msg": "skipped (design only (not development)): تصميم واجهة وتجربة المستخدم لتطبيق قائم"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -438,7 +550,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 19: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
