@@ -1,15 +1,21 @@
 name: Me.ai Wake Phone
 
-# كل ربع ساعة: Push صامت بيصحّي تطبيق Me.ai على الموبايل ليفحص مستقل وخمسات (Tecno بيوقفه بالخلفية)
+# Push صامت بيصحّي Me.ai على الموبايل (Tecno بيوقفه بالخلفية) فيفحص مستقل وخمسات فوراً.
+# سكريبت Gmail بيشغّله كل ساعة، وهو بيضل شغّال ساعة ويبعت Push كل 10 دقايق.
+# (الـ repo عام، فدقايق GitHub Actions مجانية)
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
+
+concurrency:
+  group: wake
+  cancel-in-progress: false
 
 jobs:
   wake:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 62
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,7 +23,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Wake Me.ai
+      - name: Wake Me.ai every 10 minutes
         env:
           FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
-        run: node .github/workflows/push.cjs wake
+        run: |
+          for i in 1 2 3 4 5 6; do
+            node .github/workflows/push.cjs wake || true
+            [ $i -lt 6 ] && sleep 590
+          done

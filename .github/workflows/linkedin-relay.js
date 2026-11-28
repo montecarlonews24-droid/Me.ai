@@ -129,10 +129,28 @@ function arabWatch() {
  * GitHub بيأخّر أو بيلغي التشغيل المجدول. فإذا آخر تقرير شغل أقدم من ساعة ونص،
  * السكريبت بيشغّل الـ Job Scout بنفسه. المفتاح محفوظ بـ Script Properties باسم GH_TOKEN.
  */
+function wakePhone() {
+  // GitHub ما بيشغّل الجدولة كل ربع ساعة، فالسكريبت هون بيشغّل "Wake Phone" بنفسه.
+  // هو بيضل شغّال ساعة، وبيبعت Push يصحّي Me.ai كل 10 دقايق.
+  const props = PropertiesService.getScriptProperties();
+  const token = props.getProperty('GH_TOKEN');
+  if (!token) return;
+  const now = Date.now();
+  if (now - Number(props.getProperty('lastWake') || 0) < 50 * 60 * 1000) return;
+  const r = UrlFetchApp.fetch('https://api.github.com/repos/montecarlonews24-droid/Me.ai/actions/workflows/wake.yml/dispatches', {
+    method: 'post', contentType: 'application/json',
+    headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' },
+    payload: JSON.stringify({ ref: 'main' }), muteHttpExceptions: true
+  });
+  console.log('wake: HTTP ' + r.getResponseCode());
+  if (r.getResponseCode() === 204) props.setProperty('lastWake', String(now));
+}
+
 function kick() {
   const props = PropertiesService.getScriptProperties();
   const token = props.getProperty('GH_TOKEN');
   if (!token) { console.log('kick: GH_TOKEN missing'); return; }
+  try { wakePhone(); } catch (e) { console.log('wake failed: ' + e); }
   const H = 3600 * 1000, now = Date.now();
   // ما منعيد التشغيل إذا شغّلناه قبل أقل من ساعتين
   if (now - Number(props.getProperty('lastKick') || 0) < 1 * H) return;
