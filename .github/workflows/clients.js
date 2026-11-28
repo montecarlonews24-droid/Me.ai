@@ -150,7 +150,7 @@ async function find() {
     try {
       drafts = await ask(`You write short, warm, honest cold emails for Moe, an independent Android app developer (Monte-Carlo24, Amman) who turns business websites into Android apps (and iOS with a partner). He has 5 published apps on Google Play.
 Write ONE email per business below, in ${cb.lang === 'ar' ? 'Arabic (clear, polite Gulf-friendly Modern Standard Arabic)' : 'English'}.
-Rules: max 90 words body; mention their business name and one concrete thing from their website; suggest 2 app features that fit a ${cb.sector} (e.g. online orders, bookings, push offers, loyalty points); NO price; NO fake claims (do not say you visited or are a customer); end with one simple question like asking if they want a free mockup. No signature, no links (added later). Subject: short, personal, no spam words.
+Rules: max 90 words body; mention their business name and one concrete thing from their website; suggest 2 app features that fit a ${cb.sector} (e.g. online orders, bookings, push offers, loyalty points); NO price; NO fake claims (do not say you visited or are a customer); end with one simple question like asking if they want a free mockup. His name must be written exactly as "Moe" in Latin letters, in every language (never translate or transliterate it, e.g. never معاذ or مو). No signature, no links (added later). Subject: short, personal, no spam words.
 Businesses: ${JSON.stringify(ok.map(x => ({ name: x.name, website: x.website, about: x.about })))}
 Return ONLY JSON: [{"website":"...","subject":"...","body":"...","why":"one short line in Arabic: why this business fits"}]`);
     } catch (e) { log('draft failed', e.message); continue; }
