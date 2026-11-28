@@ -1,0 +1,52 @@
+name: Me.ai Client Scout
+
+# find: كل ليلة 2:10 الفجر بتوقيت عمّان بيلاقي شركات بدون تطبيق ويكتبلها رسائل
+# send: كل ساعة بيقرأ الردود وبيبعت إيميل واحد إذا الوقت دوام عند الزبون (5 باليوم أول أسبوعين، بعدين 10)
+on:
+  schedule:
+    - cron: '10 23 * * *'
+    - cron: '40 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'find or send'
+        default: 'send'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clients
+  cancel-in-progress: false
+
+jobs:
+  clients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install mail tools
+        run: npm i --no-save --no-package-lock nodemailer@6 imapflow@1 >/dev/null 2>&1
+      - name: Client Scout
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OUTREACH_GMAIL_USER: moe.apps.studio@gmail.com
+          OUTREACH_GMAIL_PASS: ${{ secrets.OUTREACH_GMAIL_PASS }}
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "10 23 * * *" ]; then MODE=find; else MODE=send; fi
+          fi
+          node .github/workflows/clients.js "$MODE"
+      - name: Save
+        run: |
+          git config user.name "Me.ai Scout"
+          git config user.email "actions@github.com"
+          git add reports/clients.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Clients $(date -u +%F-%H)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
