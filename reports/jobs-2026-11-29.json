@@ -1,13 +1,38 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T09:11:15.261Z",
+  "generatedAt": "2026-11-29T11:29:01.469Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم قبول مشروعين اليوم: الأول يتعلق بوكيل ذكاء اصطناعي باستخدام Claude، والثاني لخدمات نشر التطبيقات على Google Play وApple App Store. تم رفض مشروع واحد بسبب لغته الإندونيسية وتركيزه على استشارات تصميم الألعاب.",
-    "en": "Two projects were accepted today: one for an AI agent using Claude, and another for app publishing services on Google Play and the Apple App Store. One project was rejected due to its Indonesian language and focus on game design consulting."
+    "ar": "تم قبول مشروع واحد لتحويل لوحة ويب إلى تطبيق أندرويد و iOS، ورفض ستة مشاريع أخرى لأسباب مثل طلب العمل في الموقع، أو متطلبات خبرة عالية جداً، أو أدوات ذكاء اصطناعي لا يستخدمها Moe، أو كونها وظائف تسويق ومبيعات.",
+    "en": "One project was accepted for converting a web panel into an Android and iOS app. Six other projects were rejected due to reasons such as on-site work requirements, excessive experience demands, use of AI tools Moe doesn't use, or being sales and marketing roles."
   },
-  "fresh": 2,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "تحويل لوحة رعاية صحية جاهزة لتطبيق",
+      "url": "https://mostaql.com/project/1295417",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع السلام عليكم ورحمة الله وبركاته عندنا لوحة رعاية صحية جاهزة ومكتملة (تطبيق ويب بـ Node.js)تدعم العربي والإنجليزي. نحتاج مطور يحوّلها إلى تطبيق للآيفون والأندرويد لاستخدام خاص لعدد محدود من الأشخاص. المطلوب",
+      "fit": 7,
+      "why": {
+        "ar": "المشروع يتطلب تحويل لوحة ويب جاهزة إلى تطبيق أندرويد و iOS، وهو ما يقع ضمن قدرات Moe في بناء تطبيقات WebView للأندرويد وتقديم نسخة iOS عبر شريكه. يتضمن المشروع ميزات مثل الإشعارات ورفع الملفات، وهي ضمن ما يمكن لـ Moe تقديمه باستخدام Firebase.",
+        "en": "The project requires converting a ready web panel into an Android and iOS app, which fits Moe's capability to build WebView Android apps and provide an iOS version through his partner. It includes features like notifications and file uploads, which Moe can deliver using Firebase."
+      },
+      "watch": {
+        "ar": "الميزانية 250 دولار هي الحد الأدنى لحزمة أندرويد و iOS لتطبيق WebView، وقد يحتاج العميل إلى توضيح نطاق الميزات الإضافية (الإشعارات ورفع الملفات) لضمان توافقها مع هذه الميزانية. يمكن اقتراح بناء نسخة الأندرويد أولاً ثم iOS كمرحلة ثانية إذا كانت الميزانية لا تسمح بالحزمة كاملة.",
+        "en": "The $250 budget is the minimum for an Android + iOS WebView app bundle. The client might need clarification on the scope of additional features (notifications, file uploads) to ensure they fit this budget. Moe can suggest building the Android version first, then iOS as a second phase if the budget doesn't cover the full bundle."
+      },
+      "proposal": "أهلاً بك، قرأت تفاصيل مشروعك بخصوص تحويل لوحة الرعاية الصحية المبنية بـ Node.js إلى تطبيق للهواتف الذكية (أندرويد و iOS) مع ميزات الإشعارات ورفع الملفات. يمكنني بناء تطبيق الأندرويد كـ WebView يعرض لوحتك الحالية مع إضافة الميزات المطلوبة مثل الإشعارات عبر Firebase وإمكانية رفع الملفات من الكاميرا أو الجهاز. أما نسخة iOS، فيقوم ببنائها ونشرها شريكي الموثوق في تطوير تطبيقات iOS، لتحصل على التطبيقين من نقطة اتصال واحدة. أعتمد في عملي على أدوات الذكاء الاصطناعي لتسريع عملية التطوير وضمان جودة الكود. سبق لي نشر تطبيقات لأكثر من 177 دولة على Google Play مثل تطبيق Islam Rising. يمكنني تسليم التطبيقين (أندرويد و iOS) مقابل 250 دولار، مع العلم أن تكلفة حساب مطور Apple (99 دولار سنوياً) يدفعها العميل. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل اللوحة الحالية جاهزة تماماً للربط المباشر أم تحتاج لأي تهيئة؟",
+      "prime": false,
+      "foundAt": "2026-11-29T11:28:06.225Z",
+      "fresh": true
+    },
     {
       "title": "إعداد حساب لمتجر قوقل وابل ورفع التطبيقات عليه",
       "url": "https://mostaql.com/project/1295949",
@@ -31,7 +56,7 @@
       "proposal": "أهلاً بك،\nفهمت أنك تحتاج لمساعدة في إعداد حسابات متجر Google Play وApple App Store وإكمال رفع تطبيقاتك الجاهزة عليهما. هذه إحدى الخدمات التي أقدمها، حيث أقوم بنشر تطبيقات الأندرويد وإدارة عملية النشر بالكامل. لدي أربعة تطبيقات منشورة على Google Play، وأتعامل مع شريكي الموثوق لنشر نسخة iOS على حساب المطور الخاص بك. أستطيع مساعدتك في إتمام هذه العملية بسلاسة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nهل التطبيقات جاهزة تماماً للنشر وتحتاج فقط لضبط الإعدادات والرفع؟",
       "prime": false,
       "foundAt": "2026-11-29T09:09:33.742Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "مطلوب خبير في كلود",
@@ -56,7 +81,7 @@
       "proposal": "أهلاً بك،\nأرى أنك تبحث عن خبير في استخدام Claude للمساعدة في مهام مشاريعك، خاصة في تطوير وكلاء الذكاء الاصطناعي. هذا يتناسب تماماً مع ما أقدمه؛ أنا أبني تطبيقات أندرويد ووكلاء ذكاء اصطناعي باستخدام أدوات الذكاء الاصطناعي للمساعدة في التطوير. لدي وكيل ذكاء اصطناعي خاص بي اسمه Me.ai، يعمل يومياً كباحث لي باستخدام Gemini والبحث في الويب، مع تطبيق أندرويد لعرض النتائج. أستطيع مساعدتك في الاستفادة من Claude لإنجاز مهامك بكفاءة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nما هي طبيعة المهام التي تحتاج للمساعدة فيها باستخدام Claude؟",
       "prime": false,
       "foundAt": "2026-11-29T09:09:33.742Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "Service-Selling Mobile App Development -- 2",
@@ -66,10 +91,10 @@
       "country": "",
       "budget": "15-25 USD/hr",
       "posted": "1 hours ago",
-      "proposals": "35",
+      "proposals": "36",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-11-29T09:11:15.261Z",
+      "bidsAt": "2026-11-29T11:29:01.469Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -171,10 +196,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "less than an hour ago",
-      "proposals": "70",
+      "proposals": "71",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-29T09:11:15.261Z",
+      "bidsAt": "2026-11-29T11:29:01.469Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -228,7 +253,7 @@
       "proposals": "38",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-29T09:11:15.261Z",
+      "bidsAt": "2026-11-29T11:29:01.469Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -270,34 +295,57 @@
       "prime": false,
       "foundAt": "2026-11-26T15:27:44.612Z",
       "fresh": false
-    },
-    {
-      "title": "تحويل منيو الى تطبيق pwa",
-      "url": "https://khamsat.com/community/requests/801300-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D9%85%D9%86%D9%8A%D9%88-%D8%A7%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-pwa",
-      "platform": "Khamsat",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "",
-      "fit": 8,
-      "why": {
-        "ar": "المشروع يتناسب مع قدرة Moe على بناء تطبيقات أندرويد هجينة (WebView) من مواقع إلكترونية أو أفكار، وهو يجيد التعامل مع التطبيقات العربية. السعر المقترح (100-200 دولار) ضمن نطاق ميزانية Moe لتطبيقات الأندرويد فقط.",
-        "en": "The project aligns with Moe's ability to build hybrid Android (WebView) apps from websites or ideas, and he is proficient with Arabic apps. The suggested price (100-200 USD) is within Moe's budget range for Android-only apps."
-      },
-      "watch": {
-        "ar": "لا يوجد تفاصيل عن الميزانية أو تاريخ النشر أو عدد العروض، لذا يجب على Moe تقديم عرض سعر واضح. يجب عدم تضمين روابط في الاقتراح لأنه على منصة خمسات.",
-        "en": "No budget, posted date, or proposal count details are available, so Moe should provide a clear quote. No links should be included in the proposal as it's on Khamsat."
-      },
-      "proposal": "أهلاً بك، بخصوص طلبك لتحويل المنيو الخاص بك إلى تطبيق PWA، أستطيع بناء تطبيق أندرويد هجين (WebView) يعرض المنيو الخاص بك بشكل احترافي على الهواتف الذكية. أستخدم أدوات الذكاء الاصطناعي في عملية التطوير لضمان سرعة وجودة التنفيذ. تطبيقاتي المنشورة على Google Play، مثل تطبيق Islam Rising الذي يدعم اللغة العربية ويستخدمه جمهور واسع، تظهر قدرتي على بناء تطبيقات عملية وموثوقة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. عادةً ما تتراوح تكلفة بناء تطبيق أندرويد فقط من موقع إلكتروني بين 100-200 دولار أمريكي. هل المنيو موجود على موقع إلكتروني حالي، وما هي الميزات الإضافية التي قد تحتاجها في التطبيق؟",
-      "prime": false,
-      "foundAt": "2026-11-26T09:24:30.500Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "مطلوب مختص في استقطاب المطاعم في الرياض (خبرة في تطبيقات التوصيل)",
+      "url": "https://mostaql.com/project/1295881",
+      "reason": {
+        "ar": "هذا المشروع يتطلب مختصاً في استقطاب المطاعم والتسويق والمبيعات، وهي ليست ضمن خدمات Moe في تطوير التطبيقات أو وكلاء الذكاء الاصطناعي.",
+        "en": "This project requires a specialist in restaurant acquisition, marketing, and sales, which is not within Moe's services of app development or AI agents."
+      }
+    },
+    {
+      "title": "Android Developer with Scrum Master Responsibilities (m/f/d)",
+      "url": "https://www.linkedin.com/jobs/view/4494269931/",
+      "reason": {
+        "ar": "الوظيفة تتطلب العمل بانتظام في الموقع (on-site) في ألمانيا، بينما Moe يبحث عن عمل عن بعد فقط.",
+        "en": "The job requires regular on-site work in Germany, whereas Moe is only looking for remote work."
+      }
+    },
+    {
+      "title": "Software Engineer (m/w/d) Java Backend & Android",
+      "url": "https://www.linkedin.com/jobs/view/4496058301/",
+      "reason": {
+        "ar": "الوصف الكامل للوظيفة غير متاح (خلف تسجيل الدخول في LinkedIn)، مما يمنع التحقق من متطلبات العمل عن بعد ونطاق العمل، وخاصة جزء \"Java Backend\" الذي لا يتناسب مع قدرات Moe في بناء الواجهات الخلفية البسيطة لتطبيقاته باستخدام Firebase.",
+        "en": "The full job description is not available (behind LinkedIn login), preventing verification of remote work requirements and scope, especially the \"Java Backend\" part which does not align with Moe's capability for simple Firebase backends for his apps."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4496068077/",
+      "reason": {
+        "ar": "الوظيفة تتطلب خبرة برمجة لا تقل عن 8 سنوات، وهو ما يتجاوز معيار الرفض الذي يحدد 3 سنوات أو أكثر من الخبرة المهنية. كما أن المسؤوليات المذكورة تشير إلى دور قيادي أو كبير.",
+        "en": "The job requires at least 8 years of programming experience, which exceeds the rejection criterion of \"3 or more years of professional experience\". The responsibilities also indicate a senior or lead role."
+      }
+    },
+    {
+      "title": "Agentic AI Engineer — Healthcare AI",
+      "url": "https://www.linkedin.com/jobs/view/4426725811/",
+      "reason": {
+        "ar": "الوظيفة تتطلب أدوات هندسة ذكاء اصطناعي محددة مثل LangChain و LangGraph و RAG pipelines وقواعد بيانات المتجهات، وهي أدوات لا يستخدمها Moe.",
+        "en": "The job requires specific AI engineering tools such as LangChain, LangGraph, RAG pipelines, and vector databases, which Moe does not use."
+      }
+    },
+    {
+      "title": "AWS Agentic AI Engineer | Hungary",
+      "url": "https://www.linkedin.com/jobs/view/4470515120/",
+      "reason": {
+        "ar": "الوظيفة تتطلب أدوات هندسة ذكاء اصطناعي مثل LangGraph و RAG، والتي لا يستخدمها Moe. كما أنها تتطلب العمل بنظام هجين (hybrid) في بودابست وتصريح عمل أوروبي، بينما Moe يبحث عن عمل عن بعد فقط.",
+        "en": "The job requires specific AI engineering tools like LangGraph and RAG, which Moe does not use. It also requires hybrid work in Budapest and an EU work permit, whereas Moe is only looking for fully remote work."
+      }
+    },
     {
       "title": "Ide Game Edukasi Menguntungkan",
       "url": "https://www.freelancer.com/projects/android/Ide-Game-Edukasi-Menguntungkan",
@@ -366,7 +414,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 7,
     "steps": [
       {
         "step": "memory",
@@ -378,7 +426,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (372 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (342 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 101 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -394,11 +442,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 1 sent (HTTP 200 157853ch 33 links; HTTP 200 158454ch 28 links; HTTP 200 162357ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 69 projects on the lists, 0 sent (HTTP 200 157208ch 33 links; HTTP 200 158454ch 28 links; HTTP 200 161287ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "28 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -406,11 +454,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 19 (start 17, push 2), longest gap 149 min, last less than an hour ago (start, v1.9.9)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 03:26*start 03:33*startz 06:02*startz 06:32*start 06:52*start 07:02*push 07:51*start 08:21*start! 08:31*start 09:00*start 09:43*startz 10:24*start! 11:24*start 11:24*start 12:13*start! 12:43*start! 13:13*start! 13:33*push 14:02*start!"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 10:24 🔵 مشروع تطبيق جديد على مستقل (+1) | 💼 Freelancer: فرصة جديدة | 💼 1 فرص شغل جديدة || 12:13 🔵 مشروع تطبيق جديد على مستقل | 💼 Mostaql: فرصة جديدة | 💼 Mostaql: فرصة جديدة | 🟢 مشروع جديد على Freelancer (+1) | 💼 2 فرص شغل جديدة || 12:43 🔵 مشروع تطبيق جديد على مستقل || 13:13 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer (+1) || 14:02 🟢 مشروع جديد على Freelancer (+1)"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 132821ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133300ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -422,51 +478,75 @@
       },
       {
         "step": "linkedin",
-        "msg": "234 jobs from Gmail alerts (last 5 days)"
+        "msg": "248 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4416453618: HTTP 429"
+        "msg": "skipped (3+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Fullstack Software Engineer (Remote)"
+        "msg": "post 4496058301: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (20+ years required): Software Engineer, AI"
+        "msg": "skipped (6+ years required): Mobile Application Developer Contractor"
       },
       {
         "step": "linkedin",
-        "msg": "post 4470730264: HTTP 429"
+        "msg": "skipped (6+ years required): Software Engineer - Spark"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Fullstack Software Engineer (Remote)"
+        "msg": "post 4494275457: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+        "msg": "skipped (3+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): ServiceNow Engineer"
+        "msg": "skipped (on-site/hybrid): Mobile Application & Frontend Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Software Engineer // Financial Services"
+        "msg": "skipped (4+ years required): Software Engineer - Artifactory"
       },
       {
         "step": "linkedin",
-        "msg": "post 4486248836: HTTP 429"
+        "msg": "skipped (closed): Software Engineer (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (closed): Forward Deployed Engineer (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer III -Java/Springboot/AWS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. AI Engineer, Enterprise Applied AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Agentic Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Software Engineer - Customer Facing Applied AI"
       },
       {
         "step": "verify",
-        "msg": "8 of 14 new LinkedIn jobs added"
+        "msg": "12 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -474,59 +554,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): UI Programmer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): SAP ABAP/Fiori Developers"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Engineer | Remote"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Remote Mulesoft integration developer with baseline clearance or higher"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer, AI"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Ingénieur.e IA I | AI Engineer I"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/content (not development)): Software Developer III, AI/ML GenAI, Google Ads"
-      },
-      {
-        "step": "filter",
         "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/content (not development)): B2B SaaS Client Acquisition & Lead Generation Specialist for SwapLearn"
+        "msg": "skipped (not an app or AI agent project): Engineer II"
       },
       {
         "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): MLOps Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Data & AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Tecnico De Producto Y Desarrollo"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): Creative 3D QR Promo Product Design"
+      },
+      {
+        "step": "filter",
+        "msg": "8 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 3 to judge"
+        "msg": "1 new Freelancer projects added, 7 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 2, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 6 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
-        "msg": "post 4478299520: HTTP 429"
+        "msg": "post 4478299520: HTTP 404"
       },
       {
         "step": "linkedin",
@@ -534,11 +610,11 @@
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (35 bids): Service-Selling Mobile App Development -- 2"
+        "msg": "crowded now (36 bids): Service-Selling Mobile App Development -- 2"
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (70 bids): App Store & Play Upload Support"
+        "msg": "crowded now (71 bids): App Store & Play Upload Support"
       },
       {
         "step": "freelancer",
