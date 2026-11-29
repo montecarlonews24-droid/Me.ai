@@ -29,5 +29,5 @@ jobs:
         run: |
           for i in 1 2 3 4 5 6; do
             node .github/workflows/push.cjs wake || true
-            [ $i -lt 6 ] && sleep 590
+            if [ $i -lt 6 ]; then sleep 590; fi
           done
