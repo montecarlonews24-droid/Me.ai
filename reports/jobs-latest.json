@@ -1,13 +1,41 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T05:26:50.188Z",
-  "model": "",
+  "generatedAt": "2026-11-29T07:24:36.830Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 8 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 8 open leads from the last 3 days."
+    "ar": "تم رفض مشروعين بسبب متطلبات تقنية لا تناسب Moe (React Native، أو حجم عمل كبير جداً)، وتم قبول مشروع واحد لتطوير تطبيق خدمات مع إمكانية تقديم حل Android + iOS.",
+    "en": "Two projects were rejected due to unsuitable technical requirements (React Native, or overly large scope), while one project for a service-selling app was accepted with an Android + iOS solution."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "Service-Selling Mobile App Development -- 2",
+      "url": "https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development",
+      "platform": "Freelancer",
+      "market": "",
+      "country": "",
+      "budget": "15-25 USD/hr",
+      "posted": "1 hours ago",
+      "proposals": "27",
+      "flId": 40841060,
+      "postedAt": 1795935088,
+      "bidsAt": "2026-11-29T07:24:06.304Z",
+      "language": "en",
+      "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
+      "fit": 7,
+      "why": {
+        "ar": "المشروع يتطلب تطوير تطبيق Android و iOS لبيع الخدمات، وهو ما يمكن لـ Moe تقديمه (تطبيق Android أصيل و iOS عبر شريك). يمكنه بناء الواجهة الخلفية باستخدام Firebase ودمج بوابات الدفع.",
+        "en": "The project requires developing an Android and iOS app for selling services, which Moe can deliver (native Android app and iOS via partner). He can build the Firebase backend and integrate payment gateways."
+      },
+      "watch": {
+        "ar": "العميل منفتح على Flutter/React Native، لذا يجب على Moe التأكيد على حل Native Android الخاص به وشريك iOS. الميزانية بالساعة، لذا يجب تقديم عرض بسعر ثابت.",
+        "en": "The client is open to Flutter/React Native, so Moe needs to emphasize his native Android solution and iOS partner. The budget is hourly, so a fixed-price proposal should be offered."
+      },
+      "proposal": "I can help you build a robust mobile application for Android and iOS where your customers can easily discover, book, and pay for your services. I build native Kotlin Android apps with AI-assisted development, ensuring a smooth user experience for browsing, scheduling, and secure checkout. I can integrate payment gateways like Stripe or PayPal and set up a Firebase backend for user management and notifications.\n\nFor the iOS version, my trusted iOS partner will build and publish it to the App Store on your Apple Developer account, giving you both platforms from one point of contact. You can see my work on apps like Islam Rising, which handles user interactions for a global audience.\n\nYou can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\n\nFor a simple app with 4-5 screens, an Android + iOS bundle would typically be around 280-450 USD, with the Apple Developer account fee paid by the client. Could you share more details about the number of services and any specific UI/UX requirements you have in mind?",
+      "prime": false,
+      "foundAt": "2026-11-29T07:24:31.404Z",
+      "fresh": true
+    },
     {
       "title": "Android Developer - WFH",
       "url": "https://www.linkedin.com/jobs/view/4496044221/",
@@ -92,10 +120,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "less than an hour ago",
-      "proposals": "63",
+      "proposals": "68",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-29T05:26:50.188Z",
+      "bidsAt": "2026-11-29T07:24:36.830Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -146,10 +174,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "1 hours ago",
-      "proposals": "37",
+      "proposals": "38",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-29T05:26:50.188Z",
+      "bidsAt": "2026-11-29T07:24:36.830Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -220,6 +248,22 @@
   ],
   "rejected": [
     {
+      "title": "تطوير تطبيق غرف صوتية مباشرة بنظام وكالات ومضيفين للأندرويد والآيفون",
+      "url": "https://mostaql.com/project/1295917",
+      "reason": {
+        "ar": "نطاق المشروع كبير جداً ويتطلب واجهة خلفية معقدة (غرف صوتية مباشرة، نظام وكالات، هدايا، رصيد افتراضي، لوحة تحكم مفصلة) وهو خارج قدرات Moe الذي لا يعمل على الواجهات الخلفية الكبيرة.",
+        "en": "The project scope is too large and requires a complex backend (live voice rooms, agency system, gifts, virtual currency, detailed admin panel), which is beyond Moe's capabilities as he does not work on large backends."
+      }
+    },
+    {
+      "title": "إعادة ترتيب وتعديل واجهات تطبيق دردشة صوتية",
+      "url": "https://mostaql.com/project/1295930",
+      "reason": {
+        "ar": "المشروع يتطلب العمل على كود برمجي موجود بتقنية React Native / Expo، و Moe لا يعمل على Flutter/React Native أو قواعد الأكواد الموجودة.",
+        "en": "The project requires working on an existing codebase built with React Native / Expo, and Moe does not work with Flutter/React Native or existing codebases."
+      }
+    },
+    {
       "title": "Agent Builder",
       "url": "https://www.linkedin.com/jobs/view/4462767572/",
       "reason": {
@@ -263,7 +307,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -275,7 +319,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (373 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (365 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -291,31 +335,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 157468ch 33 links; HTTP 200 159401ch 27 links; HTTP 200 162283ch 30 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 2 sent (HTTP 200 157913ch 33 links; HTTP 200 158450ch 28 links; HTTP 200 163689ch 29 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 25 (start 11, open 11, alarm 1, push 2), longest gap 191 min, last less than an hour ago (start, v1.9.9)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 21:14*open! 21:31*start! 21:31*open 21:31*open 21:37*open 21:38*open 21:38*open 21:39*open 21:39*start! 21:39*open 21:42*open 23:04! 23:04*open 23:05*open 23:37*pushz 00:15*startz 03:26*start 03:33*startz 06:02*startz 06:32*start 06:52*start 07:02*push 07:51*start 08:21*start!"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 21:14 🔵 مشروع تطبيق جديد على مستقل || 21:31 💼 Freelancer: فرصة جديدة | 💼 1 فرص شغل جديدة || 21:39 🟢 مشروع جديد على Freelancer || 23:04 🔵 مشروع تطبيق جديد على مستقل | 🟡 طلب جديد على خمسات || 08:21 🔷 فريلانس جديد على LinkedIn"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133710ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133081ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -331,19 +367,11 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4486259410: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer, Crypto Trading"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "3 of 4 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -351,27 +379,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): 2027 DXC Technology Graduate Program Australia"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Systems Developer - Technology"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Programmeur.euse IU"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 1, rejected 2 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
-        "msg": "post 4478299520: HTTP 429"
+        "msg": "post 4478299520: HTTP 404"
       },
       {
         "step": "linkedin",
@@ -379,11 +403,11 @@
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (63 bids): App Store & Play Upload Support"
+        "msg": "crowded now (68 bids): App Store & Play Upload Support"
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (37 bids): Simple Notes & Checklist App"
+        "msg": "crowded now (38 bids): Simple Notes & Checklist App"
       }
     ]
   }
