@@ -1,12 +1,12 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T22:29:01.948Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-11-29T00:25:55.458Z",
+  "model": "",
   "summary": {
-    "ar": "تم قبول 3 فرص عمل عن بعد لتطوير تطبيقات أندرويد، ورفض فرصة واحدة تتطلب العمل على قاعدة كود موجودة.",
-    "en": "3 remote Android app development leads were accepted, and 1 lead requiring work on an existing codebase was rejected."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 8 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 8 open leads from the last 3 days."
   },
-  "fresh": 3,
+  "fresh": 0,
   "leads": [
     {
       "title": "Android Developer - WFH",
@@ -31,7 +31,8 @@
       "proposal": "I can help you build your Android mobile app. I develop native Kotlin Android apps with AI-assisted development, handling everything from design and planning to testing and Google Play publishing. For example, I've built Flicker, a native Kotlin NFC & tracker scanner currently in closed testing, and Islam Rising, a worship tracker used in 177 countries. If you need an iOS version, I can manage the entire project, building the Android app and web/Firebase backend myself, while my trusted iOS partner builds and publishes the iOS app to your Apple Developer account. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share more details about your project's features and timeline?",
       "prime": true,
       "foundAt": "2026-11-28T22:29:01.795Z",
-      "fresh": true
+      "fresh": false,
+      "liChecked": true
     },
     {
       "title": "Mobile App Developer - Remote",
@@ -56,7 +57,7 @@
       "proposal": "I can help you build your Android mobile app. I develop native Kotlin Android apps with AI-assisted development, handling everything from design and planning to testing and Google Play publishing. For example, I've built Flicker, a native Kotlin NFC & tracker scanner currently in closed testing, and Islam Rising, a worship tracker used in 177 countries. If you need an iOS version, I can manage the entire project, building the Android app and web/Firebase backend myself, while my trusted iOS partner builds and publishes the iOS app to your Apple Developer account. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share more details about your project's features and timeline?",
       "prime": false,
       "foundAt": "2026-11-28T22:29:01.795Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "Mobile App Developer - Remote",
@@ -81,7 +82,7 @@
       "proposal": "I can help you build your Android mobile app. I develop native Kotlin Android apps with AI-assisted development, handling everything from design and planning to testing and Google Play publishing. For example, I've built Flicker, a native Kotlin NFC & tracker scanner currently in closed testing, and Islam Rising, a worship tracker used in 177 countries. If you need an iOS version, I can manage the entire project, building the Android app and web/Firebase backend myself, while my trusted iOS partner builds and publishes the iOS app to your Apple Developer account. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share more details about your project's features and timeline?",
       "prime": false,
       "foundAt": "2026-11-28T22:29:01.795Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "App Store & Play Upload Support",
@@ -91,10 +92,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "less than an hour ago",
-      "proposals": "51",
+      "proposals": "60",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-28T22:29:01.948Z",
+      "bidsAt": "2026-11-29T00:25:55.458Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -148,7 +149,7 @@
       "proposals": "37",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-28T22:29:01.948Z",
+      "bidsAt": "2026-11-29T00:25:55.458Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -230,7 +231,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -242,7 +243,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (279 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 93 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -258,7 +259,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 67 projects on the lists, 0 sent (HTTP 200 157472ch 33 links; HTTP 200 159401ch 27 links; HTTP 200 161692ch 30 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 157468ch 33 links; HTTP 200 159401ch 27 links; HTTP 200 162285ch 30 links; )"
       },
       {
         "step": "mostaql",
@@ -266,23 +267,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 26 (open 17, alarm 2, start 6, push 1), longest gap 82 min, last 1 hours ago (start, v1.9.9)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 18:03*open 18:23*open 19:27*start! 19:27*open 20:22*start! 20:22*open 20:22*open 20:31*start! 21:14*open! 21:31*start! 21:31*open 21:31*open 21:37*open 21:38*open 21:38*open 21:39*open 21:39*start! 21:39*open 21:42*open 23:04! 23:04*open 23:05*open 23:37*pushz 00:15*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 20:31 🔷 وظيفة Remote جديدة على LinkedIn (+3) || 21:14 🔵 مشروع تطبيق جديد على مستقل || 21:31 💼 Freelancer: فرصة جديدة | 💼 1 فرص شغل جديدة || 21:39 🟢 مشروع جديد على Freelancer || 23:04 🔵 مشروع تطبيق جديد على مستقل | 🟡 طلب جديد على خمسات"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133508ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133837ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -294,15 +287,47 @@
       },
       {
         "step": "linkedin",
-        "msg": "201 jobs from Gmail alerts (last 5 days)"
+        "msg": "210 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "37 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Product Engineer (CMH Health)"
+        "msg": "skipped (5+ years required): Software Engineer, Driver Experience"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer, Global Payments Technology (Backend Java Developer)"
+      },
+      {
+        "step": "verify",
+        "msg": "3 of 5 new LinkedIn jobs added"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Reddit posts added"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Backend & AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer II - Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer II"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Freelancer projects added, 0 to judge"
       },
       {
         "step": "linkedin",
@@ -313,108 +338,8 @@
         "msg": "post 4478608110: HTTP 404"
       },
       {
-        "step": "linkedin",
-        "msg": "post 4496044221: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android Accessibility"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (f/m/x)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Founding Senior Developer (Unity) - Mobile Gaming"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior QA Automation Engineer- Mobile"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): RQ11720 – Software Developer – Senior"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): iOS Developer (12 month contract)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4479336229: HTTP 429"
-      },
-      {
-        "step": "verify",
-        "msg": "10 of 21 new LinkedIn jobs added"
-      },
-      {
-        "step": "verify",
-        "msg": "0 new Reddit posts added"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II, Full Stack (Card Acquisition)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Developpeur Systeme Embarqué"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (design only (not development)): تصميم UI/UX لتطبيق تحدي قراءة القرآن الكريم، بواجهة إسلامية عصرية وسهلة"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
-      },
-      {
-        "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 1: active market americas, 1 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 3, rejected 1 via gemini-2.5-flash"
-      },
-      {
         "step": "freelancer",
-        "msg": "crowded now (51 bids): App Store & Play Upload Support"
+        "msg": "crowded now (60 bids): App Store & Play Upload Support"
       },
       {
         "step": "freelancer",
