@@ -1,193 +1,287 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T23:24:23.177Z",
+  "generatedAt": "2026-11-29T12:49:45.961Z",
   "model": "gemini-2.5-flash",
-  "summary": "ما لقيت اليوم فكرة جديدة من نوعها فعلاً: كل الأفكار كان إلها تطبيقات بتعمل نفس الشي. هاي التغييرات اللي درستها بالعالم، ورح أدوّر مرة تانية بالجولة الجاية.",
+  "summary": "تم تقييم الأفكار المرشحة بناءً على معايير صارمة، مع التركيز على التطبيقات العالمية باللغة الإنجليزية والقابلة للبناء بواسطة مطور واحد في غضون 3 أسابيع. تم رفض العديد من الأفكار لكونها إقليمية أو مشابهة لأفكار سابقة لم يفضلها المطور.",
   "trends": [
-    "تزايد توفر خدمة الرسائل عبر الأقمار الصناعية في الهواتف الذكية الجديدة.",
-    "صعود 'الذكاء الاصطناعي الوكيل' كأنظمة مستقلة قادرة على تنفيذ مهام معقدة.",
-    "إطلاق شرائح جديدة بتقنية 2 نانومتر تعزز قدرات الذكاء الاصطناعي في الهواتف.",
-    "تطبيق قوانين خصوصية شاملة جديدة وتوسع تنظيم الذكاء الاصطناعي في الولايات المتحدة والاتحاد الأوروبي.",
-    "تطورات الذكاء الاصطناعي في المحادثات الصوتية المؤتمتة."
+    "تغيير التوقيت إلى الشتوي يؤثر على أنماط النوم والمزاج بسبب قصر ساعات النهار.",
+    "الذكاء الاصطناعي ينتقل من أدوات مساعدة إلى أنظمة أساسية متكاملة، مع ظهور وكلاء قادرين على تنفيذ مهام معقدة.",
+    "انتشار واسع لرسائل الأقمار الصناعية على الهواتف الذكية العادية، مما يتيح الاتصال في المناطق النائية.",
+    "ظاهرة 'النينيو' تسبب موجات جفاف حادة وفيضانات ساحلية، مما يؤثر على المجتمعات والاقتصاد العالمي.",
+    "تحولات ثقافية عالمية نحو 'العودة إلى المألوف' والبحث عن الأمان العاطفي على وسائل التواصل الاجتماعي."
   ],
   "world": {
     "signals": [
       {
-        "area": "الفضاء والشمس",
-        "change": "ذروة زخة شهب التوأميات (Geminids) في ديسمبر 2026، مع إمكانية رؤية ما يصل إلى 95 شهاباً في الساعة في المواقع المظلمة.",
-        "who": "عشاق مراقبة النجوم والجمهور العام في نصف الكرة الشمالي.",
-        "evidence": "ذروة النشاط في 13-14 ديسمبر 2026."
-      },
-      {
-        "area": "الفضاء والشمس",
-        "change": "تعطيل أنظمة تحديد المواقع (GPS) بسبب العواصف الشمسية، مما يقلل الدقة بأكثر من 10 أمتار في مناطق خطوط العرض المتوسطة.",
-        "who": "المزارعون، السائقون، وجميع مستخدمي أنظمة الملاحة عبر الأقمار الصناعية (GPS).",
-        "evidence": "عاصفة شمسية شديدة في نوفمبر 2025 تسببت في اضطرابات جي بي إس غير مسبوقة."
-      },
-      {
-        "area": "الأرض والمناخ",
-        "change": "ارتفاع أسعار الغذاء العالمية بسبب ظاهرة النينو والصراعات، مع توقعات بزيادة بنسبة 10% في عام 2026 و7% في عام 2027.",
-        "who": "المستهلكون حول العالم، خاصة في البلدان النامية، مما يؤثر على ميزانياتهم اليومية.",
-        "evidence": "توقع البنك الدولي بارتفاع مؤشر أسعار الغذاء بنسبة 10% في 2026 و7% في 2027."
-      },
-      {
-        "area": "الأرض والمناخ",
-        "change": "زلازل كبيرة ضربت منطقة لوس أنجلوس (بقوة 5.0 درجة) ويوكون (بقوة 5.4 درجة) في نوفمبر 2026، مع توقع هزات ارتدادية.",
-        "who": "سكان هذه المناطق، مع الحاجة إلى الاستعداد للهزات الارتدادية وتقييم الأضرار.",
-        "evidence": "زلزال بقوة 5.0 درجة في لوس أنجلوس يوم 28 نوفمبر 2026. وزلزال بقوة 5.4 درجة في يوكون يوم 28 نوفمبر 2026."
-      },
-      {
         "area": "الجسم والحياة اليومية",
-        "change": "يصاحب شهر ديسمبر أقصر أيام السنة وأطول لياليها في نصف الكرة الشمالي، مما يوفر ساعات أطول لمراقبة السماء.",
-        "who": "الناس في نصف الكرة الشمالي، وخاصة هواة الفلك.",
-        "evidence": "يوم الانقلاب الشتوي في 21 ديسمبر، مع ساعات نهار متقلصة."
+        "change": "تغيير التوقيت إلى الشتوي (التوقيت القياسي) يؤثر على أنماط النوم والمزاج بسبب قصر ساعات النهار، مما قد يؤدي إلى اضطرابات مؤقتة في النوم والتعب.",
+        "who": "الأشخاص بشكل عام، وخاصة الأطفال وكبار السن والعاملين بنظام المناوبات والأشخاص الذين يعانون من اضطرابات المزاج.",
+        "evidence": "بدأ في أكتوبر 2026 في العديد من الدول."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "الذكاء الاصطناعي ينتقل من أدوات مساعدة إلى أنظمة أساسية متكاملة، مع ظهور وكلاء الذكاء الاصطناعي القادرين على تنفيذ مهام معقدة بشكل مستقل، وتطور الذكاء الاصطناعي متعدد الوسائط.",
+        "who": "الشركات والمؤسسات (في تحليل البيانات، اتخاذ القرارات، أتمتة العمليات)، الأفراد (في المهام اليومية مثل طلب البقالة وإدارة الأجهزة المنزلية)، وسوق العمل (ظهور وظائف جديدة واختفاء وظائف روتينية).",
+        "evidence": "توقعات لعام 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "انتشار واسع لرسائل الأقمار الصناعية على الهواتف الذكية العادية، مما يتيح إرسال الرسائل ومشاركة المواقع واستخدام التطبيقات في المناطق التي لا تتوفر فيها تغطية تقليدية.",
+        "who": "المستخدمون في المناطق النائية أو في حالات الطوارئ، وشركات الاتصالات.",
+        "evidence": "اعتبارًا من 2026، مع توفر الخدمة على بعض هواتف iPhone و Android (سامسونج، بيكسل) وشراكات مع شركات اتصالات."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "تطبيق قوانين وسياسات هجرة أمريكية جديدة، تشمل تغييرات في قواعد 'العبء العام' (Public Charge) للبطاقة الخضراء، وتحديد مدة إقامة الطلاب الدوليين، وتوسيع أهلية محو السجلات الجنائية في فيرجينيا، وحماية العملاء المصرفيين في ساوث كارولينا.",
+        "who": "المهاجرون، الطلاب الدوليون، الباحثون عن عمل وسكن، والعملاء المصرفيون.",
+        "evidence": "تدخل حيز التنفيذ في ديسمبر 2026 وسبتمبر 2026."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "الاتحاد الأوروبي يقر قانون عمل جديد ('قانون العمل الجيد') يفرض على الدول الأعضاء تحسين ظروف العمل والأجور وبيئة العمل، وتطبيق توجيه عمل المنصات لمعالجة تصنيف العمالة وإدارة الخوارزميات.",
+        "who": "العمال في الاتحاد الأوروبي، الشركات العاملة في الاتحاد الأوروبي، وخاصة منصات العمل الرقمي.",
+        "evidence": "يدخل حيز التنفيذ اعتباراً من 2026، وتوجيه عمل المنصات بحلول ديسمبر 2026."
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "ظاهرة 'النينيو' تسبب موجات جفاف حادة في جزر المحيط الهادئ (فيجي وتونغا تعلنان حالة كارثة وطنية) وفيضانات ساحلية في مناطق مثل سان فرانسيسكو.",
+        "who": "المجتمعات المتضررة من الجفاف والفيضانات، والاقتصاد العالمي بسبب الضغط على أسعار الغذاء والنمو الاقتصادي.",
+        "evidence": "نوفمبر 2026 وتوقعات باستمرار التأثير في ديسمبر 2026 ويناير 2027."
       },
       {
         "area": "المال والعمل",
-        "change": "تزايد التوجه نحو العودة إلى العمل من المكتب، حيث ارتفعت نسبة الوظائف المكتبية بالكامل من 65% في الربع الرابع 2025 إلى 85% في الربع الثالث 2026.",
-        "who": "الموظفون والشركات؛ يتأثر الموظفون بتغييرات في الروتين اليومي والتنقل، بينما تتكيف الشركات مع سياسات العمل الجديدة.",
-        "evidence": "تحليل روبرت هاف يُظهر ارتفاع نسبة الوظائف المكتبية بالكامل إلى 85% في الربع الثالث 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "تزايد توفر خدمة الرسائل عبر الأقمار الصناعية في الهواتف الذكية الجديدة (مثل سلسلة Google Pixel 9 وما بعدها، وسلسلة Samsung Galaxy S25 وما بعدها).",
-        "who": "المسافرون، المتنزهون، وأي شخص يتواجد في مناطق لا تغطيها الشبكة الخلوية، مما يزيد من الأمان في حالات الطوارئ.",
-        "evidence": "دعم هواتف Pixel و Samsung لخدمة الرسائل عبر الأقمار الصناعية في عام 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "إطلاق شرائح جديدة بتقنية 2 نانومتر (مثل Qualcomm Snapdragon 8 Elite Gen 6) في سبتمبر 2026، مما يعزز قدرات الذكاء الاصطناعي والرسومات في هواتف أندرويد الرائدة لعام 2027.",
-        "who": "مستخدمو الهواتف الذكية، المطورون، شركات تصنيع الهواتف، حيث ستوفر أداءً أفضل وتجارب ذكاء اصطناعي أكثر تطوراً.",
-        "evidence": "كوالكوم أعلنت عن شرائح Snapdragon 8 Elite Gen 6 في 22 سبتمبر 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "صعود 'الذكاء الاصطناعي الوكيل' (Agentic AI) كأنظمة مستقلة قادرة على تنفيذ مهام معقدة ومتعددة الخطوات دون تدخل بشري.",
-        "who": "الشركات والأفراد، مما يؤدي إلى أتمتة العمليات وزيادة الكفاءة في مجالات متعددة.",
-        "evidence": "الذكاء الاصطناعي الوكيل هو الاتجاه الأبرز في عام 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "إطلاق Google DeepMind لمنصة AlphaGenome Atlas في سبتمبر 2026، لتقديم تنبؤات حول تأثيرات التغيرات في الحمض النووي، مما يسرع أبحاث الجينوم.",
-        "who": "الباحثون في مجال الوراثة والطب، مما قد يؤدي إلى تسريع اكتشافات الأمراض النادرة والعلاجات.",
-        "evidence": "Google DeepMind قدمت AlphaGenome Atlas في سبتمبر 2026."
+        "change": "الاتحاد الأوروبي يفرض قيوداً مؤقتة على واردات السيارات الهجينة (بما في ذلك القابلة للشحن) من الصين ودول أخرى، بسقف محدد من 1 ديسمبر 2026 لحماية الصناعة المحلية.",
+        "who": "مصنعي السيارات في الاتحاد الأوروبي، ومصدري السيارات من الصين واليابان وتركيا والمملكة المتحدة وكوريا الجنوبية والولايات المتحدة، والمستهلكين الأوروبيين.",
+        "evidence": "اعتباراً من 1 ديسمبر 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "تطبيق قانون الخدمات الرقمية (DSA) الخاص بالاتحاد الأوروبي بالكامل على معظم الخدمات الوسيطة عبر الإنترنت منذ 17 فبراير 2024.",
-        "who": "منصات الإنترنت وشركات التكنولوجيا التي تعمل في الاتحاد الأوروبي، ومستخدمو هذه المنصات الذين يتمتعون بحقوق حماية أكبر.",
-        "evidence": "قانون الخدمات الرقمية دخل حيز التنفيذ الكامل في 17 فبراير 2024."
+        "change": "الولايات المتحدة تقترح رسوماً جمركية جديدة على سلع معينة من 14 شريكاً تجارياً رئيسياً (بما في ذلك الاتحاد الأوروبي والصين واليابان وكوريا الجنوبية) لمواجهة الإنتاج المفرط والدعم الحكومي.",
+        "who": "الشركات المصدرة من هذه الدول إلى الولايات المتحدة، والمستهلكون الأمريكيون (بسبب ارتفاع محتمل في الأسعار).",
+        "evidence": "مقترحة في نوفمبر 2026، مع فترة تعليقات عامة حتى 5 يناير 2027."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "دخول قوانين خصوصية شاملة جديدة حيز التنفيذ في عدة ولايات أمريكية (مثل إنديانا وكنتاكي ورود آيلاند في يناير 2026، والمزيد في 2026).",
-        "who": "الشركات التي تتعامل مع بيانات المستهلكين في الولايات المتحدة والمستهلكون الذين يتمتعون بحقوق أكبر للتحكم في بياناتهم الشخصية.",
-        "evidence": "أصبحت قوانين خصوصية البيانات في إنديانا وكنتاكي ورود آيلاند قابلة للتنفيذ في 1 يناير 2026."
+        "change": "الاتحاد الأوروبي يطبق أنظمة جديدة للمسافرين من خارج الاتحاد: نظام الدخول والخروج الأوروبي (EES) الذي يسجل البصمات وصور الوجه رقميًا، ونظام معلومات وتراخيص السفر الأوروبي (ETIAS) الذي يتطلب ترخيص سفر مسبقاً.",
+        "who": "المسافرون من خارج الاتحاد الأوروبي (خاصة من الدول المعفاة من التأشيرة).",
+        "evidence": "EES بدأ في أكتوبر 2025، وETIAS من المقرر إطلاقه في نهاية 2026."
       },
       {
-        "area": "التكنولوجيا",
-        "change": "تطويرات الذكاء الاصطناعي في المحادثات الصوتية المؤتمتة (مثل GPT-Live-1 من OpenAI) وفي أتمتة الأبحاث، مما يجعل التفاعل الصوتي أكثر طبيعية.",
-        "who": "الشركات التي تستخدم خدمات العملاء الآلية، والمطورون، والباحثون، مما يحسن كفاءة التفاعلات والأبحاث.",
-        "evidence": "OpenAI أصدرت GPT-Live-1 في واجهة برمجة التطبيقات (API) مما يتيح محادثات صوتية طبيعية."
+        "area": "الفضاء والشمس",
+        "change": "العواصف الشمسية والطقس الفضائي تزيد من مخاطر أخطاء نظام تحديد المواقع العالمي (GPS)، خاصة في المناطق القطبية، ويمكن أن تؤثر على الشبكات الكهربائية وأنظمة الأقمار الصناعية.",
+        "who": "المزارعون (المعتمدون على GPS)، الطيارون، شركات النقل البحري، شركات الطاقة، ومشغلو الأقمار الصناعية.",
+        "evidence": "أبحاث حديثة (من مايو 2024 إلى يونيو 2026) تحذر من التأثيرات."
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "مؤتمر COP29 وافق على هدف مالي جديد لتقديم 300 مليار دولار سنوياً للدول النامية لمواجهة تغير المناخ بحلول 2035، مع تشغيل صندوق الخسائر والأضرار، لكنه واجه انتقادات لعدم تضمين التخلص التدريجي من الوقود الأحفوري.",
+        "who": "الدول النامية المتأثرة بتغير المناخ، صناعات الطاقة (عدم وجود التزامات واضحة للتخلص من الوقود الأحفوري).",
+        "evidence": "نتائج مؤتمر COP29 في نوفمبر 2024، مع أهداف تمتد حتى 2035."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "توسع تنظيم الذكاء الاصطناعي في ولايات أمريكية والاتحاد الأوروبي، مما يزيد من توقعات الشفافية والحوكمة لأدوات اتخاذ القرار الآلي.",
-        "who": "الشركات التي تستخدم أنظمة الذكاء الاصطناعي في اتخاذ القرارات، والأفراد الذين تتأثر حياتهم بهذه الأنظمة.",
-        "evidence": "كاليفورنيا، كولورادو، والاتحاد الأوروبي يزيدون من متطلبات الشفافية في الذكاء الاصطناعي."
-      },
-      {
-        "area": "الجسم والحياة اليومية",
-        "change": "ارتفاع ملحوظ في أسعار المأكولات البحرية، حيث زادت أسعار الأسماك والمأكولات البحرية بنسبة 8.4% في أكتوبر 2026 مقارنة بفبراير.",
-        "who": "المستهلكون حول العالم، مما يؤثر على خياراتهم الغذائية وميزانياتهم.",
-        "evidence": "تضخم المأكولات البحرية ارتفع إلى 8.4% في أكتوبر 2026."
+        "change": "تحولات ثقافية عالمية نحو 'العودة إلى المألوف' و'نقطة التحول ما بعد الأداء'، مع ميل المستهلكين نحو المحتوى والجودة الأصيلة، والحرف التراثية، والأنظمة الغذائية التقليدية، والبحث عن الأمان العاطفي على وسائل التواصل الاجتماعي.",
+        "who": "المستهلكون، صناعات الترفيه، الأزياء، الأغذية، ووسائل التواصل الاجتماعي.",
+        "evidence": "تقارير واتجاهات ثقافية لعام 2026."
       }
     ],
     "links": [
-      "نشاط الشمس الذي يؤثر على دقة نظام تحديد المواقع (GPS) يخلق تحديات للمزارعين والسائقين الذين يعتمدون على الدقة في عملهم اليومي.",
-      "تأثير ظاهرة النينو على أسعار المحاصيل والمأكولات البحرية يؤدي مباشرة إلى ارتفاع تكاليف الغذاء اليومية للمستهلكين حول العالم.",
-      "انخفاض التوظيف عن بعد وزيادة العودة إلى المكاتب يعني زيادة التنقل اليومي للعديد من الأفراد، مما يؤثر على أوقاتهم الشخصية وتكاليف النقل.",
-      "تطورات الذكاء الاصطناعي، وخاصة 'الذكاء الاصطناعي الوكيل' (Agentic AI)، تغير طرق العمل وعمليات الأتمتة، مما قد يؤثر على الأدوار الوظيفية ويتطلب مهارات جديدة من القوى العاملة.",
-      "القوانين الجديدة المتعلقة بالخصوصية وتنظيم الذكاء الاصطناعي تجبر شركات التكنولوجيا على تعديل كيفية معالجتها للبيانات، مما يؤثر على خصوصية المستخدمين وطريقة عمل الخدمات عبر الإنترنت."
+      "تغيير النشاط الشمسي والطقس الفضائي يؤدي إلى أخطاء في نظام تحديد المواقع العالمي (GPS)، مما يؤثر بشكل مباشر على المزارعين الذين يعتمدون على الجرارات ذاتية القيادة والسائقين وأنظمة الملاحة.",
+      "تداعيات ظاهرة 'النينيو' المناخية من جفاف وفيضانات تؤثر على المحاصيل الزراعية وإمدادات المياه، مما يرفع أسعار الغذاء ويضغط على الاقتصاد العالمي.",
+      "تغيير التوقيت إلى الشتوي يؤدي إلى اضطرابات في النوم والساعة البيولوجية بسبب قصر ساعات النهار، مما يؤثر على الحالة المزاجية ومستويات النشاط والتركيز لدى الأفراد.",
+      "تطورات الذكاء الاصطناعي، وخاصة وكلاء الذكاء الاصطناعي، تؤدي إلى أتمتة المهام وظهور وظائف جديدة، مما يغير طبيعة سوق العمل ويستلزم اكتساب مهارات جديدة.",
+      "قيود الاتحاد الأوروبي على واردات السيارات الهجينة والرسوم الجمركية الأمريكية المقترحة على سلع متعددة، قد تؤثر على توفر المنتجات وتؤدي إلى ارتفاع الأسعار للمستهلكين، مع سعي لحماية الصناعات المحلية."
     ]
   },
-  "ideas": [],
+  "ideas": [
+    {
+      "name": "MoodFlow AI",
+      "signal": "تغيير التوقيت الشتوي (1) + الذكاء الاصطناعي ينتقل إلى أنظمة أساسية (2) + تحولات ثقافية نحو 'الأمان العاطفي' (12)",
+      "pitch": "مساعد ذكاء اصطناعي استباقي يستخدم مستشعرات الهاتف لتحليل أنماط المزاج والطاقة المرتبطة بالضوء الموسمي، ويقترح تدخلات ميكروية مستوحاة من التقاليد لتعزيز الرفاهية العاطفية.",
+      "problem": "يؤثر التوقيت الشتوي وقصر ساعات النهار سلباً على المزاج ومستويات الطاقة. تطبيقات تتبع المزاج الحالية غالباً ما تكون تفاعلية وليست استباقية، ولا تدمج توصيات شخصية تعتمد على مستشعرات الهاتف والتوجهات الثقافية نحو الأصالة والأمان العاطفي.",
+      "audience": "الأفراد الذين يعانون من تقلبات مزاجية موسمية، والذين يبحثون عن دعم استباقي للرفاهية العاطفية، والمهتمون بدمج الممارسات الأصيلة في روتينهم اليومي حول العالم.",
+      "whyNow": "بدء التوقيت الشتوي في أواخر عام 2026 يؤكد الحاجة إلى حلول تدعم المزاج، وتطور وكلاء الذكاء الاصطناعي ومستشعرات الهاتف يسمح بتقديم توصيات مخصصة واستباقية تتماشى مع التوجه الثقافي نحو الأمان العاطفي والأصالة.",
+      "novelty": "الجديد هو الدمج بين تحليل أنماط المزاج والطاقة عبر مستشعرات الهاتف، والتكيف الديناميكي مع التغيرات الموسمية في ضوء النهار، وتقديم تدخلات ميكروية استباقية مستوحاة من التقاليد لتعزيز الأمان العاطفي، وهو ما لا تقدمه التطبيقات الحالية بشكل متكامل.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Mood Tracker",
+        "Daylio",
+        "Calm",
+        "Headspace"
+      ],
+      "edge": "نتفوق بتقديم حل استباقي يعتمد على الذكاء الاصطناعي ومستشعرات الهاتف للتكيف مع التغيرات الموسمية في ضوء النهار، مع التركيز على الأمان العاطفي ودمج توصيات مستوحاة من الممارسات التقليدية، بدلاً من مجرد تتبع المزاج أو التأمل العام.",
+      "monetization": "نموذج فريميوم (Freemium): الميزات الأساسية مجانية، واشتراك شهري/سنوي للميزات المتقدمة مثل التحليلات الشخصية العميقة، خطط التدخل المخصصة، والمحتوى الحصري للرفاهية العاطفية.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 18,
+      "score": 9,
+      "firstStep": "تطوير نموذج أولي لتحليل بيانات مستشعرات الضوء في الهاتف وربطها بأنماط المزاج الأساسية."
+    },
+    {
+      "name": "CircadianSync",
+      "signal": "تغيير التوقيت الشتوي (1) + الذكاء الاصطناعي ينتقل إلى أنظمة أساسية (2)",
+      "pitch": "تطبيق يعتمد على الذكاء الاصطناعي لمزامنة إيقاع نومك البيولوجي مع التغيرات الموسمية في ضوء النهار، باستخدام مستشعرات الهاتف لتقديم توصيات مخصصة لتحسين النوم والمزاج.",
+      "problem": "يؤدي تغيير التوقيت إلى الشتوي وقصر ساعات النهار إلى اضطرابات في النوم والتعب وتقلبات في المزاج، ولا توجد تطبيقات تستفيد من الذكاء الاصطناعي ومستشعرات الهاتف للتكيف الاستباقي مع هذه التغيرات الموسمية.",
+      "audience": "الأشخاص الذين يعانون من اضطرابات النوم الموسمية، أو تقلبات المزاج المرتبطة بقصر ساعات النهار، أو العاملون بنظام المناوبات حول العالم.",
+      "whyNow": "بدء التوقيت الشتوي في أكتوبر 2026 يؤكد الحاجة الماسة لحلول تساعد الأفراد على التكيف مع التغيرات في ضوء النهار، وتطور وكلاء الذكاء الاصطناعي يسمح بتخصيص هذه الحلول بشكل لم يسبق له مثيل.",
+      "novelty": "الفجوة تكمن في تطبيق مدعوم بالذكاء الاصطناعي يستخدم مستشعرات الهاتف لمزامنة الإيقاع البيولوجي بشكل ديناميكي مع التغيرات الموسمية في ضوء النهار، ويقدم توصيات مخصصة بشكل صريح ومباشر لتحسين كل من النوم والمزاج. لا توجد تطبيقات تجمع بين هذه الميزات كلها في حل واحد يركز على التكيف الموسمي الحقيقي بناءً على بيانات المستشعرات.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Circadian: Your Natural Rhythm",
+        "Circadian AI - Biohack Coach",
+        "SleepAI.com",
+        "SleepScore App",
+        "myCircadianClock",
+        "Twilight"
+      ],
+      "edge": "نتفوق بتقديم مزامنة ديناميكية مدعومة بالذكاء الاصطناعي تستفيد من مستشعرات الهاتف للتكيف مع التغيرات الموسمية في ضوء النهار، مع توصيات مخصصة لتحسين النوم والمزاج في آن واحد، وهو ما لا يقدمه المنافسون بشكل متكامل.",
+      "monetization": "نموذج فريميوم (Freemium): الميزات الأساسية مجانية، واشتراك شهري/سنوي للميزات المتقدمة مثل خطط النوم الشخصية، تقارير المزاج التفصيلية، وتوصيات الإضاءة المحيطة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
+      "score": 8,
+      "firstStep": "تصميم واجهة المستخدم الأساسية وتكامل مستشعرات الضوء في الهاتف لجمع البيانات الأولية."
+    },
+    {
+      "name": "CrisisCom AI",
+      "signal": "انتشار واسع لرسائل الأقمار الصناعية (3) + ظاهرة 'النينيو' تسبب كوارث (6) + الذكاء الاصطناعي ينتقل إلى أنظمة أساسية (2)",
+      "pitch": "مساعد ذكاء اصطناعي للاتصال في الأزمات، يستخدم رسائل الأقمار الصناعية لضمان التواصل في المناطق المتأثرة بالجفاف أو الفيضانات، ويقدم إرشادات ذكية للبقاء على قيد الحياة والمساعدة.",
+      "problem": "في حالات الكوارث الطبيعية مثل الجفاف الشديد أو الفيضانات، تنهار شبكات الاتصالات التقليدية، مما يترك المتضررين معزولين. التطبيقات الحالية لا تقدم حلاً متكاملاً يجمع بين الاتصال عبر الأقمار الصناعية وإرشادات الطوارئ المدعومة بالذكاء الاصطناعي.",
+      "audience": "المسافرون في المناطق النائية، السكان في المناطق المعرضة للكوارث الطبيعية، والأفراد الذين يبحثون عن حلول اتصال موثوقة في حالات الطوارئ عالمياً.",
+      "whyNow": "تزايد كوارث النينيو في نوفمبر 2026 يجعل الحاجة ملحة للاتصال في الأزمات، وانتشار رسائل الأقمار الصناعية على الهواتف الذكية يوفر التقنية الأساسية، بينما وكلاء الذكاء الاصطناعي يوفرون التوجيه الذكي.",
+      "novelty": "الجديد هو الجمع بين الاتصال عبر رسائل الأقمار الصناعية المدمجة في الهواتف الذكية العادية مع مساعد ذكاء اصطناعي يقدم إرشادات ذكية ومخصصة للبقاء على قيد الحياة والمساعدة في سياق الكوارث الطبيعية، وهو ما لا تقدمه التطبيقات الحالية بشكل متكامل.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Zello Walkie Talkie",
+        "Offline Survival Manual",
+        "Garmin InReach (جهاز منفصل)"
+      ],
+      "edge": "نتفوق بدمج الاتصال عبر رسائل الأقمار الصناعية المباشرة من الهاتف (وليس جهازاً منفصلاً) مع وكيل ذكاء اصطناعي يقدم إرشادات طوارئ سياقية ومخصصة لأنواع الكوارث المختلفة، مما يوفر حلاً متكاملاً للاتصال والبقاء على قيد الحياة.",
+      "monetization": "نموذج فريميوم (Freemium): الميزات الأساسية للاتصال والإرشادات العامة مجانية، واشتراك شهري/سنوي للميزات المتقدمة مثل الإرشادات التفصيلية المدعومة بالذكاء الاصطناعي، التحديثات في الوقت الفعلي، وتكامل مع خدمات الإنقاذ.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 20,
+      "score": 7,
+      "firstStep": "البحث في واجهات برمجة التطبيقات (APIs) المتاحة لرسائل الأقمار الصناعية على أندرويد وتطوير نموذج أولي للاتصال الأساسي."
+    }
+  ],
   "rejected": [
     {
-      "name": "Celestial Planner AI",
-      "reason": "الفكرة طموحة للغاية وتتطلب دمجًا وتحليلاً عميقًا لبيانات مستشعرات الهاتف والظروف البيئية المحلية في الوقت الفعلي باستخدام الذكاء الاصطناعي لتقديم توجيهات شخصية مثالية، وهو ما يتجاوز قدرة مطور واحد في 1-3 أسابيع."
+      "name": "Navi-Coach",
+      "reason": "تم رفض الفكرة لأنها تركز على قوانين الهجرة الأمريكية الجديدة، مما يجعلها تطبيقاً إقليمياً (خاص ببلد واحد) بدلاً من أن تكون عالمية، وهو ما يتعارض مع متطلبات المطور."
     },
     {
-      "name": "PathSense AI",
-      "reason": "الفكرة مشابهة جدًا لأفكار سابقة لم تلقَ إعجاب المطور (مثل GPS Drift Guardian، SkyGuard Navigator، SolarComm Guard)، كما أن استخدام رسائل الأقمار الصناعية لتصحيح المسار في الوقت الفعلي معقد للغاية وغير عملي ضمن قيود الوقت والموارد المحددة."
+      "name": "Geo-Shield",
+      "reason": "تم رفض الفكرة لأنها تشبه إلى حد كبير أفكاراً سابقة لم يفضلها المطور، مثل 'GPS Drift Guardian' و'SkyGuard Navigator' و'SolarComm Guard/Sync'، والتي تتعلق بأخطاء نظام تحديد المواقع العالمي (GPS) والعواصف الشمسية."
     },
     {
-      "name": "EcoChef AI",
-      "reason": "الفكرة مشابهة بشكل كبير لفكرة 'SustainCart AI' التي لم تلقَ إعجاب المطور، حيث تركز على استخدام الذكاء الاصطناعي للتنبؤ بأسعار الغذاء العالمية وتخطيط الوجبات الموفرة، مما يشير إلى اتجاه لا يفضله المطور."
+      "name": "HarvestGuard",
+      "reason": "تم رفض الفكرة لأنها تشبه إلى حد كبير أفكاراً سابقة لم يفضلها المطور، مثل 'SustainCart AI' و'FoodPrice Foresight' و'Global Pantry AI'، والتي تتعلق بتأثير المناخ على أسعار الغذاء وتخطيط الوجبات."
     },
     {
-      "name": "QuakeLink AI",
-      "reason": "على الرغم من أن الفكرة تلامس مجالًا أحبه المطور (الاتصال عبر الأقمار الصناعية للطوارئ مثل SatConnect Guardian)، إلا أن إنشاء 'شبكة اتصالات محلية مدعومة بالذكاء الاصطناعي عبر الأقمار الصناعية' لتقارير الأضرار الفورية يتجاوز بكثير قدرات الرسائل النصية عبر الأقمار الصناعية الحالية ويعتبر معقدًا للغاية لمطور واحد في 1-3 أسابيع."
+      "name": "WorkWell Guide",
+      "reason": "تم رفض الفكرة لأنها تركز على قوانين العمل الجديدة في الاتحاد الأوروبي، مما يجعلها تطبيقاً إقليمياً (خاص بمنطقة واحدة) بدلاً من أن تكون عالمية، وهو ما يتعارض مع متطلبات المطور."
     },
     {
-      "name": "CommuteFlow AI",
-      "reason": "الفكرة مشابهة لأفكار سابقة لم تلقَ إعجاب المطور (مثل RemoteFlow AI و TravelSoothe AI) التي تركز على التحسين الشخصي باستخدام مستشعرات الهاتف والذكاء الاصطناعي، كما أن دمج 'مستويات الطاقة الشخصية' بشكل موثوق في نظام تحسين التنقل معقد للغاية للتنفيذ في 1-3 أسابيع."
-    },
-    {
-      "name": "DataGuardian AI",
-      "reason": "الفكرة مشابهة جدًا لفكرة 'PrivacyPilot AI' التي لم تلقَ إعجاب المطور، كما أن وظيفة 'تنفيذ طلبات حذف البيانات والوصول إليها تلقائياً عبر الخدمات الإلكترونية' تتطلب تكاملاً معقدًا مع عدد لا يحصى من الخدمات الخارجية وتتجاوز بكثير نطاق تطبيق هاتف فردي يمكن بناؤه في 1-3 أسابيع."
-    },
-    {
-      "name": "VoiceDelegate AI",
-      "reason": "تطوير وكيل صوتي شخصي يتعلم نمط الكلام ويدير المكالمات والتفاعلات الصوتية الروتينية بذكاء وطبيعية يتطلب مستوى عالٍ من التعلم الآلي على الجهاز وتكاملًا عميقًا مع نظام تشغيل الهاتف لإدارة المكالمات، وهو أمر معقد للغاية لمطور واحد في 1-3 أسابيع."
-    },
-    {
-      "name": "GenomeGuide AI",
-      "reason": "الفكرة تنطوي على تعقيد تقني وأخلاقي هائل، حيث تتطلب دمجًا مع منصات بحث جينية متقدمة (مثل AlphaGenome Atlas) والتعامل مع بيانات جينية حساسة وتقديم توصيات صحية شخصية، وهو ما يتجاوز بكثير قدرة مطور واحد في 1-3 أسابيع وقد ينطوي على مخاطر طبية وقانونية."
+      "name": "ValueVerify",
+      "reason": "تم رفض الفكرة لأنها تركز على القيود الجمركية وقوانين الاستيراد في الاتحاد الأوروبي والولايات المتحدة، مما يجعلها تطبيقاً إقليمياً (خاص بمنطقتين محددتين) بدلاً من أن تكون عالمية، وهو ما يتعارض مع متطلبات المطور."
     }
   ],
   "en": {
-    "summary": "Today, I didn't find a truly unique new idea: all ideas already had applications doing the same thing. These are the changes I studied in the world, and I will search again in the next round.",
+    "summary": "Candidate ideas were evaluated based on strict criteria, focusing on global applications in English that can be built by a single developer within 3 weeks. Many ideas were rejected for being regional or similar to previous ideas not favored by the developer.",
     "trends": [
-      "Increasing availability of satellite messaging service in new smartphones.",
-      "Rise of 'Agent AI' as autonomous systems capable of performing complex tasks.",
-      "Launch of new 2nm chips enhancing AI capabilities in phones.",
-      "Implementation of new comprehensive privacy laws and expansion of AI regulation in the US and EU.",
-      "AI developments in automated voice conversations."
+      "Changing to winter time affects sleep patterns and mood due to shorter daylight hours.",
+      "AI is transitioning from assistive tools to integrated foundational systems, with the emergence of agents capable of performing complex tasks.",
+      "Widespread adoption of satellite messaging on regular smartphones, enabling communication in remote areas.",
+      "The 'El Niño' phenomenon causes severe drought waves and coastal floods, affecting communities and the global economy.",
+      "Global cultural shifts towards 'returning to familiarity' and seeking emotional security on social media."
     ],
-    "ideas": [],
+    "ideas": [
+      {
+        "name": "MoodFlow AI",
+        "signal": "Winter time change (1) + AI transitioning to foundational systems (2) + Cultural shifts towards 'emotional security' (12)",
+        "pitch": "A proactive AI assistant that uses phone sensors to analyze mood and energy patterns related to seasonal light, and suggests tradition-inspired micro-interventions to enhance emotional well-being.",
+        "problem": "Winter time and shorter daylight hours negatively affect mood and energy levels. Current mood tracking apps are often reactive rather than proactive, and do not integrate personalized recommendations based on phone sensors and cultural trends towards authenticity and emotional security.",
+        "audience": "Individuals experiencing seasonal mood fluctuations, seeking proactive support for emotional well-being, and interested in integrating authentic practices into their daily routines worldwide.",
+        "whyNow": "The start of winter time in late 2026 emphasizes the need for mood-supporting solutions, and the evolution of AI agents and phone sensors allows for personalized and proactive recommendations that align with the cultural trend towards emotional security and authenticity.",
+        "novelty": "The novelty lies in the integration of mood and energy pattern analysis via phone sensors, dynamic adaptation to seasonal daylight changes, and the provision of proactive, tradition-inspired micro-interventions to enhance emotional security, which current applications do not offer in an integrated manner.",
+        "competition": "Medium",
+        "competitors": [
+          "Mood Tracker",
+          "Daylio",
+          "Calm",
+          "Headspace"
+        ],
+        "edge": "We excel by offering a proactive solution based on AI and phone sensors to adapt to seasonal daylight changes, with a focus on emotional security and integrating recommendations inspired by traditional practices, rather than just mood tracking or general meditation.",
+        "monetization": "Freemium model: Basic features are free, with a monthly/annual subscription for advanced features such as deep personalized analytics, customized intervention plans, and exclusive content for emotional well-being.",
+        "buildDifficulty": "Medium",
+        "buildDays": 18,
+        "score": 9,
+        "firstStep": "Develop a prototype to analyze phone light sensor data and link it to basic mood patterns."
+      },
+      {
+        "name": "CircadianSync",
+        "signal": "Winter time change (1) + AI transitioning to foundational systems (2)",
+        "pitch": "An AI-powered app to synchronize your biological sleep rhythm with seasonal daylight changes, using phone sensors to provide personalized recommendations for improving sleep and mood.",
+        "problem": "Changing to winter time and shorter daylight hours leads to sleep disturbances, fatigue, and mood swings, and there are no apps that leverage AI and phone sensors for proactive adaptation to these seasonal changes.",
+        "audience": "People suffering from seasonal sleep disorders, mood swings related to shorter daylight hours, or shift workers worldwide.",
+        "whyNow": "The start of winter time in October 2026 emphasizes the urgent need for solutions that help individuals adapt to changes in daylight, and the evolution of AI agents allows for unprecedented customization of these solutions.",
+        "novelty": "The gap lies in an AI-powered application that uses phone sensors to dynamically synchronize the biological rhythm with seasonal daylight changes, and explicitly provides personalized recommendations to improve both sleep and mood. No existing applications combine all these features into a single solution focused on true seasonal adaptation based on sensor data.",
+        "competition": "Medium",
+        "competitors": [
+          "Circadian: Your Natural Rhythm",
+          "Circadian AI - Biohack Coach",
+          "SleepAI.com",
+          "SleepScore App",
+          "myCircadianClock",
+          "Twilight"
+        ],
+        "edge": "We excel by offering dynamic AI-powered synchronization that leverages phone sensors to adapt to seasonal daylight changes, with personalized recommendations to improve both sleep and mood simultaneously, which competitors do not offer in an integrated manner.",
+        "monetization": "Freemium model: Basic features are free, with a monthly/annual subscription for advanced features such as personalized sleep plans, detailed mood reports, and ambient lighting recommendations.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
+        "score": 8,
+        "firstStep": "Design the basic user interface and integrate phone light sensors to collect initial data."
+      },
+      {
+        "name": "CrisisCom AI",
+        "signal": "Widespread satellite messaging (3) + 'El Niño' phenomenon causes disasters (6) + AI transitioning to foundational systems (2)",
+        "pitch": "An AI crisis communication assistant that uses satellite messaging to ensure communication in areas affected by drought or floods, and provides intelligent survival and assistance guidance.",
+        "problem": "In natural disaster situations such as severe drought or floods, traditional communication networks collapse, leaving affected individuals isolated. Current applications do not offer an integrated solution that combines satellite communication and AI-powered emergency guidance.",
+        "audience": "Travelers in remote areas, residents in natural disaster-prone regions, and individuals seeking reliable emergency communication solutions globally.",
+        "whyNow": "The increase in El Niño disasters in November 2026 makes the need for crisis communication urgent, the widespread adoption of satellite messaging on smartphones provides the underlying technology, while AI agents provide intelligent guidance.",
+        "novelty": "The novelty is the combination of communication via satellite messages integrated into regular smartphones with an AI assistant that provides intelligent and personalized survival and assistance guidance in the context of natural disasters, which current applications do not offer in an integrated manner.",
+        "competition": "Low",
+        "competitors": [
+          "Zello Walkie Talkie",
+          "Offline Survival Manual",
+          "Garmin InReach (جهاز منفصل)"
+        ],
+        "edge": "We excel by integrating direct satellite messaging from the phone (not a separate device) with an AI agent that provides contextual and personalized emergency guidance for different types of disasters, offering an integrated solution for communication and survival.",
+        "monetization": "Freemium model: Basic communication and general guidance features are free, with a monthly/annual subscription for advanced features such as detailed AI-powered guidance, real-time updates, and integration with rescue services.",
+        "buildDifficulty": "Medium",
+        "buildDays": 20,
+        "score": 7,
+        "firstStep": "Research available APIs for satellite messaging on Android and develop a prototype for basic communication."
+      }
+    ],
     "rejected": [
       {
-        "name": "Celestial Planner AI",
-        "reason": "The idea is overly ambitious and requires deep integration and analysis of phone sensor data and local environmental conditions in real-time using AI to provide optimal personalized guidance, which exceeds the capacity of a single developer in 1-3 weeks."
+        "name": "Navi-Coach",
+        "reason": "The idea was rejected because it focuses on new US immigration laws, making it a regional application (specific to one country) rather than global, which contradicts the developer's requirements."
       },
       {
-        "name": "PathSense AI",
-        "reason": "The idea is very similar to previous ideas disliked by the developer (such as GPS Drift Guardian, SkyGuard Navigator, SolarComm Guard), and using satellite messages for real-time path correction is overly complex and impractical within the specified time and resource constraints."
+        "name": "Geo-Shield",
+        "reason": "The idea was rejected because it is very similar to previous ideas not favored by the developer, such as 'GPS Drift Guardian', 'SkyGuard Navigator', and 'SolarComm Guard/Sync', which relate to GPS errors and solar storms."
       },
       {
-        "name": "EcoChef AI",
-        "reason": "The idea is very similar to 'SustainCart AI', which the developer disliked, as it focuses on using AI to predict global food prices and plan cost-saving meals, indicating a direction not preferred by the developer."
+        "name": "HarvestGuard",
+        "reason": "The idea was rejected because it is very similar to previous ideas not favored by the developer, such as 'SustainCart AI', 'FoodPrice Foresight', and 'Global Pantry AI', which relate to the impact of climate on food prices and meal planning."
       },
       {
-        "name": "QuakeLink AI",
-        "reason": "Although the idea touches on a field the developer likes (emergency satellite communication like SatConnect Guardian), creating an 'AI-powered local satellite communication network' for immediate damage reports far exceeds current satellite text messaging capabilities and is considered too complex for a single developer in 1-3 weeks."
+        "name": "WorkWell Guide",
+        "reason": "The idea was rejected because it focuses on new labor laws in the European Union, making it a regional application (specific to one region) rather than global, which contradicts the developer's requirements."
       },
       {
-        "name": "CommuteFlow AI",
-        "reason": "The idea is similar to previous ideas disliked by the developer (such as RemoteFlow AI and TravelSoothe AI) that focus on personal optimization using phone sensors and AI, and reliably integrating 'personal energy levels' into a commute optimization system is too complex to implement in 1-3 weeks."
-      },
-      {
-        "name": "DataGuardian AI",
-        "reason": "The idea is very similar to 'PrivacyPilot AI', which the developer disliked, and the function of 'automatically executing data deletion and access requests across online services' requires complex integration with countless external services and far exceeds the scope of a single phone application that can be built in 1-3 weeks."
-      },
-      {
-        "name": "VoiceDelegate AI",
-        "reason": "Developing a personal voice agent that learns speech patterns and intelligently and naturally manages routine calls and voice interactions requires a high level of on-device machine learning and deep integration with the phone's operating system for call management, which is too complex for a single developer in 1-3 weeks."
-      },
-      {
-        "name": "GenomeGuide AI",
-        "reason": "The idea involves enormous technical and ethical complexity, as it requires integration with advanced genetic research platforms (such as AlphaGenome Atlas), handling sensitive genetic data, and providing personalized health recommendations, which far exceeds the capacity of a single developer in 1-3 weeks and may involve medical and legal risks."
+        "name": "ValueVerify",
+        "reason": "The idea was rejected because it focuses on customs restrictions and import laws in the European Union and the United States, making it a regional application (specific to two defined regions) rather than global, which contradicts the developer's requirements."
       }
     ]
   },
@@ -201,11 +295,11 @@
       },
       {
         "step": "world",
-        "msg": "15 world changes, 5 cross-links via gemini-2.5-flash: الفضاء والشمس, الأرض والمناخ, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع"
+        "msg": "12 world changes, 5 cross-links via gemini-2.5-flash: الجسم والحياة اليومية, التكنولوجيا, القواعد والمجتمع, الأرض والمناخ, المال والعمل, الفضاء والشمس"
       },
       {
         "step": "scout",
-        "msg": "8 candidates via gemini-2.5-flash: Celestial Planner AI, PathSense AI, EcoChef AI, QuakeLink AI, CommuteFlow AI, DataGuardian AI, VoiceDelegate AI, GenomeGuide AI"
+        "msg": "8 candidates via gemini-2.5-flash: CircadianSync, CrisisCom AI, Navi-Coach, Geo-Shield, HarvestGuard, WorkWell Guide, ValueVerify, MoodFlow AI"
       },
       {
         "step": "compete",
@@ -213,11 +307,7 @@
       },
       {
         "step": "judge",
-        "msg": "no truly new idea today"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 8 via gemini-2.5-flash"
+        "msg": "kept 3, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
@@ -227,124 +317,124 @@
   },
   "sources": [
     {
-      "title": "nationalgeographic.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_XyskKy6Cbq-yRJMnLHEu0J3UUmU-DvBjqGFbp_AkIiumAby5zEGqRo64qghXuUvStPGBJdfnlNu38GIUGn8axSMXGHKABO_PeyapDykW5sLmM9TdrQFFX9ROsC3SxkkVekOowtPoHeuwOFQ6Xz-iJSX-MJ8iLmnmBIfbvHYoHio2i66fIjFoO_yCNQ=="
+      "title": "elconsolto.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWA-HMK64kf8usCRItGAw-M2BGqkH7J5wnugGlHJVZxLxARlE2zE_2tfQ_m8wnwGG0IPSuX7YAkh0HIr_cYfQb1k3nn97wRa-LtqlX3yGyTTd_KGRNLr4F49V4r51TU9yRhMYQOodKYoQRJieSS21M3BUCgm0vYyBlZx4Q4xdGjNtqjeDmHkIccRS1hwqk86ve6zFsCs-3nJee2SQemhl_AQUYEF5qsSVoTecHBzOiErVH3xW2AIU5poR34-42PxLv479gv3SCJOQKzRLkEpJIiRQTnlQsVvexmHn7-IzhiEpD9rJ3T2ph7HcWsXIEgLJWgDMOA72OuBj_kvj8NzOZAJ3fNk_PJpLjPhqE00Lp7nVxVrLejjUnST7scESgXyMubb1sIbkTzAvq0Y6uD4lJybRVZ48-svX0lPE_u8QMKbBeF5_KAfFrFc7i0bw_rtMS8SO3pscHug=="
     },
     {
-      "title": "in-the-sky.org",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_bNnj1hZ9jR30U-G8xQpIOwjk3C7jy3BmorAy--L_vPFZ74e_9Nhw5mB9U0AOSG3pe1k7dWI2swRDTJDlaJdrsRXaPNqmDr2vk9SrcefPagTD-eIjgiG0mBuzNRbw6OuW55ysk6Rck-_MMwXo"
+      "title": "youm7.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVklfpNrcXJjhdQpp4TcRXpMuMEZc_zB9La5kd9vrW1J9F-fukAPlmHuAVosYP4CFJUCYx3kFda4LfBDGhLK0To9GUGcV4WxUnzFzVfqcwqCeKbaBPcG0pCV6_BTnihW0uRVzND1M8Byw53JOYM9UbeDnQaYFs35cHyFHlYOUL8DeiOuJImwDBUjm4k6LPid59qi04NPofXP_BTPmCZtNaceFvAbds1o5KfIR4hJ5lRpcZ7pexhNLEHG6jW6bWTzvPDciHR-ySc0gFDF0t_z48LrOpgiNkWzGrfnyUUNW8qjgHEihcBXzFl0_praxExzXMsYQ8eIxHbg4z2UcPCWTzgAHLqOqO1Dmfu8L-bgxcjtiPyDfyoufFS16o73c8V70jSstjnGiZU3DkELsdMKyPPwYi945dEP9NfH2YwrrRzdAMmtlrRGXrhdsBFgdrTDALVAsa-OyznewjmTpws8zE9n6E3vzjtIQwl-gAiOQas0s9yt4qqgE="
     },
     {
-      "title": "manitobamuseum.ca",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhSpmoLo6OcooQkMPuxvjYBZp9KasIQMD90JlK0BPa85MPenu4aPPpAWRAAy4AzDns0J-qNiKikj43sksSop8DW2Im1pKm4m0x3-QMNsqVDQq7pSLERCq5YpCXs2jEjM-sEVKJZ8j5Jbpf3tBSCNU="
+      "title": "alarabiya.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5BnwWooIe_ukCSGiwGTCHZEmEcjCEvAsUHJa-GU9pK87V2-ozCH-KLrhuSIXkJC3yBfwlX4up8tRqCW3q8mXdKoveNEp3arjkiWq-QoRzdnLm7JP6jFx9CMf6ngyQs5tl8auABHiloW-EwAhV2RvkYhkxm0Y7HC0N_RY2nuBnXeGczYn8YJzQ07c791xeLFKXUruRn0hm8F524NDpO-B0Jz0I6Q89biFaRCzhXzbQaeCb7Sbr2mGMLOfWFFDpWSjrCtfN4zbMx-8Xhs0fapT1cRzuGoj6-bjAeNsdSLoX2RHfkTX6cAXdrgdjOaElPsG3cVfHPVraj47zlK-YIoe5CbUc6YQ9oTyMNKKcxPJ31LAY9J1wcNPxF2yBekm3MDFj0-VToV1DLgMwQncFSB3w3HOT-09Zn7PHfSDyf2wkqN6m4Z3R21n9zfmD_9FHwfxqRHALJcqtfzlVBl74e_Z9bLSyq7Bym08k3MND9FrNFG55Ce3q8ub48tNu3eR01olwG-dU4e4="
     },
     {
-      "title": "amsmeteors.org",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9vR0M7mTXbLbCZw04RXYtc_XS7OZz99A_dkPoLmWeeZBlDPzFe0gTGEM89RzUDOC7K34g7QFcJxceTnSn7nC_-BKBfRHV9WqnRnT5MLA1afXeosvli2mnv6YwdJGYLA=="
+      "title": "voumed.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0A8wUZL6KzrQ2JrVr9pRgDYpMDrWmAoP3vhc9cV7wo8HAuCWp3rC9vZAfbzgEeRwnRZrBuIjE_Qx0BBR04dqZzZN8M4VS81xQ6-dqFQqpwkNphpZE8TmzBNu2bVi7CjLwXR-MNIo6dip-imDws8av"
     },
     {
-      "title": "imo.net",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESbINwiGD4zA97rnvUv_zt8zA9q9uf1aqHELVY1W1i0ts-N1cGr4zPW7DRw6tzUbhsiEEOwDsjwaDxyARMoiN7l8a1lxAvxQIkFBqI_dJumGnUMBdrOcqv"
+      "title": "euronews.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFODCGlry0gS25JUFT2lh9ipTT-P1iCPUU9IHtH4ErVv8ntnJdlhYjbLfJPZ3Is_6LRetHiOHwlYqe-KxnbY48jUUxvGTFWOHqMD_vNoL3eLlJ5eaIoNJZcadspgMC7rtaT11LzIWXM_HBNH3IpeXGkxKLi0FJV1hyIAgBMyO-jgtluZVeA_ysMzj2u5ELPYHWVlOyN-kFT_32cglKlD6uGO0pP8PO_bPgOmA-BuFtl"
     },
     {
-      "title": "independent.co.uk",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7b4ZjeEV17mL0toGJ9eli8byR0UkkjjPiL4xTosy-pS8frPXElGMpKGN63O3_Cc4MqhkXiaD6qd4EFq-_V5hgx0rb0T2LlyMKTi48xdarMxDHPSvD-j2qv1W11G9O9oZ5hkzUmrJLPAhSDJCICmTm0Iu-siOyAiUTWfDZZnw_PF7DJMXeNOxBTgE8RcZ9jH7sLg=="
+      "title": "aiz.sa",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF43z0-2ydbLAR9PePRDleSMo8xV7JF2Awmv-zoh4fawrsFiPr0goWEmVygotXxq4Y976eASR_EUT4jU7qAJY8VUIvNaKOx6D6rcOz_OZE71tePc7xvuwwRDeFbLIb3mOfb4NvMQdPD7zt-ZgoTg=="
     },
     {
-      "title": "worldbank.org",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfXO4wyttd1EEfLb-pVvvzIiC-uEJBWr9N2jg_5MNbOX9mtWRkeosGJ7nKIJSEThyKPTbZQ-wgQW_qH4OV1hbcdUFcXl8pYH1qI539kfhS-F6tF_qwlarcL0KEVeSc3mcqzGm65ztwDaCMswLOZ55Z9fZ43v7PW3Ud5lnIKD9jtihqb4tNkR4kBosESRrD8DX4skiS2-jV6-4tZ26JwQjAQxfy"
+      "title": "elbalad.news",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAh7mZFLQaQUtGLaUVEJmBrIB9RaFaU0f0rrPrSfOaVVdC1yJ_WAkpsnUQ4BCptSklg9PGghsD84ea_52vpiGHjTG1srNxIWAerM4Hhd95WP6QKjG1G8_ewoUE"
     },
     {
-      "title": "theguardian.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo_4YIR6v0mNgXWX3sn5_v5dS7HZX4uTXdp9_uAxtc3X0YoMNif58WFoF7fPlp2acrzRSx3_L3HZBcXI_-5rKbHPm-1YB_ajkkzPu25Sf4YxXuH5byAc-6xpXrFF6QM7V77KRrYlPylHVa9AwIV433UOAil1vn7G3R50DHCcow0sc="
+      "title": "theakma.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC9ohSD32nmF5EnzrdhtTHSys-DlVotOa3tmhJ8SrSSPziIrFFgmi3FNGymBcSCqoP1FPJRD082ZsuUmxFveqYk6eqHhOY1YhG-dQct7nG6qNFwXeVZB8MrYfn77wCxZbF1CFNCotmHCHgktLftsnelNt-TDJMIlPIHbwsKkgqP79MH5fnxsG8BYC2lubFzxcBraXSynTP3Yf1SVYmKe2OK9Dta3xfDbZTFEF1QglbVXy9GPxuDiUeyPNF0YsC31eo_sWXJLAg-m4oT1EauaVfs_NKCDCc81m17RynHdBV39JsrsF2LKR9nxw3GH87uNoxOInxJ5ZlEQ=="
     },
     {
-      "title": "gov.bc.ca",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRqjymbbyzV6wwwJaO_F1Cb11BpokNYsH4cIlymRdPVZongrS2YFCaSdpzd_6B83axHyzR-C0r-04Sc_h45tcGIVACEMKzWtbF76nvrHL7c-rF3zm59xNgp1xpDXL_8P-LN5GA1IGpCtiFt5U8cP7GzYCtPzGK8j_wjPhnruHHe5wSFUIbYb2rOOhrVVQK-g_zhHg="
+      "title": "theakma.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVM-0ccrEeyJJy2YPTv7pRet4PxtHHIpEZoXooLuNGM6WViTNUwQwMjdtpPfTVDGmA7malevW4h3RuSbXFEcD2l_ozKyg0xaI8wyEbIXIKJpifG96K05PWT7TK1Q5T2nijT5Ql1PqTKbDAobNT7Keh_HwesGMbWzLygrgzHUSuF4Sv9htKB9Hg1PgueanyxrfBZ8Vg3mO4-MIBf_Ji6Ud3Khm1Tcz3bjuev1JAU75JE7F5xwvcfJ3ydbe7G9b10HRztBcXa8WRcJQhd5mZyLEQOegKChMhdMk8HdEliHIgw-OhSzmejhbizi53FkQzRqrRpxsMV3I="
     },
     {
-      "title": "roberthalf.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5AoFQXBgPGhL8abjHvz6T17Kqc54eJVL0CB1x_DYOqOp3vk5EODjaYUgSbV6Qj6k1paGxGE_a2UfAE9gKRV18vAmOWkefIx1cd3AxZyu3nb-hegf2BsPK3iTqv_aZjblpHwHlsELXk2isV9VSdCTPhHaXeatDS8AawCPinVEPSm4xl01Bw203HHmcqnZZrA=="
-    },
-    {
-      "title": "techlicious.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-LxePn8gHGuE7_pcwDZ3xes_NmffQ9Xpb_FIv_roYZSJ1y93dFoRoUMLcAaqV7SSikIZOiCLy1aGF5UGxmDK1JHyfRFS-ZoblDZXP4616Z2iJlWcsp4qXGQrNk_rPDhlRi-7xMO8IWRFugx904KSz6wYmuEa84B3XUsZUdFgnYk-On6XniksdauJDsNHgJw=="
-    },
-    {
-      "title": "iswap.pk",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjaxj6lz88sx3EjhTBiQkvvWBMRqiOCm1jtLnld4N9WqAP1HR4Dczrea35vG3zh1HIfR5zdKj6CGzonNQzHmfZT7ZQcocbA_k93kb0dxkFDE98UaxyCO2-IfaktH9F77hADOUE7ZLavKu-Df9AArK5BdTuLZA7MaK7G27PFUoJVyeiVkqyjt0="
-    },
-    {
-      "title": "github.io",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV7vGuU-3mnUDcQUpghttrbSicFaGM3j_HKXAP9syGDe-yRcFs-PM9GAT9yRXEjiK9zzF6gwCYGvFHi9Dh7L8nqqMHR94hGS9yEmEiD6xW7o7rxMOT5dNLQfdyXKRW3nkEmbtjVSxgJ1EwAUeDz0XwCwRE"
+      "title": "igli5.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDZSZepN00bU2AlN0nZZpip7WlHi-neEY7h5k5_wanL5AtizZ9SmpUgw5TH6qkUliGHy5cu7A5FXjo8M6T4rmtwYQnEvF28i6iibORVc9JzvMBKyS8p9MQSB7z4H29pqrQsBjFSS1hCOcjXuU5Sxyj5w="
     },
     {
       "title": "slashgear.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUpXlwGqC5idClTzqr7cATp6BhS0lB4JVm5FBxGNx4wudbbHWKnIF9EVGEbJAl7HPuQ9jbNObLi4tE5B08h_so60Fz2UiyTYjcge2a0mgGIlxa1KZReRgE1LA5AG3VqF2okBEjLh3QHvOmrhyx8H-mCItd1ZqR3Ynyt0YQSQ=="
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsJ4o1AAR7KG_Va7AadDn9jkKCBDQuEuKxnQvl8fXucz7SK-5O1apxWnzfDOPv5IK8epGU3A-qhCvYo2AyTqhck67oxjgfnoqKIaGNm7eIAzm51L0Rm7L42jmbmqbfI-dliIOHspUPY8nu0pOnFxCkwutPY7twM04SPT2kwQ=="
     },
     {
-      "title": "hackaday.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrWxGVmqQJfD5laKvj9fHT08o-ohyoIzKWTM_eiy0rILLEVSd4fvCE0CwA9pMLx0NsvYTmwH7fUl29Os0BLVdeo-KFNQi3PwnMrHNi2sCSz0i9GA25p_-lgKaS-xUsIcyxNx_YXDH7ii7HkFq35rzN90ep3P4BCOlUeLD48x0f7v8G0WHH"
+      "title": "iswap.pk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzyqvl8cuS_789GJgdc8TTxeUyWFCBzpMkzUcXVspXEBGbXZu6r2nuR0Kj76Vf_UdE8-AkdcsgYofttAuphDOVEu42IsOnNE7VaMgI-QhmWrhs4mJujXT1g_AgGDpScBGDx5l8Co0s7qwJtidfVUtQ3yuFGbxMm3ZfGYZjcgmVsW4TWeZByj0="
     },
     {
-      "title": "androidheadlines.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERiCrXtHMK0C5AnSCqDeQdczi76zZ4LX36cgAjD9Lk2AY3BsjH1Mq_tkw0Rp7EGXyJCLJoCfMQzaonsldPCwBazBKoO0gs5Al1Gg8WjWI9mYOZtYp4sNKApNhUEuawNRa3vdybWnEApr5hF638lPsYpjtiplSzXGRQUJ979xyh1fvfm_46WckgMHU0HXKav5rm4ghwPV4i-0V2gRJFX7DBtQ6nv8kDUoaO2rDctyvxJb2axzjXYvo="
+      "title": "alarabiya.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWQJVeDIeNvg5m0MlevzBfcz0nAVHGLGVz_OHRf5EyPjrH78UplzVsEACGGJQA7ukL6-PbWE_wCs5i0NVOql5NW8LPuuzhtN0-WUWtZAjzbYoU-Xs1jCR9KN2HCVMXpJjs4Srw4SOLAxtLEG_Q9yJuj1PkGYmIfuxLOWDTXRa4x6aClHHN8Q-LjCnIm6VsElP5sH3-dIvOGlkNVOA8dlqy51nWVQ94aEC3qHFUij_pYLbYNeP72VzW6YWMmwkqpam0QNMU-talHJfSXg3d397jZFwwOs6H8HcfIWf-GMBiwBd47CdvnfWEwgboc3gSIl_xJAAoYzmCQF-qlhdQMu1tNV-MSQRJs4-xvVN-E6c17dIs1wfdUvG5WojAJIxLIr6FJt2-Zwx-jWfZP-ugsN4MnBN5mle8Sz4KU3eE53asEhEvICWnA-xkBzuEL1Iend0elSmCy4uoLfe9E57D44IxirYxBSEkIlCVdVcM4rYWFnBZVBhAbIad354XbWKdT9Pwh9OYkE-QwOuw--RX38YyHBvAAbsawZkWoWg1688of-yfeuXvhxwKTLRGCyqWT-BD-EzYCogjimqsJTrVcn0="
     },
     {
-      "title": "kersai.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5DZLWzMLqpP_68066HoWdijTNxu9qX16Fki0Q9HgPtpMGguXDTTvlHYwuHPBQ3WEDmvoebIhZy5_2pygrcscXbXXiv6ubHZjVf2AY-crYWEUDtBPpxFCprH84_HT6Ktn-E0GX8wx2"
+      "title": "aljazeera.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGqE0DPtP-JmAHW-x8JMxKY9uLjiWu7mGkJLyvrXEH4QbY1LI5Zy5hVJIu-oLt1YqC_hbUfkINrv6CpVe-s1X4TvPZ50dWE0WufBdQ9J7vIpEu1_puQOBmR2B3ce1leIk-cFCh61jNbHBXa8zP0cFsLAwmcAYwpqZq62FALjecEm_lS1GQ-ZODfr8Qa9-ixt57ibbTFNKGPJCIsBY0R--633zqWepuXxGML8ZpCSMnANWymSqcWxNqCmR8wTWLdJSNX8usqB_RhSarJ0g2MBI7g28YkqwqLtfbz-vYyUCpaYebnb9vlCStrJqgpqVAzz3gPlERORGF2YBHyzEYNfk="
     },
     {
-      "title": "sparkfire.us",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4jd3gaa3R1ztxRwLfY3-Bx_jYyMWmbzCS7-k38rmwxxdGbUC7asGBBIKRuapGeTaqO8v_IjPK3WY37yFpbK0t8Vur0PNj66zryjS1B6AWcO-Ixd3k64ObYKP7hlzoG07xnHpZ7Zjsd3PRNUxpgL1JP2Cu7YYR-BnrH7vhE30YxvRe5BdYRA=="
+      "title": "newsweek.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj6OOoDFXMudEBQ3TOhRenknCKDXDyiH5HRQusjNMVou5O4P8UiK-XH1zUd73Kf5gSOjlMSQCnoRKMjLpyTBAByU0tdZkgCVFsWMvk0nuDJfxB2l0TizQUKyQjeys5fvkDh61Nj1uKHZ69mD55csQIxrTZqJR8RHcI_qlhuzyhsw=="
     },
     {
-      "title": "service-public.gouv.fr",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvoi0TpylDlhUAZhANG45mX9ZRKR51km5Koqxfg7xk5FubcPUWfrYt46GHonXnn7eoenqrASD6bKFrbcUd7abPsVA86TfuRRoshFbluKT9bmoqj7fzDnzfcxX31ubiO9-N_SQhNgDA2qnNxfZZkJGNi0UEB6LLZdm5lvK3TZa6iQ=="
+      "title": "casaislaw.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0uaW14pcytSvAb6fN4y1fzfjYfqRwbDQXl2W7BN6wXuboCtw8KvHvDJ_GzsW_6X59L_RNr-IWQtXPyfG1x3D9JHjORepmqkAX9zPBNyX_KdspYgHkPxFOHCQFZuE75GFY3hWZ_eoigVYXfTrG2AcyPp5hDpGmKJQu-10hJGPptqY8Kd6i-hwS264djxRpVJBHBQ=="
     },
     {
-      "title": "lawbster.eu",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8jKx6LJYQsItynTfE9Ep3BzhQ-eRgu4VFHoeZsKCDZ0HNncqnQkZjjl3_r8i9MVO7GQIBLHVx1Kvy6qaMFXvpSftHnKmdoU-G1IAGmgPaDNinSOK2ED_oqQP2P4KpyZ1NCSdzRWd_i9x6VWKTq9AJ1Lw="
+      "title": "usastepbystep.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVCuB4avUr1__D4JawVynsuuuivqwUeUrkdban_2ogKBEoqLdRIfJJ1NvQPEUjDMrToOiK6tJb_Uvu5M2IDtdzu7fOLKn6Tf2pBxYm8Y1AWgx7tzDJlU9hIk4jagAYxiXe4m2DiwroBMcPMyFgAA13TQiwk3H6xOgXQc9Q7g=="
+    },
+    {
+      "title": "newyork-news.us",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuBbwmrSLqsMugNgUwthzs7HwPaDhe-X-SVnI431ZFnwYSoJ8sGg1-SuvemPmxJtwuN4ZD4D6s5NE0-j8ruRkPIZdVMz69DunFNeDiRWfXLTCHXyVo69N1VJUfF-2DiVXFpmAbpFWY71NlmrbJ1K9K9FN5Ryi8tyQoskBCRkw-wR9qIWnx93bVmnQIkSo5fPqGgZyfvGVGIbxW7m-4KSVYMFaRg-f9hRT06AOYkb6_pu5Dep_XYviYWK5cIIQJt4lGFUQmh8TvmR47nVhLypC1aOn3-vbfusivgQk62r1_IRQS7p_9i6zm05_z4HOfo6uYtYAuuDbQptyZYfjoquzDkR2gAaK-BrrEul8mn25_8FKfNXtC4T0sVE8Y"
+    },
+    {
+      "title": "youm7.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiBkbfYx0BQs5n2i3aOZUGODAOEQXnXUJ2Af8MhqrlA715hCHSJY0pi6SsWVrFO031uBDcHD8C3LmQlwZ4eh8EXKtlyXCopY2c5fwd5G292YCMMzH9dmCJLlEeGcUfz1hqhOjuHuL5DzdcxR7cR2wWhSH0qZSKueBJZzDuhMzs8dnpwOHC0aWuo9d77manpp5w4uS-45fDvvQh_sTNynixbzbt8QoV_eaiaFGvWjwTPoX4vJuF8WN-S-KV0kB4DM_7-dpUEExELls7eU3hs_HCKUc3xJKv6m5X_-XEy3JPqwr-9VgBuRxGQmhyXmZBq4t283cevSl3YDgX0s-ZRm6aatc4szhoXVo4ECkdww152pQ8YLPDdhXDWhyr3H5SdD5WDooMIebgUhRiPWWi2bZfCDb3tPGkTGGls6v9sZGqrkOcX9aeGDFG9JUhvTwz_gUTPyK_nY5fD6obAw=="
+    },
+    {
+      "title": "workwell-global.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH92wHc8mJuY3ozRMBcR2iifvRo6Ko3r1xQrIaNG0uIG3CflDBmpmkDV9GaTR6SJnc5qeCr-ctO9ZBdJWD08gOOIh4xNfc1AsyHCT6JrcHjG4YRN1InarrF2_zfZsTZRLnmob4ru3RvLlEVJguAPsoOALQDebc="
+    },
+    {
+      "title": "lovguiden.dk",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlwwLV5oFpKP2mtxed4T8SJJhIiFPWxF6M52v3YIoA2YVdO139_iV4nY2jfvnVHITulN5Z8M_6mB-cvfaNCjIPOqCIF15MYO_BFNU8BlDnGGM586U1lEcJs_n-bdZRMmWdyZlZN-MmUSSEuVNfAEpBB0kTXFQAgvhyv5j_z06F3C4Vj4QMqgU9Pa9mEBK3gU1Gwsb7H31IeqUc-dFZNa9OC-yoS08fyXjXFHn9-rUE1ayZe4T934JbOcyI74fXpreZGhePPRlDD-_jqMa7M_tcYLgAgLZsRBo25MdFhX8="
     },
     {
       "title": "europa.eu",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9UmqBNRocZcW63y4n_ZScvBsWQ5T_2e-Dv34KrJ_CVIPdHHcyXd5jWcNufncr84tfHLo0vjOr_8Kg23HVhCScGUYIN-7XBEQSKxf6p80HFJaNM3yanRxIgQLOjhu6mgP80rmumLKyMqTW3t3r3l9qVbycnN-Y-NZz8RT9RBvR65IdfwJ_ud6m-m9bAvpGwivH50XlffYa4Lf-HTS0SRozS8tIOzo="
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE301UB77hx2FdVeSDDwXMioZWqEmBS0JCjQo6hi7Thyo94Pt4JGzwGHl_VHGCjKyNaJGjm70_4ny159q4_5Wn7YF3-Dh-ZIqQ7Z9UkyJXRe2HIpv-ZgNjuIyKrNAbyAxOerz3JTW6Nta9W-mDJZskNLcnXVlTZN8mtduhBhnZesIbDTx5Ox_yzkMoYKRnrnJNnkjeYxd06qksD01i9c55DWws="
     },
     {
-      "title": "americanbar.org",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvzfaWLpvxHOi7RuJFKG4rZsYgmXm49ZW3OkA-Dq8GuJQQRvFhoLl-TwPpxVKPj8OCgdRgJ73eko26ppebS5uN4InN86f05DaiAFOLpQOoUgF0q32dGBVPUKLMU3SVi5dDYwlSs5_KR4Mo0WRgKgOSfRxoJ3PgUEuypreJtvZJ5ZskxIT91UTEovF45DYmRkynKSidTIBLl_JZ2CeAf12nk6hkcqN6rDw_dbdYcVyWkybuS7Sl-Pr2ab3Hnx_v4fCz5GhukaN5f9iQK7FfcusOLa-R3pP9JwFIDSFdOri6ng0YnA_Wdw=="
+      "title": "eu.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfNuUIoUrVNFq0jmy1K0k7XyTzHwE640lnFLkbA3-TbJp7F8IPpjdPg4qGDq9fiHqAHxd9aGjtwrD0kSh-dKdL38q6RG3zeaYjhF3qbQHE19YfubkmzXZiulnUxmZInsH2eXkgJHe_vkIyRJs3IVaF24RUBm-U9FHy6VlO_lBSWHdzcMARa5vmGk6o9LvKY8QCxr57_DDy3O2eCmbNJ5JQNwGO0CzDnn8I57BMrI6XnFqhUaDnLx7T2ZhL6ZXXPyM_vWTqqyjtVACECQ=="
     },
     {
-      "title": "multistate.us",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp0OK7vfNSQkrOvTzgZp4NEerV9RDqBgqEKomKNY_Io3ufmgBCg9P1HIyY6rrlrQdCI--3pvweTsDxS92T4cwlCHYKHT3nbGujmh1i_foMXmeHz2EFSTOphEgLs_-zYqhtFveVbxLJntHR8MGzklzH2CUBFkQ-049ye3uC67DI701kK6S7oxlKDeW_sV8fKXe0StrHyCNkKx444Rp6eoEeWJ1MQ7DguQ=="
+      "title": "skynewsarabia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd1WDN66LgZq_87UprVZLoEjY8YPwMGfSHz2b2u-EOkDnaQvlBuZrD5Yr-90DPpTpDyAU7T7jUcIrxO6xb9j5Gt3GpMr8UL3be6nJW0xMkq-YwOqoT1M74b73BA0mvyeqpbqsZJ3yMe1o7Mo0PgFsMRkCwOKH5r6v4QyS6twsMCTvgnMrWKlj4zUzMDw9C1ApSxwdQOPW9P2tCf4gHThTtbyLStUhl1jNA4jnNcvjo404TtC9yUVGmR--TT8tMLTF9K6hxLpbuXqigH2IkhrmceLS2wfCWL-oNxjE2VAxJ43i492igiZRB_qX1LupKSlZpQsY2Qa1KEGu-2iQvnmgh9-kk66ltxuOEhEFS6Yl7K4SySSoo8dxOadlX78DTtLBg85JZJTCMxT5pKlICjeLEXR4VZWcCLZrwFaBcn-oLgo3OVWoLs1dGvijDYnmHip6_TKZeZrY4yg=="
     },
     {
-      "title": "enzuzo.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_eyiaQxheiLVI_iLi6br8DRGE8R9598xwFgrPKNI3Jr6GgbIZdgsLZyonCy54PjzZmk9ldNZlLkqSURtswORml2zS2ZqxrCVS0AImCibGtv9hebAckPUlzkcoMYTUtOzS8Dsdfy2vyZ03DCc="
+      "title": "almashhad.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-U13i2sHBq5ie0YuA5pNQWCr2zX6GlI9FpuZh2TpWwCFuE7kh1Kf64scleXx9vHUHNcoeZdPsEBnMdW_WDQiUHY7opqpBGZYEWS5R9RJtXwweA9cWvinVXUE-4CKNiAdRfPz13C87duFoCymEopgctN5HpwznTs9tidEZSz3dvn3KAxVeshSQcdIzp9GT4HTQWaj34ZqUmOSc9Z62RxwdudNwBvAG7vlsdNWviBaBhH2Nqrkw9FB2icytI18dE5aJREjKDZgTv2ZQu0xHbMYg1FR07RGN_6ESX8jBmJz8y9VxeA9OQTp5Ez8gdpJalcUNDTYQWAAsP_2XvT-u90B3tIMcVbCpBkSg8E8v_OP3ukS4z_AZ5dZASEJPTRHOG5OZhjrE4um2cy6Arli0nKS8xlrnvp2RtbPRScjIfgxQgDh3x0b5M6P0d89lmia8hLsd_2qwj087SFVAfcD9LVPlTW8P96YE1Is6tLc8_hcZ_Ir_f7GUUPYkGaofNe7YDY4GxkTGOC3M7cGjUZWrhgk57HRLlgsH_vg_kjGP0GE="
     },
     {
-      "title": "forbes.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdeuaVwU3YUtSsP7HiHYfLnovQ6VaCfYmYUVjWr8-krMyH8kMyO2bxbrubv_EpA599zlJiCz5aDIxltd2DrzC9HW1QKA6CiqDtFYWosY_omrUO2Q24MWLynvOV5P7Zn8nKVanS_XL_CHrAkbUcBOJt7dNoAlgfXp5yf9PGWdhXQDnJY967fFi5XFV4T731Mw=="
+      "title": "darelhilal.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdTb2VWdzUAfm4zh-fwAm59BLTB2AmfMNDBzElV94-tHpKixy3Hb0qZQVUq9x7To-VOeF5LU7SZcRB6w0RfPk9iAFL_NeKK2Z9SOyf9LJaOZm5tbHkqYzpHlWlzT9XcW63PZQ="
     },
     {
-      "title": "dailymaverick.co.za",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpsc3vUW7drW5deOmNjtmnfFa4vbTGkR0vbJD1CQvcI-KvTvTWNmSZQCx5DSz5YIhlDdLZ4fjUpjvJcCLQFs3WDvsvaIkqxNxNcmLvoiqF3hQdfFKFoFW9ZN1VX_gUgvCYoOnXKcs_JvKnhIMTGS5rBk8HYFf94lmY13zJznfn96XeOZbDK7Gl7WTl3GU6VWb1ibi7gDbo43Ghpn-O41E7ENrrLGTNqLxHuSv-w-vt"
+      "title": "akhbrna.ae",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERtithUx8NPE-zKiIXgFUiUPhB4TgZ0nif8FJ_-6tDkyckpWw7MzCQ_9FovW3OdGNi3zl04YJvYjIfJP1o7grAIBxu6E1R_2WqXKOwMmr2UaINAB301cXPI3ZMLXrXmQQor_fzSk4zObJbUH8ofFar0ZvJyn2E7r0="
     },
     {
-      "title": "deepmind.google",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9qTjDc8jHHXvn44K6UeVyT69QGVkT8KcrfvYenLb0-E_dqAjFksTedQPcOg8oDpOlOObCFFqEioGGFcsSv44SqE9FGZqOBF9fOiLLZ7msBzPK6bRKLYCFbpF1mNiaf30ucuRbUlB4HTDYCfgaFcWAc9GFrc6SA3nSgnmALZbZvIoYeDPgbyJLvlBNH9EaiWCXaNNunFiZ5yUuqB_1gr_Im5GqyFTjiEPdwq6W7SGoagWWuA=="
+      "title": "alkhaleej.ae",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3IQXnm7QKglTT_NZW4JPNLncH3V0dr1Qwkt1KLjahVG0KJc5EYSUdAXfiMS5fCpiLvw2YvP9ywFVn0LNpo1N_npUafM7XvNpbK_yPTrb6JZcOAV1szD0ltXf9JGg1xouUlq4WHpQyxVD4GmcJ0lAof2ntmRVFotrDb4glFYChjEXsZVHUWTMS8OnrUN6vuEEBTeviJsJNi9LgOhY15grXyGXdLDfLSG406z9E-L73Mu-igfu5Zq9A5zrpsRtxAjYUDCWVpaBy0n7PjaMNWxXw-MqfDQx-bThuNC_5w_BJg3A9tOJc5IkP44fvsRm7XOisF6aP_f1JSLrl3XE-R67TMCdLSKDnEbgYTIJUjO_ijCEuRLwxoZonCn2vK0hDOf8Us8K2-M5elj4UyZXTXH58ah3iggXnvP5xVW3cL2eYao1dWFdd9V5tpecVpN6OJs8JbJknuDAuS5ZUXpfsJLHVMnmVGz_xTwO2IJ3gdCLhOlKBzkGvOdUPtQXfbYBZRKgRqRCt88NezRXIL-ltE42Abgrqaor5Kl1Lz0P_dL00wj1e8MMt3RPWFmbfjHRwVRw5qHu6vJI6oF3ijJjEw1LnkCtZhVvSalmpWA=="
     },
     {
-      "title": "rmg.co.uk",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ4N5u10Sh12rMv1mV9WYhUMb5EyJE2qgKD3Sem9leTO-qJ1GPnS4AM7OOlaETadGZkJlTrSaf3ynlzf1Fkm8aNLV-zWVkENx9GfFZfzWfx6w8LC5Sur2H9pi_wkBoFJzKd4tDke7xm79JDh76-rjObpcIsa5F6xtCjnXF1q1m"
+      "title": "masrawy.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxl4KOMIIqZO-k8dWpAIV17Y_gDQEjCtLiKZWutgnUMmGyiV6g4XcdzaWaxKr7USk0Bl9FCAn1NuArhXb2yql9NifoVxeXITOGyom9Ijodyl7nFm2S4Yg5NJTCSWjJTRc1ksPBwr9FpPw2LjTsivLwFwZLrkovw_LY0BSRwB2KKZcuNJ3WYdFAKb4I-kBN3NF2mlB1omhx0wKPrIuUv-Do6KfPFAH4vNb3pfLM_swhv6PhmSVMrtvdnny09tE_BK_qXziajkeBn5UCwFHUrvQPwRqWbTazYg9hV5HwkfSCLxp3qA07BZx4B7iTxVKDpalHZhitlfFD07y_BEMqY0oWBnwih1C5UmgsmtTmJP9ySibKokU1_tMgCL9gWScwmav907R37RTgfKQe9Q4asP98CWttgV8hb7RQhhrgu3ICP5nIwTA6yokpNjjZXN-aMnm2LUX-BiUzw7JXum4tD6FVSkjFJmIRf2ydIjRgqq6mD39BncZ3peoP9_j-KaA72iEWQe3JJOie9GTT4Y0CRPOBURvO1RFKO7ZUHe06FpBjFC3aqDbrHapKZjFdff8ZptsPuya_INazHGYjofoe"
     },
     {
-      "title": "theguardian.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEruCOkKN7VGcz7XxfvZrtzYogY05KLq7CbZQ4AughAmhOK9ZTO0rDBfurh6hMtoRmTfuH710dpencej-SCCuLFcXPVi48fSQOjkMkhMRuGaS31eo40_ecT1W-0cqjuDTrkdarl_uxgZ692Ud6qSPqEA4R9SIr4_XyLw87uANHZ7FU="
-    },
-    {
-      "title": "radarfirst.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRJDJBzZQid5FhCIAVr6RrIPXQYn4uB_m9GReAC7VxQneAwMGyCVrjMMYnXjdOvFvBuOPX8oZPWNj1uoj9TnBsHiPi_GFmA37fTzAzrt4wqup1VL52PAwEzXNLSpFQQm8_3MfHR6PqLRsLtdYlRTTd0UBmVRnQl0dV1a1OGsQ="
+      "title": "belg24.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgFeojCgh_xPIUHx3YAdwRYk_x8G3X8oIPfQAibr0MG72SD0urL9kS-PgOB06noBaRcvs_wI-h57rsyoIrSqh3CLsUPXGuW_RFhlvpkqa8oz9Jxvc3J8bhBIcTElnebfeK6RQpbfPz3gHxWRT3ID4sVSYxl7pmJuWNLMqePmg-8xeYe14IUGgFwh99zNoe1LbBH1GOb0EWw_GyXPfBXOwp8jhhQ1QLRyP8lgOjhjURYyQtHPjyahJT-TJR9ZvquE7duxchb6d-jvYcD4NQQUBl86uQ7BzvVONooVpVouUmcG13E0FbYTdXSj8T8WOPsB4TWjD5j_ncbb-BQWr-D2bkwOP5RvdOqM9r38SpVPYcIIdlOKFquPgQNgr8"
     }
   ]
 }
