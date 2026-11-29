@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T17:26:14.982Z",
+  "generatedAt": "2026-11-29T18:06:35.399Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 10 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -94,7 +94,7 @@
       "proposals": "37",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-11-29T17:26:14.982Z",
+      "bidsAt": "2026-11-29T18:06:35.398Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -199,7 +199,7 @@
       "proposals": "70",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-29T17:26:14.982Z",
+      "bidsAt": "2026-11-29T18:06:35.398Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -253,7 +253,7 @@
       "proposals": "38",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-29T17:26:14.982Z",
+      "bidsAt": "2026-11-29T18:06:35.398Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -273,6 +273,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Mobile App Developer",
+      "url": "https://www.linkedin.com/jobs/view/4454503621/",
+      "reason": {
+        "ar": "يتطلب العمل الهجين (أيام في المكتب وأيام من المنزل)، ويشترط إتقان اللغة الهولندية، ويطلب تقنيات لا يستخدمها Moe مثل .NET MAUI (C#/XAML/Visual Studio).",
+        "en": "Requires hybrid work (some days in the office, some from home), demands mastery of the Dutch language, and asks for technologies Moe does not use, such as .NET MAUI (C#/XAML/Visual Studio)."
+      }
+    },
+    {
+      "title": "Full Stack Geliştirici (Şişli)",
+      "url": "https://www.linkedin.com/jobs/view/4494285763/",
+      "reason": {
+        "ar": "يتطلب العمل من المكتب (المقابلات والعمل)، ويطلب React Native و Laravel و Next.js وهي تقنيات لا يستخدمها Moe، كما أن نص المشروع باللغة التركية وليس الإنجليزية أو العربية.",
+        "en": "Requires on-site work (interviews and implied office presence), asks for React Native, Laravel, and Next.js which Moe does not use, and the project text is in Turkish, not English or Arabic."
+      }
+    },
     {
       "title": "Test Android VPN on Etisalat UAE",
       "url": "https://www.freelancer.com/projects/mobile-app-testing/Test-Android-VPN-Etisalat-UAE",
@@ -501,7 +517,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -513,7 +529,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (298 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 112 skipped: not app/AI work)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (292 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 104 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -529,7 +545,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 69 projects on the lists, 0 sent (HTTP 200 158209ch 31 links; HTTP 200 159086ch 28 links; HTTP 200 162354ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 158209ch 31 links; HTTP 200 159086ch 28 links; HTTP 200 162383ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -537,15 +553,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 19, start 19, worker 1, open 1), longest gap 9 min, last less than an hour ago (open, v1.9.9)"
+        "msg": "phone checks in last 12h: 40 (push 17, start 17, worker 1, open 5), longest gap 9 min, last less than an hour ago (start, v1.9.9)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 18:34*push 18:35*start 18:44*push 18:46*startz 18:54*pushz 18:55*startz 19:03*pushz! 19:05*startz 19:13*pushz 19:15*startz 19:24*pushz 19:26*startz 19:34*pushz 19:35*workerz 19:36*startz 19:44*pushz 19:45*startz 19:54*pushz 19:56*startz 20:04*pushz 20:05*startz 20:14*pushz 20:15*startz 20:23*open"
+        "msg": "times (Amman): 19:13*pushz 19:15*startz 19:24*pushz 19:26*startz 19:34*pushz 19:35*workerz 19:36*startz 19:44*pushz 19:45*startz 19:54*pushz 19:56*startz 20:04*pushz 20:05*startz 20:14*pushz 20:15*startz 20:23*open 20:26*push 20:32*start 20:34*push 20:37*open 20:38*open 20:38*open 20:38*open 20:38*start"
       },
       {
         "step": "keeper",
@@ -553,7 +569,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134517ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134453ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -565,51 +581,95 @@
       },
       {
         "step": "linkedin",
-        "msg": "275 jobs from Gmail alerts (last 5 days)"
+        "msg": "262 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
+        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (title): Principal iOS Engineer, New York"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (title): Senior Mobile Engineer, (iOS/Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): iOS Engineer, Money Experience"
+        "msg": "skipped (title): Senior Applications Developer (React Native)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer – Mobile (Android/iOS)"
+        "msg": "skipped (title): Mobile Senior Lead Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4460702243: HTTP 429"
+        "msg": "skipped (title): Senior iOS Developer, AdTech (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Member of Technical Staff, iOS"
+        "msg": "skipped (title): Mobile Senior Lead Software Engineer (Asset & Wealth Management)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer, Crypto Trading"
+        "msg": "skipped (title): Senior Software Engineer, Supercell ID (Client SDK)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Member of Technical Staff (iOS Engineer, Computer Growth)"
+        "msg": "skipped (title): Senior React Native Developer - [Hybrid]."
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Product Mobile Engineer, Business Money"
+        "msg": "skipped (title): Certified Senior Outsystems Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full Stack Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur principal Full-Stack"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Angular Developer (Java & Node.js)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer (React/React Native)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Front End Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Forward Deployed Engineer – Salesforce (Client-Facing Solution Lead)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Principal Engineer - Product Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): MS D365 Developer (CRM/CE)"
       },
       {
         "step": "verify",
-        "msg": "4 of 12 new LinkedIn jobs added"
+        "msg": "4 of 24 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -617,31 +677,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 20: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
-        "msg": "post 4478299520: HTTP 404"
+        "msg": "post 4478299520: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4478608110: HTTP 404"
+        "msg": "post 4478608110: HTTP 429"
       },
       {
         "step": "freelancer",
