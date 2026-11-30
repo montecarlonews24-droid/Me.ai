@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T04:27:30.596Z",
+  "generatedAt": "2026-11-30T06:28:40.439Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 10 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -91,10 +91,10 @@
       "country": "",
       "budget": "15-25 USD/hr",
       "posted": "1 hours ago",
-      "proposals": "40",
+      "proposals": "42",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-11-30T04:27:30.595Z",
+      "bidsAt": "2026-11-30T06:28:40.439Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -196,10 +196,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "less than an hour ago",
-      "proposals": "73",
+      "proposals": "74",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-30T04:27:30.595Z",
+      "bidsAt": "2026-11-30T06:28:40.439Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -253,7 +253,7 @@
       "proposals": "39",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-30T04:27:30.595Z",
+      "bidsAt": "2026-11-30T06:28:40.439Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -273,6 +273,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Desain Game Strategi Mobile",
+      "url": "https://www.freelancer.com/projects/game-design/Desain-Game-Strategi-Mobile",
+      "reason": {
+        "ar": "اللغة المستخدمة في وصف المشروع هي الإندونيسية وليست الإنجليزية أو العربية. كما أن المشروع يتطلب تطوير لعبة استراتيجية معقدة باستخدام Unity أو Godot، ومو لا يعمل على ألعاب تتجاوز الألعاب العادية البسيطة ولا يستخدم هذه المحركات.",
+        "en": "The project description is in Indonesian, not English or Arabic. Additionally, the project requires developing a complex strategy game using Unity or Godot, which is beyond Moe's scope for casual games and uses technologies he does not work with."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4494502752/",
+      "reason": {
+        "ar": "هذه وظيفة بدوام كامل (Full-time) بمستوى 'Mid-Senior level' في شركة كبيرة، وتتطلب خبرة واسعة في Swift وKotlin وهندسة معمارية معقدة. مو يبحث عن مشاريع مستقلة أو عقود عمل عن بعد ولا يعمل في وظائف بمستويات خبرة عالية أو ضمن فرق عمل كبيرة في شركات.",
+        "en": "This is a full-time 'Mid-Senior level' position at a large company, requiring extensive experience in Swift and Kotlin, and complex architectural understanding. Moe seeks freelance projects or remote contract work and does not take on senior-level corporate roles or work within large company teams."
+      }
+    },
     {
       "title": "Android/Kernel Software Developer - Experience Domain",
       "url": "https://www.linkedin.com/jobs/view/4394789577/",
@@ -341,7 +357,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -353,7 +369,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (278 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 128 skipped: not app/AI work)"
+        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (263 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 98 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -369,7 +385,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 70 projects on the lists, 0 sent (HTTP 200 158834ch 31 links; HTTP 200 158456ch 28 links; HTTP 200 162148ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 70 projects on the lists, 0 sent (HTTP 200 158834ch 31 links; HTTP 200 158452ch 28 links; HTTP 200 162149ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -385,7 +401,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134002ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (err timeout; )"
       },
       {
         "step": "khamsat",
@@ -397,71 +413,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "295 jobs from Gmail alerts (last 5 days)"
+        "msg": "297 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Australia: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Java Full- stack Developer"
+        "msg": "post 4450823588: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Customer SupporSenior AWS Platform Engineer (Mobile DevOps & Serverless)t Specialist"
+        "msg": "post 4496315363: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff / Principal Software Engineer, In-Vehicle AI Experiences"
+        "msg": "post 4494512390: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Product Mobile Engineer, Business Money"
+        "msg": "skipped (5+ years required): Full-Stack Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): SR. SYSTEMS ENGINEER (DEVELOPMENT)"
+        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4494292210: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Java · PHP · React"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4494288497: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer (Scala)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): RQ11720 – Software Developer – Senior"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): RQ11719 – Software Developer – Senior"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Software Development Engineer, Senior Leader Experiences - Workforce Planning"
+        "msg": "skipped (title): Senior Full Stack Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 15 new LinkedIn jobs added"
+        "msg": "5 of 8 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -469,27 +453,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer - Robotics & Controls"
+        "msg": "skipped (not an app or AI agent project): Développeur mobile H/F"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
+        "msg": "skipped (not an app or AI agent project): iOS Developer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): iOS Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
@@ -501,11 +493,11 @@
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (40 bids): Service-Selling Mobile App Development -- 2"
+        "msg": "crowded now (42 bids): Service-Selling Mobile App Development -- 2"
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (73 bids): App Store & Play Upload Support"
+        "msg": "crowded now (74 bids): App Store & Play Upload Support"
       },
       {
         "step": "freelancer",
