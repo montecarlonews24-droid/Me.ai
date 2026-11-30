@@ -1,13 +1,63 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T06:28:40.439Z",
+  "generatedAt": "2026-11-30T08:25:38.282Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 10 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 10 open leads from the last 3 days."
+    "ar": "تم رفض طلب واحد لكونه يتعلق بإنتاج فيديو ترويجي. وتم قبول طلبين لتطوير وكيل ذكاء اصطناعي وتطبيق WebView، وكلاهما يتناسبان تمامًا مع قدرات Moe.",
+    "en": "One lead was rejected for being a promo video production request. Two leads were accepted for AI agent development and WebView app conversion, both of which are excellent fits for Moe's capabilities."
   },
-  "fresh": 0,
+  "fresh": 2,
   "leads": [
+    {
+      "title": "عمل وكيل ذكاء اصطناعي /وكيل سكريتير , لادارة الملفات",
+      "url": "https://mostaql.com/project/1294076",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع يكون مسؤول عن الفولدرات تبعت ملفاتي الشخصية، زي إيش؟ زي الهوية، زي جواز السفر، زي الإقامة، زي العقد الإيجار، زي ويكون مسؤول إنه متى بتنتهي هاي الأوراق ومتى بتخلص. ينبهني. ولما أقول له مثلاً ابعتلي صورة جوا",
+      "fit": 9,
+      "why": {
+        "ar": "يطلب العميل تطوير وكيل ذكاء اصطناعي لإدارة الملفات الشخصية وتتبع تواريخ الانتهاء وإرسال التنبيهات والرد على الاستفسارات، وهو ما يتطابق تمامًا مع قدرة Moe على بناء وكلاء ذكاء اصطناعي (Agentic AI) باستخدام Gemini وweb search، مثل وكيله الخاص Me.ai.",
+        "en": "The client requests an AI agent for personal file management, tracking expiry dates, sending reminders, and answering queries, which perfectly matches Moe's capability to build AI agents (Agentic AI) using Gemini and web search, similar to his own Me.ai agent."
+      },
+      "watch": {
+        "ar": "التأكد من أن العميل لا يطلب تكاملًا مع أنظمة معقدة أو قواعد بيانات غير Firebase، وأن طريقة إرسال التنبيهات عبر واتساب لا تتطلب بناء بوت واتساب كامل بل مجرد إرسال رسائل.",
+        "en": "Ensure the client does not require integration with complex systems or databases other than Firebase, and that WhatsApp notifications do not require building a full WhatsApp bot but merely sending messages."
+      },
+      "proposal": "أهلاً بك، قرأت طلبك بخصوص تطوير وكيل ذكاء اصطناعي لإدارة ملفاتك الشخصية، وتتبع تواريخ انتهاء الصلاحية، وإرسال التنبيهات، والرد على استفساراتك.\nأنا أبني تطبيقات أندرويد ووكلاء ذكاء اصطناعي بمساعدة الذكاء الاصطناعي، ولدي وكيل خاص بي (Me.ai) يعمل بنفس المبدأ، حيث يستخدم Gemini والبحث على الويب لجمع المعلومات ومعالجتها وتقديمها لي يومياً. يمكنني بناء وكيل ذكاء اصطناعي مخصص لك يقوم بمهام إدارة المستندات والتنبيهات المطلوبة، مع إمكانية تطويره لاحقاً حسب احتياجاتك. أستخدم Firebase كخلفية لتطبيقاتي لضمان الأمان والفعالية.\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nهل تفضل أن يكون الوكيل متاحاً عبر تطبيق أندرويد خاص به، أم يكفي التنبيهات عبر واتساب فقط؟",
+      "prime": true,
+      "foundAt": "2026-11-30T08:25:31.174Z",
+      "fresh": true
+    },
+    {
+      "title": "تحويل موقعي الإلكتروني إلى تطبيق WebView",
+      "url": "https://khamsat.com/community/requests/801548-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D9%85%D9%88%D9%82%D8%B9%D9%8A-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A5%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-webview",
+      "platform": "Khamsat",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "",
+      "fit": 8,
+      "why": {
+        "ar": "يطلب العميل تحويل موقعه الإلكتروني إلى تطبيق WebView، وهو أحد الخدمات الأساسية التي يقدمها Moe، حيث يمكنه بناء تطبيقات Android من نوع WebView ونشرها على Google Play.",
+        "en": "The client requests converting their website into a WebView app, which is one of Moe's core services. He can build WebView Android apps and publish them on Google Play."
+      },
+      "watch": {
+        "ar": "التأكد من أن الموقع متوافق مع WebView ولا يتطلب ميزات أندرويد متقدمة جداً خارج نطاق WebView، وأن الميزانية تتناسب مع طبيعة المشروع.",
+        "en": "Ensure the website is compatible with WebView and doesn't require advanced Android features beyond WebView capabilities, and that the budget aligns with the project scope."
+      },
+      "proposal": "مرحباً بك، قرأت طلبك بخصوص تحويل موقعك الإلكتروني إلى تطبيق WebView على أندرويد.\nأنا أبني تطبيقات أندرويد (Kotlin Native أو WebView) بمساعدة الذكاء الاصطناعي، وأقوم بنشرها على Google Play. لدي خبرة في تحويل المواقع إلى تطبيقات، ويمكنني أيضاً إضافة ميزات مثل Firebase للمصادقة أو الإشعارات إذا لزم الأمر. سأقوم ببناء التطبيق ونشره على حساب المطور الخاص بك في Google Play، مع معالجة أي رفض قد يحدث من Google. أضمن لك تطبيقاً احترافياً يعمل بسلاسة.\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nهل ترغب بإضافة أي ميزات إضافية للتطبيق مثل الإشعارات أو تسجيل الدخول، أم يكفي تحويل الموقع فقط؟",
+      "prime": true,
+      "foundAt": "2026-11-30T08:25:31.174Z",
+      "fresh": true
+    },
     {
       "title": "تحويل لوحة رعاية صحية جاهزة لتطبيق",
       "url": "https://mostaql.com/project/1295417",
@@ -91,10 +141,10 @@
       "country": "",
       "budget": "15-25 USD/hr",
       "posted": "1 hours ago",
-      "proposals": "42",
+      "proposals": "44",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-11-30T06:28:40.439Z",
+      "bidsAt": "2026-11-30T08:25:38.282Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -196,10 +246,10 @@
       "country": "",
       "budget": "30-250 USD",
       "posted": "less than an hour ago",
-      "proposals": "74",
+      "proposals": "75",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-11-30T06:28:40.439Z",
+      "bidsAt": "2026-11-30T08:25:38.282Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -253,7 +303,7 @@
       "proposals": "39",
       "flId": 40839459,
       "postedAt": 1795831523,
-      "bidsAt": "2026-11-30T06:28:40.439Z",
+      "bidsAt": "2026-11-30T08:25:38.282Z",
       "language": "en",
       "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
       "fit": 7,
@@ -273,6 +323,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Viral Promo Video for Edu App",
+      "url": "https://www.freelancer.com/projects/ai-animation/Viral-Promo-Video-for-Edu",
+      "reason": {
+        "ar": "الطلب يتعلق بإنتاج فيديو ترويجي وخدمات رسوم متحركة ومونتاج، وهذا خارج نطاق ما يمكن لـ Moe تقديمه، حيث أنه لا يعمل في مجال إنتاج المحتوى المرئي أو التسويق.",
+        "en": "The request is for producing a promotional video, animation, and video editing services, which is outside Moe's capabilities. He does not work in visual content production or marketing."
+      }
+    },
     {
       "title": "Desain Game Strategi Mobile",
       "url": "https://www.freelancer.com/projects/game-design/Desain-Game-Strategi-Mobile",
@@ -357,7 +415,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -369,7 +427,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (263 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 98 skipped: not app/AI work)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (285 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 84 skipped: not app/AI work)"
       },
       {
         "step": "reddit",
@@ -377,7 +435,7 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (October 2026)\" too old | hiring: \"Ask HN: Who is hiring? (November 2026)\" 236 replies, 121 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (October 2026)\" too old | hiring: \"Ask HN: Who is hiring? (November 2026)\" 235 replies, 120 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
@@ -385,7 +443,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 70 projects on the lists, 0 sent (HTTP 200 158834ch 31 links; HTTP 200 158452ch 28 links; HTTP 200 162149ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 70 projects on the lists, 0 sent (HTTP 200 158852ch 31 links; HTTP 200 158452ch 28 links; HTTP 200 162544ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -393,7 +451,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -401,7 +459,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (err timeout; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133843ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -409,43 +467,39 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "297 jobs from Gmail alerts (last 5 days)"
+        "msg": "300 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / Australia: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4450823588: HTTP 429"
+        "msg": "skipped (5+ years required): Fullstack Software Engineer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4496315363: HTTP 429"
+        "msg": "skipped (3+ years required): Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4494512390: HTTP 429"
+        "msg": "skipped (3+ years required): Software Engineer (iOS)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Full-Stack Software Engineer"
+        "msg": "skipped (on-site/hybrid): Flutter Mobile App Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Developer"
+        "msg": "skipped (title): Senior Mobile Engineer (React Native)"
       },
       {
         "step": "verify",
-        "msg": "5 of 8 new LinkedIn jobs added"
+        "msg": "2 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -453,35 +507,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Développeur mobile H/F"
+        "msg": "skipped (not an app or AI agent project): Associate AI Applications Engineer II"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Developer"
+        "msg": "skipped (not an app or AI agent project): Desarrollador/a Python – Microservicios y Agentes de IA | 100% Teletrabajo"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 2 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 11: active market arab-east, 2 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 2, rejected 1 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
@@ -493,11 +539,11 @@
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (42 bids): Service-Selling Mobile App Development -- 2"
+        "msg": "crowded now (44 bids): Service-Selling Mobile App Development -- 2"
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (74 bids): App Store & Play Upload Support"
+        "msg": "crowded now (75 bids): App Store & Play Upload Support"
       },
       {
         "step": "freelancer",
