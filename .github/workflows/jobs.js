@@ -263,6 +263,7 @@ const BLOCK_MIN_USD = 150; // من الهند/باكستان/بنغلادش من
 let skippedBlocked = 0;
 let skippedRegion = 0;
 let skippedSkill = 0;
+let skippedLang = 0;
 const RELEVANT = /android|\bios\b|iphone|mobile app|app develop|kotlin|play store|google play|apk|webview|website to app|web to app|\bapps?\b/i;
 const OFF_TOPIC = /\b(logo|seo|content writ|copywrit|video edit|editor needed|marketing plan|social media|wordpress|shopify|data entry|translation|voice ?over|thumbnail|illustrat|branding|name creation)\b/i;
 
@@ -308,6 +309,8 @@ async function freelancerFeed() {
         if (!p?.seo_url || out.has(p.id)) continue;
         // مشاريع محلية (لازم تكون قريب من صاحب المشروع 150 كم): Moe بالأردن، ما بيقدر يقدّم عليها
         if (p.local) continue;
+        // مشاريع بلغة غير الإنجليزي أو العربي (إندونيسي، إسباني...): Freelancer ما بيسمح لـ Moe يقدّم عليها
+        if (p.language && !['en', 'ar'].includes(String(p.language).toLowerCase())) { skippedLang++; continue; }
         // بلد صاحب المشروع: بنخلّي بس أمريكا وأوروبا والشرق الأقصى وأستراليا
         const owner = users[p.owner_id] || users[String(p.owner_id)] || {};
         const country = owner?.location?.country?.name || '';
@@ -361,7 +364,7 @@ async function freelancerFeed() {
     }
   }
   const list = [...out.values()].sort((a, b) => (a._bids - b._bids) || (b._t - a._t));
-  log('freelancer', `${list.length} open projects from the last 5 days worldwide with budget 100+ USD (${skippedBlocked} skipped: India/Pakistan/Bangladesh under ${BLOCK_MIN_USD} USD, ${skippedRegion} skipped: budget under 100 USD, ${skippedSkill} skipped: not app/AI work)`);
+  log('freelancer', `${list.length} open projects from the last 5 days worldwide with budget 100+ USD (${skippedBlocked} skipped: India/Pakistan/Bangladesh under ${BLOCK_MIN_USD} USD, ${skippedRegion} skipped: budget under 100 USD, ${skippedSkill} skipped: not app/AI work, ${skippedLang} skipped: not English/Arabic)`);
   return list;
 }
 
@@ -599,13 +602,14 @@ const F_BAN = [
   [/in-office|on-?site|\bhybrid\b|حضوري|دوام في المكتب|من المكتب|relocat/i, 'on-site or hybrid work (Moe works from home only)'],
   [/flutter|فلاتر|react native|xamarin|unity|يونيتي/i, 'Flutter/React Native/Unity'],
   [/\btesters?\b|qa test|مختبرين|تقييمات|\breviews\b|\binstalls\b/i, 'testers/reviews (not development)'],
-  [/mentor|tutor|teach me|يوجهني|يعلمني|مدرب خاص|مدرس خصوصي/i, 'mentoring (not a delivered app)']
+  [/mentor|tutor|teach me|يوجهني|يعلمني|مدرب خاص|مدرس خصوصي/i, 'mentoring (not a delivered app)'],
+  [/project manager|program manager|product manager|scrum master|مدير مشاريع|مدير مشروع|مدير منتج|lead gen|client acquisition|business development|\bb2b\b|استقطاب|مسؤول تشغيل|operations manager/i, 'sales/project-management/operations (not development)']
 ];
 // SOFT: بترفض بس إذا العنوان ما فيه تطبيق/أندرويد صراحة ("تطبيق تسويق عقاري" أو "تطبيق دورات" = تطبيق، منقبله)
 const F_SOFT = [
   [/whats ?app|واتس ?اب|واتساب|telegram|تيليجرام|تلغرام|تليجرام|discord|instagram|انستجرام|انستغرام|إنستغرام|messenger|ماسنجر|\bcrm\b|e-?mail|ايميل|إيميل/i, 'messaging/social/email bot (not an app)'],
   [/coach|trainer|course|lesson|مدرب|دروس|كورس|دورة|استشار|consult/i, 'training/consulting (not a delivered app)'],
-  [/marketing|تسويق|ماركيتنج|\bads\b|إعلانات|حملات|seo|social media|سوشيال|influencer|ugc|content|محتوى|copywrit|translation|ترجمة|مونتاج|video edit|voice ?over|lead generation/i, 'marketing/content (not development)'],
+  [/marketing|تسويق|ماركيتنج|\bads\b|إعلانات|حملات|seo|social media|سوشيال|influencer|ugc|content|محتوى|copywrit|translation|ترجمة|مونتاج|video edit|voice ?over|lead generation|\bsales\b|مبيعات/i, 'marketing/sales/content (not development)'],
   [/wordpress|ووردبريس|shopify|شوبيفاي|woocommerce|متجر سلة|منصة سلة|منصة زد|متجر زد|\bsalla\b|laravel|\.net\b|\bphp\b|scrap|سحب بيانات|data entry|excel|اكسل|إكسل/i, 'web/other stack (not Android)']
 ];
 const F_DESIGN = /تصميم|مصمم|design|figma|فيجما|ui\/ux|\bux\b|wireframe|mockup|موك ?اب|شعار|لوجو|logo|هوية|illustrat|thumbnail/i;
@@ -769,6 +773,12 @@ function linkedinBlock(p) {
   if (AGGREGATOR.test(p.company || '')) return `job board (${p.company})`;
   if (AGENCY.test(p.company || '') && !freelance && !/contract|freelance|temporary/i.test(p.type || '')) return `recruitment agency (${p.company})`;
   if (/\bhybrid\b|on-?site (role|position|only)|this (is an? )?(on-?site|hybrid)|in-office|must relocate|relocation required/i.test(`${p.place || ''} ${String(p.text || '').slice(0, 1500)}`)) return 'on-site/hybrid';
+  // "Onsite" مكتوبة لحالها بالوصف (متل Deloitte) = دوام بالمكتب
+  if (/(^|\n|\s)on-?site\s*(\n|$)|\bonsite\b(?! (visits?|meetings?))/i.test(String(p.text || '').slice(0, 1500))) return 'on-site';
+  // وظيفة دوام كامل بأمريكا (حتى لو Remote): بتطلب إقامة أو تصريح عمل أمريكي، إلا إذا فريلانس/عقد أو مفتوحة لكل العالم
+  const usPlace = /united states|\busa?\b/i.test(String(p.place || '')) || /, [A-Z]{2}\b/.test(String(p.place || ''));
+  const openWorld = /worldwide|anywhere|global(ly)?|any country|international/i.test(`${p.place || ''} ${String(p.text || '').slice(0, 2000)}`);
+  if (usPlace && !freelance && !/contract|freelance|temporary|part/i.test(p.type || '') && !openWorld) return 'US-based full-time (needs US residence)';
   if (/director|executive/i.test(p.level)) return p.level;
   const yrs = [...p.text.matchAll(/(\d{1,2})\s*\+?\s*(?:-\s*\d{1,2}\s*)?years?/gi)].map(m => Number(m[1])).filter(n => n >= 3 && n <= 20);
   if (yrs.length) return `${Math.max(...yrs)}+ years required`;
@@ -1025,7 +1035,7 @@ Respond with ONLY JSON:
     // مكاتب التوظيف ومواقع الوظائف: منشيلها دايماً من اسم الشركة، حتى لو انفحصت قبل
     if (l.platform === 'LinkedIn') {
       const co = String(l.summary || '').split(' · ')[0];
-      const why0 = linkedinBlock({ company: co, type: '', level: '', title: '', text: '' });
+      const why0 = linkedinBlock({ company: co, type: '', level: '', title: l.title || '', text: '', place: l.country || '' });
       if (why0) { log('linkedin', `removed old lead (${why0}): ${l.title}`); continue; }
     }
     if (l.platform === 'LinkedIn' && !l.liChecked) {
