@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T21:26:48.524Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-01T23:25:08.810Z",
+  "model": "",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 11 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 11 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 9 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 9 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -219,7 +219,7 @@
       "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T21:26:48.524Z",
+      "bidsAt": "2026-12-01T23:25:08.810Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -236,56 +236,6 @@
       "foundAt": "2026-11-29T07:24:31.404Z",
       "fresh": false,
       "crowded": true
-    },
-    {
-      "title": "Mobile App Developer - Remote",
-      "url": "https://www.linkedin.com/jobs/view/4478299520/",
-      "platform": "LinkedIn",
-      "market": "",
-      "country": "$50-$100 / hour",
-      "budget": "",
-      "posted": "34 hours ago",
-      "proposals": "",
-      "language": "en",
-      "summary": "United States · $50-$100 / hour",
-      "fit": 7,
-      "why": {
-        "ar": "المشروع يتطلب مطور تطبيقات أندرويد عن بعد، وهو ما يطابق خدمات Moe لبناء تطبيقات أندرويد جديدة باستخدام Kotlin، مع إمكانية إضافة ميزات الذكاء الاصطناعي.",
-        "en": "The project requires a remote Android app developer, which matches Moe's services for building new Android apps using Kotlin, with the option to add AI features."
-      },
-      "watch": {
-        "ar": "يجب فتح الرابط والتأكد من أن الوظيفة عن بعد بالكامل، والتحقق من متطلبات الخبرة لتجنب الأدوار العليا.",
-        "en": "Must open the link and verify that the job is fully remote, and check experience requirements to avoid senior roles."
-      },
-      "proposal": "I can help you build your Android mobile app. I develop native Kotlin Android apps with AI-assisted development, handling everything from design and planning to testing and Google Play publishing. For example, I've built Flicker, a native Kotlin NFC & tracker scanner currently in closed testing, and Islam Rising, a worship tracker used in 177 countries. If you need an iOS version, I can manage the entire project, building the Android app and web/Firebase backend myself, while my trusted iOS partner builds and publishes the iOS app to your Apple Developer account. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share more details about your project's features and timeline?",
-      "prime": false,
-      "foundAt": "2026-11-28T22:29:01.795Z",
-      "fresh": false
-    },
-    {
-      "title": "Mobile App Developer - Remote",
-      "url": "https://www.linkedin.com/jobs/view/4478608110/",
-      "platform": "LinkedIn",
-      "market": "",
-      "country": "$50-$100 / hour",
-      "budget": "",
-      "posted": "34 hours ago",
-      "proposals": "",
-      "language": "en",
-      "summary": "United Kingdom · $50-$100 / hour",
-      "fit": 7,
-      "why": {
-        "ar": "المشروع يتطلب مطور تطبيقات أندرويد عن بعد، وهو ما يطابق خدمات Moe لبناء تطبيقات أندرويد جديدة باستخدام Kotlin، مع إمكانية إضافة ميزات الذكاء الاصطناعي.",
-        "en": "The project requires a remote Android app developer, which matches Moe's services for building new Android apps using Kotlin, with the option to add AI features."
-      },
-      "watch": {
-        "ar": "يجب فتح الرابط والتأكد من أن الوظيفة عن بعد بالكامل، والتحقق من متطلبات الخبرة لتجنب الأدوار العليا.",
-        "en": "Must open the link and verify that the job is fully remote, and check experience requirements to avoid senior roles."
-      },
-      "proposal": "I can help you build your Android mobile app. I develop native Kotlin Android apps with AI-assisted development, handling everything from design and planning to testing and Google Play publishing. For example, I've built Flicker, a native Kotlin NFC & tracker scanner currently in closed testing, and Islam Rising, a worship tracker used in 177 countries. If you need an iOS version, I can manage the entire project, building the Android app and web/Firebase backend myself, while my trusted iOS partner builds and publishes the iOS app to your Apple Developer account. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share more details about your project's features and timeline?",
-      "prime": false,
-      "foundAt": "2026-11-28T22:29:01.795Z",
-      "fresh": false
     }
   ],
   "rejected": [
@@ -325,7 +275,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -337,7 +287,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (289 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 63 skipped: not app/AI work, 43 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (256 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 89 skipped: not app/AI work, 41 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -345,15 +295,15 @@
       },
       {
         "step": "hn",
-        "msg": "8 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 6 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 58 replies, 31 want a freelancer, 8 app/AI"
+        "msg": "9 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 9 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 67 replies, 34 want a freelancer, 9 app/AI"
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 66 projects on the lists, 0 sent (HTTP 200 159543ch 30 links; HTTP 200 157732ch 29 links; HTTP 200 162252ch 28 links; )"
+        "msg": "phone relay last read 4 hours ago: 66 projects on the lists, 0 sent (HTTP 200 159543ch 30 links; HTTP 200 157732ch 29 links; HTTP 200 162252ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -365,7 +315,7 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (open 22, start 9, push 8, worker 1), longest gap 103 min, last 1 hours ago (push, v2.0.6)"
+        "msg": "phone checks in last 12h: 40 (open 22, start 9, push 8, worker 1), longest gap 103 min, last 3 hours ago (push, v2.0.6)"
       },
       {
         "step": "keeper",
@@ -377,7 +327,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133880ch 25 links; )"
+        "msg": "phone relay last read 4 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133880ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -389,51 +339,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "454 jobs from Gmail alerts (last 5 days)"
+        "msg": "460 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer (Mid-Level), AI"
+        "msg": "skipped (on-site/hybrid): Software Developer - Android (Canada)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4484700176: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (6+ years required): Android Developer"
+        "msg": "skipped (title): Senior Software Engineer II - Android"
       },
       {
         "step": "linkedin",
@@ -441,15 +359,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile App Developer (Android)"
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Android Engineer"
+        "msg": "skipped (Executive): Développeur Android H/F"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur Senior Android H/F"
       },
       {
         "step": "verify",
-        "msg": "7 of 19 new LinkedIn jobs added"
+        "msg": "1 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -457,43 +379,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): 💻 Développeur - Freelance"
+        "msg": "skipped (not an app or AI agent project): Software Developer, II"
       },
       {
         "step": "filter",
-        "msg": "skipped (automation (not an app)): AI Developer – Actuarial Tools & Automation (PathWise)"
+        "msg": "skipped (Flutter/React Native/Unity): Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AW"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Sydney)"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 0: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4478299520: HTTP 404"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4478608110: HTTP 404"
-      },
-      {
-        "step": "linkedin",
-        "msg": "removed old lead (US-based full-time (needs US residence)): Android Developer - WFH"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       },
       {
         "step": "freelancer",
