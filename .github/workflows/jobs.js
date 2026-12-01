@@ -623,10 +623,25 @@ const F_IOS_ONLY = /\bios\b|iphone|ipad|آيفون|ايفون|swift|app store|ا
 const F_WEB_ONLY = /web ?app|website|web site|landing page|تطبيق ويب|موقع|متجر إلكتروني|متجر الكتروني|dashboard|لوحة تحكم|saas|extension|إضافة/i;
 
 /** بيرجع سبب الرفض، أو '' إذا الفرصة فريلانس تطبيقات أندرويد / نشر / تطبيق فيه AI */
+// عربي أو إنجليزي وبس: أي لغة ثانية (ألماني، فرنسي، إندونيسي، صيني...) مرفوضة، بدون ما نعدّد اللغات
+// حرف مش إنجليزي ومش عربي (é ü ß ç ñ، روسي، صيني...) = لغة ثانية. والنص الطويل بالحروف اللاتينية لازم يكون فيه كلمات إنجليزية
+const FOREIGN_LETTER = /[^\P{L}A-Za-z\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/u;
+const EN_WORDS = /\b(the|and|to|of|for|with|you|we|our|is|are|will|in|on|a|an|be|this|that|your|app|have|need|looking)\b/gi;
+function notEnglishOrArabic(title, text = '') {
+  const t = String(title || ''), b = String(text || '').slice(0, 1500);
+  if (FOREIGN_LETTER.test(t)) return true;
+  if ((b.match(new RegExp(FOREIGN_LETTER.source, 'gu')) || []).length > 15) return true;
+  if (/[\u0600-\u06FF]/.test(t + b)) return false;               // عربي
+  const words = (t + ' ' + b).match(/[A-Za-z]{2,}/g) || [];
+  if (words.length < 25) return false;                              // نص قصير: ما منحكم
+  return (`${t} ${b}`.match(EN_WORDS) || []).length / words.length < 0.06;
+}
+
 function appOnly(l) {
   const title = String(l.title || '');
   const body = String(l.pageText || l.summary || '').slice(0, 700);
   const all = `${title} ${body}`;
+  if (notEnglishOrArabic(title, l.pageText || l.summary || l.text || '')) return 'not in English or Arabic';
   const appTitle = F_APP_TITLE.test(title);
   for (const [re, why] of F_BAN) if (re.test(title)) return why;
   if (!appTitle) for (const [re, why] of F_SOFT) if (re.test(title)) return why;
@@ -774,10 +789,6 @@ function linkedinBlock(p) {
   if (AGGREGATOR.test(p.company || '')) return `job board (${p.company})`;
   if (AGENCY.test(p.company || '') && !freelance && !/contract|freelance|temporary/i.test(p.type || '')) return `recruitment agency (${p.company})`;
   if (/\bhybrid\b|on-?site (role|position|only)|this (is an? )?(on-?site|hybrid)|in-office|must relocate|relocation required/i.test(`${p.place || ''} ${String(p.text || '').slice(0, 1500)}`)) return 'on-site/hybrid';
-  // إعلان مش بالإنجليزي (ألماني، فرنسي، إسباني...): غالباً بدهم اللغة، وMoe بيشتغل إنجليزي وعربي بس
-  const NON_EN_TITLE = /[äöüßéèêàçñ]|\b(entwickler|entwicklerin|développeur|développeuse|ingénieur|für|und|mit|desarrollador|sviluppatore|ontwikkelaar|programista|utvecklare)\b/i;
-  const nonEnWords = (String(p.text || '').slice(0, 1500).match(/\b(und|der|die|das|wir|sie|mit|für|ihre|les|des|nous|vous|avec|pour|une|el|los|para|con|het|een)\b/gi) || []).length;
-  if (NON_EN_TITLE.test(String(p.title || '')) || nonEnWords >= 12) return 'not in English (needs another language)';
   // "Onsite" مكتوبة لحالها بالوصف (متل Deloitte) = دوام بالمكتب
   if (/(^|\n|\s)on-?site\s*(\n|$)|\bonsite\b(?! (visits?|meetings?))/i.test(String(p.text || '').slice(0, 1500))) return 'on-site';
   // وظيفة دوام كامل بأمريكا (حتى لو Remote): بتطلب إقامة أو تصريح عمل أمريكي، إلا إذا فريلانس/عقد أو مفتوحة لكل العالم
