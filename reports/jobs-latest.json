@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T19:26:07.749Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T21:26:48.524Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم رفض طلب واحد لتسويق تطبيقات، وتم قبول طلب واحد لتطوير تطبيق دردشة وغرف صوتية لأندرويد و iOS.",
-    "en": "One lead for app marketing was rejected, and one lead for developing an Android and iOS chat and voice rooms app was accepted."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 11 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 11 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "إنشاء تطبيق دردشة وألعاب وغرف صوتية",
@@ -31,7 +31,7 @@
       "proposal": "أهلاً بك،\nأرى أنك تبحث عن مطور لإنشاء تطبيق دردشة وغرف تفاعلية (نصية وصوتية) لنظامي أندرويد و iOS مع تسجيل دخول ولوحة تحكم. لقد قمت ببناء تطبيقات مشابهة تتضمن ميزات الدردشة الحية، مثل تطبيق Peace & Conflict 24، ولدي خبرة في بناء تطبيقات جماهيرية باللغة العربية مثل Islam Rising.\n\nأنا أبني تطبيقات أندرويد الأصلية (Native Kotlin) بمساعدة الذكاء الاصطناعي، وأوفر لك نسخة iOS من خلال شريكي الموثوق به، مما يضمن لك الحصول على التطبيق كاملاً من نقطة اتصال واحدة. أستطيع بناء الواجهة الخلفية (Firebase) لتسجيل الدخول وإدارة الغرف.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nالميزانية التي حددتها (5000 دولار) مناسبة لتطوير تطبيق بهذا الحجم والميزات على المنصتين.\n\nهل يمكنك توضيح المزيد عن طبيعة \"الألعاب\" التي ترغب في إضافتها للتطبيق؟",
       "prime": false,
       "foundAt": "2026-12-01T19:25:53.012Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "بناء تطبيق خدمات تمريضية للمنازل",
@@ -219,7 +219,7 @@
       "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T19:26:07.749Z",
+      "bidsAt": "2026-12-01T21:26:48.524Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -290,250 +290,42 @@
   ],
   "rejected": [
     {
-      "title": "Media Buyer محترف للعمل على مشروع تسويق لتطبيق طبي",
-      "url": "https://mostaql.com/project/1296471",
+      "title": "Software Developer - Android (US)",
+      "url": "https://www.linkedin.com/jobs/view/4496640923/",
       "reason": {
-        "ar": "المشروع يتطلب Media Buyer لتسويق تطبيق طبي، وهو خارج نطاق ما يمكن لـ Moe تقديمه. Moe لا يقوم بمهام التسويق أو الترويج للتطبيقات.",
-        "en": "The project requires a Media Buyer for marketing a medical app, which is outside Moe's scope of work. Moe does not handle marketing or app promotion tasks."
-      }
-    },
-    {
-      "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
-      "url": "https://news.ycombinator.com/item?id=50717119",
-      "reason": {
-        "ar": "يتطلب هذا الدور الهندسي في الذكاء الاصطناعي مهارات متقدمة في هندسة الذكاء الاصطناعي (مثل التقييمات، تعلم الوكيل، ضبط النماذج) وخلفية مهندس منتجات أدوات المطورين التي تتطلب خبرة كبيرة، وهي خارج نطاق ما يقدمه Moe.",
-        "en": "This AI engineering role requires advanced AI engineering skills (e.g., evals, agent learning, model fine-tuning) and a devtools product engineer background implying significant experience, which is outside Moe's scope."
-      }
-    },
-    {
-      "title": "Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU — My team is looking to hire an ~entry-level software developer to help us design and extend",
-      "url": "https://news.ycombinator.com/item?id=50716653",
-      "reason": {
-        "ar": "يتطلب هذا الدور خبرة في لغات C أو C++ أو Rust، وهي لغات لا يستخدمها Moe. كما أنه يتطلب الإقامة والعمل في كندا، بينما Moe مقيم في الأردن.",
-        "en": "This role requires experience in C, C++, or Rust, which are languages Moe does not use. It also requires residency and work authorization in Canada, while Moe is based in Jordan."
-      }
-    },
-    {
-      "title": "We The Flywheel | Agentic QA Engineer | REMOTE (worldwide) | Contract, hourly, 10-20 h/week — We run a portfolio of 500+ sites and products, built and maintaine",
-      "url": "https://news.ycombinator.com/item?id=50716636",
-      "reason": {
-        "ar": "هذا الدور هو مهندس ضمان جودة (QA) للوكلاء الذكية، وليس دور تطوير تطبيقات أو بناء وكلاء ذكية، وهو خارج نطاق عمل Moe.",
-        "en": "This is a Quality Assurance (QA) Engineer role for AI agents, not an app development or AI agent building role, which is outside Moe's scope of work."
-      }
-    },
-    {
-      "title": "Tasig | Founding engineer, as an owner | REMOTE (US; East Coast time preferred) | Starting when our first funding closes, likely 2027 — AI agent launching in sm",
-      "url": "https://news.ycombinator.com/item?id=50716612",
-      "reason": {
-        "ar": "هذا الدور هو مؤسس مشارك وليس مشروع عمل حر أو عقد أو وظيفة عن بعد. كما أنه يتطلب الإذن بالعمل في الولايات المتحدة الأمريكية، وتاريخ البدء بعيد جداً (2027).",
-        "en": "This is a co-founder role, not a freelance, contract, or remote job. It also requires US work authorization, and the start date is too far in the future (2027)."
-      }
-    },
-    {
-      "title": "مطلوب حساب Google Play Console مرفق بتطبيق قائم",
-      "url": "https://khamsat.com/community/requests/801612-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%AD%D8%B3%D8%A7%D8%A8-google-play-console-%D9%85%D8%B1%D9%81%D9%82-%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A7%D8%A6%D9%85",
-      "reason": {
-        "ar": "العميل يطلب شراء أو استئجار حساب Google Play Console مرفق بتطبيق قائم، وليس توظيف Moe لخدمات تطوير أو نشر التطبيقات.",
-        "en": "The client is asking to acquire a Google Play Console account with an existing app, not hiring Moe for app development or publishing services."
-      }
-    },
-    {
-      "title": "Back-End Engineer Kotlin Stores",
-      "url": "https://www.linkedin.com/jobs/view/4488830943/",
-      "reason": {
-        "ar": "هذا الدور هو تدريب داخلي (Internship) وليس وظيفة، وهو دور هجين يتطلب العمل من المكتب في Zaandam، ويركز على تطوير خدمات خلفية (microservices) وليس تطبيقات أندرويد.",
-        "en": "This is an internship, not a job, and it's a hybrid role requiring work from the office in Zaandam. It focuses on backend microservices development, not Android app development."
-      }
-    },
-    {
-      "title": "Java/Kotlin Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4496298196/",
-      "reason": {
-        "ar": "هذا الدور هو مستوى 'Senior' ويتطلب العمل ضمن قاعدة بيانات برمجية كبيرة وموجودة مسبقاً، وكلاهما من أسباب الرفض الصريحة في ملف Moe.",
-        "en": "This is a 'Senior' level role and requires working within an existing large codebase, both of which are explicit rejection criteria for Moe."
-      }
-    },
-    {
-      "title": "Contract Android Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4496377242/",
-      "reason": {
-        "ar": "الوظيفة تتطلب أن يكون المتقدم مقيماً في الاتحاد الأوروبي أو المملكة المتحدة، وهو قيد جغرافي لا ينطبق على Moe. كما أنها لوظيفة بمستوى Mid-Senior.",
-        "en": "The job requires the applicant to be based in the EU or UK, which is a geographic restriction Moe does not meet. It is also a Mid-Senior level role."
+        "ar": "الوصف الوظيفي يشير إلى دور قيادي أو مستوى متقدم (Senior/Staff+) ويتطلب خبرة عميقة في الهندسة المعمارية والقيادة، وهو ما يتجاوز نطاق عمل Moe كصانع تطبيقات مستقل.",
+        "en": "The job description indicates a senior/staff+ level role with leadership responsibilities and deep architectural expertise, which goes beyond Moe's scope as an independent app maker."
       }
     },
     {
       "title": "Android Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4496278957/",
+      "url": "https://www.linkedin.com/jobs/view/4496751928/",
       "reason": {
-        "ar": "الوظيفة تتطلب 2+ سنوات خبرة، وهي بمستوى Mid-Senior. كما أنها تتطلب الحضور للمكتب شهرياً للمقيمين في المملكة المتحدة أو 3 أيام أسبوعياً للمقيمين في لندن، وهذا عمل هجين. وتطلب أيضاً اختبار برمجة مباشر.",
-        "en": "The job requires 2+ years of experience and is a Mid-Senior level role. It also requires monthly office visits for UK-based candidates or 3 days a week for London-based candidates, which is a hybrid work model. Additionally, it requires a live coding test."
-      }
-    },
-    {
-      "title": "إعداد وإدارة حملة إعلانية ممولة لتطبيق تعليمي على سناب شات وتيك توك (السوق السعودي)",
-      "url": "https://mostaql.com/project/1296403",
-      "reason": {
-        "ar": "المشروع يطلب متخصص إعلانات ممولة (Media Buyer) لإدارة حملات تسويقية، وهذا خارج نطاق ما يقدمه Moe.",
-        "en": "The project requests a media buyer for managing advertising campaigns, which is outside Moe's scope of work."
+        "ar": "الوظيفة تتطلب خبرة لا تقل عن خمس سنوات وتُصنف كـ 'مهندس أندرويد أول' (Senior Android Engineer)، وهو ما يتعارض مع معايير الرفض للأدوار العليا ومتطلبات الخبرة الطويلة.",
+        "en": "The job requires at least five years of experience and is for a 'Senior Android Engineer', which violates the rejection criteria for senior-level roles and extensive experience requirements."
       }
     },
     {
       "title": "Android Engineer, Identity",
-      "url": "https://www.linkedin.com/jobs/view/4484486919/",
+      "url": "https://www.linkedin.com/jobs/view/4484700176/",
       "reason": {
-        "ar": "المنصب بمستوى \"Mid-Senior level\" وهو أعلى من المستوى المطلوب لـ Moe.",
-        "en": "The position is at a \"Mid-Senior level,\" which is above the acceptable level for Moe."
+        "ar": "النص المتوفر (pageText) هو مجرد مقتطف من نتائج البحث ولا يحتوي على تفاصيل كافية لتقييم الوظيفة، مثل مستوى الأقدمية أو متطلبات الخبرة أو ما إذا كانت عن بعد بالكامل.",
+        "en": "The provided pageText is only a search result snippet and does not contain enough details to evaluate the job, such as seniority level, experience requirements, or full remote status."
       }
     },
     {
-      "title": "Android Engineer, Identity",
-      "url": "https://www.linkedin.com/jobs/view/4484703066/",
+      "title": "Mobile Developer - Android (m/f/d)",
+      "url": "https://www.linkedin.com/jobs/view/4496651485/",
       "reason": {
-        "ar": "المنصب بمستوى \"Mid-Senior level\" وهو أعلى من المستوى المطلوب لـ Moe.",
-        "en": "The position is at a \"Mid-Senior level,\" which is above the acceptable level for Moe."
-      }
-    },
-    {
-      "title": "Junior Android Developer",
-      "url": "https://www.linkedin.com/jobs/view/4478607126/",
-      "reason": {
-        "ar": "تقييمها 5 من 10، أقل من الحد (7). يجب فتح الرابط والتحقق من أن الوظيفة عن بعد بالكامل، وأن متطلبات \"Junior\" لا تتعارض مع كونه مطورًا مستقلاً.",
-        "en": "Fit 5/10, below the 7 threshold. Must open the link and verify that the job is fully remote and that \"Junior\" requirements do not conflict with his profile as an independent app maker."
-      }
-    },
-    {
-      "title": "(Junior) Mobile App Developer (m/w/d) Android",
-      "url": "https://www.linkedin.com/jobs/view/4494597180/",
-      "reason": {
-        "ar": "تقييمها 5 من 10، أقل من الحد (7). يجب فتح الرابط والتحقق من أن الوظيفة عن بعد بالكامل، وأن متطلبات \"Junior\" لا تتعارض مع كونه مطورًا مستقلاً.",
-        "en": "Fit 5/10, below the 7 threshold. Must open the link and verify that the job is fully remote and that \"Junior\" requirements do not conflict with his profile as an independent app maker."
-      }
-    },
-    {
-      "title": "English-Chinese App Localization",
-      "url": "https://www.freelancer.com/projects/content-writing/English-Chinese-App-Localization",
-      "reason": {
-        "ar": "المشروع يتعلق بترجمة وتوطين محتوى تطبيق وموقع إلكتروني، وهو ليس ضمن خدمات Moe. Moe يبني تطبيقات أندرويد ووكلاء ذكاء اصطناعي، ولا يقدم خدمات ترجمة أو كتابة محتوى.",
-        "en": "The project is for app and website content translation and localization, which is outside Moe's services. Moe builds Android apps and AI agents, and does not offer translation or content writing services."
-      }
-    },
-    {
-      "title": "iPhone Setup and Repair",
-      "url": "https://www.freelancer.com/projects/ios/iPhone-Setup-Repair",
-      "reason": {
-        "ar": "Moe لا يقدم خدمات إصلاح أو إعداد أجهزة iPhone أو نقل البيانات. عمله يتركز على تطوير تطبيقات Android ووكلاء الذكاء الاصطناعي.",
-        "en": "Moe does not offer iPhone setup, repair, or data transfer services. His work focuses on Android app development and AI agents."
-      }
-    },
-    {
-      "title": "Postscript (YC W19) | Senior Software Engineer, Full Stack | REMOTE (US, Canada) | Full-time | $180K to $220K base + equity — Postscript is an agentic retention",
-      "url": "https://news.ycombinator.com/item?id=50340820",
-      "reason": {
-        "ar": "هذا الدور هو لمهندس برمجيات أول (Senior Software Engineer) وهو منصب قيادي لا يناسب Moe. كما أن المكدس التقني (Rust) وبناء المنصات الكاملة خارج نطاق عمله.",
-        "en": "This role is for a Senior Software Engineer, which is a senior-level position Moe does not take. The tech stack (Rust) and full-stack platform building are also outside his scope."
-      }
-    },
-    {
-      "title": "Rune Labs | Remote (US, CA) | Full Time | Senior or Lead Backend Engineer — Rune Labs is a precision neurology startup focused on helping people with Parkinson'",
-      "url": "https://news.ycombinator.com/item?id=50340242",
-      "reason": {
-        "ar": "هذا الدور هو لمهندس خلفية أول أو قائد (Senior or Lead Backend Engineer) وهو منصب قيادي لا يناسب Moe. كما أن التركيز على هندسة الخلفية لمنصة طبية دقيقة خارج نطاق عمله الأساسي.",
-        "en": "This role is for a Senior or Lead Backend Engineer, which is a senior-level position Moe does not take. The focus on backend engineering for a precision neurology platform is also outside his core offerings."
-      }
-    },
-    {
-      "title": "River | Staff Engineers (Elixir) | NYC or REMOTE (US, Europe, South America) | Full-Time | $200K-$250K + equity | https://jobs.ashbyhq.com/river?utm_source=Zp9n",
-      "url": "https://news.ycombinator.com/item?id=50340101",
-      "reason": {
-        "ar": "هذا الدور هو لمهندسي فريق (Staff Engineers) وهو منصب قيادي لا يناسب Moe. كما أنه يتطلب Elixir ويتضمن إعادة كتابة تطبيق React Native، وهما تقنيتان لا يستخدمهما Moe.",
-        "en": "This role is for Staff Engineers, which is a senior-level position Moe does not take. It also requires Elixir and involves a React Native app rewrite, technologies Moe does not use."
-      }
-    },
-    {
-      "title": "Stream | Multiple Positions | Amsterdam (NL), Skopje (North Macedonia) | Boulder, CO (US) | Toronto (Canada)) | Remote possible | Full Time | Visa Sponsorship |",
-      "url": "https://news.ycombinator.com/item?id=50339750",
-      "reason": {
-        "ar": "هذا المنشور عبارة عن قائمة بوظائف متعددة (Multiple Positions) ومستويات وظيفية قيادية (Staff, Senior)، وليس مشروعًا واحدًا محددًا أو وظيفة فردية. Moe يبحث عن مشاريع محددة وليس لوحات وظائف.",
-        "en": "This post is a list of multiple job vacancies and senior-level roles (Staff, Senior), not a single specific project or individual job. Moe is looking for specific project leads, not job boards."
-      }
-    },
-    {
-      "title": "We The Flywheel | Remote | Brand Identity Designer (AI-agent team) | Hourly, flexible hours — We build and run our own brands (race finders, training tools, AI ",
-      "url": "https://news.ycombinator.com/item?id=50338830",
-      "reason": {
-        "ar": "الطلب هو لمصمم هوية علامة تجارية (Brand Identity Designer). Moe لا يقدم خدمات تصميم UI/UX أو تصميم شعارات أو هوية بصرية.",
-        "en": "The request is for a Brand Identity Designer. Moe does not offer UI/UX design, logo, or branding services."
-      }
-    },
-    {
-      "title": "Sell Agentic AI Solutions",
-      "url": "https://www.freelancer.com/projects/sales/Sell-Agentic-Solutions",
-      "reason": {
-        "ar": "هذا المشروع عبارة عن دور مبيعات وتطوير أعمال، وليس مشروع تطوير تطبيقات أو وكلاء ذكاء اصطناعي.",
-        "en": "This project is for a sales and business development role, not an app development or AI agent project."
-      }
-    },
-    {
-      "title": "Antithesis | Washington, DC, London | Remote or In Office (US, UK) | Design Engineer — We create an expert system that verifies software and becomes an essentia",
-      "url": "https://news.ycombinator.com/item?id=50351981",
-      "reason": {
-        "ar": "التركيز الرئيسي للمشروع هو على تصميم واجهة المستخدم (UI/UX) وبناء أنظمة التصميم، وهو ليس ضمن خدمات Moe.",
-        "en": "The project's main focus is on UI/UX design and building design systems, which is not within Moe's services."
-      }
-    },
-    {
-      "title": "Opsfleet | AI Engineer (Agentic / GenAI) | REMOTE (EEA) | Full-time — Fully remote cloud & AI services company (founded 2015, 70+ engineers, AWS Premier, Google",
-      "url": "https://news.ycombinator.com/item?id=50349129",
-      "reason": {
-        "ar": "يتطلب المشروع استخدام أدوات هندسة الذكاء الاصطناعي المحددة مثل LangChain وRAG وPython/ML وAWS Bedrock وGCP Vertex AI، وهي تقنيات لا يستخدمها Moe.",
-        "en": "The project requires specific AI engineering tools such as LangChain, RAG, Python/ML, AWS Bedrock, and GCP Vertex AI, which are technologies Moe does not use."
-      }
-    },
-    {
-      "title": "Hatch | Staff Backend Engineer | REMOTE (US/Canada, Pacific Time hours) | Full-time | https://hatch.co — Hatch makes smart sleep devices and science-backed cont",
-      "url": "https://news.ycombinator.com/item?id=50346184",
-      "reason": {
-        "ar": "الدور هو 'Staff Backend Engineer' ويتطلب 8+ سنوات من الخبرة، بالإضافة إلى تطوير خلفيات برمجية كبيرة باستخدام Java/Spring Boot وPython وMySQL وAWS IoT، وهي خارج نطاق عمل Moe.",
-        "en": "The role is for a 'Staff Backend Engineer' and requires 8+ years of experience, along with developing large backends using Java/Spring Boot, Python, MySQL, and AWS IoT, which are outside Moe's scope."
-      }
-    },
-    {
-      "title": "Curai | Remote (US) | Full-time | https://curaihealth.com — We're building AI agents to expand access to affordable, and high quality healthcare. We r",
-      "url": "https://news.ycombinator.com/item?id=50342579",
-      "reason": {
-        "ar": "جميع الأدوار المذكورة هي 'Sr Software Engineer' (مستوى كبير)، وتتضمن حزمة التقنيات React Native/Expo، وهي منصات لا يعمل Moe بها.",
-        "en": "All listed roles are 'Sr Software Engineer' (senior level), and the tech stack includes React Native/Expo, which are platforms Moe does not work with."
-      }
-    },
-    {
-      "title": "فيديو إعلاني لتطبيق كاشير",
-      "url": "https://mostaql.com/project/1296345",
-      "reason": {
-        "ar": "المشروع يطلب إنتاج فيديوهات إعلانية وتسويقية، وليس تطوير تطبيقات.",
-        "en": "The project requests promotional and marketing video production, not app development."
-      }
-    },
-    {
-      "title": "Android Software Developer",
-      "url": "https://www.linkedin.com/jobs/view/4494826008/",
-      "reason": {
-        "ar": "الدور يتطلب العمل من المكتب في Knutsford، إنجلترا، وهو ليس عن بعد بالكامل.",
-        "en": "The role explicitly states it is 'based in Knutsford,' indicating it is not fully remote."
-      }
-    },
-    {
-      "title": "Mobile App Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4483997282/",
-      "reason": {
-        "ar": "النص المتوفر هو مجرد تنبيه من LinkedIn ولا يحتوي على معلومات كافية للتحقق مما إذا كان العمل عن بعد بالكامل أو مستوى الخبرة المطلوب.",
-        "en": "The provided text is only a LinkedIn alert snippet and does not contain enough information to verify if the job is fully remote or the required seniority level."
+        "ar": "الوظيفة تتطلب الانضمام إلى فريق في ميونخ، مما يعني أنها تتطلب العمل من المكتب أو العمل الهجين، وهو ما يتعارض مع تفضيل Moe للعمل عن بعد فقط.",
+        "en": "The job requires joining a team in Munich, indicating an on-site or hybrid role, which contradicts Moe's preference for remote-only work."
       }
     }
   ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -545,7 +337,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (325 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 57 skipped: not app/AI work, 44 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (289 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 63 skipped: not app/AI work, 43 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -553,35 +345,43 @@
       },
       {
         "step": "hn",
-        "msg": "8 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 3 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 54 replies, 28 want a freelancer, 8 app/AI"
+        "msg": "8 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 6 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 58 replies, 31 want a freelancer, 8 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 159536ch 30 links; HTTP 200 157731ch 29 links; HTTP 200 162249ch 28 links; )"
+        "msg": "phone relay last read 2 hours ago: 66 projects on the lists, 0 sent (HTTP 200 159543ch 30 links; HTTP 200 157732ch 29 links; HTTP 200 162252ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "35 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "34 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "3 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (open 22, start 9, push 8, worker 1), longest gap 103 min, last 1 hours ago (push, v2.0.6)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 18:01*start 18:03*push 18:03*open 18:54*push! 18:54*open 20:37*open! 20:37*start 20:52*open 20:52*open 20:52*start 20:52*open 21:38*push 21:38*open 22:13*pushz 22:43*pushz! 22:43*open 22:44*worker 22:45*open 22:45*open 22:45*open 22:45*open 22:45*open 22:45*start 23:22*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 18:01 🔵 مشروع تطبيق جديد على مستقل || 18:54 🟡 طلب جديد على خمسات | 💼 1 فرص شغل جديدة || 20:37 🔵 مشروع تطبيق جديد على مستقل || 22:43 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133870ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133880ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -589,55 +389,67 @@
       },
       {
         "step": "linkedin",
-        "msg": "446 jobs from Gmail alerts (last 5 days)"
+        "msg": "454 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer with Kotlin and Jetpack Compose Experience"
+        "msg": "skipped (3+ years required): Software Engineer (Mid-Level), AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Developer"
+        "msg": "skipped (5+ years required): AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Developer"
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Generative AI Engineer"
+        "msg": "skipped (on-site/hybrid): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal AI Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
+        "msg": "post 4484700176: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineering (m/f/d)"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Applied AI Engineer | LLMs | RAG | Claude Code | Hybrid | London, UK"
+        "msg": "skipped (6+ years required): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile App Developer (Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Android Engineer"
       },
       {
         "step": "verify",
-        "msg": "4 of 14 new LinkedIn jobs added"
+        "msg": "7 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -645,43 +457,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingénieur Intelligence Artificielle H/F"
+        "msg": "skipped (not in English or Arabic): 💻 Développeur - Freelance"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer - AI Lab (m/w/d)"
+        "msg": "skipped (automation (not an app)): AI Developer – Actuarial Tools & Automation (PathWise)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer - All Genders"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Sydney)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): استشارة تقنية متخصصة في Claude AI للأبحاث السيبرانية"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $320"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 22: active market americas, 0 prime leads"
+        "msg": "Amman hour 0: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
