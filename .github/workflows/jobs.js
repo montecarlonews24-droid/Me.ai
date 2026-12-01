@@ -774,6 +774,10 @@ function linkedinBlock(p) {
   if (AGGREGATOR.test(p.company || '')) return `job board (${p.company})`;
   if (AGENCY.test(p.company || '') && !freelance && !/contract|freelance|temporary/i.test(p.type || '')) return `recruitment agency (${p.company})`;
   if (/\bhybrid\b|on-?site (role|position|only)|this (is an? )?(on-?site|hybrid)|in-office|must relocate|relocation required/i.test(`${p.place || ''} ${String(p.text || '').slice(0, 1500)}`)) return 'on-site/hybrid';
+  // إعلان مش بالإنجليزي (ألماني، فرنسي، إسباني...): غالباً بدهم اللغة، وMoe بيشتغل إنجليزي وعربي بس
+  const NON_EN_TITLE = /[äöüßéèêàçñ]|\b(entwickler|entwicklerin|développeur|développeuse|ingénieur|für|und|mit|desarrollador|sviluppatore|ontwikkelaar|programista|utvecklare)\b/i;
+  const nonEnWords = (String(p.text || '').slice(0, 1500).match(/\b(und|der|die|das|wir|sie|mit|für|ihre|les|des|nous|vous|avec|pour|une|el|los|para|con|het|een)\b/gi) || []).length;
+  if (NON_EN_TITLE.test(String(p.title || '')) || nonEnWords >= 12) return 'not in English (needs another language)';
   // "Onsite" مكتوبة لحالها بالوصف (متل Deloitte) = دوام بالمكتب
   if (/(^|\n|\s)on-?site\s*(\n|$)|\bonsite\b(?! (visits?|meetings?))/i.test(String(p.text || '').slice(0, 1500))) return 'on-site';
   // وظيفة دوام كامل بأمريكا (حتى لو Remote): بتطلب إقامة أو تصريح عمل أمريكي، إلا إذا فريلانس/عقد أو مفتوحة لكل العالم
