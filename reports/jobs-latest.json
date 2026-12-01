@@ -1,12 +1,12 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T11:27:58.154Z",
+  "generatedAt": "2026-12-01T12:05:05.103Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم رفض معظم الفرص اليوم بسبب كونها وظائف قيادية أو قوائم وظائف، أو لأنها خارج نطاق عمل Moe مثل إصلاح الهواتف أو تصميم الهوية. تم قبول فرصة واحدة فقط لبناء تطبيق Android و iOS من موقع ويب موجود، وهو مجال يتناسب مع Moe تمامًا.",
-    "en": "Most leads today were rejected due to being senior-level jobs, job boards, or outside Moe's scope like phone repair or brand identity design. Only one lead was kept for building an Android and iOS app from an existing website, which is a perfect fit for Moe."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 12 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 12 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "App-Entwickler für iOS & Android",
@@ -32,7 +32,7 @@
       "liChecked": true,
       "prime": true,
       "foundAt": "2026-12-01T11:27:28.761Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "اريد عمل تطبيق لشؤون مدرسية",
@@ -195,7 +195,7 @@
       "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T11:27:58.153Z",
+      "bidsAt": "2026-12-01T12:05:05.103Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -274,7 +274,7 @@
       "proposals": "78",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-12-01T11:27:58.153Z",
+      "bidsAt": "2026-12-01T12:05:05.103Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -319,6 +319,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "English-Chinese App Localization",
+      "url": "https://www.freelancer.com/projects/content-writing/English-Chinese-App-Localization",
+      "reason": {
+        "ar": "المشروع يتعلق بترجمة وتوطين محتوى تطبيق وموقع إلكتروني، وهو ليس ضمن خدمات Moe. Moe يبني تطبيقات أندرويد ووكلاء ذكاء اصطناعي، ولا يقدم خدمات ترجمة أو كتابة محتوى.",
+        "en": "The project is for app and website content translation and localization, which is outside Moe's services. Moe builds Android apps and AI agents, and does not offer translation or content writing services."
+      }
+    },
     {
       "title": "iPhone Setup and Repair",
       "url": "https://www.freelancer.com/projects/ios/iPhone-Setup-Repair",
@@ -550,20 +558,12 @@
         "ar": "نص الوظيفة المتاح من LinkedIn لا يؤكد أن الوظيفة عن بعد بالكامل، ويذكر فقط الموقع الفعلي. Moe يقبل فقط الوظائف عن بعد.",
         "en": "The available LinkedIn job text does not confirm that the job is fully remote, only mentioning a physical location. Moe only accepts remote work."
       }
-    },
-    {
-      "title": "نشر تطبيق في متجر apple store و Google play",
-      "url": "https://mostaql.com/project/1296287",
-      "reason": {
-        "ar": "الميزانية (50 دولارًا) منخفضة جدًا بشكل غير واقعي لنشر تطبيق على متجر Google Play و Apple App Store معًا.",
-        "en": "The budget ($50) is unrealistically too low for publishing an app on both Google Play and Apple App Store."
-      }
     }
   ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 7,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -575,7 +575,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 64 skipped: not app/AI work, 60 skipped: not English/Arabic)"
+        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 51 skipped: not app/AI work, 61 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -587,11 +587,11 @@
       },
       {
         "step": "verify",
-        "msg": "6 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 158984ch 31 links; HTTP 200 154445ch 27 links; HTTP 200 163503ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 68 projects on the lists, 0 sent (HTTP 200 158984ch 31 links; HTTP 200 154445ch 27 links; HTTP 200 163503ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -603,11 +603,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (open 18, start 17, worker 1, push 4), longest gap 60 min, last less than an hour ago (start, v2.0.3)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 07:31*start 07:51*start 08:41*start 09:10*startz! 09:29*open 09:30*start 09:30*open 09:30*open 09:31*open 09:31*start 09:36*open 09:36*open 09:43*startz 10:24*pushz 10:33*startz 11:34*startz 11:39*open 11:53*start 12:19*open 12:19*start 12:43*push 13:03*push 14:03*startz! 14:43*startz!"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 05:41 🔵 مشروع تطبيق جديد على مستقل || 09:10 🟢 مشروع جديد على Freelancer || 14:03 🔷 فريلانس جديد على LinkedIn (+1) || 14:43 💼 LinkedIn: فرصة جديدة | 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133836ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133836ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -619,47 +627,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "436 jobs from Gmail alerts (last 5 days)"
+        "msg": "434 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (Jobgether)): Forward Deployed Engineer / On-Device ML | Speech AI Startup | Android & Qualcomm"
+        "msg": "skipped (title): Senior Flutter Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Developer"
+        "msg": "skipped (title): Lead Software Engineer - Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): 𝗙𝗿𝗼𝗻𝘁-𝗘𝗻𝗱 𝗥𝗲𝗮𝗰𝘁.𝗷𝘀 + 𝗧𝘆𝗽𝗲𝗦𝗰𝗿𝗶𝗽𝘁 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 (𝗜𝗻𝘀𝗶𝗱𝗲 𝗨𝗔𝗘 𝗖𝗮𝗻𝗱𝗶𝗱𝗮𝘁𝗲 𝗢𝗻𝗹𝘆)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4494511424: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4496500262: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer - iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. iOS Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer – Mobile Application Platform"
       },
       {
         "step": "verify",
-        "msg": "7 of 13 new LinkedIn jobs added"
+        "msg": "0 of 3 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -667,51 +655,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Web Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): React Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & "
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Dotnet Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Salesforce Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Expression of Interest - SMG Studio"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Mastra | Founding Sales (Founding AE) | US Remote | Full-time — Mastra is the op"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): Recruit Vietnam Web3 Remote Game Testers"
-      },
-      {
-        "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 7 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 14: active market europe, 1 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
@@ -719,7 +675,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "post 4478608110: HTTP 404"
+        "msg": "post 4478608110: HTTP 429"
       },
       {
         "step": "linkedin",
