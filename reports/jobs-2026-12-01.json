@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T01:24:49.599Z",
-  "model": "",
+  "generatedAt": "2026-12-01T03:27:38.955Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 12 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 12 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 11 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 11 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -169,7 +169,7 @@
       "proposals": "51",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T01:24:49.599Z",
+      "bidsAt": "2026-12-01T03:27:38.954Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -248,7 +248,7 @@
       "proposals": "78",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-12-01T01:24:49.599Z",
+      "bidsAt": "2026-12-01T03:27:38.954Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -290,38 +290,17 @@
       "prime": false,
       "foundAt": "2026-11-28T16:26:50.664Z",
       "fresh": false
-    },
-    {
-      "title": "Simple Notes & Checklist App",
-      "url": "https://www.freelancer.com/projects/flutter/Simple-Notes-Checklist-App",
-      "platform": "Freelancer",
-      "market": "",
-      "country": "",
-      "budget": "30-250 USD",
-      "posted": "1 hours ago",
-      "proposals": "41",
-      "flId": 40839459,
-      "postedAt": 1795831523,
-      "bidsAt": "2026-12-01T01:24:49.599Z",
-      "language": "en",
-      "summary": "I’d like a straightforward mobile or desktop app that lets users create, edit, and organize notes and check-lists. The focus is on clarity and ease of use—no complex bells and whistles. Core features • Add, edit, delete ",
-      "fit": 7,
-      "why": {
-        "ar": "العميل يطلب تطبيق ملاحظات وقوائم مهام بسيط لنظام أندرويد، مع تخزين بيانات محلي (SQLite). يستطيع معاذ بناء تطبيقات أندرويد أصلية بـ Kotlin مع تخزين بيانات Firebase أو محلي، ولديه تطبيق Flicker الذي هو تطبيق أندرويد أصلي بـ Kotlin قيد الاختبار.",
-        "en": "The client is requesting a simple notes and checklist app for Android, with local data storage (SQLite). Moe can build native Kotlin Android apps with local data storage, and has Flicker, a native Kotlin Android app in testing."
-      },
-      "watch": {
-        "ar": "الميزانية المذكورة (30-250 دولار) مناسبة لتطبيق أندرويد فقط. يجب التأكيد على تسليم نسخة أندرويد أولاً، ويمكن عرض iOS كخيار لاحق عبر الشريك.",
-        "en": "The stated budget (30-250 USD) is suitable for an Android-only app. It's important to confirm delivery of an Android version first, and offer iOS as a later phase via the partner."
-      },
-      "proposal": "I can build your straightforward notes and checklist mobile app for Android, focusing on clarity and ease of use with local data storage. I build native Kotlin Android apps with AI-assisted development, like Flicker (currently in closed testing), which uses native features and local storage for efficient performance. I can deliver a clean, well-commented Android app that includes adding, editing, deleting notes, checklists, searching, and basic categories, using SQLite for local storage as you prefer. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nWould you prefer a native Android app, and do you have any specific design preferences for the user interface?",
-      "prime": false,
-      "foundAt": "2026-11-28T02:54:15.229Z",
-      "fresh": false,
-      "crowded": true
     }
   ],
   "rejected": [
+    {
+      "title": "Développeur android H/F",
+      "url": "https://www.linkedin.com/jobs/view/4493639365/",
+      "reason": {
+        "ar": "هذا العرض يتطلب خبرة 7+ سنوات ومستوى 'Mid-Senior'، وهو عمل بدوام كامل (CDI) وليس مشروعًا مستقلًا. كما أنه يتطلب عملًا هجينًا (تيلتاوراي بارتيل) وليس عن بعد بالكامل، والوصف باللغة الفرنسية بينما Moe يعمل بالإنجليزية أو العربية فقط.",
+        "en": "This offer requires 7+ years of experience and a 'Mid-Senior' level, which is a full-time (CDI) employee role, not a freelance project. It also requires hybrid work ('Télétravail partiel') instead of fully remote, and the description is in French, while Moe only works in English or Arabic."
+      }
+    },
     {
       "title": "Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)",
       "url": "https://www.freelancer.com/projects/digital-marketing/Organic-Traffic-UGC-Promoter-for",
@@ -374,7 +353,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -386,7 +365,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (226 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 107 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (221 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 118 skipped: not app/AI work, 35 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -402,7 +381,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 68 projects on the lists, 1 sent (HTTP 200 159795ch 31 links; HTTP 200 154443ch 27 links; HTTP 200 163395ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 159798ch 31 links; HTTP 200 154443ch 27 links; HTTP 200 163397ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -414,19 +393,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 13, start 11, open 16), longest gap 121 min, last 1 hours ago (push, v2.0.0)"
+        "msg": "phone checks in last 12h: 40 (push 8, start 10, open 22), longest gap 121 min, last less than an hour ago (open, v2.0.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 21:26*push 21:36*open! 21:36*push 22:34*pushz! 23:34*open! 23:34*start 23:35*open 23:36*start 23:51*open! 23:51*start 23:53*push! 23:53*open 23:54*open! 23:54*open 23:55*open! 23:55*open! 23:55*open 23:55*open 23:55*start 23:55*open! 23:55*open! 23:56*open 01:48*push! 03:49*push!"
+        "msg": "times (Amman): 23:53*push! 23:53*open 23:54*open! 23:54*open 23:55*open! 23:55*open! 23:55*open 23:55*open 23:55*start 23:55*open! 23:55*open! 23:56*open 01:48*push! 03:49*push! 04:53*start! 05:40*start! 05:40*open 05:41*open! 05:41*open 05:49*open 05:49*start 06:03*start 06:03*open 06:03*open"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 23:55 🔵 مشروع تطبيق جديد على مستقل (+1) || 23:55 🔵 مشروع تطبيق جديد على مستقل (+1) || 23:55 🔵 مشروع تطبيق جديد على مستقل (+1) || 01:48 🔵 مشروع تطبيق جديد على مستقل || 03:49 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer"
+        "msg": "alerts posted: 01:48 🔵 مشروع تطبيق جديد على مستقل || 03:49 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer || 04:53 🟢 مشروع جديد على Freelancer (+1) || 05:40 🔵 مشروع تطبيق جديد على مستقل || 05:41 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134671ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134420ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -438,15 +417,103 @@
       },
       {
         "step": "linkedin",
-        "msg": "392 jobs from Gmail alerts (last 5 days)"
+        "msg": "403 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): iOS Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Expert Executive Recruiters (EER Global))): Founding Mobile Developer (Android/ IoS/ Swift)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile IOS- Android Developer - Fulltime Role (Only USC/ GC)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer - Pega/AWS/Java"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer (Mobile), Digital Banking Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer, Booking"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer 2 - API Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Lifecycle"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Mid/Senior Android Developer (Kotlin / Java)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Android Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Kotlin/JVM Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Spring Boot Java Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Backend Engineer (Saudi National)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Backend Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Deloitte Innovation Hub I Java Backend Development Tech Lead, Cairo, Egypt"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4496314699: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Java Full Stack Developer, TD Securities"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "4 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -454,11 +521,39 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Backend Development, Digital Channels"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (training/consulting (not a delivered app)): Consultant, Application Development"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer II"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (buying accounts / promotion (not development)): Buy Approved TikTok Developer App"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (buying accounts / promotion (not development)): Buy Approved Facebook App"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "2 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
@@ -479,10 +574,6 @@
       {
         "step": "freelancer",
         "msg": "crowded now (78 bids): App Store & Play Upload Support"
-      },
-      {
-        "step": "freelancer",
-        "msg": "crowded now (41 bids): Simple Notes & Checklist App"
       }
     ]
   }
