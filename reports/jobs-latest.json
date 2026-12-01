@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T03:27:38.955Z",
+  "generatedAt": "2026-12-01T05:26:26.774Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 11 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -169,7 +169,7 @@
       "proposals": "51",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T03:27:38.954Z",
+      "bidsAt": "2026-12-01T05:26:26.774Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -248,7 +248,7 @@
       "proposals": "78",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-12-01T03:27:38.954Z",
+      "bidsAt": "2026-12-01T05:26:26.774Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -293,6 +293,46 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Elm AI | Forward-Deployed Product Engineer | New York / London (REMOTE US/Europe considered) | Full-time — We build AI agents that help companies work with thei",
+      "url": "https://news.ycombinator.com/item?id=50481529",
+      "reason": {
+        "ar": "الدور المطلوب هو 'مهندس منتج متقدم' وهو دور قيادي يتطلب خبرة واسعة ومسؤوليات تتجاوز نطاق معاذ كصانع تطبيقات مستقل، كما يتطلب التحدث مع العملاء وتحديد احتياجات البناء.",
+        "en": "The role is 'Forward-Deployed Product Engineer', which is a senior leadership role requiring extensive experience and responsibilities beyond Moe's scope as an independent app maker, including customer interaction and defining building needs."
+      }
+    },
+    {
+      "title": "Alternative Payments | Senior Software Engineer, Alti (AI agents) | REMOTE (Brazil) | Full-time | $90k–105k + equity — We’re building the financial operating sy",
+      "url": "https://news.ycombinator.com/item?id=50474550",
+      "reason": {
+        "ar": "الدور هو 'مهندس برمجيات أول' وهو من المستويات الوظيفية المرفوضة. كما يتطلب خبرة في 'RAG features' التي لا يستخدمها معاذ، ويستخدم تقنيات مثل Go و TypeScript و Python و Postgres التي لا يعمل بها.",
+        "en": "The role is 'Senior Software Engineer', which is among the rejected job levels. It also requires experience with 'RAG features' which Moe does not use, and involves technologies like Go, TypeScript, Python, and Postgres that he does not work with."
+      }
+    },
+    {
+      "title": "3ive | Senior/Staff Software Engineer | REMOTE (Europe) | Full-time | Python, TypeScript, React, AI Agents — We’re building Cursor for mechanical engineering.",
+      "url": "https://news.ycombinator.com/item?id=50398466",
+      "reason": {
+        "ar": "الدور هو 'مهندس برمجيات أول/موظف' وهو من المستويات الوظيفية المرفوضة. كما يتطلب تقنيات مثل Python و TypeScript و React التي لا يستخدمها معاذ، ويتضمن مجالًا متخصصًا جدًا في CAD والهندسة الميكانيكية.",
+        "en": "The role is 'Senior/Staff Software Engineer', which is among the rejected job levels. It also requires technologies like Python, TypeScript, and React that Moe does not use, and involves a highly specialized domain in CAD and mechanical engineering."
+      }
+    },
+    {
+      "title": "Radar Labs | Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA) | Remote (US), NYC | Full Time | https://radar.com — - Radar is the geo-loc",
+      "url": "https://news.ycombinator.com/item?id=50357486",
+      "reason": {
+        "ar": "هذه قائمة بوظائف متعددة ('مهندسي برمجيات' في مجالات مختلفة) وليست مشروعًا واحدًا محددًا. كما أن التقنيات المطلوبة (Rust, TypeScript, Python, Scala, Terraform) ليست ضمن ما يقدمه معاذ.",
+        "en": "This is a list of multiple vacancies ('Software Engineers' in various fields) rather than a single specific project. Additionally, the required technologies (Rust, TypeScript, Python, Scala, Terraform) are not within Moe's offering."
+      }
+    },
+    {
+      "title": "Tether | Product Engineering Lead, Keet | REMOTE (Worldwide) — We're looking for a Product Engineering Lead to help build and scale Keet, a fully peer-to",
+      "url": "https://news.ycombinator.com/item?id=50355834",
+      "reason": {
+        "ar": "الدور هو 'قائد هندسة المنتجات' وهو دور قيادي مرفوض. كما يتطلب مهارات قوية في JavaScript و React التي لا يعمل بها معاذ.",
+        "en": "The role is 'Product Engineering Lead', which is a rejected leadership role. It also requires strong JavaScript and React skills, which Moe does not work with."
+      }
+    },
     {
       "title": "Développeur android H/F",
       "url": "https://www.linkedin.com/jobs/view/4493639365/",
@@ -353,7 +393,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -365,7 +405,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (221 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 118 skipped: not app/AI work, 35 skipped: not English/Arabic)"
+        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (245 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 45 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -377,11 +417,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "9 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 159798ch 31 links; HTTP 200 154443ch 27 links; HTTP 200 163397ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 68 projects on the lists, 0 sent (HTTP 200 159797ch 31 links; HTTP 200 154443ch 27 links; HTTP 200 163397ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -393,11 +433,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 8, start 10, open 22), longest gap 121 min, last less than an hour ago (open, v2.0.2)"
+        "msg": "phone checks in last 12h: 40 (open 23, start 12, push 4, worker 1), longest gap 121 min, last 1 hours ago (start, v2.0.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:53*push! 23:53*open 23:54*open! 23:54*open 23:55*open! 23:55*open! 23:55*open 23:55*open 23:55*start 23:55*open! 23:55*open! 23:56*open 01:48*push! 03:49*push! 04:53*start! 05:40*start! 05:40*open 05:41*open! 05:41*open 05:49*open 05:49*start 06:03*start 06:03*open 06:03*open"
+        "msg": "times (Amman): 23:55*open! 23:56*open 01:48*push! 03:49*push! 04:53*start! 05:40*start! 05:40*open 05:41*open! 05:41*open 05:49*open 05:49*start 06:03*start 06:03*open 06:03*open 06:32*start 06:34*start 06:40*open 06:40*open 06:40*open 06:40*open 06:40*worker 06:52*push 07:31*start 07:51*start"
       },
       {
         "step": "keeper",
@@ -405,7 +445,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134420ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134394ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -417,103 +457,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "403 jobs from Gmail alerts (last 5 days)"
+        "msg": "406 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): iOS Software Engineer"
+        "msg": "skipped (on-site/hybrid): ERP UI/UX Fiori Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Expert Executive Recruiters (EER Global))): Founding Mobile Developer (Android/ IoS/ Swift)"
+        "msg": "skipped (3+ years required): AI Engineer, Agent"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+        "msg": "skipped (on-site/hybrid): AI DEVELOPER"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile IOS- Android Developer - Fulltime Role (Only USC/ GC)"
+        "msg": "post 4495967929: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer - Pega/AWS/Java"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer (Mobile), Digital Banking Engineering"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer, Booking"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer 2 - API Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Lifecycle"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Mid/Senior Android Developer (Kotlin / Java)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Kotlin/JVM Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Spring Boot Java Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Engineer (Saudi National)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Backend Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Deloitte Innovation Hub I Java Backend Development Tech Lead, Cairo, Egypt"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4496314699: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Java Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Java Full Stack Developer, TD Securities"
+        "msg": "skipped (title): Sr. AI Agent Developer (Remote)"
       },
       {
         "step": "verify",
-        "msg": "4 of 25 new LinkedIn jobs added"
+        "msg": "1 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -521,39 +493,43 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer, Backend Development, Digital Channels"
+        "msg": "skipped (not an app or AI agent project): Generative AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Consultant, Application Development"
+        "msg": "skipped (training/consulting (not a delivered app)): Quantum Rise | Chicago IL or Remote (US, Brazil or EU) | Full-time | No visa spo"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): FusionAuth | Senior/Staff Java Engineers, Account Executive | Varies between REM"
       },
       {
         "step": "filter",
-        "msg": "skipped (buying accounts / promotion (not development)): Buy Approved TikTok Developer App"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Meta | Security Engineer (Senior / Staff) | ONSITE Bellevue, Menlo Park, New Yor"
       },
       {
         "step": "filter",
-        "msg": "skipped (buying accounts / promotion (not development)): Buy Approved Facebook App"
+        "msg": "skipped (not an app or AI agent project): Railway | Senior Growth Marketer, Senior Product Marketer, Account Executive, Sc"
       },
       {
         "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "skipped (messaging/social/email bot (not an app)): Instagram Age Verification Fix"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 5 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 8: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
