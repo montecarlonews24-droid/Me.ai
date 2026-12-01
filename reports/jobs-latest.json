@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:26:26.774Z",
+  "generatedAt": "2026-12-01T07:27:23.266Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 11 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -166,10 +166,10 @@
       "country": "",
       "budget": "15-25 USD/hr",
       "posted": "1 hours ago",
-      "proposals": "51",
+      "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T05:26:26.774Z",
+      "bidsAt": "2026-12-01T07:27:23.266Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -248,7 +248,7 @@
       "proposals": "78",
       "flId": 40840450,
       "postedAt": 1795889923,
-      "bidsAt": "2026-12-01T05:26:26.774Z",
+      "bidsAt": "2026-12-01T07:27:23.266Z",
       "language": "en",
       "summary": "google app ready, need to be uploaded to play console and validating all points of the need. somehow new play console is time consuming., please bid, i will award to right candidate in a week we have done the stage1. Bid",
       "fit": 8,
@@ -293,6 +293,38 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Fredrin | GTM Engineer | REMOTE (US) | Full-time | $130k + equity | https://www.fredrin.com/careers/gtm-engineer?utm_source=hack... — Fredrin is the multiplayer",
+      "url": "https://news.ycombinator.com/item?id=50341328",
+      "reason": {
+        "ar": "الوظيفة هي مهندس GTM (Go-To-Market) وليست لتطوير تطبيقات أندرويد أو وكلاء ذكاء اصطناعي. كما أنها تتطلب خبرة عالية (راتب 130 ألف دولار + أسهم) ولا تتناسب مع مجالات عمل Moe.",
+        "en": "The role is for a GTM (Go-To-Market) Engineer, not for Android app development or AI agents. It also implies a senior-level position ($130k + equity) which is outside Moe's target scope."
+      }
+    },
+    {
+      "title": "Développeur·euse Android Expérimenté·e – Kotlin / Jetpack Compose / KMP (H/F) (IT) / Freelance",
+      "url": "https://www.linkedin.com/jobs/view/4494542909/",
+      "reason": {
+        "ar": "الوصف الوظيفي باللغة الفرنسية وليس الإنجليزية أو العربية. كما أن الوظيفة تتطلب مطور أندرويد 'متمرس' (Mid-Senior level) وهو مستوى خبرة أعلى مما يستهدفه Moe.",
+        "en": "The job description is in French, not English or Arabic. Additionally, the role is for an 'Experienced' / 'Mid-Senior level' Android Developer, which is a higher experience level than Moe targets."
+      }
+    },
+    {
+      "title": "Contract Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4496352681/",
+      "reason": {
+        "ar": "الوظيفة تتطلب مطور أندرويد بمستوى 'متوسط-متقدم' (Mid-Senior level) وهو مستوى خبرة أعلى مما يستهدفه Moe.",
+        "en": "The role is for a 'Mid-Senior level' Android Developer, which is a higher experience level than Moe targets."
+      }
+    },
+    {
+      "title": "Android დეველოპერი",
+      "url": "https://www.linkedin.com/jobs/view/4496234918/",
+      "reason": {
+        "ar": "الوصف الوظيفي باللغة الجورجية وليس الإنجليزية أو العربية. كما أن الوظيفة تتطلب خبرة لا تقل عن 3 سنوات في تطوير أندرويد، وهو مستوى خبرة أعلى مما يستهدفه Moe.",
+        "en": "The job description is in Georgian, not English or Arabic. Additionally, the role requires a minimum of 3 years of Android development experience, which is a higher experience level than Moe targets."
+      }
+    },
     {
       "title": "Elm AI | Forward-Deployed Product Engineer | New York / London (REMOTE US/Europe considered) | Full-time — We build AI agents that help companies work with thei",
       "url": "https://news.ycombinator.com/item?id=50481529",
@@ -393,7 +425,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -405,7 +437,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (245 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 45 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (308 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 65 skipped: not app/AI work, 47 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -417,11 +449,11 @@
       },
       {
         "step": "verify",
-        "msg": "9 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 68 projects on the lists, 0 sent (HTTP 200 159797ch 31 links; HTTP 200 154443ch 27 links; HTTP 200 163397ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 68 projects on the lists, 0 sent (HTTP 200 160092ch 30 links; HTTP 200 154445ch 27 links; HTTP 200 163376ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -433,19 +465,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (open 23, start 12, push 4, worker 1), longest gap 121 min, last 1 hours ago (start, v2.0.2)"
+        "msg": "phone checks in last 12h: 40 (open 21, start 14, push 4, worker 1), longest gap 121 min, last less than an hour ago (push, v2.0.3)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:55*open! 23:56*open 01:48*push! 03:49*push! 04:53*start! 05:40*start! 05:40*open 05:41*open! 05:41*open 05:49*open 05:49*start 06:03*start 06:03*open 06:03*open 06:32*start 06:34*start 06:40*open 06:40*open 06:40*open 06:40*open 06:40*worker 06:52*push 07:31*start 07:51*start"
+        "msg": "times (Amman): 06:03*open 06:03*open 06:32*start 06:34*start 06:40*open 06:40*open 06:40*open 06:40*open 06:40*worker 06:52*push 07:31*start 07:51*start 08:41*start 09:10*startz! 09:29*open 09:30*start 09:30*open 09:30*open 09:31*open 09:31*start 09:36*open 09:36*open 09:43*startz 10:24*pushz"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 01:48 🔵 مشروع تطبيق جديد على مستقل || 03:49 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer || 04:53 🟢 مشروع جديد على Freelancer (+1) || 05:40 🔵 مشروع تطبيق جديد على مستقل || 05:41 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "alerts posted: 03:49 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer || 04:53 🟢 مشروع جديد على Freelancer (+1) || 05:40 🔵 مشروع تطبيق جديد على مستقل || 05:41 🔵 مشروع تطبيق جديد على مستقل || 09:10 🟢 مشروع جديد على Freelancer"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134394ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134241ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -457,35 +489,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "406 jobs from Gmail alerts (last 5 days)"
+        "msg": "410 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): ERP UI/UX Fiori Developer"
+        "msg": "skipped (recruitment agency (Talent)): Microsoft Dynamics 365 Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Engineer, Agent"
+        "msg": "skipped (5+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI DEVELOPER"
+        "msg": "skipped (5+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4495967929: HTTP 429"
+        "msg": "skipped (recruitment agency (Stash Talent Services)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. AI Agent Developer (Remote)"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Android Developer - Senior - Freelance - URGENT x2"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal Android Mobile Engineer (Wallet & Digital Identity Platforms)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Freelance Senior Mobile Engineer (Monetization) - BeReal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer (Katılım Bankacılığı)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (8+ years required): Developer - Fullstack"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): RQ11720 – Software Developer – Senior"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site): Full Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Developer - CFS (Temporary Opportunity up to 12 months)"
       },
       {
         "step": "verify",
-        "msg": "1 of 5 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -493,43 +569,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Generative AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Quantum Rise | Chicago IL or Remote (US, Brazil or EU) | Full-time | No visa spo"
+        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): FusionAuth | Senior/Staff Java Engineers, Account Executive | Varies between REM"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Meta | Security Engineer (Senior / Staff) | ONSITE Bellevue, Menlo Park, New Yor"
+        "msg": "skipped (not an app or AI agent project): Kıdemli Yazılım Mühendisi"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Railway | Senior Growth Marketer, Senior Product Marketer, Account Executive, Sc"
+        "msg": "skipped (Flutter/React Native/Unity): React native developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (messaging/social/email bot (not an app)): Instagram Age Verification Fix"
+        "msg": "skipped (not an app or AI agent project): Application Developer"
       },
       {
         "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "skipped (marketing/sales/content (not development)): Evaboot | Agentic Python Engineer | REMOTE worldwide | Full-time | $60-120K USD/"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 8: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       },
       {
         "step": "linkedin",
@@ -545,7 +625,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "crowded now (51 bids): Service-Selling Mobile App Development -- 2"
+        "msg": "crowded now (54 bids): Service-Selling Mobile App Development -- 2"
       },
       {
         "step": "freelancer",
