@@ -155,27 +155,37 @@ Ideas Moe LIKED (lean toward similar themes): ${fb.liked.join(' | ') || 'none ye
 Ideas Moe DISLIKED (avoid these directions): ${fb.disliked.join(' | ') || 'none yet'}`;
 
   // ---------- Step 0: World scan ----------
+  // كل يوم بنبدأ بمجال مختلف، والفضاء والمناخ صاروا ثانويين: Moe رفض أغلب الأفكار اللي طلعت منهم
+  const AREAS = [
+    'BODY & DAILY LIFE: sleep, routines, noise, screen time, ageing populations, loneliness, parenting, pets, food habits, travel and commuting (no medical treatment advice).',
+    'MONEY & WORK: prices and inflation, bills and subscriptions, remote work, side incomes, freelancing, new consumer behaviours, shopping and reselling.',
+    'TECHNOLOGY: new phone sensors and Android features, on-device AI, satellite messaging, wearables, new APIs that make new app types possible.',
+    'RULES & SOCIETY: new laws (EU, USA, others) that force people or businesses to change what they do, privacy, accessibility, big events, cultural shifts.',
+    'LEARNING & HOBBIES: new skills people are learning, creator economy, sports, games, DIY, gardening, collecting.',
+    'SAFETY & HOME: personal safety, scams and fraud, home costs, moving house, family organisation.',
+  ];
+  const day = Math.floor(Date.now() / 86400000);
+  const rot = AREAS.map((_, i) => AREAS[(i + day) % AREAS.length]);
+  const areaList = rot.map((a, i) => `${i + 1}) ${a}`).join('\n');
+  const MINOR = `${AREAS.length + 1}) MINOR (max 1 signal each): space & sun events; earth & climate.
+${AREAS.length + 2}) CONNECTIONS: changes in one area that affect another (for example a new law -> a new monthly cost -> people need a way to track it; remote work -> loneliness -> new habits).`;
   // الـ Agent ما بيبدأ من سوق التطبيقات: بيدرس شو عم يتغير بالعالم كله أول (الأرض، الفضاء، الشمس، الناس، الاقتصاد، القوانين...)
   // وبعدين الأفكار بتطلع من هالتغيرات، مش من نسخ تطبيقات موجودة
   const s0 = await ask(`
-TODAY is ${today}. You are a world-change researcher. Use Google Search to find what is changing RIGHT NOW (last weeks and coming months) that affects ordinary people's daily lives anywhere in the world. Look at ALL of these areas, not only technology:
-1) SPACE & SUN: solar activity and storms, auroras, radiation and UV levels, satellites and launches, eclipses, meteor showers, the Moon, space weather effects on GPS, radio and power grids.
-2) EARTH & CLIMATE: heat waves, wildfires and smoke, air quality, floods, droughts, pollen seasons, earthquakes, oceans, insects and animal migrations.
-3) BODY & DAILY LIFE: sleep, daylight and seasons, noise, screen time, ageing populations, loneliness, pets, food prices and habits (no medical treatment advice).
-4) MONEY & WORK: prices, energy bills, remote work, side incomes, new consumer behaviours.
-5) TECHNOLOGY: new phone sensors and Android features, satellite messaging, new AI abilities, wearables, smart home.
-6) RULES & SOCIETY: new laws (EU, USA, others) that force people or businesses to change what they do, big events, cultural shifts.
-7) CONNECTIONS: changes in one area that affect another (for example sun activity -> GPS errors -> farmers and drivers; heat -> sleep -> work).
+TODAY is ${today}. You are a world-change researcher. Use Google Search to find what is changing RIGHT NOW (last weeks and coming months) that affects ordinary people's daily lives anywhere in the world. Look at these areas, in THIS order of importance for today:
+${areaList}
+${MINOR}
+Moe rejected many past ideas built on space and climate, so those two areas are minor: AT MOST 1 signal from space/sun and AT MOST 1 from climate/weather. Spend most of your searching on people's daily life, money, work, technology and new rules.
 Prefer concrete, recent, checkable changes with a source over general topics.
 
 Respond with ONLY JSON. Values in Arabic:
 {
   "signals": [
-    { "area": "الفضاء والشمس", "change": "شو عم يتغير بالضبط", "who": "مين بيتأثر وكيف", "evidence": "الدليل: مصدر أو رقم أو تاريخ" }
+    { "area": "الحياة اليومية", "change": "شو عم يتغير بالضبط", "who": "مين بيتأثر وكيف", "evidence": "الدليل: مصدر أو رقم أو تاريخ" }
   ],
   "links": ["ربط بين مجالين: تغيير بمجال بيأثر على مجال ثاني"]
 }
-Give 12-16 signals covering at least 6 different areas, and 3-5 links.`, { search: true });
+Give 12-16 signals covering at least 5 different main areas (not counting space and climate), and 3-5 links.`, { search: true });
   const signals = s0.json.signals || [];
   const links = s0.json.links || [];
   log('world', `${signals.length} world changes, ${links.length} cross-links via ${s0.model}: ${[...new Set(signals.map(x => x.area))].join(', ')}`);
@@ -190,7 +200,7 @@ ${ABOUT}
 TODAY is ${today}.
 ${world}
 
-Turn these world changes into app ideas. Each idea MUST start from one or two of the changes above (say which), ideally connecting two different areas (for example Earth and space, climate and sleep, a new law and money). Use Google Search only to check details and real user needs; do NOT start from "what apps are trending on Google Play".
+Turn these world changes into app ideas. Each idea MUST start from one or two of the changes above (say which), ideally connecting two different areas (for example a new law and money, remote work and daily habits, a new phone feature and safety). Use Google Search only to check details and real user needs; do NOT start from "what apps are trending on Google Play".
 TARGET MARKET: GLOBAL ONLY. Every idea must be an English app for users worldwide (USA, Europe, Australia and other high-paying countries).
 - Do NOT propose regional apps: nothing built for the Arab world, the Gulf, Jordan or any single country, and no "X for Arabs" / "Arabic version of an existing app".
 NOVELTY: Moe wants only NEW KINDS of apps that do not exist yet on Google Play.
@@ -199,7 +209,9 @@ NOVELTY: Moe wants only NEW KINDS of apps that do not exist yet on Google Play.
 - Each idea needs a core function that no popular app offers today: a new use of a phone sensor, a new AI capability, a new behaviour or trend from the last few months, or two things nobody has combined.
 ${prefs}
 
-Propose 8 candidate app ideas. Respond with ONLY JSON. Values in Arabic except "name" (short English app name):
+- AT MOST 1 idea may be mainly about space/astronomy or weather/climate: Moe rejected most of those. Build the rest from daily life, money, work, technology, rules, hobbies and safety.
+
+Propose 10 candidate app ideas. Respond with ONLY JSON. Values in Arabic except "name" (short English app name):
 {
   "marketNotes": "ملاحظات السوق اليوم",
   "trends": ["ترند", "ترند", "ترند"],
@@ -243,7 +255,7 @@ Rules:
 - REJECT ideas with saturation "high" (crowded with strong popular apps).
 - Ideas with weak or few competitors are OK when there is a clear, specific gap they miss: write that gap in "edge". REJECT a "medium" idea if you cannot name a real gap.
 - REJECT ideas that are not built on a real world change from the list below, or whose link to that change is weak or invented.
-- Prefer ideas that connect two different areas (Earth and space, climate and daily life, a new law and money).
+- Prefer ideas that connect two different areas (a new law and money, technology and daily life, work and family).
 - REJECT ideas too big for one person in 3 weeks.
 - REJECT any idea that is not a phone app the user installs and uses on Android: autonomous AI agents, smart-home/IoT control systems, hardware, web platforms, B2B services or automation.
 - Prefer ideas with a clear way to make money and a real, specific gap.
@@ -355,7 +367,7 @@ Sort ideas by score, highest first.`);
 
   // ---------- Save ----------
   const seen = new Set();
-  const sources = [...s0.sources, ...s1.sources, ...s2.sources].filter(s => !seen.has(s.url) && seen.add(s.url)).slice(0, 30);
+  const sources = [...s1.sources, ...s2.sources, ...s0.sources].filter(s => !seen.has(s.url) && seen.add(s.url)).slice(0, 30);
 
   const report = {
     date: today,
