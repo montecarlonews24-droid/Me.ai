@@ -603,6 +603,7 @@ const F_BAN = [
   [/flutter|فلاتر|react native|xamarin|unity|يونيتي/i, 'Flutter/React Native/Unity'],
   [/\btesters?\b|qa test|مختبرين|تقييمات|\breviews\b|\binstalls\b/i, 'testers/reviews (not development)'],
   [/mentor|tutor|teach me|يوجهني|يعلمني|مدرب خاص|مدرس خصوصي/i, 'mentoring (not a delivered app)'],
+  [/buy approved|buy verified|\bbuy (a |an )?(facebook|tiktok|google|apple|developer)|aged account|account for sale|organic traffic|promoter/i, 'buying accounts / promotion (not development)'],
   [/project manager|program manager|product manager|scrum master|مدير مشاريع|مدير مشروع|مدير منتج|lead gen|client acquisition|business development|\bb2b\b|استقطاب|مسؤول تشغيل|operations manager/i, 'sales/project-management/operations (not development)']
 ];
 // SOFT: بترفض بس إذا العنوان ما فيه تطبيق/أندرويد صراحة ("تطبيق تسويق عقاري" أو "تطبيق دورات" = تطبيق، منقبله)
