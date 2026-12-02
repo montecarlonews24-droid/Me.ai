@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T23:25:08.810Z",
-  "model": "",
+  "generatedAt": "2026-12-02T01:25:07.837Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 9 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 9 open leads from the last 3 days."
@@ -219,7 +219,7 @@
       "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-01T23:25:08.810Z",
+      "bidsAt": "2026-12-02T01:25:07.837Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -239,6 +239,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "رفع تطبيق على App Store وتحديث على Google Play وربط النشر الآلي عبر GitHub (CI/CD)",
+      "url": "https://mostaql.com/project/1296506",
+      "reason": {
+        "ar": "يتطلب مهندس DevOps لإعداد النشر الآلي (CI/CD) لتطبيقات iOS و Android على المتاجر، وهذا خارج نطاق خدمات Moe. كما أن الميزانية منخفضة جداً بالنسبة للمهمة المطلوبة.",
+        "en": "Requires a DevOps engineer to set up CI/CD for iOS and Android app store publishing, which is outside Moe's service scope. The budget is also very low for the requested task."
+      }
+    },
     {
       "title": "Software Developer - Android (US)",
       "url": "https://www.linkedin.com/jobs/view/4496640923/",
@@ -275,7 +283,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -287,7 +295,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (256 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 89 skipped: not app/AI work, 41 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (269 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 47 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -295,39 +303,31 @@
       },
       {
         "step": "hn",
-        "msg": "9 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 9 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 67 replies, 34 want a freelancer, 9 app/AI"
+        "msg": "11 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 9 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 76 replies, 39 want a freelancer, 11 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 4 hours ago: 66 projects on the lists, 0 sent (HTTP 200 159543ch 30 links; HTTP 200 157732ch 29 links; HTTP 200 162252ch 28 links; )"
+        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 1 sent (HTTP 200 160221ch 29 links; HTTP 200 157733ch 29 links; HTTP 200 162723ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "34 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "35 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (open 22, start 9, push 8, worker 1), longest gap 103 min, last 3 hours ago (push, v2.0.6)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 18:01*start 18:03*push 18:03*open 18:54*push! 18:54*open 20:37*open! 20:37*start 20:52*open 20:52*open 20:52*start 20:52*open 21:38*push 21:38*open 22:13*pushz 22:43*pushz! 22:43*open 22:44*worker 22:45*open 22:45*open 22:45*open 22:45*open 22:45*open 22:45*start 23:22*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 18:01 🔵 مشروع تطبيق جديد على مستقل || 18:54 🟡 طلب جديد على خمسات | 💼 1 فرص شغل جديدة || 20:37 🔵 مشروع تطبيق جديد على مستقل || 22:43 💼 1 فرص شغل جديدة"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 4 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133880ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133714ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -343,35 +343,31 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Developer - Android (Canada)"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer II - Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (title): Sr. Mobile Developer (Android/ IoS/ Swift)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (title): Senior Mobile iOS Software Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (Executive): Développeur Android H/F"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur Senior Android H/F"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "verify",
-        "msg": "1 of 7 new LinkedIn jobs added"
+        "msg": "0 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -379,11 +375,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer, II"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid |"
       },
       {
         "step": "filter",
-        "msg": "skipped (Flutter/React Native/Unity): Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AW"
+        "msg": "skipped (not an app or AI agent project): Hand | Founding Systems Engineers | SYDNEY, AU (In-Person), potentially remote f"
       },
       {
         "step": "filter",
@@ -391,7 +387,15 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       },
       {
         "step": "freelancer",
