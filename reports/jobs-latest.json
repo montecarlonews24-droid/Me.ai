@@ -1,13 +1,38 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:03:33.581Z",
+  "generatedAt": "2026-12-02T13:26:18.165Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 7 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 7 open leads from the last 3 days."
+    "ar": "تم فحص Leads اليوم، ووجدنا مشروعاً مناسباً لنشر وتجهيز تطبيق على متجر أبل، بينما تم رفض البقية لأسباب مختلفة ككونها برامج تسويق بالعمولة أو وظائف دوام كامل تتطلب خبرات واسعة.",
+    "en": "Checked today's leads and found one suitable project for iOS publishing, while rejecting the rest due to affiliate programs, full-time senior job requirements, or mismatched tech stacks."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "رفع تطبيق Lovable إلى Apple Store",
+      "url": "https://mostaql.com/project/1296624",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع السلام عليكم لدي مشروع جاهز في lovable وحساب مطور في Apple Store واحتاج شخص عنده خبره يرفع التطبيق مع شروط ابل نظام التشغيل ابل ستور تقنيات التطبيق Lovable المطلوب استلامه رفع التطبيق في متجر ابل ستور بطاق",
+      "fit": 8,
+      "why": {
+        "ar": "العميل يحتاج إلى رفع تطبيق جاهز (تم تطويره عبر Lovable) إلى متجر أبل ستور ومعالجة شروط ومراجعة أبل، وهذا يتطابق تماماً مع خدمة نشر التطبيقات والتعامل مع متطلبات المتاجر.",
+        "en": "The client needs to publish an existing Lovable app to the Apple App Store and handle Apple's requirements, which matches Moe's publishing service."
+      },
+      "watch": {
+        "ar": "تأكد من التفاصيل الفنية للتطبيق (مثل تحويله عبر Capacitor) لضمان عدم رفض أبل له بسبب كونه مجرد رابط داخل غلاف.",
+        "en": "Make sure to review technical details (like wrapping via Capacitor) to avoid Apple rejecting it under web-view rules."
+      },
+      "proposal": "السلام عليكم أخي مشعل، أستطيع مساعدتك في تجهيز تطبيقك وتجهيزه لمتجر أبل ستور مع مراعاة سياسات وشروط أبل لضمان القبول بأفضل شكل ممكن. أعمل باستخدام أدوات التطوير المدعومة بالذكاء الاصطناعي لبناء وإدارة المشاريع بسلاسة. إذا تطلب الأمر تحويل تطبيق الويب إلى نسخة تدعم متطلبات المتاجر بشكل صحيح، يمكنني تنفيذ ذلك باحترافية.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل التطبيق يعتمد على واجهات ويب فقط أم يحتاج إلى أي تعديلات برمجية إضافية قبل الرفع؟",
+      "prime": false,
+      "foundAt": "2026-12-02T13:26:18.163Z",
+      "fresh": true
+    },
     {
       "title": "خبير في سياسات Google Play لدية خبرة في استعادة الحسابات الموقوفة",
       "url": "https://mostaql.com/project/1296583",
@@ -157,34 +182,33 @@
       "prime": true,
       "foundAt": "2026-11-30T08:25:31.174Z",
       "fresh": false
-    },
-    {
-      "title": "تحويل لوحة رعاية صحية جاهزة لتطبيق",
-      "url": "https://mostaql.com/project/1295417",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع السلام عليكم ورحمة الله وبركاته عندنا لوحة رعاية صحية جاهزة ومكتملة (تطبيق ويب بـ Node.js)تدعم العربي والإنجليزي. نحتاج مطور يحوّلها إلى تطبيق للآيفون والأندرويد لاستخدام خاص لعدد محدود من الأشخاص. المطلوب",
-      "fit": 7,
-      "why": {
-        "ar": "المشروع يتطلب تحويل لوحة ويب جاهزة إلى تطبيق أندرويد و iOS، وهو ما يقع ضمن قدرات Moe في بناء تطبيقات WebView للأندرويد وتقديم نسخة iOS عبر شريكه. يتضمن المشروع ميزات مثل الإشعارات ورفع الملفات، وهي ضمن ما يمكن لـ Moe تقديمه باستخدام Firebase.",
-        "en": "The project requires converting a ready web panel into an Android and iOS app, which fits Moe's capability to build WebView Android apps and provide an iOS version through his partner. It includes features like notifications and file uploads, which Moe can deliver using Firebase."
-      },
-      "watch": {
-        "ar": "الميزانية 250 دولار هي الحد الأدنى لحزمة أندرويد و iOS لتطبيق WebView، وقد يحتاج العميل إلى توضيح نطاق الميزات الإضافية (الإشعارات ورفع الملفات) لضمان توافقها مع هذه الميزانية. يمكن اقتراح بناء نسخة الأندرويد أولاً ثم iOS كمرحلة ثانية إذا كانت الميزانية لا تسمح بالحزمة كاملة.",
-        "en": "The $250 budget is the minimum for an Android + iOS WebView app bundle. The client might need clarification on the scope of additional features (notifications, file uploads) to ensure they fit this budget. Moe can suggest building the Android version first, then iOS as a second phase if the budget doesn't cover the full bundle."
-      },
-      "proposal": "أهلاً بك، قرأت تفاصيل مشروعك بخصوص تحويل لوحة الرعاية الصحية المبنية بـ Node.js إلى تطبيق للهواتف الذكية (أندرويد و iOS) مع ميزات الإشعارات ورفع الملفات. يمكنني بناء تطبيق الأندرويد كـ WebView يعرض لوحتك الحالية مع إضافة الميزات المطلوبة مثل الإشعارات عبر Firebase وإمكانية رفع الملفات من الكاميرا أو الجهاز. أما نسخة iOS، فيقوم ببنائها ونشرها شريكي الموثوق في تطوير تطبيقات iOS، لتحصل على التطبيقين من نقطة اتصال واحدة. أعتمد في عملي على أدوات الذكاء الاصطناعي لتسريع عملية التطوير وضمان جودة الكود. سبق لي نشر تطبيقات لأكثر من 177 دولة على Google Play مثل تطبيق Islam Rising. يمكنني تسليم التطبيقين (أندرويد و iOS) مقابل 250 دولار، مع العلم أن تكلفة حساب مطور Apple (99 دولار سنوياً) يدفعها العميل. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل اللوحة الحالية جاهزة تماماً للربط المباشر أم تحتاج لأي تهيئة؟",
-      "prime": false,
-      "foundAt": "2026-11-29T11:28:06.225Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "Tuneping | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tuneping.com — Tuneping keeps a live index of what tens of th",
+      "url": "https://news.ycombinator.com/item?id=50728622",
+      "reason": {
+        "ar": "إعلان لبرنامج تسويق بالعمولة (Affiliate) وليس مشروع تطوير برمجيات.",
+        "en": "Affiliate program commission-only lead, not a software development project."
+      }
+    },
+    {
+      "title": "Tapelark | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tapelark.com — Tapelark is a desktop recorder for the Mac, Wi",
+      "url": "https://news.ycombinator.com/item?id=50728576",
+      "reason": {
+        "ar": "إعلان لبرنامج تسويق بالعمولة لتطبيق سطح مكتب وليس مشروع برمجة.",
+        "en": "Affiliate program lead for a desktop recorder, not a freelance development project."
+      }
+    },
+    {
+      "title": "Agentic Engineer, Innovation",
+      "url": "https://www.linkedin.com/jobs/view/4496671883/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لمهندس ذكاء اصطناعي في شركة (Manulife) تتطلب خبرة مؤسسية عميقة وتعتبر خارج نطاق العمل الحر المستقل.",
+        "en": "Full-time enterprise AI engineer job requiring extensive institutional experience."
+      }
+    },
     {
       "title": "Software Engineer, Android",
       "url": "https://www.linkedin.com/jobs/view/4495133931/",
@@ -309,7 +333,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -321,7 +345,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (360 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 39 skipped: not app/AI work, 53 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (352 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 52 skipped: not app/AI work, 56 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -329,39 +353,39 @@
       },
       {
         "step": "hn",
-        "msg": "13 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 11 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 96 replies, 49 want a freelancer, 13 app/AI"
+        "msg": "16 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 11 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 100 replies, 53 want a freelancer, 16 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "3 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 160067ch 29 links; HTTP 200 157734ch 29 links; HTTP 200 162397ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 160475ch 29 links; HTTP 200 157730ch 29 links; HTTP 200 161473ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "36 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "37 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 37 (push 17, open 1, start 19), longest gap 71 min, last less than an hour ago (start, v2.0.6)"
+        "msg": "phone checks in last 12h: 40 (push 19, start 19, worker 2), longest gap 9 min, last less than an hour ago (start, v2.0.6)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 12:13*push 12:15*start 12:24*push 12:26*start 12:31*push! 12:32*start 12:34*push 12:35*start 12:44*push 12:45*start 12:53*pushz 12:55*startz 13:03*pushz 13:05*startz 13:13*push 13:15*start 13:24*push 13:26*start 13:34*push 13:36*startz 13:44*pushz 13:46*startz 13:53*push 13:55*start"
+        "msg": "times (Amman): 14:27*worker 14:34*pushz 14:36*startz 14:44*pushz 14:46*startz 14:54*pushz 14:54*startz 15:03*pushz 15:05*startz 15:13*pushz 15:15*startz 15:24*pushz 15:26*startz 15:28*worker 15:34*pushz 15:36*startz 15:44*pushz 15:46*startz 15:54*pushz 15:55*startz 16:04*pushz! 16:05*startz 16:14*pushz 16:15*startz"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 04:48 🔵 مشروع تطبيق جديد على مستقل || 10:03 🟢 مشروع جديد على Freelancer || 11:33 🟡 طلب جديد على خمسات || 12:05 🔵 مشروع تطبيق جديد على مستقل || 12:31 💼 1 فرص شغل جديدة"
+        "msg": "alerts posted: 16:04 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133866ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134238ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -373,39 +397,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "515 jobs from Gmail alerts (last 5 days)"
+        "msg": "529 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Software Engineer (Remote)"
+        "msg": "skipped (recruitment agency (Cipher Recruitment)): Backend Software Engineer (Product/Java/Spring Boot/Kotlin)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Junior Software Engineer (Remote)"
+        "msg": "skipped (8+ years required): Full Stack Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+        "msg": "skipped (8+ years required): React Native Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Flutter Developer"
+        "msg": "skipped (on-site): Full Stack Software Engineer - Agentic AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer II, Mobile (Android), Global Monetization (AI Native)"
+        "msg": "skipped (on-site/hybrid): AI Systems Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Android Developer"
+        "msg": "skipped (on-site/hybrid): AI Systems Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Systems Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): AI / LLM Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Research Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Agentic AI Engineer - Product Support"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): D&A - Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Development Engineer – Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Android, Content"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Androidutvecklare till Tyra"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer - Dublin based"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer - AI Product"
       },
       {
         "step": "verify",
-        "msg": "5 of 11 new LinkedIn jobs added"
+        "msg": "6 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -413,39 +489,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Applications Associate Specialist"
+        "msg": "skipped (not in English or Arabic): Développeur Android KMP - Annecy (H/F)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
+        "msg": "skipped (not in English or Arabic): Desarrollador/a IA"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
+        "msg": "skipped (not in English or Arabic): AI Engineer til 3, OiSTER og Flexii"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Intermediate Backend Developer"
+        "msg": "skipped (not an app or AI agent project): Software Developer - Applied AI"
       },
       {
         "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time — Virtusan is a device-a"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Sustaind | LegalTech | Bielefeld | Remote — AI agents with performance guarantee"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (iOS-only): 15 Mins Job! Film my FINISHED app on YOUR OWN Apple TV + iPhone (no development)"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
+        "msg": "Amman hour 16: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
