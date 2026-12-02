@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T01:25:07.837Z",
+  "generatedAt": "2026-12-02T03:26:23.843Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 9 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -219,7 +219,7 @@
       "proposals": "54",
       "flId": 40841060,
       "postedAt": 1795935088,
-      "bidsAt": "2026-12-02T01:25:07.837Z",
+      "bidsAt": "2026-12-02T03:26:23.843Z",
       "language": "en",
       "summary": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: br",
       "fit": 7,
@@ -239,6 +239,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Full Stack Mobile Developer",
+      "url": "https://www.linkedin.com/jobs/view/4496610553/",
+      "reason": {
+        "ar": "الإعلان يتطلب تقنية React Native وخبرة في الفل ستاك وإطار Next.js، بينما موي يبني تطبيقات أندرويد ( native Kotlin أو WebView) ولا يستخدم React Native.",
+        "en": "The job requires React Native, full-stack Next.js, and multi-app studio operations, which does not match Moe's tech stack (native Kotlin or hybrid WebView Android apps)."
+      }
+    },
     {
       "title": "رفع تطبيق على App Store وتحديث على Google Play وربط النشر الآلي عبر GitHub (CI/CD)",
       "url": "https://mostaql.com/project/1296506",
@@ -295,7 +303,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (269 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 47 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (260 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 74 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -303,15 +311,15 @@
       },
       {
         "step": "hn",
-        "msg": "11 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 9 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 76 replies, 39 want a freelancer, 11 app/AI"
+        "msg": "12 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 10 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 82 replies, 43 want a freelancer, 12 app/AI"
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 1 sent (HTTP 200 160221ch 29 links; HTTP 200 157733ch 29 links; HTTP 200 162723ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160227ch 29 links; HTTP 200 157734ch 29 links; HTTP 200 162730ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -319,7 +327,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -327,7 +335,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133714ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133963ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -339,35 +347,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "460 jobs from Gmail alerts (last 5 days)"
+        "msg": "463 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+        "msg": "post 4496648566: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+        "msg": "skipped (title): Senior Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Mobile Developer (Android/ IoS/ Swift)"
+        "msg": "skipped (title): Sr Software Engineer (Mobile Application)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile iOS Software Developer"
+        "msg": "skipped (title): Senior Mobile App Developer (NFC) - Noke"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer"
+        "msg": "skipped (title): Senior Mobile Developer - Tieto Tech Consulting (m/f/d)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Flutter Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Web/Mobile - Kraken Pro"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Frontend Developer"
       },
       {
         "step": "verify",
-        "msg": "0 of 5 new LinkedIn jobs added"
+        "msg": "4 of 12 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -375,23 +399,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid |"
+        "msg": "skipped (Flutter/React Native/Unity): Flutter Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Hand | Founding Systems Engineers | SYDNEY, AU (In-Person), potentially remote f"
+        "msg": "skipped (not an app or AI agent project): Software Engineer II - Mobile & Online Backend Developer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Developer — iOS (Canada)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-tim"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): LDPlayer Mobile Game Testers"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
