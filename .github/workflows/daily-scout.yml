@@ -2,7 +2,7 @@ name: Me.ai Daily Idea Scout
 
 on:
   schedule:
-    - cron: '0 4 * * *'    # 7 الصبح (عمّان)
+    - cron: '40 8 * * *'   # 11:40 الصبح (عمّان): بعد ما يتجدد رصيد Gemini اليومي (منتصف الليل بتوقيت أمريكا)
     - cron: '0 18 * * *'   # 9 المسا (عمّان)
   workflow_dispatch:
 
