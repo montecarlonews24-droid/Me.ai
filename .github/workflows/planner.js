@@ -7,7 +7,7 @@ const KEYS = (process.env.GEMINI_API_KEY || '').split(',').map(s => s.trim()).fi
 // كل سكريبت بيبلّش بمفتاح مختلف، عشان ما يخلّصوا حصة نفس المشروع مع بعض (Build Planner يبلّش بالمفتاح الثاني)
 const START = Math.max(0, 1) % Math.max(1, KEYS.length);
 const ORDERED = KEYS.map((k, i) => [ (i + START) % KEYS.length + 1, KEYS[(i + START) % KEYS.length] ]);
-const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.8-flash', 'gemini-4-hydrogen'];
+const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-4-hydrogen'];
 const DB = (process.env.FIREBASE_DB || '').replace(/\/$/, '');
 const PLANS = path.join(process.cwd(), 'plans');
 const REPORTS = path.join(process.cwd(), 'reports');

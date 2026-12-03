@@ -12,7 +12,7 @@ const FILE = path.join(process.cwd(), 'reports', 'clients.json');
 const USER = (process.env.OUTREACH_GMAIL_USER || 'moe.apps.studio@gmail.com').trim();
 const PASS = (process.env.OUTREACH_GMAIL_PASS || '').replace(/\s+/g, '');
 const KEYS = (process.env.GEMINI_API_KEY || '').split(',').map(s => s.trim()).filter(Boolean);
-const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.8-flash'];
+const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.8-flash'];
 const PLAY = 'https://play.google.com/store/search?q=MonteCarlo%20News24&c=apps';
 const log = (...a) => console.log('[clients]', ...a);
 

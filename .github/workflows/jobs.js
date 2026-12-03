@@ -9,7 +9,7 @@ const KEYS = (process.env.GEMINI_API_KEY || '').split(',').map(s => s.trim()).fi
 // كل سكريبت بيبلّش بمفتاح مختلف، عشان ما يخلّصوا حصة نفس المشروع مع بعض (Job Scout يبلّش بأول مفتاح)
 const START = Math.max(0, 0) % Math.max(1, KEYS.length);
 const ORDERED = KEYS.map((k, i) => [ (i + START) % KEYS.length + 1, KEYS[(i + START) % KEYS.length] ]);
-const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.8-flash', 'gemini-4-hydrogen'];
+const MODELS = ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-4-hydrogen'];
 const DIR = path.join(process.cwd(), 'reports');
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Amman' });
 const trace = [];
