@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T02:25:46.068Z",
+  "generatedAt": "2026-12-03T04:28:42.472Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 7 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -186,6 +186,22 @@
   ],
   "rejected": [
     {
+      "title": "Indonesian Call Testing & Recording",
+      "url": "https://www.freelancer.com/projects/data-entry/Indonesian-Call-Testing-Recording",
+      "reason": {
+        "ar": "الطلب يتطلب إجراء واختبار مكالمات هاتفية من داخل إندونيسيا بتسجيل فيديو، وهذا خارج خدمات تطوير التطبيقات التي أقدمها.",
+        "en": "The request requires dialing and testing mobile calls from inside Indonesia with video recording, which is outside my app development services."
+      }
+    },
+    {
+      "title": "Mobile Engineer 4 (Android)",
+      "url": "https://www.linkedin.com/jobs/view/4489901278/",
+      "reason": {
+        "ar": "وظيفة مهندس محمول بدوام كامل في شركة كبرى، وأنا أعمل حصرياً في المشاريع المستقلة عن بعد.",
+        "en": "Full-time mobile engineer job at a large company, and I only take remote freelance and contract projects."
+      }
+    },
+    {
       "title": "Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional — Pump Up lets you agentic workflows that gr",
       "url": "https://news.ycombinator.com/item?id=50739801",
       "reason": {
@@ -265,7 +281,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (255 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 136 skipped: not app/AI work, 20 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (264 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 107 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -273,15 +289,15 @@
       },
       {
         "step": "hn",
-        "msg": "22 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 133 replies, 69 want a freelancer, 22 app/AI"
+        "msg": "24 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 137 replies, 71 want a freelancer, 24 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 3 hours ago: 67 projects on the lists, 0 sent (HTTP 200 159952ch 30 links; HTTP 200 154500ch 28 links; HTTP 200 160260ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 159955ch 30 links; HTTP 200 154500ch 28 links; HTTP 200 160269ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -293,19 +309,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 18, push 17, worker 2, open 3), longest gap 193 min, last 1 hours ago (start, v2.0.6)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 22:33*startz 22:41*pushz 22:42*startz 22:51*pushz 22:53*startz 23:01*pushz 23:02*startz 23:05*worker 23:11*push! 23:13*start 23:20*pushz 23:22*startz 23:24*pushz 23:25*startz 23:34*pushz 23:35*startz 23:44*pushz 23:46*startz 23:46*open 23:52*open 23:52*open 00:13*push 01:03*startz 04:16*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 23:11 🔷 فريلانس جديد على LinkedIn"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 3 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134165ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134435ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -317,91 +325,71 @@
       },
       {
         "step": "linkedin",
-        "msg": "586 jobs from Gmail alerts (last 5 days)"
+        "msg": "600 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Salesforce Developer"
+        "msg": "post 4495183300: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (7+ years required): Android Developer"
+        "msg": "skipped (on-site/hybrid): Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer - IOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Staff/Principal Software Engineer"
+        "msg": "post 4489901278: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Technical Team Leader"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal Frontend UI/UX Engineer"
+        "msg": "skipped (3+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "post 4469311079: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer II, Verticals (AI Native)"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (20+ years required): Mobile App Developer"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Application Developer – iOS & Android"
+        "msg": "skipped (title): Senior Software Engineer - Digital Workplace"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Developer"
+        "msg": "skipped (title): Staff Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer - React Native"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior UI/Accessibility Development Expert"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Architect"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): CLM Technical Engineer / Technical Lead"
+        "msg": "skipped (title): Staff Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "3 of 22 new LinkedIn jobs added"
+        "msg": "5 of 16 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -409,23 +397,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): İş Analisti"
+        "msg": "skipped (not an app or AI agent project): Mobile Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yazılım Geliştirme Stajyeri"
+        "msg": "skipped (not an app or AI agent project): iOS Engineer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software & GIS Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Frontend Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client "
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Cribl | Staff / Senior Staff Software Engineer, AI Systems | REMOTE (US) | Full-"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
