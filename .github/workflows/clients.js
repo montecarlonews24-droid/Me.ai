@@ -222,12 +222,22 @@ async function send() {
   const today = ammanDay();
   s.daily = Object.fromEntries(Object.entries(s.daily || {}).filter(([d]) => d >= today.slice(0, 7)));
   if ((s.daily[today] || 0) >= cap) { log(`cap ${cap} reached today`); save(s); return; }
-  const it = s.items.find(x => {
-    if (x.status !== 'queued') return false;
+  // قبل ما نبعت: منتأكد إنه دومين الإيميل موجود وإله سيرفر إيميل (MX). الإيميل الغلط بيرجع، وكثرة المرتجع بتضر الحساب
+  const dns = require('dns').promises;
+  async function mailOk(email) {
+    const dom = String(email || '').split('@')[1];
+    if (!dom) return false;
+    try { const mx = await dns.resolveMx(dom); return mx.length > 0; } catch { return false; }
+  }
+  let it = null;
+  for (const x of s.items) {
+    if (x.status !== 'queued') continue;
     const h = localHour(x.tz), dow = localDow(x.tz);
     const weekend = x.lang === 'ar' ? ['Fri', 'Sat'] : ['Sat', 'Sun'];
-    return h >= 9 && h < 17 && !weekend.includes(dow);
-  });
+    if (!(h >= 9 && h < 17 && !weekend.includes(dow))) continue;
+    if (!(await mailOk(x.email))) { x.status = 'invalid'; log('no mail server, skipped', x.email); continue; }
+    it = x; break;
+  }
   if (!it) { log('nothing to send now (outside business hours or empty queue)'); save(s); return; }
   const nodemailer = require('nodemailer');
   const t = nodemailer.createTransport({ host: 'smtp.gmail.com', port: 465, secure: true, auth: { user: USER, pass: PASS } });
