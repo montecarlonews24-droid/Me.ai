@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T08:26:17.169Z",
+  "generatedAt": "2026-12-03T10:26:46.993Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,22 @@
   ],
   "rejected": [
     {
+      "title": "تسويق تطبيق خدمي لخبيرات التجميل والعميلات",
+      "url": "https://mostaql.com/project/1290929",
+      "reason": {
+        "ar": "المشروع عبارة عن خطة تسويقية لتطبيق تجميل وليس بناء تطبيق أو برمجيات.",
+        "en": "The project is about a marketing plan for a beauty app, not app development or programming."
+      }
+    },
+    {
+      "title": "Software Engineer III- Android- JPM Personal Investing",
+      "url": "https://www.linkedin.com/jobs/view/4489919976/",
+      "reason": {
+        "ar": "الوظيفة تتطلب مستوى متقدماً (Software Engineer III) ودوراً دواماً كاملاً في لندن بخبرات لا تتطابق مع الشروط.",
+        "en": "The role requires a senior level (Software Engineer III) and full-time employment in London."
+      }
+    },
+    {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4497808291/",
       "reason": {
@@ -247,7 +263,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (383 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (380 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 84 skipped: not app/AI work, 40 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -255,39 +271,35 @@
       },
       {
         "step": "hn",
-        "msg": "24 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 138 replies, 71 want a freelancer, 24 app/AI"
+        "msg": "25 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 142 replies, 73 want a freelancer, 25 app/AI"
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 159367ch 31 links; HTTP 200 155484ch 27 links; HTTP 200 161425ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 159373ch 31 links; HTTP 200 159235ch 28 links; HTTP 200 162289ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "25 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 27 (push 6, start 12, open 8, worker 1), longest gap 193 min, last less than an hour ago (open, v2.0.6)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 23:35*startz 23:44*pushz 23:46*startz 23:46*open 23:52*open 23:52*open 00:13*push 01:03*startz 04:16*start 04:24*startz 06:24*startz 07:03*start 07:28*start 07:53*start 08:43*open 08:43*start 09:13*pushz 10:03*startz 10:05*open 10:06*worker 11:03*push 11:04*open 11:04*open 11:04*open"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134435ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134361ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -295,55 +307,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "619 jobs from Gmail alerts (last 5 days)"
+        "msg": "627 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497808291: HTTP 429"
+        "msg": "skipped (4+ years required): GenAI Engineer, Associate"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+        "msg": "skipped (3+ years required): Junior Mobile App Developer (Part-Time)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior/Staff Kotlin Desktop Engineer"
+        "msg": "skipped (on-site/hybrid): Intermediate Software Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Platform Engineer Contractor"
+        "msg": "skipped (title): Senior Software Engineer, Mobile, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Technical Lead ($100/hr)"
+        "msg": "skipped (title): Sr. Software Engineer - Cloud, Identity Protection (Hybrid, ISR)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer ($100/hr)"
+        "msg": "skipped (title): Principal Software Developer (Java) - Security - Elasticsearch"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer – Kotlin Multiplatform & AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498121292: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (10+ years required): Integration Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (6+ years required): Software Engineer (Android)"
+        "msg": "skipped (title): Principal Software Engineer (Java) - Security - Elasticsearch"
       },
       {
         "step": "verify",
-        "msg": "2 of 10 new LinkedIn jobs added"
+        "msg": "3 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -351,7 +351,23 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Backend"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Desarrollador/a Backend Java – Sector Bancario"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): مصمم متاجر سلة لتصميم وتطبيق واجهة متجر عبايات خلال يوم واحد"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -359,7 +375,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
