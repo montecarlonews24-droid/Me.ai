@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T04:28:42.472Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-03T06:27:03.623Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 7 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 7 open leads from the last 3 days."
@@ -269,7 +269,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -281,7 +281,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (264 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 107 skipped: not app/AI work, 26 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (295 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 94 skipped: not app/AI work, 38 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -289,15 +289,15 @@
       },
       {
         "step": "hn",
-        "msg": "24 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 137 replies, 71 want a freelancer, 24 app/AI"
+        "msg": "24 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 136 replies, 69 want a freelancer, 24 app/AI"
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 159955ch 30 links; HTTP 200 154500ch 28 links; HTTP 200 160269ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 0 sent (HTTP 200 159955ch 30 links; HTTP 200 154500ch 28 links; HTTP 200 160269ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -309,11 +309,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (push 15, start 20, worker 1, open 4), longest gap 193 min, last less than an hour ago (push, v2.0.6)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 23:11*push! 23:13*start 23:20*pushz 23:22*startz 23:24*pushz 23:25*startz 23:34*pushz 23:35*startz 23:44*pushz 23:46*startz 23:46*open 23:52*open 23:52*open 00:13*push 01:03*startz 04:16*start 04:24*startz 06:24*startz 07:03*start 07:28*start 07:53*start 08:43*open 08:43*start 09:13*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 23:11 🔷 فريلانس جديد على LinkedIn"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134435ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134485ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -325,71 +333,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "600 jobs from Gmail alerts (last 5 days)"
+        "msg": "613 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4495183300: HTTP 429"
+        "msg": "post 4496963271: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Developer"
+        "msg": "skipped (5+ years required): AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer - IOS Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, AI"
       },
       {
         "step": "linkedin",
-        "msg": "post 4489901278: HTTP 429"
+        "msg": "post 4495429910: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, AI (Early Career)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): iOS Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, AI"
       },
       {
         "step": "linkedin",
-        "msg": "post 4469311079: HTTP 429"
+        "msg": "post 4498101495: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+        "msg": "skipped (3+ years required): Frontend Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer II"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer II"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Digital Workplace"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): engineer I - ST - Partner Technology (Nashville, TN - U.S.)"
       },
       {
         "step": "verify",
-        "msg": "5 of 16 new LinkedIn jobs added"
+        "msg": "4 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -397,43 +385,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer II, AI Applications and Platforms"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Engineer"
+        "msg": "skipped (automation (not an app)): AI & Automation Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software & GIS Developer"
+        "msg": "skipped (not an app or AI agent project): Junior Software Engineer I"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Developer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client "
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Cribl | Staff / Senior Staff Software Engineer, AI Systems | REMOTE (US) | Full-"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
