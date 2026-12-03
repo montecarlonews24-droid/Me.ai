@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T12:24:55.997Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-03T13:44:07.758Z",
+  "model": "",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 5 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 4 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -106,31 +106,6 @@
       "proposal": "أهلاً بك، أستاذ محمد.\nفهمت أنك تبحث عن مطور لبناء تطبيق موبايل لربط المرضى بالممرضين في المنزل، مع لوحة تحكم شاملة. يمكنني بناء تطبيق أندرويد أصلي (native Kotlin) أو هجين (WebView) مع Firebase backend لإدارة المستخدمين والطلبات والمدفوعات، تماماً كما في تطبيق Islam Rising الذي يستخدمه مئات الآلاف حول العالم.\nأبني تطبيق الأندرويد بنفسي باستخدام التطوير المدعوم بالذكاء الاصطناعي، ونسخة iOS يبنيها وينشرها شريكي الموثوق في تطوير iOS، لتحصل على التطبيقين من نقطة اتصال واحدة. تكلفة بناء تطبيق أندرويد و iOS مع لوحة التحكم للمرحلة الأولى ستكون حوالي 3500 دولار أمريكي، ويتحمل العميل رسوم حساب مطور Apple السنوية.\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nهل لديك أي تصميمات جاهزة أو wireframes للفكرة، أم سنبدأ من الصفر؟",
       "prime": false,
       "foundAt": "2026-12-01T15:28:10.512Z",
-      "fresh": false
-    },
-    {
-      "title": "اريد عمل تطبيق لشؤون مدرسية",
-      "url": "https://khamsat.com/community/requests/801555-%D8%A7%D8%B1%D9%8A%D8%AF-%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9",
-      "platform": "Khamsat",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "",
-      "fit": 7,
-      "why": {
-        "ar": "يمكن لمحمد بناء تطبيقات أندرويد جديدة من فكرة، ودمج خدمات Firebase للخلفية مثل تسجيل الدخول وقواعد البيانات. لديه خبرة في بناء تطبيقات جماهيرية مثل Islam Rising.",
-        "en": "Moe can build new Android apps from an idea, integrating Firebase for backend services like login and databases. He has experience building apps for a large audience, such as Islam Rising."
-      },
-      "watch": {
-        "ar": "",
-        "en": ""
-      },
-      "proposal": "أهلاً بك،\nبخصوص طلبك لعمل تطبيق لشؤون مدرسية، يمكنني بناء تطبيق أندرويد أصلي (Native Kotlin) أو هجين (WebView) يلبي احتياجاتك، مع دمج Firebase لإدارة المستخدمين وقواعد البيانات. أنا أعمل بتطوير مدعوم بالذكاء الاصطناعي لتصميم وتخطيط التطبيق وكتابة الكود.\nلدي خبرة في بناء تطبيقات جماهيرية مثل تطبيق Islam Rising، الذي يستخدمه الملايين في 177 دولة، ويمكنني التعامل مع متطلبات التطبيق المدرسي بفعالية.\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\nما هي الميزات الأساسية التي ترغب في توفرها بالتطبيق المدرسي؟",
-      "prime": false,
-      "foundAt": "2026-11-30T12:28:48.097Z",
       "fresh": false
     }
   ],
@@ -291,7 +266,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -303,7 +278,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (405 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 53 skipped: not app/AI work, 42 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (417 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -311,7 +286,7 @@
       },
       {
         "step": "hn",
-        "msg": "25 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 144 replies, 74 want a freelancer, 25 app/AI"
+        "msg": "25 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 147 replies, 74 want a freelancer, 25 app/AI"
       },
       {
         "step": "verify",
@@ -319,7 +294,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 159551ch 30 links; HTTP 200 158994ch 28 links; HTTP 200 161894ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 159535ch 30 links; HTTP 200 158997ch 28 links; HTTP 200 162759ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -327,7 +302,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -335,7 +310,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133805ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133989ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -343,39 +318,67 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "630 jobs from Gmail alerts (last 5 days)"
+        "msg": "635 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Android Developer – Kotlin & Jetpack Compose (m/f/d)"
+        "msg": "skipped (7+ years required): UI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
+        "msg": "skipped (5+ years required): Mobile Developer (Contract)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Web Application Developer"
+        "msg": "skipped (title): Senior AI Software Engineer (Azure)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Mobile / Web Application Developer"
+        "msg": "skipped (title): Senior Applied AI Engineer | LLMs | RAG | Claude Code | Hybrid | London, UK"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Experienced AI Engineer - Generative AI/Machine Learning"
+        "msg": "skipped (title): Manager AI Products"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4450238112: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full-Stack AI Engineer, Ava"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Applied AI Engineer - Artificial Intelligence"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Specialist, Agentic AI Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Developer, AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4498104861: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "2 of 7 new LinkedIn jobs added"
+        "msg": "10 of 20 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -383,23 +386,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): عمل وكالة تسويق الكتروني ai عن طريق كلود"
+        "msg": "skipped (not in English or Arabic): Développeur IA - AWS"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Toronto - Forward Deployed Engineer - Rapid Innovation Lab"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Développeur·euse IA – Skills & Systèmes Agentiques"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Data Science Professionals (LLM & Core NLP)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer (GenAI)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Games"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): UX Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "10 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 5 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
