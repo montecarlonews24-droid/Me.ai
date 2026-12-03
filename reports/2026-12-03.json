@@ -1,322 +1,357 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T18:45:01.550Z",
+  "generatedAt": "2026-12-03T19:21:22.292Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم اختيار أفضل الأفكار العالمية باللغة الإنجليزية بناءً على التغيرات الحقيقية في تكنولوجيا الذكاء الاصطناعي المحلي وحياة الهجين وموجات تقليل استخدام الشاشات، مع التركيز على تطبيقات أندرويد بسيطة يمكن لمطور منفرد بناؤها خلال أسابيع.",
+  "summary": "تم تقييم الأفكار بعناية بناءً على التغيرات العالمية الحديثة ومتطلبات المطور الفرد، مع استبعاد التطبيقات الإقليمية والمشبعة وتركيز الاختيارات على حلول عالمية باللغة الإنجليزية وبسيطة التنفيذ.",
   "trends": [
-    "تصاعد هجمات التصيد الصوتي بالذكاء الاصطناعي واستنساخ الأصوات.",
-    "انتشار موجة المقاهي الخالية من الشاشات وزيادة الحاجة للتواصل المباشر.",
-    "تعديل سياسات العمل الهجين والعودة الإلزامية للمكاتب وما يرافقها من اضطرابات."
+    "تصاعد هجمات الاحتيال الصوتي المعتمد على استنساخ الأصوات بالذكاء الاصطناعي واستهداف العائلات.",
+    "توسيع نطاق خدمات الرسائل عبر الأقمار الصناعية لتشمل طوارئ الحياة اليومية والرحلات البرية.",
+    "زيادة الضرائب والرسوم على الاشتراكات الرقمية المتعددة وتطبيقات البث الترفيهي.",
+    "تطبيق قوانين الاتحاد الأوروبي الجديدة لتعزيز قابلية إصلاح الأجهزة الإلكترونية وتوفير قطع الغيار.",
+    "رصد نشاط شمسي مرتفع يؤدي أحياناً لاضطرابات طفيفة في إشارات الاتصالات اللاسلكية ونظم الملاحة."
   ],
   "world": {
     "signals": [
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "تزايد اعتماد تطبيقات تتبع النوم المدعومة بالذكاء الاصطناعي لتحليل الشخير وأنماط التنفس ليلاً دون أجهزة إضافية.",
-        "who": "الأشخاص المهتمون بصحتهم اليومية وتحسين جودة نومهم.",
-        "evidence": "تقرير صناعة التكنولوجيا الاستهلاكية لشتاء 2026."
+        "area": "الحياة اليومية",
+        "change": "التحول نحو استخدام ميزات تقليل استخدام الشاشات والتحكم بالوقت المدمجة افتراضياً في أنظمة الهواتف الحديثة.",
+        "who": "الأشخاص البالغون والأهالي الذين يسعون لتقليل إدمان الهواتف الذكية وتحسين جودة النوم.",
+        "evidence": "تقارير الاستخدام الرقمي الصادرة عن شركات التكنولوجيا الكبرى وتحديثات الأنظمة في أواخر 2026."
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "انتشار موجة المقاهي الخالية من الشاشات والهواتف لتعزيز التواصل البشري المباشر وتقليل العزلة.",
-        "who": "رواد المقاهي والباحثون عن تقليل وقت الشاشات.",
-        "evidence": "موجة ثقافية مدن الكبرى أواخر 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تعديل الشركات الكبرى لسياسات العمل عن بعد وفرض أيام حضور إلزامي إضافية للمكاتب.",
-        "who": "الموظفون عن بعد والعاملون الهجين.",
-        "evidence": "إحصاءات سوق العمل العالمي لأسابيع خريف 2026."
+        "area": "الحياة اليومية",
+        "change": "ارتفاع الإقبال على خدمات توصيل الوجبات الصحية الجاهزة والموجهة للتحكم بالسعرات الحرارية.",
+        "who": "الموظفون المشغولون الذين يفتقرون للوقت ويرغبون في تحسين عاداتهم الغذائية.",
+        "evidence": "إحصاءات قطاع الأغذية والتوصيل العالمي لعام 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "ارتفاع أسعار اشتراكات الخدمات الرقمية ومنصات البث المنزلي بشكل متزامن.",
-        "who": "المستهلكون والأسر التي تعتمد على الترفيه الرقمي.",
-        "evidence": "تقارير مؤشر أسعار المستهلكين نوفمبر 2026."
+        "change": "زيادة الضرائب والرسوم على الاشتراكات الرقمية المتعددة وتطبيقات البث الترفيهي.",
+        "who": "المستهلكون الذين يعتمدون على خدمات البث السحابي وتطبيقات البرمجيات الشهرية.",
+        "evidence": "قرارات الميزانيات والضرائب للعديد من الدول والمناطق الاقتصادية في أواخر 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "نمو منصات إعادة بيع الملابس والأثاث المستعمل بسبب ضغوط تكلفة المعيشة.",
-        "who": "المتسوقون الباحثون عن توفير المال والمهتمون بالاستدامة.",
-        "evidence": "بيانات التجارة الإلكترونية المستعملة Q4 2026."
+        "change": "نمو منصات العمل الحر التي تعتمد على التحقق المتقدم من الهوية للحد من المنافسة غير العادلة مع الحسابات الوهمية.",
+        "who": "العاملون لحسابهم الخاص والمستقلون في مجالات التصميم والبرمجة والكتابة.",
+        "evidence": "سياسات منصات العمل الحر الكبرى المحدثة في النصف الثاني من 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "انتشار سلوكيات التسوق عبر منصات التجارة الاجتماعية المباشرة والبث الحي.",
+        "who": "المتسوقون الشباب وصغار التجار الذين يعتمدون على البيع السريع عبر الفيديو.",
+        "evidence": "تقارير قطاع التجارة الإلكترونية وسلوك المستهلك لنهاية 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إطلاق ميزات الذكاء الاصطناعي المحلي (On-device AI) على الهواتف المتوسطة لتنفيذ مهام دون إنترنت.",
-        "who": "مستخدمو الهواتف الذكية الحديثة.",
-        "evidence": "إطلاقات الهواتف الذكية في الأسواق العالمية خريف 2026."
+        "change": "تفعيل ميزات الذكاء الاصطناعي التوليدي التي تعمل مباشرة على الأجهزة المحلية (On-device AI) دون الحاجة للاتترنت الدائم.",
+        "who": "مستخدمو الهواتف الذكية الجديدة الذين يهتمون بالخصوصية وسرعة معالجة المهام.",
+        "evidence": "إطلاقات الهواتف الذكية الرائدة والمعالجات الجديدة في خريف 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "توسيع نطاق الرسائل عبر الأقمار الصناعية ليشمل طرازات هواتف أكثر تنوعاً للمناطق النائية.",
-        "who": "المسافرون وهواة التخييم والمناطق ذات التغطية الضعيفة.",
-        "evidence": "تحديثات شبكات الاتصالات العالمية نهاية 2026."
+        "change": "توسيع نطاق خدمات الرسائل عبر الأقمار الصناعية لتشمل طوارئ الحياة اليومية والرحلات البرية العادية.",
+        "who": "المسافرون ومحبو التخييم والأنشطة الخارجية في المناطق النائية.",
+        "evidence": "إعلانات شركات الاتصالات ومصنعي الهواتف حول تغطية الأقمار الصناعية القياسية لعام 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "بدء تطبيق قوانين الاتحاد الأوروبي الصارمة بشأن شفافية خوارزميات التوصيات في منصات التواصل.",
-        "who": "المستخدمون والشركات التقنية الكبرى.",
-        "evidence": "تشريعات المفوضية الأوروبية الرقمية سارية المفعول في أواخر 2026."
+        "change": "تطبيق قوانين الاتحاد الأوروبي الجديدة لتعزيز قابلية إصلاح الأجهزة الإلكترونية وتوفير قطع الغيار بأسعار معقولة.",
+        "who": "المستهلكون الراغبون في إطالة عمر هواتفهم وأجهزتهم المنزلية لتقليل النفقات.",
+        "evidence": "تشريعات الحق في الإصلاح الأوروبية التي دخلت حيز التنفيذ الكامل في 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "فرض اشتراطات جديدة لإمكانية الوصول الرقمي للمواقع الحكومية والتجارية لذوي الاحتياجات الخاصة.",
-        "who": "مطورو الويب ومستخدمو الإنترنت من ذوي الإعاقة.",
-        "evidence": "لوائح قانون امكانية الوصول الرقمي في الولايات المتحدة وأوروبا 2026."
+        "change": "فرض معايير صارمة للشفافية في استخدام الخوارزميات وتوصيات المحتوى على منصات التواصل الاجتماعي.",
+        "who": "المستخدمون العاديون وصناع المحتوى الذين يتأثرون بمدى ظهور منشوراتهم.",
+        "evidence": "قانون الخدمات الرقمية والتشريعات التنظيمية المماثلة في دول متعددة خلال 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "إقبال واسع على تعلم مهارات تحرير الفيديو القصير لصناع المحتوى المبتدئين.",
-        "who": "صناع المحتوى والشباب الباحثون عن دخل إضافي.",
-        "evidence": "تقارير منصات التعليم الإلكتروني لشتاء 2026."
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "نمو ساحة الزراعة المنزلية الذكية داخل الشقق عبر أنظمة الإضاءة الصناعية المدمجة.",
-        "who": "سكان المدن وهواة النباتات المنزلية.",
-        "evidence": "مؤشرات مبيعات أدوات البستنة الحضرية 2026."
+        "change": "التحول نحو الدورات التعليمية القصيرة جداً والمبنية على التفاعل المباشر مع مساعد ذكاء اصطناعي تعليمي.",
+        "who": "المهنيون الساعون لتطوير مهارات سريعة وسط جداول أعمال مزدحمة.",
+        "evidence": "نمو منصات التعليم التقني وتطبيقات التعلّم الذاتي في أواخر 2026."
       },
       {
         "area": "السلامة والمنزل",
-        "change": "تصاعد هجمات التصيد الهاتفي عبر تقنيات استنساخ الأصوات بالذكاء الاصطناعي.",
-        "who": "كبار السن وعامة المستخدمين المستهدفين بالاحتيال.",
-        "evidence": "تحذيرات وكالات الأمن السيبراني خريف 2026."
+        "change": "تصاعد هجمات الاحتيال الصوتي المعتمد على استنساخ الأصوات بالذكاء الاصطناعي واستهداف العائلات.",
+        "who": "الأشخاص الكبار في السن وأفراد العائلات المعرضون للمكالمات الاحتيالية.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني والبنوك في خريف وشتاء 2026."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي مسببًا أحياناً اضطرابات طفيفة في إشارات الأقمار الصناعية واتصالات الملاحة.",
-        "who": "مشغلو الاتصالات الجوية والبحريّة وهواة الراديو.",
-        "evidence": "تقارير الإدارة الوطنية للمحيطات والغلاف الجوي NOAA لعام 2026."
+        "change": "رصد نشاط شمسي مرتفع يؤدي أحياناً لاضطرابات طفيفة في إشارات الاتصالات اللاسلكية ونظم الملاحة.",
+        "who": "سائقو الشاحنات والرحلات البحرية والمهتمون بالملاحة الدقيقة.",
+        "evidence": "تقارير مراكز التنبؤ الفضائي التابعة لوكالات الفضاء العالمية."
+      },
+      {
+        "area": "المناخ والبيئة",
+        "change": "تغير مواسم الزراعة المنزلية وحدائق الأسطح بسبب تقلبات درجات الحرارة غير الموسمية.",
+        "who": "هواة الزراعة المنزلية والمهتمون بالاكتفاء الذاتي الجزئي من الخضروات.",
+        "evidence": "بيانات الارصاد الجوية والنصائح الزراعية الموسمية لعام 2026."
       }
     ],
     "links": [
-      "زيادة اشتراكات الخدمات الرقمية والترفيهية (المال) تؤدي إلى قيام العائلات بالبحث عن بدائل ترفيه مجانية أو خالية من الشاشات في الحياة اليومية (الجسم والحياة اليومية).",
-      "تعديل سياسات العودة للمكاتب والعمل الهجين (المال والعمل) يجبر الناس على قضاء وقت أطول في التنقل، مما يؤثر على أنماط النوم والروتين الصباحي (الجسم والحياة اليومية).",
-      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي (السلامة) يدفع الناس إلى إعادة النظر في استخدام تقنيات الذكاء الاصطناعي على الأجهزة الشخصية وتقليل مشاركة البيانات الصوتية (التكنولوجيا).",
-      "تطبيق قوانين رقمية جديدة للشفافية والتوصيات (القواعد والمجتمع) يجبر الشركات على تعديل خوارزميات التطبيقات، مما يغير طريقة استهلاك المحتوى والوقت الذي يقضيه الناس على الشاشات (الحياة اليومية)."
+      "زيادة الضرائب ورسوم الاشتراكات الرقمية (المال والعمل) -> تدفع المستخدمين للبحث عن بدائل مجانية وتطبيقات مفتوحة المصدر (التكنولوجيا).",
+      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي (السلامة والمنزل) -> يولد قلقاً مجتمعياً يدفع العائلات لتغيير روتين التواصل الصوتي (الحياة اليومية).",
+      "تطبيق قوانين الحق في الإصلاح للأجهزة (القواعد والمجتمع) -> يخفض تكاليف صيانة الأجهزة المنزلية ويقلل الهدر المالي (المال والعمل)."
     ]
   },
   "ideas": [
     {
-      "name": "VoiceShield Local",
-      "signal": "تصاعد هجمات التصيد الهاتفي عبر استنساخ الأصوات بالذكاء الاصطناعي + إطلاق ميزات الذكاء الاصطناعي المحلي على الهواتف",
-      "pitch": "تطبيق محلي يفحص المكالمات الواردة بالذكاء الاصطناعي على الجهاز لاكتشاف نبرات الأصوات المستنسخة دون رفع أي بيانات للسحابة.",
-      "problem": "تزايد عمليات الاحتيال الصوتي المعقدة التي تستهدف الأفراد وكبار السن دون وجود أدوات محلية لحماية الخصوصية.",
-      "audience": "عامة المستخدمين المهتمين بالأمن الشخصي وحماية أفراد الأسرة.",
-      "whyNow": "مع تحذيرات الأمن السيبراني المكثفة خريف 2026 وتوفر الذكاء الاصطناعي على الهواتف المتوسطة.",
-      "novelty": "تحليل فوري محلي بالكامل لنبرات الصوت المشبوهة دون اتصال بالإنترنت ودون انتهاك الخصوصية.",
+      "name": "LocalVoiceGuard",
+      "signal": "تصاعد هجمات الاحتيال الصوتي المعتمد على استنساخ الأصوات بالذكاء الاصطناعي واستهداف العائلات",
+      "pitch": "تطبيق محلي يفحص نبرات المكالمات الواردة على الجهاز للتحقق من هوية المتصل واكتشاف أي محاولة استنساخ صوتي مريبة.",
+      "problem": "تزايد مكالمات الاحتيال الصوتي التي تستغل أقارب العائلات عبر استنساخ أصواتهم بدقة.",
+      "audience": "الأشخاص كبار السن وأفراد العائلات المعرضون للمكالمات الاحتيالية في الولايات المتحدة وأوروبا.",
+      "whyNow": "تحذيرات وكالات الأمن السيبراني المتكررة في شتاء 2026 من انتشار هجمات استنساخ الأصوات.",
+      "novelty": "تحليل النبرات محلياً على الجهاز لاكتشاف التزييف الصوتي دون رفع البيانات للسحابة.",
       "competition": "منخفضة",
       "competitors": [
         "Truecaller",
         "Hiya"
       ],
-      "edge": "يعتمد كلياً على المعالجة المحلية على الجهاز للخصوصية التامة بدلاً من قواعد البيانات السحابية البطيئة.",
-      "monetization": "اشتراك سنوي رمزيز للميزات المتقدمة وتنبيهات العائلة.",
+      "edge": "الفحص المحلي الفوري لنبرات المكالمات لاكتشاف الاستنساخ الصوتي دون رفع الصوت للسحابة.",
+      "monetization": "اشتراك شهري رمزي للميزات المتقدمة وحماية العائلات",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
       "score": 9,
-      "firstStep": "بناء نموذج تجريبي لالتقاط تدفق الصوت وتحليله محلياً باستخدام نماذج الذكاء الاصطناعي الخفيفة."
+      "firstStep": "بناء وحدة التقاط وفحص الصوت محلياً باستخدام نماذج خفيفة"
     },
     {
-      "name": "OfflineBond AI",
-      "signal": "انتشار موجة المقاهي الخالية من الشاشات + إطلاق ميزات الذكاء الاصطناعي المحلي على الهواتف",
-      "pitch": "تطبيق محلي يعمل بدون إنترنت ليقترح ألعاب كسر الجليد ومواضيع نقاش جماعية مباشرة لتعزيز التواصل في التجمعات الخالية من الهواتف.",
-      "problem": "صعوبة التواصل البشري العفوي بعد سنوات من الاعتماد على الشاشات وافتقار الأفراد لمهارات بدء المحادثات.",
-      "audience": "رواد المقاهي والشباب الباحثون عن تقليل وقت الشاشات وتوطيد علاقات حقيقية.",
-      "whyNow": "مع موجة المقاهي الخالية من الشاشات أواخر 2026 وتوفر الذكاء الاصطناعي المحلي لتشغيل المحتوى بلا انترنت.",
-      "novelty": "توليد أسئلة وألعاب تفاعلية مخصصة للمجموعات الحية محلياً دون إلهاء المستخدم بشاشة الهاتف.",
-      "competition": "متوسطة",
+      "name": "SubShield",
+      "signal": "زيادة الضرائب والرسوم على الاشتراكات الرقمية المتعددة وتطبيقات البث الترفيهي",
+      "pitch": "مساعد ذكي على الهاتف يكتشف الاشتراكات الرقمية المنسية ويقترح بدائل مجانية مفتوحة المصدر متاحة للمستخدم.",
+      "problem": "العبء المالي المتزايد الناتج عن تراكم رسوم الاشتراكات الرقمية وارتفاع الضرائب عليها.",
+      "audience": "المستهلكون والموظفون الذين يعتمدون على خدمات البث السحابي والتطبيقات الشهرية في الدول الغربية.",
+      "whyNow": "ارتفاع رسوم الاشتراكات والضرائب في أواخر 2026 يدفع المستخدمين بشدة للبحث عن بدائل مجانية وتوفير النفقات.",
+      "novelty": "الربط المباشر بين كشف الاشتراكات واقتراح بدائل مفتوحة المصدر بدلاً من الاكتفاء بالإلغاء.",
+      "competition": "متوسط",
       "competitors": [
-        "Heads Up!",
-        "Charades!"
+        "Truebill",
+        "Subby"
       ],
-      "edge": "يركز على التجمعات الواقعية الخالية من الشاشات ويعمل بدون اتصال بالإنترنت تماماً.",
-      "monetization": "شراء حزم ألعاب ومواضيع نقاش إضافية داخل التطبيق.",
+      "edge": "الاكتشاف التلقائي للاشتراكات مع التركيز حصراً على اقتراح البدائل مفتوحة المصدر وبشكل محلي.",
+      "monetization": "نسخة مجانية مع اقتراحات أساسية وترقية مدفوعة للبحث المتقدم",
       "buildDifficulty": "سهل",
       "buildDays": 10,
-      "score": 8,
-      "firstStep": "تصميم واجهة مستخدم بسيطة وبناء قاعدة بيانات محلية تضم مئات أسئلة النقاش والتحديات الجماعية."
+      "score": 8.5,
+      "firstStep": "تصميم واجهة فحص الإشعارات والرسائل النصية المرتبطة بالفواتير"
     },
     {
-      "name": "HybridCommute Sync",
-      "signal": "تعديل الشركات الكبرى لسياسات العمل عن بعد + تزايد تقنيات تتبع النوم وأنماط الحياة",
-      "pitch": "منظم روتين صباحي ومسائي ذكي يوازن بين جداول النوم المضطربة ومواعيد الحضور الإلزامي المتغيرة للمكاتب.",
-      "problem": "الإرهاق المستمر واضطراب الساعة البيولوجية الناتجة عن تذبذب أيام العمل بين المنزل والمكتب.",
-      "audience": "العاملون الهجين والموظفون الذين يعانون من إرهاق التنقل وتغير الروتين.",
-      "whyNow": "بناءً على إحصاءات سوق العمل العالمي لخريف 2026 وتغيرات سياسات الحضور للمكاتب.",
-      "novelty": "ضبط التنبيهات والروتين تلقائياً بناءً على جدول العمل الهجين المتغير وأنماط النوم.",
+      "name": "OffGridTrail",
+      "signal": "توسيع نطاق خدمات الرسائل عبر الأقمار الصناعية لتشمل طوارئ الحياة اليومية والرحلات البرية",
+      "pitch": "تطبيق ملاحي خفيف يتيح للمسافرين إرسال إشارات موقع طارئة عبر اتصالات الأقمار الصناعية القياسية للهواتف الذكية.",
+      "problem": "فقدان الاتصال تماماً والانعزال في الرحلات البرية والنائة عند انعدام تغطية أبراج الاتصالات.",
+      "audience": "المسافرون ومحبو التخييم والأنشطة الخارجية في المناطق النائية حول العالم.",
+      "whyNow": "إعلانات شركات الاتصالات ومصنعي الهواتف عن توفر تغطية الأقمار الصناعية القياسية لعام 2026.",
+      "novelty": "الاستفادة من اتصال الأقمار الصناعية المدمج بالهواتف الحديثة دون الحاجة لأجهزة هاردوير إضافية.",
       "competition": "منخفضة",
       "competitors": [
-        "Google Clock",
-        "Rise Science"
+        "Garmin Messenger",
+        "AllTrails"
       ],
-      "edge": "ربط مباشر بين جداول العمل الهجين وججداول النوم لتجنب الإرهاق الصباحي.",
-      "monetization": "اشتراك شهري رمزي للميزات المتقدمة وتوصيات الاستشفاء.",
-      "buildDifficulty": "سهل",
-      "buildDays": 12,
-      "score": 8,
-      "firstStep": "ربط تقويم العمل بنظام التنبيهات الذكي لتغيير أوقات الاستيقاظ تلقائياً."
-    },
-    {
-      "name": "UrbanCrop Assist",
-      "signal": "نمو ساحة الزراعة المنزلية الذكية داخل الشقق + زيادة النشاط الشمسي واضطرابات الطقس",
-      "pitch": "مساعد ذكي لتنظيم دورات الإضاءة الصناعية ومتابعة نمو النباتات الداخلية بدقة بناءً على ظروف الطقس وتغيرات الإضاءة الطبيعية.",
-      "problem": "فشل النباتات المنزلية المتكرر لسكان المدن بسبب عدم القدرة على ضبط دورات الإضاءة الصناعية والري المناسبة.",
-      "audience": "سكان المدن وهواة النباتات المنزلية والزراعة الحضرية.",
-      "whyNow": "مدفوعاً بمؤشرات مبيعات أدوات البستنة الحضرية لعام 2026 وتقارير التغيرات البيئية.",
-      "novelty": "تعديل جداول الإضاءة الصناعية تلقائياً بناءً على حالة الطقس الخارجي والإضاءة الطبيعية للغرفة.",
-      "competition": "منخفضة",
-      "competitors": [
-        "PlintNet",
-        "Vera"
-      ],
-      "edge": "التركيز على الموازنة الدقيقة بين الإضاءة الصناعية والطبيعية لضمان بقاء النباتات المنزلية.",
-      "monetization": "شراء أدلة ومخططات زراعية متقدمة داخل التطبيق.",
+      "edge": "الاستفادة من ميزات الأقمار الصناعية المدمجة في الهواتف الذكية الجديدة لإرسال إشارات طارئة خفيفة دون أجهزة خارجية.",
+      "monetization": "نموذج اشتراك سنوي لميزات الطوارئ المتقدمة والمشاركة العائلية للمواقع",
       "buildDifficulty": "متوسط",
-      "buildDays": 14,
+      "buildDays": 15,
+      "score": 8,
+      "firstStep": "دمج واجهات برمجة تطبيقات الأقمار الصناعية المتاحة في أنظمة الهواتف الحديثة"
+    },
+    {
+      "name": "RepairLog",
+      "signal": "تطبيق قوانين الاتحاد الأوروبي الجديدة لتعزيز قابلية إصلاح الأجهزة الإلكترونية وتوفير قطع الغيار",
+      "pitch": "تطبيق يساعد المستهلكين على تتبع عمر الأجهزة المنزلية والإلكترونية والحصول على أدلة الإصلاح وقطع الغيار المتاحة بسهولة.",
+      "problem": "صعوبة تتبع حالة الأجهزة المسموح بإصلاحها ومعرفة أماكن قطع الغيار المتاحة لتقليل الهدر المالي.",
+      "audience": "المستهلكون الراغبون في إطالة عمر هواتفهم وأجهزتهم المنزلية لتقليل النفقات في أوروبا وأمريكا.",
+      "whyNow": "دخول تشريعات الحق في الإصلاح الأوروبية حيز التنفيذ الكامل في 2026 وتوفر بيانات قطع الغيار.",
+      "novelty": "إدارة وصيانة الأجهزة الشخصية المنزلية في مكان واحد مع ربطها بقوانين الحق في الإصلاح وقطع الغيار.",
+      "competition": "منخفضة",
+      "competitors": [
+        "iFixit",
+        "SimplyFix"
+      ],
+      "edge": "أداة شخصية شاملة لتتبع عمر الأجهزة المنزلية وربطها بأدلة الإصلاح وقطع الغيار في مكان واحد.",
+      "monetization": "شراء داخل التطبيق أو إعلانات مرتبطة بمتاجر قطع الغيار المعتمدة",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 7.5,
+      "firstStep": "بناء قاعدة بيانات محلية لتسجيل الأجهزة وتواريخ شرائها"
+    },
+    {
+      "name": "SolarNavTrack",
+      "signal": "رصد نشاط شمسي مرتفع يؤدي أحياناً لانحرافات طفيفة في إشارات الاتصالات ونظم الملاحة",
+      "pitch": "تطبيق يراقب بيانات الأرصاد الفضائية محلياً وينبه السائقين ومستخدمي الملاحة عند حدوث اضطرابات في إشارات GPS.",
+      "problem": "المشاكل المتكررة في دقة الملاحة والخرائط أثناء الرحلات بسبب تقلبات النشاط الشمسي.",
+      "audience": "سائقو الشاحنات والرحلات البحرية والمهتمون بالملاحة الدقيقة في الطرق الطويلة.",
+      "whyNow": "تقارير مراكز التنبؤ الفضائي عن النشاط الشمسي المرتفع وتأثيره على الإشارات في أواخر 2026.",
+      "novelty": "الربط بين طقس الفضاء وحالة نظام تحديد الموقع (GPS) المحلي لتنبيه المستخدمين مسبقاً.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Waze",
+        "Space Weather Live"
+      ],
+      "edge": "مراقبة بيانات الأرصاد الفضائية محلياً لتنبيه السائقين فور حدوث اضطرابات في إشارات GPS.",
+      "monetization": "اشتراك شهري للمحترفين وسائقي المسافات الطويلة",
+      "buildDifficulty": "سهل",
+      "buildDays": 9,
       "score": 7,
-      "firstStep": "تصميم جدول زمني تفاعلي لتتبع نمو أنواع النباتات المنزلية الشائعة."
+      "firstStep": "جلب بيانات الطقس الشمسي من واجهات برمجة التطبيقات الفضائية العامة"
     }
   ],
   "rejected": [
     {
-      "name": "AcousticSleep AI",
-      "reason": "تشبع عالٍ جداً بوجود تطبيقات ضخمة مثل Sleep Cycle و SnoreLab تغطي السوق تماماً."
+      "name": "FocusVault",
+      "reason": "تشبع السوق العالي بوجود تطبيقات ضخمة مثل Forest وSpace وصعوبة التميز الفردي."
     },
     {
-      "name": "ShortForm Craft",
-      "reason": "منافسة شرسة للغاية من أدوات عملاقة مثل CapCut و InShot يصعب التفوق عليها لمطور منفرد."
+      "name": "MealCalSnap",
+      "reason": "منافسة عالية جداً من تطبيقات تتبع السعرات العملاقة وتتطلب قواعد بيانات ضخمة وصعبة لمطور منفرد."
     },
     {
-      "name": "Algorithmic OptOut",
-      "reason": "صعوبة تقنية بالغة في التحكم المباشر بخوارزميات منصات التواصل الاجتماعي الخارجية على أندرويد دون صلاحيات الجذر."
+      "name": "GigVerify",
+      "reason": "تعتمد بشكل أساسي على تكاملات مع منصات العمل الحر الكبرى وهي منصات مغلقة تقنياً."
     },
     {
-      "name": "ThriftSwap Global",
-      "reason": "تتطلب شبكة مستخدمين ضخمة جداً لتنجح منصات المقايضة والبيع، وهي صعبة للتطبيق الفردي في البداية."
+      "name": "LiveStreamShop",
+      "reason": "تتحول الفكرة إلى منصة ويب أو تجارة إلكترونية معقدة لا تتناسب مع تطبيق هاتف خفيف لمطور واحد."
     },
     {
-      "name": "AccessAudit Mobile",
-      "reason": "سوق محصور بفئة ضيقة جداً من المطورين وتوجد أدوات رسمية من جوجل تفعل نفس الغرض."
-    },
-    {
-      "name": "ScreenFree Flow",
-      "reason": "فكرة عامة جداً وتفتقر لآلية واضحة ومميزة تجعل المستخدم يفتح التطبيق يومياً."
+      "name": "SkillMicroAI",
+      "reason": "منافسة عالية من تطبيقات التعلم الذاتي الكبرى وصعوبة بناء محتوى تقني تفاعلي صوتياً بجودة عالية."
     }
   ],
   "en": {
-    "summary": "The best global ideas in English have been selected based on real changes in local AI technology, hybrid life, and screen-time reduction waves, focusing on simple Android apps that a solo developer can build in weeks.",
+    "summary": "The ideas were carefully evaluated based on recent global changes and individual developer requirements, excluding regional and saturated apps, and focusing choices on global English-language solutions that are simple to implement.",
     "trends": [
-      "The rise of AI voice phishing attacks and voice cloning.",
-      "The spread of the screen-free cafe wave and the increased need for direct communication.",
-      "Modifications to hybrid work policies and mandatory returns to the office, along with the accompanying disruptions."
+      "Escalation of voice fraud attacks relying on AI voice cloning and targeting families.",
+      "Expansion of satellite messaging services to include daily life emergencies and road trips.",
+      "Increase in taxes and fees on multiple digital subscriptions and entertainment streaming apps.",
+      "Implementation of new European Union laws to enhance the repairability of electronic devices and provide spare parts.",
+      "Monitoring of high solar activity that sometimes leads to minor disruptions in wireless communication signals and navigation systems."
     ],
     "ideas": [
       {
-        "name": "VoiceShield Local",
-        "signal": "The rise of phone phishing attacks via AI voice cloning + the launch of local AI features on phones",
-        "pitch": "A local app that scans incoming calls using on-device AI to detect cloned voice tones without uploading any data to the cloud.",
-        "problem": "The increase in complex voice fraud operations targeting individuals and the elderly without local privacy protection tools.",
-        "audience": "General users interested in personal security and protecting family members.",
-        "whyNow": "With intensive cybersecurity warnings in fall 2026 and the availability of AI on mid-range phones.",
-        "novelty": "Instant, fully local analysis of suspicious voice tones without an internet connection and without violating privacy.",
+        "name": "LocalVoiceGuard",
+        "signal": "Escalation of voice fraud attacks relying on AI voice cloning and targeting families",
+        "pitch": "A local app that checks incoming call tones on the device to verify the caller's identity and detect any suspicious voice cloning attempt.",
+        "problem": "The rise in voice fraud calls that exploit family relatives by accurately cloning their voices.",
+        "audience": "Elderly individuals and family members vulnerable to fraudulent calls in the United States and Europe.",
+        "whyNow": "Frequent warnings from cybersecurity agencies in the winter of 2026 regarding the spread of voice cloning attacks.",
+        "novelty": "Analyzing tones locally on the device to detect voice forgery without uploading data to the cloud.",
         "competition": "Low",
         "competitors": [
           "Truecaller",
           "Hiya"
         ],
-        "edge": "Relies entirely on local on-device processing for complete privacy instead of slow cloud databases.",
-        "monetization": "A nominal annual subscription for advanced features and family alerts.",
+        "edge": "Immediate local scanning of call tones to detect voice cloning without uploading the voice to the cloud.",
+        "monetization": "Nominal monthly subscription for advanced features and family protection",
         "buildDifficulty": "Medium",
         "buildDays": 14,
         "score": 9,
-        "firstStep": "Build a prototype to capture audio streams and analyze them locally using lightweight AI models."
+        "firstStep": "Build a local voice capture and scanning module using lightweight models"
       },
       {
-        "name": "OfflineBond AI",
-        "signal": "The spread of the screen-free cafe wave + the launch of local AI features on phones",
-        "pitch": "A local app that works without internet to suggest icebreaker games and direct group discussion topics to enhance communication in phone-free gatherings.",
-        "problem": "The difficulty of spontaneous human connection after years of screen dependency and individuals' lack of conversation-starting skills.",
-        "audience": "Cafe-goers and youth looking to reduce screen time and build genuine relationships.",
-        "whyNow": "With the wave of screen-free cafes in late 2026 and the availability of local AI to run content offline.",
-        "novelty": "Generating interactive questions and games customized for live groups locally without distracting the user with a phone screen.",
+        "name": "SubShield",
+        "signal": "Increase in taxes and fees on multiple digital subscriptions and entertainment streaming apps",
+        "pitch": "A smart phone assistant that discovers forgotten digital subscriptions and suggests available free open-source alternatives to the user.",
+        "problem": "The growing financial burden resulting from the accumulation of digital subscription fees and rising taxes on them.",
+        "audience": "Consumers and employees who rely on cloud streaming services and monthly apps in Western countries.",
+        "whyNow": "Rising subscription fees and taxes in late 2026 are strongly pushing users to look for free alternatives and save expenses.",
+        "novelty": "Directly linking subscription detection with the suggestion of open-source alternatives instead of just cancellation.",
         "competition": "Medium",
         "competitors": [
-          "Heads Up!",
-          "Charades!"
+          "Truebill",
+          "Subby"
         ],
-        "edge": "Focuses on real-world, screen-free gatherings and works completely without an internet connection.",
-        "monetization": "In-app purchases for additional game packs and discussion topics.",
+        "edge": "Automatic subscription discovery with a strict focus on suggesting open-source alternatives locally.",
+        "monetization": "Free version with basic suggestions and a paid upgrade for advanced search",
         "buildDifficulty": "Easy",
         "buildDays": 10,
-        "score": 8,
-        "firstStep": "Design a simple user interface and build a local database containing hundreds of discussion questions and group challenges."
+        "score": 8.5,
+        "firstStep": "Design an interface for scanning notifications and text messages related to bills"
       },
       {
-        "name": "HybridCommute Sync",
-        "signal": "Major companies modifying remote work policies + the rise of sleep and lifestyle tracking technologies",
-        "pitch": "A smart morning and evening routine organizer that balances irregular sleep schedules with changing mandatory office attendance times.",
-        "problem": "Constant fatigue and circadian rhythm disruption caused by fluctuating work days between home and the office.",
-        "audience": "Hybrid workers and employees suffering from commute fatigue and routine changes.",
-        "whyNow": "Based on global labor market statistics for fall 2026 and changing office attendance policies.",
-        "novelty": "Automatically adjusting alarms and routines based on the changing hybrid work schedule and sleep patterns.",
+        "name": "OffGridTrail",
+        "signal": "Expansion of satellite messaging services to include daily life emergencies and road trips",
+        "pitch": "A lightweight navigation app that allows travelers to send emergency location signals via standard smartphone satellite communications.",
+        "problem": "Complete loss of connectivity and isolation during road and remote trips when cell tower coverage is absent.",
+        "audience": "Travelers, camping enthusiasts, and outdoor activity lovers in remote areas around the world.",
+        "whyNow": "Announcements by telecom companies and phone manufacturers about the availability of standard satellite coverage for 2026.",
+        "novelty": "Utilizing built-in satellite connectivity in modern phones without the need for additional hardware devices.",
         "competition": "Low",
         "competitors": [
-          "Google Clock",
-          "Rise Science"
+          "Garmin Messenger",
+          "AllTrails"
         ],
-        "edge": "Directly links hybrid work schedules with sleep schedules to avoid morning fatigue.",
-        "monetization": "A nominal monthly subscription for advanced features and recovery recommendations.",
-        "buildDifficulty": "Easy",
-        "buildDays": 12,
-        "score": 8,
-        "firstStep": "Link the work calendar with the smart alarm system to automatically change wake-up times."
-      },
-      {
-        "name": "UrbanCrop Assist",
-        "signal": "Growth of the smart indoor apartment gardening scene + increased solar activity and weather disruptions",
-        "pitch": "A smart assistant to organize artificial lighting cycles and accurately track indoor plant growth based on weather conditions and natural light changes.",
-        "problem": "Frequent failure of houseplants for city dwellers due to the inability to set appropriate artificial lighting and watering cycles.",
-        "audience": "City dwellers, houseplant enthusiasts, and urban farmers.",
-        "whyNow": "Driven by urban gardening tool sales indicators for 2026 and environmental change reports.",
-        "novelty": "Automatically adjusting artificial lighting schedules based on external weather conditions and the room's natural lighting.",
-        "competition": "Low",
-        "competitors": [
-          "PlintNet",
-          "Vera"
-        ],
-        "edge": "Focuses on the precise balance between artificial and natural lighting to ensure houseplants survive.",
-        "monetization": "In-app purchases for advanced gardening guides and plans.",
+        "edge": "Utilizing built-in satellite features in new smartphones to send lightweight emergency signals without external devices.",
+        "monetization": "Annual subscription model for advanced emergency features and family location sharing",
         "buildDifficulty": "Medium",
-        "buildDays": 14,
+        "buildDays": 15,
+        "score": 8,
+        "firstStep": "Integrate available satellite APIs in modern phone systems"
+      },
+      {
+        "name": "RepairLog",
+        "signal": "Implementation of new European Union laws to enhance the repairability of electronic devices and provide spare parts",
+        "pitch": "An app that helps consumers track the lifespan of home appliances and electronics and easily access repair manuals and available spare parts.",
+        "problem": "Difficulty tracking the status of repairable devices and knowing the locations of available spare parts to reduce financial waste.",
+        "audience": "Consumers wanting to extend the lifespan of their phones and home appliances to reduce expenses in Europe and America.",
+        "whyNow": "European right-to-repair legislations entering full implementation in 2026 along with available spare parts data.",
+        "novelty": "Managing and maintaining personal home appliances in one place while linking them to right-to-repair laws and spare parts.",
+        "competition": "Low",
+        "competitors": [
+          "iFixit",
+          "SimplyFix"
+        ],
+        "edge": "A comprehensive personal tool to track home appliance lifespans and link them to repair manuals and spare parts in one place.",
+        "monetization": "In-app purchase or ads associated with certified spare parts stores",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 7.5,
+        "firstStep": "Build a local database to log devices and their purchase dates"
+      },
+      {
+        "name": "SolarNavTrack",
+        "signal": "Monitoring of high solar activity that sometimes leads to minor deviations in communication signals and navigation systems",
+        "pitch": "An app that monitors space weather data locally and alerts drivers and navigation users when GPS signal disturbances occur.",
+        "problem": "Frequent issues in navigation and map accuracy during trips due to fluctuations in solar activity.",
+        "audience": "Truck drivers, maritime trip operators, and those interested in precise navigation on long roads.",
+        "whyNow": "Space prediction center reports about high solar activity and its impact on signals in late 2026.",
+        "novelty": "Connecting space weather with the status of the local GPS system to alert users in advance.",
+        "competition": "Low",
+        "competitors": [
+          "Waze",
+          "Space Weather Live"
+        ],
+        "edge": "Monitoring space weather data locally to alert drivers immediately upon GPS signal disturbances.",
+        "monetization": "Monthly subscription for professionals and long-distance drivers",
+        "buildDifficulty": "Easy",
+        "buildDays": 9,
         "score": 7,
-        "firstStep": "Design an interactive timeline to track the growth of common houseplant types."
+        "firstStep": "Fetch solar weather data from public space APIs"
       }
     ],
     "rejected": [
       {
-        "name": "AcousticSleep AI",
-        "reason": "Very high saturation with the presence of huge apps like Sleep Cycle and SnoreLab completely covering the market."
+        "name": "FocusVault",
+        "reason": "High market saturation with the presence of huge apps like Forest and Space and the difficulty of individual differentiation."
       },
       {
-        "name": "ShortForm Craft",
-        "reason": "Fierce competition from giant tools like CapCut and InShot that is difficult for a solo developer to outperform."
+        "name": "MealCalSnap",
+        "reason": "Very high competition from giant calorie-tracking apps, requiring huge databases and difficult for a solo developer."
       },
       {
-        "name": "Algorithmic OptOut",
-        "reason": "Extreme technical difficulty in directly controlling the algorithms of external social media platforms on Android without root access."
+        "name": "GigVerify",
+        "reason": "Relies primarily on integrations with major freelance platforms, which are technically closed platforms."
       },
       {
-        "name": "ThriftSwap Global",
-        "reason": "Requires a very huge user network for barter and sales platforms to succeed, which is difficult for solo execution initially."
+        "name": "LiveStreamShop",
+        "reason": "The idea turns into a complex web or e-commerce platform that does not fit a lightweight mobile app for a single developer."
       },
       {
-        "name": "AccessAudit Mobile",
-        "reason": "A market restricted to a very narrow category of developers, and official tools from Google already serve the same purpose."
-      },
-      {
-        "name": "ScreenFree Flow",
-        "reason": "A very general idea lacking a clear and distinct mechanism that makes the user open the app daily."
+        "name": "SkillMicroAI",
+        "reason": "High competition from major self-learning apps and the difficulty of building high-quality audio interactive technical content."
       }
     ]
   },
@@ -326,15 +361,15 @@
     "steps": [
       {
         "step": "memory",
-        "msg": "100 past ideas, 0 liked, 0 disliked"
+        "msg": "100 past ideas, 9 liked, 30 disliked"
       },
       {
         "step": "world",
-        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, السلامة والمنزل, الفضاء والشمس"
+        "msg": "13 world changes, 3 cross-links via gemini-2.5-flash: الحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, السلامة والمنزل, الفضاء والشمس, المناخ والبيئة"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: OfflineBond AI, VoiceShield Local, ThriftSwap Global, ScreenFree Flow, AcousticSleep AI, ShortForm Craft, UrbanCrop Assist, Algorithmic OptOut, AccessAudit Mobile, HybridCommute Sync"
+        "msg": "10 candidates via gemini-2.5-flash: FocusVault, SubShield, LocalVoiceGuard, SkillMicroAI, RepairLog, MealCalSnap, GigVerify, LiveStreamShop, OffGridTrail, SolarNavTrack"
       },
       {
         "step": "compete",
@@ -342,7 +377,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
