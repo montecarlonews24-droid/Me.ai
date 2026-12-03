@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T10:26:46.993Z",
+  "generatedAt": "2026-12-03T12:24:55.997Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,46 @@
   ],
   "rejected": [
     {
+      "title": "(Singapore) Singtel mVAS Acquisition Testing ",
+      "url": "https://www.freelancer.com/projects/testing-qa/Singapore-Singtel-mVAS-Acquisition",
+      "reason": {
+        "ar": "المشروع عبارة عن مهمة اختبار مستخدمين لشركة اتصالات (Testing/QA) وليس مشروع بناء تطبيق أو ميزة برمجية.",
+        "en": "The lead is a user testing task for a telecom operator, not a software development or app building project."
+      }
+    },
+    {
+      "title": "Create IPTV App Demo Videos",
+      "url": "https://www.freelancer.com/projects/post-production/Create-IPTV-App-Demo-Videos",
+      "reason": {
+        "ar": "المشروع خاص بإنتاج فيديوهات تسويقية وتوضيحية لتطبيق IPTV وليس لتطوير البرمجيات.",
+        "en": "The project is for producing promotional demo videos for an IPTV app, not for software development."
+      }
+    },
+    {
+      "title": "مطلوب 20 مختبرًا حقيقيًا لتطبيق على Google Play",
+      "url": "https://khamsat.com/community/requests/801717-%D9%85%D8%B7%D9%84%D9%88%D8%A8-20-%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%D8%A7-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A7-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B9%D9%84%D9%89-google-play",
+      "reason": {
+        "ar": "طلب لتبادل المختبرين على متجر جوجل بلاي وليس مشروع تطوير برمجيات.",
+        "en": "A request for Google Play app testers exchange, not a software development project."
+      }
+    },
+    {
+      "title": "Android Developer - Remote",
+      "url": "https://www.linkedin.com/jobs/view/4489533296/",
+      "reason": {
+        "ar": "يتطلب العمل مسمى وظيفي متقدم (Senior Mobile Software Engineer) ويتضمن تقنيات مثل React Native و Flutter التي لا يستخدمها.",
+        "en": "Requires a senior level role and technologies like React Native and Flutter which Moe does not use."
+      }
+    },
+    {
+      "title": "Mobile Developer | Remote",
+      "url": "https://www.linkedin.com/jobs/view/4492136773/",
+      "reason": {
+        "ar": "مسمى وظيفي متقدم (Senior Mobile Developer) يشترط التعامل مع تقنيات متعددة ومنها React Native/Flutter وTypeScript.",
+        "en": "Requires a senior level developer position handling frameworks like React Native, Flutter, TypeScript, and Dart which Moe does not use."
+      }
+    },
+    {
       "title": "تسويق تطبيق خدمي لخبيرات التجميل والعميلات",
       "url": "https://mostaql.com/project/1290929",
       "reason": {
@@ -251,7 +291,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -263,7 +303,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (380 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 84 skipped: not app/AI work, 40 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (405 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 53 skipped: not app/AI work, 42 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -271,23 +311,23 @@
       },
       {
         "step": "hn",
-        "msg": "25 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 142 replies, 73 want a freelancer, 25 app/AI"
+        "msg": "25 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 144 replies, 74 want a freelancer, 25 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 159373ch 31 links; HTTP 200 159235ch 28 links; HTTP 200 162289ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 159551ch 30 links; HTTP 200 158994ch 28 links; HTTP 200 161894ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "25 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -295,55 +335,47 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134361ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133805ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "627 jobs from Gmail alerts (last 5 days)"
+        "msg": "630 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Canada: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): GenAI Engineer, Associate"
+        "msg": "skipped (5+ years required): Android Developer – Kotlin & Jetpack Compose (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Junior Mobile App Developer (Part-Time)"
+        "msg": "skipped (title): Senior Mobile Engineer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Intermediate Software Developer"
+        "msg": "skipped (title): Senior Web Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Mobile, Android"
+        "msg": "skipped (8+ years required): Mobile / Web Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer - Cloud, Identity Protection (Hybrid, ISR)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Software Developer (Java) - Security - Elasticsearch"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer (Java) - Security - Elasticsearch"
+        "msg": "skipped (US-based full-time (needs US residence)): Experienced AI Engineer - Generative AI/Machine Learning"
       },
       {
         "step": "verify",
-        "msg": "3 of 10 new LinkedIn jobs added"
+        "msg": "2 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -351,35 +383,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer, Backend"
+        "msg": "skipped (marketing/sales/content (not development)): عمل وكالة تسويق الكتروني ai عن طريق كلود"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador/a Backend Java – Sector Bancario"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (design only (not development)): مصمم متاجر سلة لتصميم وتطبيق واجهة متجر عبايات خلال يوم واحد"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "2 new Freelancer projects added, 5 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
