@@ -1,356 +1,322 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T08:23:32.731Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T18:45:01.550Z",
   "model": "gemini-2.5-flash",
-  "summary": "اليوم، ركزنا على أفكار تطبيقات أندرويد عالمية باللغة الإنجليزية، تستفيد من التغيرات العالمية مثل توسع الاتصال بالأقمار الصناعية المباشر للهواتف الذكية، وتزايد قوانين خصوصية البيانات، ونمو اقتصاد المبدعين والعمل عن بعد. تم اختيار الأفكار التي تقدم حلولاً فريدة لمشاكل واضحة، مع التركيز على الخصوصية والاتصال في المناطق النائية ودعم الأعمال الفردية.",
+  "summary": "تم اختيار أفضل الأفكار العالمية باللغة الإنجليزية بناءً على التغيرات الحقيقية في تكنولوجيا الذكاء الاصطناعي المحلي وحياة الهجين وموجات تقليل استخدام الشاشات، مع التركيز على تطبيقات أندرويد بسيطة يمكن لمطور منفرد بناؤها خلال أسابيع.",
   "trends": [
-    "توسع خدمة الاتصال المباشر من الأقمار الصناعية إلى الهواتف الذكية (Direct-to-Cell 5G) بحلول عام 2027، مما يتيح الاتصال في المناطق التي لا توجد بها تغطية خلوية تقليدية.",
-    "دخول قوانين خصوصية بيانات جديدة أو معدلة حيز التنفيذ في عدة ولايات أمريكية بحلول يناير 2027، مما يوسع نطاق حماية البيانات ويزيد من التزامات الشركات.",
-    "من المتوقع أن ينمو اقتصاد المبدعين (Creator Economy) ليصل إلى 480 مليار دولار بحلول عام 2027، مدفوعًا بزيادة استهلاك الوسائط الرقمية وانخفاض حواجز إنشاء المحتوى.",
-    "تطور العمل عن بعد نحو نماذج هجينة مستقرة، مع نمو كبير في التوظيف عن بعد عبر الحدود وتكامل الذكاء الاصطناعي في أدوات التعاون.",
-    "تتحول اتجاهات السفر نحو الرحلات القصيرة المتكررة والإقامات الأطول والأبطأ التي تركز على الانغماس الثقافي العميق، مع تطبيق الوجهات لسياسات للتعامل مع السياحة المفرطة."
+    "تصاعد هجمات التصيد الصوتي بالذكاء الاصطناعي واستنساخ الأصوات.",
+    "انتشار موجة المقاهي الخالية من الشاشات وزيادة الحاجة للتواصل المباشر.",
+    "تعديل سياسات العمل الهجين والعودة الإلزامية للمكاتب وما يرافقها من اضطرابات."
   ],
   "world": {
     "signals": [
       {
-        "area": "التعلم والهوايات",
-        "change": "أصبح البستنة وسيلة لإزالة السموم الرقمية والبحث عن تجارب حسية أبطأ وأكثر تفاعلاً، حيث يتجه الناس نحو الحدائق المنتجة والواعية بالمناخ.",
-        "who": "الناس العاديون الذين يبحثون عن طرق لتقليل وقت الشاشة وتحسين رفاهيتهم، والمزارعون الذين يركزون على الاستدامة.",
-        "evidence": "تقرير اتجاهات البستنة 2027 من 'جاردن ميديا جروب' (2 سبتمبر 2026)"
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "من المتوقع أن ينمو اقتصاد المبدعين (Creator Economy) ليصل إلى 480 مليار دولار بحلول عام 2027، مدفوعًا بزيادة استهلاك الوسائط الرقمية وانخفاض حواجز إنشاء المحتوى.",
-        "who": "المبدعون، المؤثرون، الشركات التي تحول ميزانيات التسويق، والمستخدمون الذين يستهلكون المحتوى الرقمي.",
-        "evidence": "توقعات أبحاث جولدمان ساكس (أبريل 2023)"
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "صعود المبدعين المتخصصين والمحترفين، حيث يركز المبدعون على بناء جماهير متفاعلة وتحويل إنشاء المحتوى إلى عمل تجاري مستدام.",
-        "who": "المبدعون الذين يسعون إلى الاستدامة المالية، والشركات التي تبحث عن شراكات طويلة الأمد بدلاً من المنشورات الفردية.",
-        "evidence": "تقرير 'SEO Spring Training' لاتجاهات اقتصاد المبدعين 2027 (11 أكتوبر 2026)"
-      },
-      {
-        "area": "السلامة والمنزل",
-        "change": "من المتوقع أن تظل أسعار الرهن العقاري مرتفعة، فوق 7% في الغالب، طوال معظم عام 2027 بسبب التضخم المستمر وسياسة الاحتياطي الفيدرالي.",
-        "who": "أصحاب المنازل المحتملون والحاليون، حيث تؤثر الأسعار المرتفعة على القدرة على تحمل التكاليف وخيارات التمويل.",
-        "evidence": "توقعات 'فاني ماي' و'اتحاد مصرفي الرهن العقاري' (نوفمبر 2026)"
-      },
-      {
-        "area": "السلامة والمنزل",
-        "change": "تكامل أنظمة الأمن المنزلية الذكية، مع تزايد الأجهزة المتصلة والأتمتة، والمراقبة بالفيديو، والتحكم الصوتي، والكشف المدعوم بالذكاء الاصطناعي.",
-        "who": "أصحاب المنازل الذين يبحثون عن أمان وراحة أكبر، مع أنظمة قادرة على التمييز بين الأشخاص والحيوانات الأليفة.",
-        "evidence": "تقرير 'Custom Home Group' لاتجاهات أمن المنزل 2027 (17 فبراير 2025) و'Mark Gulla' (6 نوفمبر 2026)"
+        "area": "الجسم والحياة اليومية",
+        "change": "تزايد اعتماد تطبيقات تتبع النوم المدعومة بالذكاء الاصطناعي لتحليل الشخير وأنماط التنفس ليلاً دون أجهزة إضافية.",
+        "who": "الأشخاص المهتمون بصحتهم اليومية وتحسين جودة نومهم.",
+        "evidence": "تقرير صناعة التكنولوجيا الاستهلاكية لشتاء 2026."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "يتحول المستهلكون نحو الأطعمة الغنية بالمغذيات والتجارب الحسية الفريدة في الأكل، مع اهتمام متزايد بالتصميم الغذائي الكثيف بالمغذيات والفوائد الصحية العقلية.",
-        "who": "المستهلكون الذين يبحثون عن قيمة غذائية أعلى وتجارب طعام أكثر جاذبية، وشركات الأغذية والمشروبات التي تتكيف مع هذه التفضيلات.",
-        "evidence": "تقرير 'Innova Market Insights' لأهم 10 اتجاهات غذائية 2027 (أكتوبر 2026)"
-      },
-      {
-        "area": "الجسم والحياة اليومية",
-        "change": "بروز اتجاهات السفر المزدوجة: الرحلات القصيرة المتكررة ('الرحلات الصغيرة') والإقامات الأطول والأبطأ التي تركز على الانغماس الثقافي العميق.",
-        "who": "المسافرون الذين يبحثون عن المرونة والتجارب الأصيلة، والوجهات التي تقدم تأشيرات رقمية للمسافرين الرحل.",
-        "evidence": "تقارير 'Hotels.com' و'Hilton' و'IHG' لاتجاهات السفر 2027 (نوفمبر 2026)"
-      },
-      {
-        "area": "الجسم والحياة اليومية",
-        "change": "تطبق الوجهات سياسات للتعامل مع السياحة المفرطة، مما يدفع المسافرين نحو مواسم الذروة الثانوية والمناطق الأقل شهرة.",
-        "who": "المسافرون الذين يتكيفون مع القيود والرسوم، والوجهات التي تسعى إلى إدارة تدفقات الزوار وتوزيعها.",
-        "evidence": "تقرير 'Travel Trends Summit' لعام 2027 (20 نوفمبر 2026)"
+        "change": "انتشار موجة المقاهي الخالية من الشاشات والهواتف لتعزيز التواصل البشري المباشر وتقليل العزلة.",
+        "who": "رواد المقاهي والباحثون عن تقليل وقت الشاشات.",
+        "evidence": "موجة ثقافية مدن الكبرى أواخر 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "استمرار نمو اقتصاد الأعمال الحرة (Gig Economy)، حيث من المتوقع أن يصل عدد العاملين المستقلين في الولايات المتحدة إلى 86.5 مليون بحلول عام 2027. وهناك اتجاهات نحو تشديد اللوائح وتوفير الضمان الاجتماعي للعاملين المستقلين.",
-        "who": "العاملون المستقلون، الشركات التي توظفهم، وصناع السياسات الذين يضعون أطرًا تنظيمية جديدة.",
-        "evidence": "توقعات 'FlexJobs' و'MBO Partners' (فبراير 2026 وسبتمبر 2026)"
+        "change": "تعديل الشركات الكبرى لسياسات العمل عن بعد وفرض أيام حضور إلزامي إضافية للمكاتب.",
+        "who": "الموظفون عن بعد والعاملون الهجين.",
+        "evidence": "إحصاءات سوق العمل العالمي لأسابيع خريف 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "تطور العمل عن بعد نحو نماذج هجينة مستقرة، مع نمو كبير في التوظيف عن بعد عبر الحدود (خاصة في الهند) وتكامل الذكاء الاصطناعي في أدوات التعاون.",
-        "who": "الموظفون في الوظائف المكتبية، الشركات التي تتبنى نماذج العمل الهجين، والمواهب في الدول التي أصبحت مراكز للتوظيف عن بعد.",
-        "evidence": "تقرير 'Fueler.io' عن مستقبل العمل عن بعد 2027 (16 نوفمبر 2026) و'avua' (10 أغسطس 2026)"
+        "change": "ارتفاع أسعار اشتراكات الخدمات الرقمية ومنصات البث المنزلي بشكل متزامن.",
+        "who": "المستهلكون والأسر التي تعتمد على الترفيه الرقمي.",
+        "evidence": "تقارير مؤشر أسعار المستهلكين نوفمبر 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "تغير سلوكيات المستهلكين في الغذاء، حيث يركزون بشكل أكبر على المنتجات التي تحافظ على الطاقة ومستوى السكر في الدم، مع استمرار الرغبة في الأطعمة الشهية.",
-        "who": "المستهلكون الذين يختارون الأطعمة بعناية أكبر، وصناعة الأغذية التي تستجيب لهذه التفضيلات الصحية.",
-        "evidence": "تقرير 'Innova Market Insights' لأهم 10 اتجاهات غذائية 2027 (أكتوبر 2026)"
+        "change": "نمو منصات إعادة بيع الملابس والأثاث المستعمل بسبب ضغوط تكلفة المعيشة.",
+        "who": "المتسوقون الباحثون عن توفير المال والمهتمون بالاستدامة.",
+        "evidence": "بيانات التجارة الإلكترونية المستعملة Q4 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "توسع خدمة الاتصال المباشر من الأقمار الصناعية إلى الهواتف الذكية (Direct-to-Cell 5G) بحلول عام 2027، مما يتيح المكالمات والرسائل والإنترنت في المناطق التي لا توجد بها تغطية خلوية تقليدية.",
-        "who": "الأشخاص في المناطق الريفية والنائية، المسافرون، وعمال الإغاثة، حيث يمكنهم الاتصال دون الحاجة إلى أجهزة خاصة.",
-        "evidence": "تصريحات 'Starlink' و'SpaceX' في مؤتمر 'Mobile World Congress' (مارس 2026)"
+        "change": "إطلاق ميزات الذكاء الاصطناعي المحلي (On-device AI) على الهواتف المتوسطة لتنفيذ مهام دون إنترنت.",
+        "who": "مستخدمو الهواتف الذكية الحديثة.",
+        "evidence": "إطلاقات الهواتف الذكية في الأسواق العالمية خريف 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "تكامل الذكاء الاصطناعي في بيئة العمل، حيث يعمل المساعدون الافتراضيون المدعومون بالذكاء الاصطناعي على تسهيل العمل غير المتزامن، وتصبح أدوات التوظيف بالذكاء الاصطناعي أكثر شيوعًا.",
-        "who": "الموظفون والمديرون الذين يستخدمون أدوات تعاون مدعومة بالذكاء الاصطناعي، وأقسام الموارد البشرية التي تعتمد على الذكاء الاصطناعي في عمليات التوظيف.",
-        "evidence": "تقرير 'Fueler.io' عن مستقبل العمل عن بعد 2027 (16 نوفمبر 2026) و'Chris Dyer Keynote Speaker' (6 أكتوبر 2026)"
+        "change": "توسيع نطاق الرسائل عبر الأقمار الصناعية ليشمل طرازات هواتف أكثر تنوعاً للمناطق النائية.",
+        "who": "المسافرون وهواة التخييم والمناطق ذات التغطية الضعيفة.",
+        "evidence": "تحديثات شبكات الاتصالات العالمية نهاية 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "دخول قوانين خصوصية بيانات جديدة أو معدلة حيز التنفيذ في عدة ولايات أمريكية بحلول يناير 2027، مما يوسع نطاق حماية البيانات ويزيد من التزامات الشركات.",
-        "who": "الشركات التي تتعامل مع البيانات الشخصية للمستهلكين في الولايات المتحدة، والمستهلكون الذين يتمتعون بحقوق خصوصية أكبر.",
-        "evidence": "تقارير 'ArentFox Schiff' (28 أكتوبر 2026) و'LawSignals' (5 أكتوبر 2026) و'Wiley Rein' (20 نوفمبر 2026)"
+        "change": "بدء تطبيق قوانين الاتحاد الأوروبي الصارمة بشأن شفافية خوارزميات التوصيات في منصات التواصل.",
+        "who": "المستخدمون والشركات التقنية الكبرى.",
+        "evidence": "تشريعات المفوضية الأوروبية الرقمية سارية المفعول في أواخر 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "متطلبات جديدة في كاليفورنيا اعتبارًا من 1 يناير 2027، تفرض على متصفحات الويب الرئيسية تضمين مفتاح خصوصية بنقرة واحدة يسمح للمستخدمين بإلغاء بيع ومشاركة البيانات تلقائيًا.",
-        "who": "مستخدمو الإنترنت في كاليفورنيا الذين يمتلكون تحكمًا أكبر في بياناتهم، ومطورو المتصفحات والشركات التي يجب أن تلتزم بهذه المتطلبات.",
-        "evidence": "قانون 'Opt Me Out Act' في كاليفورنيا (8 أكتوبر 2025)"
+        "change": "فرض اشتراطات جديدة لإمكانية الوصول الرقمي للمواقع الحكومية والتجارية لذوي الاحتياجات الخاصة.",
+        "who": "مطورو الويب ومستخدمو الإنترنت من ذوي الإعاقة.",
+        "evidence": "لوائح قانون امكانية الوصول الرقمي في الولايات المتحدة وأوروبا 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "إقبال واسع على تعلم مهارات تحرير الفيديو القصير لصناع المحتوى المبتدئين.",
+        "who": "صناع المحتوى والشباب الباحثون عن دخل إضافي.",
+        "evidence": "تقارير منصات التعليم الإلكتروني لشتاء 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "نمو ساحة الزراعة المنزلية الذكية داخل الشقق عبر أنظمة الإضاءة الصناعية المدمجة.",
+        "who": "سكان المدن وهواة النباتات المنزلية.",
+        "evidence": "مؤشرات مبيعات أدوات البستنة الحضرية 2026."
+      },
+      {
+        "area": "السلامة والمنزل",
+        "change": "تصاعد هجمات التصيد الهاتفي عبر تقنيات استنساخ الأصوات بالذكاء الاصطناعي.",
+        "who": "كبار السن وعامة المستخدمين المستهدفين بالاحتيال.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني خريف 2026."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي مسببًا أحياناً اضطرابات طفيفة في إشارات الأقمار الصناعية واتصالات الملاحة.",
+        "who": "مشغلو الاتصالات الجوية والبحريّة وهواة الراديو.",
+        "evidence": "تقارير الإدارة الوطنية للمحيطات والغلاف الجوي NOAA لعام 2026."
       }
     ],
     "links": [
-      "العمل عن بعد -> الشعور بالوحدة -> السفر البطيء والرحلات القصيرة: مع استقرار العمل عن بعد، يعاني بعض الأفراد من الوحدة، مما يؤدي إلى زيادة الاهتمام بالرحلات القصيرة المتكررة والإقامات الطويلة التي توفر انغماسًا ثقافيًا أعمق لتكوين روابط جديدة.",
-      "الذكاء الاصطناعي في العمل -> التعلم واكتساب المهارات: مع تكامل الذكاء الاصطناعي في أدوات التعاون والتوظيف، يصبح اكتساب المهارات الجديدة المتعلقة بالذكاء الاصطناعي والتركيز على المهام ذات القيمة العالية أمرًا ضروريًا للموظفين للحفاظ على قدرتهم التنافسية.",
-      "ارتفاع تكاليف المعيشة (الرهن العقاري) -> اقتصاد المبدعين والأعمال الحرة: قد تدفع معدلات الرهن العقاري المرتفعة والتكاليف العامة الناس للبحث عن مصادر دخل إضافية، مما يزيد من المشاركة في اقتصاد المبدعين والأعمال الحرة لزيادة دخلهم.",
-      "قوانين خصوصية البيانات -> الأمن المنزلي الذكي: مع تزايد استخدام الأجهزة الأمنية المنزلية الذكية التي تجمع البيانات، تصبح قوانين خصوصية البيانات الجديدة أكثر أهمية لضمان حماية المعلومات الشخصية للمستخدمين من المراقبة غير المصرح بها أو إساءة الاستخدام."
+      "زيادة اشتراكات الخدمات الرقمية والترفيهية (المال) تؤدي إلى قيام العائلات بالبحث عن بدائل ترفيه مجانية أو خالية من الشاشات في الحياة اليومية (الجسم والحياة اليومية).",
+      "تعديل سياسات العودة للمكاتب والعمل الهجين (المال والعمل) يجبر الناس على قضاء وقت أطول في التنقل، مما يؤثر على أنماط النوم والروتين الصباحي (الجسم والحياة اليومية).",
+      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي (السلامة) يدفع الناس إلى إعادة النظر في استخدام تقنيات الذكاء الاصطناعي على الأجهزة الشخصية وتقليل مشاركة البيانات الصوتية (التكنولوجيا).",
+      "تطبيق قوانين رقمية جديدة للشفافية والتوصيات (القواعد والمجتمع) يجبر الشركات على تعديل خوارزميات التطبيقات، مما يغير طريقة استهلاك المحتوى والوقت الذي يقضيه الناس على الشاشات (الحياة اليومية)."
     ]
   },
   "ideas": [
     {
-      "name": "Remote Roam Guardian",
-      "signal": "اتجاهات السفر المزدوجة (7, 8) + خدمة الاتصال المباشر من الأقمار الصناعية للهواتف الذكية (12)",
-      "pitch": "تطبيق ذكاء اصطناعي للمسافرين الذين يبحثون عن تجارب غامرة في مناطق نائية، يخطط طرقهم لضمان الاتصال عبر تقنية Direct-to-Cell 5G ويقدم تنبيهات الاتصال في الوقت الفعلي.",
-      "problem": "يواجه المسافرون الذين يبحثون عن تجارب ثقافية عميقة أو يتكيفون مع سياسات السياحة المفرطة صعوبة في الحفاظ على الاتصال في المناطق الأقل شهرة أو البعيدة.",
-      "audience": "المسافرون المغامرون، الرقميون الرحل، والأفراد الذين يبحثون عن تجارب سفر بطيئة وغامرة في وجهات أقل شيوعًا.",
-      "whyNow": "مع تزايد شعبية السفر البطيء والمناطق الأقل شهرة، وتوسع خدمة الاتصال المباشر من الأقمار الصناعية بحلول عام 2027، هناك فرصة لتمكين الاتصال في هذه التجارب.",
-      "novelty": "لا توجد تطبيقات موجودة تستخدم تقنية Direct-to-Cell 5G لتخطيط مسارات الرحلات في المناطق النائية وتوفير تنبيهات الاتصال في الوقت الفعلي لضمان تجارب سفر غامرة مع الحفاظ على الاتصال.",
+      "name": "VoiceShield Local",
+      "signal": "تصاعد هجمات التصيد الهاتفي عبر استنساخ الأصوات بالذكاء الاصطناعي + إطلاق ميزات الذكاء الاصطناعي المحلي على الهواتف",
+      "pitch": "تطبيق محلي يفحص المكالمات الواردة بالذكاء الاصطناعي على الجهاز لاكتشاف نبرات الأصوات المستنسخة دون رفع أي بيانات للسحابة.",
+      "problem": "تزايد عمليات الاحتيال الصوتي المعقدة التي تستهدف الأفراد وكبار السن دون وجود أدوات محلية لحماية الخصوصية.",
+      "audience": "عامة المستخدمين المهتمين بالأمن الشخصي وحماية أفراد الأسرة.",
+      "whyNow": "مع تحذيرات الأمن السيبراني المكثفة خريف 2026 وتوفر الذكاء الاصطناعي على الهواتف المتوسطة.",
+      "novelty": "تحليل فوري محلي بالكامل لنبرات الصوت المشبوهة دون اتصال بالإنترنت ودون انتهاك الخصوصية.",
       "competition": "منخفضة",
-      "competitors": [],
-      "edge": "تستغل هذه الفكرة تقنية Direct-to-Cell 5G الجديدة بشكل مباشر لمعالجة مشكلة حقيقية ومحددة للمسافرين المغامرين، مما يوفر ميزة تنافسية واضحة في سوق ناشئ.",
-      "monetization": "اشتراك شهري للميزات المتقدمة مثل الخرائط غير المتصلة بالإنترنت، تنبيهات الطوارئ المحسنة، وتخطيط المسارات المخصص.",
+      "competitors": [
+        "Truecaller",
+        "Hiya"
+      ],
+      "edge": "يعتمد كلياً على المعالجة المحلية على الجهاز للخصوصية التامة بدلاً من قواعد البيانات السحابية البطيئة.",
+      "monetization": "اشتراك سنوي رمزيز للميزات المتقدمة وتنبيهات العائلة.",
       "buildDifficulty": "متوسط",
-      "buildDays": 18,
-      "score": 9.5,
-      "firstStep": "تطوير واجهة مستخدم لتخطيط المسارات ودمج خرائط تغطية Direct-to-Cell 5G (إذا كانت متاحة عبر API) لتحديد مناطق الاتصال."
-    },
-    {
-      "name": "OffGrid WorkLink AI",
-      "signal": "تطور العمل عن بعد (10) + خدمة الاتصال المباشر من الأقمار الصناعية للهواتف الذكية (12) + اقتصاد الأعمال الحرة (9)",
-      "pitch": "تطبيق ذكاء اصطناعي يمكّن العاملين عن بُعد والمستقلين من الحفاظ على إنتاجيتهم في المناطق التي لا توجد بها تغطية خلوية تقليدية، من خلال تحسين استخدام Direct-to-Cell 5G للمهام الحرجة والاتصال غير المتزامن.",
-      "problem": "يواجه العاملون عن بُعد والمستقلون تحديات في البقاء على اتصال ومنتجين عند السفر إلى مناطق ذات تغطية خلوية ضعيفة أو معدومة، مما يؤثر على مرونتهم وإنتاجيتهم.",
-      "audience": "العاملون عن بُعد، المستقلون، والرحالة الرقميون الذين يحتاجون إلى اتصال موثوق به للعمل أينما ذهبوا، بما في ذلك المناطق النائية.",
-      "whyNow": "مع نمو العمل عن بُعد واقتصاد الأعمال الحرة، وتوسع خدمة الاتصال المباشر من الأقمار الصناعية بحلول عام 2027، هناك طلب على حلول تضمن الاتصال في أي مكان.",
-      "novelty": "لا توجد تطبيقات موجودة تركز بشكل خاص على تمكين العاملين عن بُعد والمستقلين من الحفاظ على إنتاجيتهم في المناطق التي لا توجد بها تغطية خلوية تقليدية، من خلال تحسين استخدام تقنية Direct-to-Cell 5G للمهام الحرجة والاتصال غير المتزامن.",
-      "competition": "منخفضة",
-      "competitors": [],
-      "edge": "تركز الفكرة على فئة محددة (العاملون عن بعد والمستقلون) وتستغل تقنية Direct-to-Cell 5G الجديدة لتقديم حل فريد لمشكلة الاتصال والإنتاجية في المناطق النائية، مما يميزها عن حلول الاتصال العامة.",
-      "monetization": "اشتراك شهري للميزات الاحترافية مثل تحسين الأداء الذكي، التخزين المؤقت الكبير للملفات، وتنبيهات الاتصال التنبؤية.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 19,
+      "buildDays": 14,
       "score": 9,
-      "firstStep": "تطوير وظيفة أساسية لتحديد مناطق تغطية Direct-to-Cell 5G وواجهة مستخدم لجدولة المهام والاتصالات غير المتزامنة."
+      "firstStep": "بناء نموذج تجريبي لالتقاط تدفق الصوت وتحليله محلياً باستخدام نماذج الذكاء الاصطناعي الخفيفة."
     },
     {
-      "name": "Global Work Privacy AI",
-      "signal": "تطور العمل عن بعد (10) + الذكاء الاصطناعي في بيئة العمل (13) + قوانين خصوصية البيانات الجديدة (14, 15)",
-      "pitch": "مساعد ذكاء اصطناعي يساعد العاملين عن بُعد عبر الحدود على فهم وإدارة بصمتهم الرقمية وإعدادات الخصوصية في أدوات العمل الرقمية بما يتوافق مع القوانين العالمية المتنوعة.",
-      "problem": "يواجه العاملون عن بُعد، خاصة عبر الحدود، تحديات في فهم والالتزام بقوانين خصوصية البيانات المتعددة لمختلف الدول وأدوات التعاون المدعومة بالذكاء الاصطناعي.",
-      "audience": "الموظفون العاملون عن بُعد، خاصة في الوظائف المكتبية وعبر الحدود، الذين يهتمون بخصوصية بياناتهم المهنية.",
-      "whyNow": "مع نمو العمل عن بُعد عبر الحدود وتكامل الذكاء الاصطناعي في أدوات التعاون، ودخول قوانين خصوصية بيانات جديدة بحلول 2027، تزداد الحاجة لأداة توجيهية.",
-      "novelty": "لا توجد تطبيقات موجودة تركز على مساعدة العاملين عن بُعد عبر الحدود في فهم وإدارة بصمتهم الرقمية وإعدادات الخصوصية في أدوات العمل الرقمية بشكل يتوافق مع القوانين العالمية المتنوعة بشكل شامل.",
-      "competition": "منخفضة",
-      "competitors": [],
-      "edge": "تقدم الفكرة حلاً شاملاً لمشكلة معقدة ومتنامية للعاملين عن بُعد عبر الحدود، من خلال دمج فهم قوانين الخصوصية المتنوعة مع إدارة إعدادات الخصوصية في أدوات العمل الرقمية، وهو ما لا تقدمه أي أداة حالية.",
-      "monetization": "اشتراك شهري للوصول إلى قاعدة بيانات محدثة لقوانين الخصوصية، تقارير امتثال مخصصة، وتوصيات لتحسين الخصوصية في أدوات محددة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 20,
-      "score": 8.5,
-      "firstStep": "تطوير نموذج ذكاء اصطناعي مبدئي لتحليل إعدادات الخصوصية الشائعة في أدوات العمل الرقمية وتقديم إرشادات مبسطة حول قوانين خصوصية البيانات الرئيسية (مثل GDPR و CCPA)."
-    },
-    {
-      "name": "SecureSense Privacy",
-      "signal": "تكامل أنظمة الأمن المنزلية الذكية (5) + قوانين خصوصية البيانات الجديدة (14, 15)",
-      "pitch": "مساعد ذكاء اصطناعي يوفر لوحة تحكم موحدة لإدارة إعدادات خصوصية البيانات من أجهزة الأمن المنزلية الذكية بما يتماشى مع قوانين الخصوصية الجديدة.",
-      "problem": "يواجه أصحاب المنازل صعوبة في فهم وإدارة بياناتهم التي تجمعها أنظمة الأمن المنزلية الذكية المتعددة، خاصة مع دخول قوانين خصوصية البيانات الجديدة حيز التنفيذ.",
-      "audience": "أصحاب المنازل المهتمون بالخصوصية الذين يستخدمون أنظمة أمن منزلية ذكية، والذين يسعون للتحكم بشكل أفضل في بياناتهم الشخصية.",
-      "whyNow": "مع تزايد الأجهزة المتصلة وتوسع قوانين خصوصية البيانات بحلول عام 2027، هناك حاجة ماسة لأداة مركزية لضمان الامتثال والتحكم في البيانات.",
-      "novelty": "لا توجد تطبيقات موجودة توفر لوحة تحكم موحدة لإدارة إعدادات خصوصية البيانات من أجهزة الأمن المنزلية الذكية بشكل يتوافق مع قوانين الخصوصية الجديدة، لا سيما مع التركيز على الذكاء الاصطناعي المحلي أو الخصوصية المحسنة.",
-      "competition": "منخفضة",
-      "competitors": [],
-      "edge": "تتميز الفكرة بتقديم حل مركزي لمشكلة الخصوصية المتزايدة في المنازل الذكية، مع التركيز على الامتثال للقوانين الجديدة وتقديم رؤى قابلة للتنفيذ لمستخدمي أنظمة أمن متعددة، وهو ما لا تقدمه التطبيقات الفردية للأجهزة.",
-      "monetization": "اشتراك شهري للميزات المتقدمة مثل تقارير الخصوصية المفصلة، التنبيهات القانونية المخصصة، ودعم التكامل مع عدد أكبر من الأجهزة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 17,
-      "score": 8,
-      "firstStep": "تطوير واجهة مستخدم للوحة التحكم ودمجها مع واجهات برمجة التطبيقات (APIs) لأجهزة أمن منزلية ذكية شائعة (مثل Ring أو Arlo) لإدارة إعدادات الخصوصية الأساسية."
-    },
-    {
-      "name": "NutriPrivacy Guard",
-      "signal": "الأطعمة الغنية بالمغذيات والتجارب الحسية (6, 11) + قوانين خصوصية البيانات الجديدة (14, 15)",
-      "pitch": "تطبيق ذكاء اصطناعي على الجهاز يوفر تتبعًا شخصيًا للتغذية وتوصيات للأطعمة الغنية بالمغذيات والتجارب الحسية الفريدة، مع ضمان خصوصية البيانات التامة للمستخدم.",
-      "problem": "يهتم المستهلكون بشدة بالأطعمة الغنية بالمغذيات والتجارب الحسية، ولكنهم قلقون بشأن مشاركة بياناتهم الغذائية الشخصية مع تطبيقات الطرف الثالث، خاصة مع تشديد قوانين الخصوصية.",
-      "audience": "المستهلكون المهتمون بالصحة والتغذية، والذين يبحثون عن تجارب طعام فريدة، والذين يعطون الأولوية لخصوصية بياناتهم الشخصية.",
-      "whyNow": "يتزايد تركيز المستهلكين على الأطعمة الغنية بالمغذيات والفوائد الصحية العقلية، وتزداد الحاجة لحلول خصوصية البيانات مع دخول قوانين جديدة حيز التنفيذ بحلول 2027.",
-      "novelty": "الفجوة الرئيسية هي تطبيق تتبع تغذية شخصي يعتمد بشكل صريح وكامل على الذكاء الاصطناعي 'على الجهاز' (on-device AI) لضمان خصوصية البيانات التامة، مع التركيز على توصيات للأطعمة الغنية بالمغذيات وتجارب حسية فريدة.",
+      "name": "OfflineBond AI",
+      "signal": "انتشار موجة المقاهي الخالية من الشاشات + إطلاق ميزات الذكاء الاصطناعي المحلي على الهواتف",
+      "pitch": "تطبيق محلي يعمل بدون إنترنت ليقترح ألعاب كسر الجليد ومواضيع نقاش جماعية مباشرة لتعزيز التواصل في التجمعات الخالية من الهواتف.",
+      "problem": "صعوبة التواصل البشري العفوي بعد سنوات من الاعتماد على الشاشات وافتقار الأفراد لمهارات بدء المحادثات.",
+      "audience": "رواد المقاهي والشباب الباحثون عن تقليل وقت الشاشات وتوطيد علاقات حقيقية.",
+      "whyNow": "مع موجة المقاهي الخالية من الشاشات أواخر 2026 وتوفر الذكاء الاصطناعي المحلي لتشغيل المحتوى بلا انترنت.",
+      "novelty": "توليد أسئلة وألعاب تفاعلية مخصصة للمجموعات الحية محلياً دون إلهاء المستخدم بشاشة الهاتف.",
       "competition": "متوسطة",
       "competitors": [
-        "Nutri AI - Smart Food Tracker",
-        "Nutrify AI",
-        "Bite — AI-curated food planner"
+        "Heads Up!",
+        "Charades!"
       ],
-      "edge": "تتفوق الفكرة بضمان خصوصية البيانات التامة من خلال معالجة الذكاء الاصطناعي بالكامل على الجهاز، مع التركيز على توصيات مخصصة للأطعمة الغنية بالمغذيات والتجارب الحسية، بدلاً من مجرد تتبع السعرات الحرارية أو اكتشاف الإضافات.",
-      "monetization": "شراء لمرة واحدة للتطبيق، أو نموذج فريميوم مع ميزات تحليل غذائي متقدمة ومكتبة وصفات حسية كجزء من الاشتراك المميز.",
+      "edge": "يركز على التجمعات الواقعية الخالية من الشاشات ويعمل بدون اتصال بالإنترنت تماماً.",
+      "monetization": "شراء حزم ألعاب ومواضيع نقاش إضافية داخل التطبيق.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8,
+      "firstStep": "تصميم واجهة مستخدم بسيطة وبناء قاعدة بيانات محلية تضم مئات أسئلة النقاش والتحديات الجماعية."
+    },
+    {
+      "name": "HybridCommute Sync",
+      "signal": "تعديل الشركات الكبرى لسياسات العمل عن بعد + تزايد تقنيات تتبع النوم وأنماط الحياة",
+      "pitch": "منظم روتين صباحي ومسائي ذكي يوازن بين جداول النوم المضطربة ومواعيد الحضور الإلزامي المتغيرة للمكاتب.",
+      "problem": "الإرهاق المستمر واضطراب الساعة البيولوجية الناتجة عن تذبذب أيام العمل بين المنزل والمكتب.",
+      "audience": "العاملون الهجين والموظفون الذين يعانون من إرهاق التنقل وتغير الروتين.",
+      "whyNow": "بناءً على إحصاءات سوق العمل العالمي لخريف 2026 وتغيرات سياسات الحضور للمكاتب.",
+      "novelty": "ضبط التنبيهات والروتين تلقائياً بناءً على جدول العمل الهجين المتغير وأنماط النوم.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Clock",
+        "Rise Science"
+      ],
+      "edge": "ربط مباشر بين جداول العمل الهجين وججداول النوم لتجنب الإرهاق الصباحي.",
+      "monetization": "اشتراك شهري رمزي للميزات المتقدمة وتوصيات الاستشفاء.",
+      "buildDifficulty": "سهل",
+      "buildDays": 12,
+      "score": 8,
+      "firstStep": "ربط تقويم العمل بنظام التنبيهات الذكي لتغيير أوقات الاستيقاظ تلقائياً."
+    },
+    {
+      "name": "UrbanCrop Assist",
+      "signal": "نمو ساحة الزراعة المنزلية الذكية داخل الشقق + زيادة النشاط الشمسي واضطرابات الطقس",
+      "pitch": "مساعد ذكي لتنظيم دورات الإضاءة الصناعية ومتابعة نمو النباتات الداخلية بدقة بناءً على ظروف الطقس وتغيرات الإضاءة الطبيعية.",
+      "problem": "فشل النباتات المنزلية المتكرر لسكان المدن بسبب عدم القدرة على ضبط دورات الإضاءة الصناعية والري المناسبة.",
+      "audience": "سكان المدن وهواة النباتات المنزلية والزراعة الحضرية.",
+      "whyNow": "مدفوعاً بمؤشرات مبيعات أدوات البستنة الحضرية لعام 2026 وتقارير التغيرات البيئية.",
+      "novelty": "تعديل جداول الإضاءة الصناعية تلقائياً بناءً على حالة الطقس الخارجي والإضاءة الطبيعية للغرفة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "PlintNet",
+        "Vera"
+      ],
+      "edge": "التركيز على الموازنة الدقيقة بين الإضاءة الصناعية والطبيعية لضمان بقاء النباتات المنزلية.",
+      "monetization": "شراء أدلة ومخططات زراعية متقدمة داخل التطبيق.",
       "buildDifficulty": "متوسط",
-      "buildDays": 21,
-      "score": 7.5,
-      "firstStep": "تطوير نموذج ذكاء اصطناعي على الجهاز للتعرف على الأطعمة الأساسية وتحليل قيمتها الغذائية من خلال إدخال المستخدم أو صور الطعام، مع التركيز على الخصوصية."
+      "buildDays": 14,
+      "score": 7,
+      "firstStep": "تصميم جدول زمني تفاعلي لتتبع نمو أنواع النباتات المنزلية الشائعة."
     }
   ],
   "rejected": [
     {
-      "name": "NicheFlow AI",
-      "reason": "تم رفض الفكرة لصالح 'CreatorFlow AI' لأنها تستهدف شريحة أوسع (المبدعين الجدد) وتفتقر إلى التخصص العميق في دعم المبدعين المحترفين، مما يجعل ميزتها التنافسية أقل وضوحاً في سوق متوسط التشبع."
+      "name": "AcousticSleep AI",
+      "reason": "تشبع عالٍ جداً بوجود تطبيقات ضخمة مثل Sleep Cycle و SnoreLab تغطي السوق تماماً."
     },
     {
-      "name": "BioHarvest AI",
-      "reason": "تم رفض الفكرة لأنها، على الرغم من كونها جيدة، إلا أنها أقل ابتكاراً مقارنة بالأفكار الأخرى التي تستغل تقنيات جديدة (Direct-to-Cell 5G) أو تعالج قضايا خصوصية معقدة بطرق فريدة. التشبع متوسط والفجوة ليست قوية بما يكفي لتبرير اختيارها ضمن أفضل 5."
+      "name": "ShortForm Craft",
+      "reason": "منافسة شرسة للغاية من أدوات عملاقة مثل CapCut و InShot يصعب التفوق عليها لمطور منفرد."
     },
     {
-      "name": "Global Talent Scout AI",
-      "reason": "تم رفض الفكرة لأنها لم تكن ضمن قائمة المرشحين المقدمة للتقييم."
+      "name": "Algorithmic OptOut",
+      "reason": "صعوبة تقنية بالغة في التحكم المباشر بخوارزميات منصات التواصل الاجتماعي الخارجية على أندرويد دون صلاحيات الجذر."
     },
     {
-      "name": "SideHustle Builder AI",
-      "reason": "تم رفض الفكرة بسبب التشبع العالي في السوق بوجود العديد من التطبيقات التي تساعد في إيجاد أفكار للعمل الجانبي، والفجوة المقترحة (تطوير مستدام لمواجهة تكاليف المعيشة) ليست قوية بما يكفي لتمييزها عن المنافسين."
+      "name": "ThriftSwap Global",
+      "reason": "تتطلب شبكة مستخدمين ضخمة جداً لتنجح منصات المقايضة والبيع، وهي صعبة للتطبيق الفردي في البداية."
     },
     {
-      "name": "CreatorFlow AI",
-      "reason": "تم رفض الفكرة لصالح أفكار أخرى ذات ابتكار تقني أعلى أو معالجة لمشاكل أكثر إلحاحاً. على الرغم من أن الفكرة جيدة، إلا أن التشبع المتوسط يتطلب فجوة أكثر تميزاً لتبرير اختيارها ضمن أفضل 5."
+      "name": "AccessAudit Mobile",
+      "reason": "سوق محصور بفئة ضيقة جداً من المطورين وتوجد أدوات رسمية من جوجل تفعل نفس الغرض."
     },
     {
-      "name": "GardenSense Privacy",
-      "reason": "تم رفض الفكرة لأنها، على الرغم من كونها جيدة، إلا أنها أقل ابتكاراً وتأثيراً مقارنة بالأفكار الأخرى التي تستغل تقنيات جديدة أو تعالج قضايا خصوصية معقدة بطرق فريدة. التشبع متوسط والفجوة ليست قوية بما يكفي لتبرير اختيارها ضمن أفضل 5."
+      "name": "ScreenFree Flow",
+      "reason": "فكرة عامة جداً وتفتقر لآلية واضحة ومميزة تجعل المستخدم يفتح التطبيق يومياً."
     }
   ],
   "en": {
-    "summary": "Today, we focused on global English Android app ideas that leverage global changes such as the expansion of direct satellite-to-smartphone connectivity, increasing data privacy laws, and the growth of the creator economy and remote work. Ideas were selected that offer unique solutions to clear problems, with an emphasis on privacy, connectivity in remote areas, and supporting individual businesses.",
+    "summary": "The best global ideas in English have been selected based on real changes in local AI technology, hybrid life, and screen-time reduction waves, focusing on simple Android apps that a solo developer can build in weeks.",
     "trends": [
-      "Expansion of direct satellite-to-smartphone connectivity (Direct-to-Cell 5G) by 2027, enabling communication in areas without traditional cellular coverage.",
-      "New or amended data privacy laws coming into effect in several US states by January 2027, expanding the scope of data protection and increasing corporate obligations.",
-      "The Creator Economy is expected to grow to $480 billion by 2027, driven by increased digital media consumption and lower barriers to content creation.",
-      "The evolution of remote work towards stable hybrid models, with significant growth in cross-border remote hiring and the integration of AI into collaboration tools.",
-      "Travel trends are shifting towards frequent short trips and longer, slower stays focused on deep cultural immersion, with destinations implementing policies to manage overtourism."
+      "The rise of AI voice phishing attacks and voice cloning.",
+      "The spread of the screen-free cafe wave and the increased need for direct communication.",
+      "Modifications to hybrid work policies and mandatory returns to the office, along with the accompanying disruptions."
     ],
     "ideas": [
       {
-        "name": "Remote Roam Guardian",
-        "signal": "اتجاهات السفر المزدوجة (7, 8) + خدمة الاتصال المباشر من الأقمار الصناعية للهواتف الذكية (12)",
-        "pitch": "An AI app for travelers seeking immersive experiences in remote areas, planning their routes to ensure connectivity via Direct-to-Cell 5G technology and providing real-time connectivity alerts.",
-        "problem": "Travelers seeking deep cultural experiences or adapting to overtourism policies face difficulty maintaining connectivity in less-known or remote areas.",
-        "audience": "Adventurous travelers, digital nomads, and individuals seeking slow, immersive travel experiences in less common destinations.",
-        "whyNow": "With the increasing popularity of slow travel and less-known areas, and the expansion of direct satellite-to-smartphone connectivity by 2027, there is an opportunity to enable connectivity in these experiences.",
-        "novelty": "No existing apps use Direct-to-Cell 5G technology to plan routes in remote areas and provide real-time connectivity alerts to ensure immersive travel experiences while maintaining connection.",
+        "name": "VoiceShield Local",
+        "signal": "The rise of phone phishing attacks via AI voice cloning + the launch of local AI features on phones",
+        "pitch": "A local app that scans incoming calls using on-device AI to detect cloned voice tones without uploading any data to the cloud.",
+        "problem": "The increase in complex voice fraud operations targeting individuals and the elderly without local privacy protection tools.",
+        "audience": "General users interested in personal security and protecting family members.",
+        "whyNow": "With intensive cybersecurity warnings in fall 2026 and the availability of AI on mid-range phones.",
+        "novelty": "Instant, fully local analysis of suspicious voice tones without an internet connection and without violating privacy.",
         "competition": "Low",
-        "competitors": [],
-        "edge": "This idea directly leverages the new Direct-to-Cell 5G technology to address a real and specific problem for adventurous travelers, providing a clear competitive advantage in an emerging market.",
-        "monetization": "Monthly subscription for advanced features such as offline maps, enhanced emergency alerts, and customized route planning.",
+        "competitors": [
+          "Truecaller",
+          "Hiya"
+        ],
+        "edge": "Relies entirely on local on-device processing for complete privacy instead of slow cloud databases.",
+        "monetization": "A nominal annual subscription for advanced features and family alerts.",
         "buildDifficulty": "Medium",
-        "buildDays": 18,
-        "score": 9.5,
-        "firstStep": "Develop a user interface for route planning and integrate Direct-to-Cell 5G coverage maps (if available via API) to identify connectivity areas."
-      },
-      {
-        "name": "OffGrid WorkLink AI",
-        "signal": "تطور العمل عن بعد (10) + خدمة الاتصال المباشر من الأقمار الصناعية للهواتف الذكية (12) + اقتصاد الأعمال الحرة (9)",
-        "pitch": "An AI app that enables remote workers and freelancers to maintain productivity in areas without traditional cellular coverage, by optimizing Direct-to-Cell 5G usage for critical tasks and asynchronous communication.",
-        "problem": "Remote workers and freelancers face challenges in staying connected and productive when traveling to areas with poor or no cellular coverage, impacting their flexibility and productivity.",
-        "audience": "Remote workers, freelancers, and digital nomads who need reliable connectivity to work wherever they go, including remote areas.",
-        "whyNow": "With the growth of remote work and the gig economy, and the expansion of direct satellite-to-smartphone connectivity by 2027, there is demand for solutions that ensure connectivity anywhere.",
-        "novelty": "No existing apps specifically focus on enabling remote workers and freelancers to maintain productivity in areas without traditional cellular coverage, by optimizing Direct-to-Cell 5G usage for critical tasks and asynchronous communication.",
-        "competition": "Low",
-        "competitors": [],
-        "edge": "The idea focuses on a specific category (remote workers and freelancers) and leverages the new Direct-to-Cell 5G technology to provide a unique solution to the problem of connectivity and productivity in remote areas, distinguishing it from general connectivity solutions.",
-        "monetization": "Monthly subscription for professional features such as smart performance optimization, large file caching, and predictive connectivity alerts.",
-        "buildDifficulty": "Medium",
-        "buildDays": 19,
+        "buildDays": 14,
         "score": 9,
-        "firstStep": "Develop a core function to identify Direct-to-Cell 5G coverage areas and a user interface for scheduling tasks and asynchronous communications."
+        "firstStep": "Build a prototype to capture audio streams and analyze them locally using lightweight AI models."
       },
       {
-        "name": "Global Work Privacy AI",
-        "signal": "تطور العمل عن بعد (10) + الذكاء الاصطناعي في بيئة العمل (13) + قوانين خصوصية البيانات الجديدة (14, 15)",
-        "pitch": "An AI assistant that helps cross-border remote workers understand and manage their digital footprint and privacy settings in digital work tools in compliance with diverse global laws.",
-        "problem": "Remote workers, especially cross-border ones, face challenges in understanding and complying with multiple data privacy laws of different countries and AI-powered collaboration tools.",
-        "audience": "Remote employees, especially in office and cross-border roles, who are concerned about their professional data privacy.",
-        "whyNow": "With the growth of cross-border remote work and the integration of AI into collaboration tools, and new data privacy laws coming into effect by 2027, the need for a guiding tool increases.",
-        "novelty": "No existing apps focus on helping cross-border remote workers comprehensively understand and manage their digital footprint and privacy settings in digital work tools in compliance with diverse global laws.",
-        "competition": "Low",
-        "competitors": [],
-        "edge": "The idea offers a comprehensive solution to a complex and growing problem for cross-border remote workers, by integrating an understanding of diverse privacy laws with the management of privacy settings in digital work tools, which no current tool provides.",
-        "monetization": "Monthly subscription for access to an updated database of privacy laws, customized compliance reports, and recommendations for improving privacy in specific tools.",
-        "buildDifficulty": "Medium",
-        "buildDays": 20,
-        "score": 8.5,
-        "firstStep": "Develop an initial AI model to analyze common privacy settings in digital work tools and provide simplified guidance on key data privacy laws (e.g., GDPR and CCPA)."
-      },
-      {
-        "name": "SecureSense Privacy",
-        "signal": "تكامل أنظمة الأمن المنزلية الذكية (5) + قوانين خصوصية البيانات الجديدة (14, 15)",
-        "pitch": "An AI assistant that provides a unified dashboard to manage data privacy settings from smart home security devices in line with new privacy laws.",
-        "problem": "Homeowners face difficulty understanding and managing their data collected by multiple smart home security systems, especially with new data privacy laws coming into effect.",
-        "audience": "Privacy-conscious homeowners who use smart home security systems and seek better control over their personal data.",
-        "whyNow": "With the increasing number of connected devices and the expansion of data privacy laws by 2027, there is a critical need for a centralized tool to ensure compliance and data control.",
-        "novelty": "No existing apps provide a unified dashboard to manage data privacy settings from smart home security devices in compliance with new privacy laws, especially with a focus on local AI or enhanced privacy.",
-        "competition": "Low",
-        "competitors": [],
-        "edge": "The idea stands out by offering a centralized solution to the growing privacy problem in smart homes, focusing on compliance with new laws and providing actionable insights for users of multiple security systems, which individual device apps do not offer.",
-        "monetization": "Monthly subscription for advanced features such as detailed privacy reports, customized legal alerts, and integration support for more devices.",
-        "buildDifficulty": "Medium",
-        "buildDays": 17,
-        "score": 8,
-        "firstStep": "Develop a user interface for the dashboard and integrate it with APIs of popular smart home security devices (e.g., Ring or Arlo) to manage basic privacy settings."
-      },
-      {
-        "name": "NutriPrivacy Guard",
-        "signal": "الأطعمة الغنية بالمغذيات والتجارب الحسية (6, 11) + قوانين خصوصية البيانات الجديدة (14, 15)",
-        "pitch": "An on-device AI app that provides personalized nutrition tracking and recommendations for nutrient-rich foods and unique sensory experiences, ensuring complete user data privacy.",
-        "problem": "Consumers are highly interested in nutrient-rich foods and sensory experiences, but are concerned about sharing their personal dietary data with third-party apps, especially with tightening privacy laws.",
-        "audience": "Health and nutrition-conscious consumers who are looking for unique food experiences and prioritize their personal data privacy.",
-        "whyNow": "Consumer focus on nutrient-rich foods and mental health benefits is increasing, and the need for data privacy solutions is growing with new laws coming into effect by 2027.",
-        "novelty": "The main gap is a personalized nutrition tracking app that explicitly and fully relies on 'on-device AI' to ensure complete data privacy, with a focus on recommendations for nutrient-rich foods and unique sensory experiences.",
+        "name": "OfflineBond AI",
+        "signal": "The spread of the screen-free cafe wave + the launch of local AI features on phones",
+        "pitch": "A local app that works without internet to suggest icebreaker games and direct group discussion topics to enhance communication in phone-free gatherings.",
+        "problem": "The difficulty of spontaneous human connection after years of screen dependency and individuals' lack of conversation-starting skills.",
+        "audience": "Cafe-goers and youth looking to reduce screen time and build genuine relationships.",
+        "whyNow": "With the wave of screen-free cafes in late 2026 and the availability of local AI to run content offline.",
+        "novelty": "Generating interactive questions and games customized for live groups locally without distracting the user with a phone screen.",
         "competition": "Medium",
         "competitors": [
-          "Nutri AI - Smart Food Tracker",
-          "Nutrify AI",
-          "Bite — AI-curated food planner"
+          "Heads Up!",
+          "Charades!"
         ],
-        "edge": "The idea excels by ensuring complete data privacy through entirely on-device AI processing, with a focus on personalized recommendations for nutrient-rich foods and sensory experiences, rather than just calorie tracking or additive detection.",
-        "monetization": "One-time purchase for the app, or a freemium model with advanced nutritional analysis features and a sensory recipe library as part of a premium subscription.",
+        "edge": "Focuses on real-world, screen-free gatherings and works completely without an internet connection.",
+        "monetization": "In-app purchases for additional game packs and discussion topics.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 8,
+        "firstStep": "Design a simple user interface and build a local database containing hundreds of discussion questions and group challenges."
+      },
+      {
+        "name": "HybridCommute Sync",
+        "signal": "Major companies modifying remote work policies + the rise of sleep and lifestyle tracking technologies",
+        "pitch": "A smart morning and evening routine organizer that balances irregular sleep schedules with changing mandatory office attendance times.",
+        "problem": "Constant fatigue and circadian rhythm disruption caused by fluctuating work days between home and the office.",
+        "audience": "Hybrid workers and employees suffering from commute fatigue and routine changes.",
+        "whyNow": "Based on global labor market statistics for fall 2026 and changing office attendance policies.",
+        "novelty": "Automatically adjusting alarms and routines based on the changing hybrid work schedule and sleep patterns.",
+        "competition": "Low",
+        "competitors": [
+          "Google Clock",
+          "Rise Science"
+        ],
+        "edge": "Directly links hybrid work schedules with sleep schedules to avoid morning fatigue.",
+        "monetization": "A nominal monthly subscription for advanced features and recovery recommendations.",
+        "buildDifficulty": "Easy",
+        "buildDays": 12,
+        "score": 8,
+        "firstStep": "Link the work calendar with the smart alarm system to automatically change wake-up times."
+      },
+      {
+        "name": "UrbanCrop Assist",
+        "signal": "Growth of the smart indoor apartment gardening scene + increased solar activity and weather disruptions",
+        "pitch": "A smart assistant to organize artificial lighting cycles and accurately track indoor plant growth based on weather conditions and natural light changes.",
+        "problem": "Frequent failure of houseplants for city dwellers due to the inability to set appropriate artificial lighting and watering cycles.",
+        "audience": "City dwellers, houseplant enthusiasts, and urban farmers.",
+        "whyNow": "Driven by urban gardening tool sales indicators for 2026 and environmental change reports.",
+        "novelty": "Automatically adjusting artificial lighting schedules based on external weather conditions and the room's natural lighting.",
+        "competition": "Low",
+        "competitors": [
+          "PlintNet",
+          "Vera"
+        ],
+        "edge": "Focuses on the precise balance between artificial and natural lighting to ensure houseplants survive.",
+        "monetization": "In-app purchases for advanced gardening guides and plans.",
         "buildDifficulty": "Medium",
-        "buildDays": 21,
-        "score": 7.5,
-        "firstStep": "Develop an on-device AI model to recognize basic foods and analyze their nutritional value through user input or food images, with a focus on privacy."
+        "buildDays": 14,
+        "score": 7,
+        "firstStep": "Design an interactive timeline to track the growth of common houseplant types."
       }
     ],
     "rejected": [
       {
-        "name": "NicheFlow AI",
-        "reason": "The idea was rejected in favor of 'CreatorFlow AI' because it targets a broader segment (new creators) and lacks deep specialization in supporting professional creators, making its competitive advantage less clear in a moderately saturated market."
+        "name": "AcousticSleep AI",
+        "reason": "Very high saturation with the presence of huge apps like Sleep Cycle and SnoreLab completely covering the market."
       },
       {
-        "name": "BioHarvest AI",
-        "reason": "The idea was rejected because, although good, it is less innovative compared to other ideas that leverage new technologies (Direct-to-Cell 5G) or address complex privacy issues in unique ways. Market saturation is moderate, and the gap is not strong enough to justify its selection among the top 5."
+        "name": "ShortForm Craft",
+        "reason": "Fierce competition from giant tools like CapCut and InShot that is difficult for a solo developer to outperform."
       },
       {
-        "name": "Global Talent Scout AI",
-        "reason": "The idea was rejected because it was not among the candidates submitted for evaluation."
+        "name": "Algorithmic OptOut",
+        "reason": "Extreme technical difficulty in directly controlling the algorithms of external social media platforms on Android without root access."
       },
       {
-        "name": "SideHustle Builder AI",
-        "reason": "The idea was rejected due to high market saturation with many apps that help find side hustle ideas, and the proposed gap (sustainable development to counter living costs) is not strong enough to differentiate it from competitors."
+        "name": "ThriftSwap Global",
+        "reason": "Requires a very huge user network for barter and sales platforms to succeed, which is difficult for solo execution initially."
       },
       {
-        "name": "CreatorFlow AI",
-        "reason": "The idea was rejected in favor of other ideas with higher technical innovation or addressing more pressing problems. Although the idea is good, moderate saturation requires a more distinctive gap to justify its selection among the top 5."
+        "name": "AccessAudit Mobile",
+        "reason": "A market restricted to a very narrow category of developers, and official tools from Google already serve the same purpose."
       },
       {
-        "name": "GardenSense Privacy",
-        "reason": "The idea was rejected because, although good, it is less innovative and impactful compared to other ideas that leverage new technologies or address complex privacy issues in unique ways. Market saturation is moderate, and the gap is not strong enough to justify its selection among the top 5."
+        "name": "ScreenFree Flow",
+        "reason": "A very general idea lacking a clear and distinct mechanism that makes the user open the app daily."
       }
     ]
   },
@@ -360,15 +326,15 @@
     "steps": [
       {
         "step": "memory",
-        "msg": "100 past ideas, 7 liked, 30 disliked"
+        "msg": "100 past ideas, 0 liked, 0 disliked"
       },
       {
         "step": "world",
-        "msg": "15 world changes, 4 cross-links via gemini-2.5-flash: التعلم والهوايات, السلامة والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع"
+        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, السلامة والمنزل, الفضاء والشمس"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: SecureSense Privacy, NicheFlow AI, BioHarvest AI, Remote Roam Guardian, Global Work Privacy AI, SideHustle Builder AI, NutriPrivacy Guard, CreatorFlow AI, OffGrid WorkLink AI, GardenSense Privacy"
+        "msg": "10 candidates via gemini-2.5-flash: OfflineBond AI, VoiceShield Local, ThriftSwap Global, ScreenFree Flow, AcousticSleep AI, ShortForm Craft, UrbanCrop Assist, Algorithmic OptOut, AccessAudit Mobile, HybridCommute Sync"
       },
       {
         "step": "compete",
@@ -376,7 +342,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 5, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
       },
       {
         "step": "translate",
@@ -384,126 +350,5 @@
       }
     ]
   },
-  "sources": [
-    {
-      "title": "Current time information in United States of America.",
-      "url": "https://www.google.com/search?q=time+in+United+States+of+America"
-    },
-    {
-      "title": "olly.social",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbn4x0sEcix5XY5e4TKLvg_SBDcTnZMgY_j0tODuYpZSAMTfFq0wK1SfmlH8K9wimsj3sKum1TBhYRjRA496xdrrYX41xJud033jvV9HN4lg8fQri27bCgo5jalFsCIE64Uacs2Gf0_Q=="
-    },
-    {
-      "title": "nichely.ai",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsGkv6Erg15WtQ4fhE8PvqBemCZUdSUrCRh5-X-kl6G4e60lIfQZ0Ym51MQz7Ct73sNK5mJlmgJ4NjXlHHLdfSN2q8EAYclzI5iCcGRUs="
-    },
-    {
-      "title": "floraigarden.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQELxT8LHgagBJSK_eDP6ZEIehuw7tCb16CNxiaJex7pyTP2QTUQeHPzKF1y3N7QiE0Y2w1DMBwV6frakZUaPmAhfoWwu_EqxgqosyTZ9VqBRMtkcj8FF8c0hgehpEViHNVoc3HBZphevZ1mL6WqIbcMWBKPpLG8UwgWM="
-    },
-    {
-      "title": "easygarden.ai",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhIWkMhqDCxINkdWyVSvPNQBFZxWIm-7zrByOTM8D933CW2Hx5UYZzTa8YFZd1pSvoBDLBpKQMYJrTRB4XpaWbdCMsEthCdMx2qKSYH1jZ86OrtMGw"
-    },
-    {
-      "title": "genroom.io",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjj7N-nwF78ogiciBuLG4Cb38vuJcnp432ultCIz0SZxGfYVrnoyHntUD5HOc97pxUQKAOvsREABEC2DZOb--fk_-LAj3ncAhVyxFM1slgMrIKGJxBBRly3_BEiNaOp2uNvyavjrAlN64="
-    },
-    {
-      "title": "google.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5mXyYQPwSVplCPaHUO7ZO7NjTeTzbkCwG8yALPVwJ0gbRK01r6jUMTMSBgNF6rMDl3OO-XcoTTK5FTUdccUEIbpQUOVst2cQCXK6xdl3vWr8_L74L5ZsG6qY1PSXHZdewMlGigWfI4EdliF9JdFVUO2JBJReJOzs_PPZPZJ-7-BMkKWs2CiYGxud9pt1KpExlQbAN"
-    },
-    {
-      "title": "google.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4S4HBcsF1Ih0aD13mqPPQev-0X9442qnkn_jSJy0sCJqoHXfHQ0PykoCp7ZVsXE9q9dxHFqsu8vYLoInsisb8O4pxsjE5Vz9m4hMj8gxRO_kQhad2CaX-3UIT8yG9d-b16IDvRS89X7-VDG2_wo5koCdHJs0pHDmPe_-BW1SQF6QJXNRx0QlB_dmKxBtPi0xQ-8mOe7ZEMF5W"
-    },
-    {
-      "title": "apple.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb7X2vvBbFYUtfl2AAAS5KOQ5y-FNMy2nN9rrFQiVD5cD5JLFWGlVLA1CzG0sPD7zLQHcfJ0kEpoG0YX4tE3WUpx0kRw-C4KtU21VNiiwtzQTShBCgKYmLo8eNoHGz7s_MGOu1SepvUnTBc6PIGHHpb-jxTabrCzyQWNw="
-    },
-    {
-      "title": "appbrain.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp5mYiUhKmVEDXwdnQNyVVtnTOZbYqw10oTNsXzLawj6ovJALeW-G5YqKlMTYm6AQ54yMPiZyghpvhRVIkas6wFqbZ5hYJYFEPjjN0F1dmd58QTQ9f_5Ua7BGUzTKISBHfnT6rEY8wYwBa9jwORbzedwl-TKEwXtd6CSe3DJ21igydAK1Zz0EEdIJwqreNpg=="
-    },
-    {
-      "title": "google.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhLsEm7zLJOk6A7H530Q54L9g_HllsgK5WWr3TPud93HwuCMJKAnhh9t7G_25bw7RySGmCaz6n8FJ-5jmsMmc0VnMLXrTIXXUyt62FxVGSBYRvN9ZvntKmYs0IEg8pNGJOUdwKTxSLUCqwdV0aC4rI0QgrxwWyQm3l6IH9bP-ly0CPTe350IlZ_JQ="
-    },
-    {
-      "title": "bmcksapps.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmL_LXJ9ofccvFqwUcg-Fi62AdvS4qzfz9cOcYO3GOnd352Olt7HEINwLs_ZF-IyXZNlrz2a575x_N3oAH9hpM0MCRPy9YO8UMsR9BIqG3uQ6LFC318LTTUf-D"
-    },
-    {
-      "title": "google.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPNN_S71u8NuSoNex0TB2RkJZ8v80f5snbI2L0s5HmiRtFcAZeVKQVOcC-_XPEakoUkh5t2Zj8Mrb6T4rik2_MymPqrUjFVZYRHI5pTXbk6H189Zy23Io7PVhJiEHWs8gsID_x9ZDsKCRH0eLTwIm9kYW-WEgjCQeWbLz7yqS3QCcXRQ=="
-    },
-    {
-      "title": "nutrifyai.app",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAvj2027FtgLVcaURQC8ySaaAXGL2a5XV5joTKxL3Z02FHFAoVPQe9MMxLZ3DfALjE0TmVnirHrYPklKQZAoM-n1--M7y9Vcv3VtmY7Go7iZM8XSJ3"
-    },
-    {
-      "title": "h3ylab.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-RaNOhcznehyAXwVD6B3AtZG9Bhv7fDXNDkx1qUPFWDa10WS2-w4iAL1GcjnvclsUHMuRY1rM45NY3CklTz8gOIy8ZTT8IXbwuCAQBcDoA9bBqibPeqCS-W4O1OxHgTFMa18VZ1c8lIJ0DG1bC_hdEA=="
-    },
-    {
-      "title": "upwork.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd8xuW2eIuXuQipw63YTUVgp7pypXlCFyqP-dqkdOxfQwDohmOqaPxsrfvcjVQqtrfWYd3WrtGmMcOIdgmm3aRxt6f-hbYXOQYL9y6tAXakZbzkuF3r7sHItRVVNfNdc1hRkTuQWn13r3EddQmRf94wnIUQw=="
-    },
-    {
-      "title": "bloomcabin.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG34WfA6U6AuAL32LxPPhXLJyPcL1uPseZPgENmPYiKxPOviQrig_m5rgU_rZBPOlFQC1PwF6AVwCnPq-h6mwbuXqRSreE3zZSWNejLF7-E8Bzc6D-6ro-quhxc9HRDw8Y0hnOAijYx6FtMT-NuuK2AZseHDbq1ptFcATAvqs4Yds_3Cnx9OA7VtWygQ5ar1vbUYctn"
-    },
-    {
-      "title": "gardening.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGghjRoxGAhwoskPC03ZGEYoYn7eWWg0P26R-SrnfOhF-VkPZrHldCIzwIDvWSua44XspBFGgoaE7AAkACap3sYqgA1AvWciVlTw8SfxMbB0pakM3FDZtD8MrchXORVHH81zZCnBmn-heXSLbqQqsTMSglVOwbkR7s5eHeUPMUxqFFlukeIXZH2-w=="
-    },
-    {
-      "title": "goldmansachs.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYSu45ZKM_o074NBe6c-k4SklnXq0eEiamf9yy8yTHgJwENrYv-806ak4xOW8T9BQHrTRbGm-E4kHOyd_6QzNMXREVHVaFKuJ1J2yjwRRCo9Cdu-Z-bn2wlQUAG84eV3pwZBPhu1dzGpc9fj4y7bZijkLaTeiLY1zv0lQ6isVubSzPfgDcFXolDPwv5JIqMFiuXJ2HXXdCmiWiqcype4IEGQlzHOem21VzKSo="
-    },
-    {
-      "title": "thecreatoreconomy.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifaMKkIjyJ9ayI_cZCsokZAwefNFEU3HwmS-3wjd7yYN8ZsuzLcfOOWNblgm1RkWWwlQlHSAd1zoE4JMiDUYQkifuije4cWgv_e-HPFZt-CmTmy4CMzVmIL0iJ2e16haLQRRUn01dsNzlu8QxMhnl9-wH7W7Erj2u508RgXT4KD00m4MbAZcH5RjzTiWMXuJRQpSpHC5eGYM73A=="
-    },
-    {
-      "title": "seospringtraining.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyYdByQlN5b5KmJtBHeoNVK1c6YF0t568ftf1PSFtM0KkjoGRqDDkcBpt2I5_-VtOCKCXrIOyPTVP-kL7BJxThBTm63r76_B7N_rEHZJRyldHJcT-SuqthwmFzBk3M6-9__O0lhYPKiG04UCTPH_B-kaqqrS2dOxEK"
-    },
-    {
-      "title": "fueler.io",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdXae3Wwlbm1j-NjVSPuHqlfo7lhpwS9-K3STbi9FZNXIZz37HV2xMQg3fFWx8B8z8bIXqLaGGuxtq-QatWZOrDeQhaNOw-KcjXJYp7k4XRUp_1Kdbvepe25brk24iIgkyzdDhX2V0__Unhe-ywGYXbBc3Jn1Qset7rfnr7Kin"
-    },
-    {
-      "title": "medium.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWPnlIDuk3u4o86h2BIsjtsS09Yhd3-sXZii_Zh3d9QLkeIsJG29Hd8UPWCzpbxhsTjNL9E6dFebPCMRSw5ggfS0Oz2f7F3rK37XQmBqkv21rxDZ54kWNPbCZqo1FDPL2KEENLFskWQ3JU9W-vLVGuSaAtB_0EzrYUHlyK0i7h7fwe7cingMCw8q7DLXxYDXZ87QwDlH1h1EtOgvRm5T9V5I7QNbE5V2IAyXDNBQTBxT0L1WZXHTidfikd"
-    },
-    {
-      "title": "themortgagereports.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF31ZrugSAvV9RgEHIyr-fEw_w7znC2rmWm5IqWXE2EeU2q9zDM-5VOq2xGMPTCARr_741ynYwqQT1KjlKsxX4dJ9NGGR9T4nkP6VMEyDOU-kph5u_WokI6ZUw9m1e6onNQMvqoJ6DyKPWL7zynPwrWuVh2fyN_8soRE-VsG15zdtXRYQ=="
-    },
-    {
-      "title": "tapleybaxter.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUZAq16YOWSJ6elexNXESE5b8bKoVd2c4VAWQMF_lZ9eVi0lGW-s6fDxaq7hEjpTPKU4rqwPgy5rHCp7fjHqDSmIx2r12kDDcOUA5XVr2bTgKaYJkp8cHtAZjIYPZ176-AqisiRAsa9m4lvBLQ76bTb7zukK8="
-    },
-    {
-      "title": "heritagehomesre.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGddrbZWoir8OjOsrK2PqbZbMYwZWOx8x6FC82v-9GbQ_5xKrdTPGjoJVzAo-jnbSd9qkqZo4oOqjXuA1le6YReiaqRv2eL8miNY2VpA14waQ_3OvJ5W8LFwQKV8auEqw2DgKu5jznLPVA841s1Q_FKfBY4WzFt0gjud6E4Zq4="
-    },
-    {
-      "title": "fortune.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvl07Ag5ElgAISn9TmtIMPqfTYD9Q9-M0Lfmkcb59RjZmC6UL0XLkxgqF1AxmCm3YOOfiQ5ybvk_WkwHjFqkpk48fmMUaH3cu67X0IkkLNXeJJR2Uoe62zmJB18QSxChiB4Qql-P7qgt_S6l3o9T2YltxXt2qNynCXJVasKklecVBGCHRaICZD-G9rtFncYpByOn1PnHQx6ROGirKYOkxyz7fNwcPHcg=="
-    },
-    {
-      "title": "customhomegroup.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQNtjiaiT-u-IEYoyRttwzfrwZI9YkTu6jcEGhsONMLjk6eF6leZi6BMMYrYy2exxHW601iTqtJOh3FU2X8djt5864bD8K4fLb1taHGWe4ELZglkR5prqE-Azz9abifqGTxdeiL7pHyOQs-kv-Z4AASZLo7w=="
-    },
-    {
-      "title": "markgulla.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFerLQ1mgnCNItJPCeqSqIYbNftNhIGapuErC4HKPGY8g3MhGBn2L4B9oi31TCJOCN2dQDp7zqGMbmoIop7QLTxTPyvQiAzZzeuNCtLSjJ05k1Y4-mULuem2XAOXPza6mvNgYX7qtf2mabflCv1bhi1JrTdhNaPWaTfXYVpWA=="
-    },
-    {
-      "title": "2nt.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRwhvY5L_ZCEvzNpCPnNH1-4oXToj-9EB4Y_mGwnyD4dP6Z7E8XUPjcaFEFlkesbiteH06cwq3aIWEYleoY5W_JXCZzGDZLgPi6bqeK57w2zq3Fg8ZFiXml_8TJo9wQgZDmIQTjn07qmiJRRR4ARAe3Nl0EiJwk30POg=="
-    }
-  ]
+  "sources": []
 }
