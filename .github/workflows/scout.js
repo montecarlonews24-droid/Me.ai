@@ -35,7 +35,17 @@ function extractJSON(text) {
 }
 
 // يسأل Gemini، ويلف على الموديلات والمفاتيح لحد ما ينجح
-async function ask(prompt, { search = false } = {}) {
+// إذا خلص رصيد البحث بـ Google (Grounding) لكل المفاتيح: منكمل بدون بحث، بمعرفة الموديل، بدل ما تفشل الجولة كلها
+async function ask(prompt, opts = {}) {
+  try { return await askOnce(prompt, opts); }
+  catch (e) {
+    if (!opts.search) throw e;
+    console.log('  ! search quota exhausted on all keys, retrying WITHOUT Google Search');
+    return await askOnce(prompt + '\n\n(Web search is unavailable right now: use your own most recent knowledge, and still return the requested JSON.)', { ...opts, search: false });
+  }
+}
+
+async function askOnce(prompt, { search = false } = {}) {
   let lastErr = '';
   for (const model of MODELS) {
     for (const [num, key] of ORDERED) {
