@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:27:23.147Z",
+  "generatedAt": "2026-12-04T12:27:26.114Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,30 @@
   ],
   "rejected": [
     {
+      "title": "إنشاء تطبيق حجز سيارات أجرة متكامل WORLD TAXI",
+      "url": "https://mostaql.com/project/1296968",
+      "reason": {
+        "ar": "المشروع يتطلب تطبيق تاكسي متكامل مع نظام خرائط وسائقين لنظامي أندرويد وiOS بلغة Flutter أو تقنيات متعددة المنصات غير مدعومة.",
+        "en": "The project requires a full taxi app with maps and drivers for Android and iOS using Flutter or cross-platform frameworks not used by Moe."
+      }
+    },
+    {
+      "title": "Agentic AI Developer",
+      "url": "https://www.linkedin.com/jobs/view/4452773279/",
+      "reason": {
+        "ar": "هذا إعلان وظيفة شركة (Equifax) وليس مشروعاً مستقلاً أو عميلاً يبحث عن مطور مستقل.",
+        "en": "This is a corporate job posting by Equifax, not a freelance project or a direct client hiring."
+      }
+    },
+    {
+      "title": "Integration & AI Agent Developer",
+      "url": "https://www.linkedin.com/jobs/view/4495488686/",
+      "reason": {
+        "ar": "الوظيفة بشركة Cinode تتطلب خبرة في TypeScript وتطوير منصات تكامل وPrismatic، وهو ما لا يتطابق مع عمل موه في التطبيقات والأعوان الذكية الفردية.",
+        "en": "The role at Cinode requires TypeScript, integration platforms, and Prismatic, which does not match Moe's scope of individual apps and AI agents."
+      }
+    },
+    {
       "title": "Manufacture NFC Tags - for App Integration",
       "url": "https://www.freelancer.com/projects/engineering/Manufacture-NFC-Tags-for-App",
       "reason": {
@@ -195,7 +219,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -207,7 +231,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (390 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 50 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (348 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 58 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -215,15 +239,15 @@
       },
       {
         "step": "hn",
-        "msg": "28 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 163 replies, 87 want a freelancer, 28 app/AI"
+        "msg": "29 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 165 replies, 89 want a freelancer, 29 app/AI"
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161004ch 30 links; HTTP 200 159558ch 28 links; HTTP 200 164479ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160816ch 31 links; HTTP 200 155892ch 27 links; HTTP 200 163959ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -239,11 +263,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134325ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134463ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -251,31 +275,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "669 jobs from Gmail alerts (last 5 days)"
+        "msg": "676 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
+        "msg": "AI App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer (iOS)"
+        "msg": "skipped (on-site/hybrid): Camera Firmware Engineer - Kingston Ontario ON (Hybrid) - FTE"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497363992: HTTP 429"
+        "msg": "skipped (4+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III - iOS Developer"
+        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Gen AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer III - Flutter Engineer"
+        "msg": "post 4452773279: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AI Developer (LLM & Agentic Systems)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): GenAI Platform & Solutions Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): AI Engineer (38242)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): AI Software Engineer I"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AIML Python Developer - Software Engineer III"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): AI-Native Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Software Engineer - EY GDS Spain - Hybrid"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Hays)): AI Engineer Developer"
       },
       {
         "step": "verify",
-        "msg": "8 of 11 new LinkedIn jobs added"
+        "msg": "7 of 22 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -283,55 +355,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (Flutter/React Native/Unity): React Native Developer"
+        "msg": "skipped (not an app or AI agent project): AI Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Software Engineer Graduate (TikTok Foundation) - 2027 Start (BS/MS)"
+        "msg": "skipped (not in English or Arabic): AI Engineer - Interacta"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer Graduate (Multimedia Arch-Live) - 2027 Start (BS/MS)"
+        "msg": "skipped (not an app or AI agent project): AI Engineer – New Graduate"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Salesforce Integration Developer"
+        "msg": "skipped (not an app or AI agent project): Software Dev 2"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador iOS - Inglés B2 - Remoto España - Barcelona"
+        "msg": "skipped (not an app or AI agent project): Software Engineering Intern - Applications, Infotainment & Mobile (May - Decembe"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador iOS - Inglés B2 - Remoto España - Valencia"
+        "msg": "skipped (not an app or AI agent project): CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Busi"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador iOS - Inglés B2 - Remoto España - Madrid"
+        "msg": "skipped (automation (not an app)): Automate Excel Tasks with VBA"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador iOS - Inglés B2 - Remoto España - Sevilla"
+        "msg": "skipped (automation (not an app)): Need a automatic vba expert"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Growth manager for tower defence game beta (3 weeks) - iOS"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "8 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 2 to judge"
+        "msg": "2 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
