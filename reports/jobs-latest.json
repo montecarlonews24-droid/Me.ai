@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T07:25:12.530Z",
+  "generatedAt": "2026-12-04T08:43:53.838Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,22 @@
   ],
   "rejected": [
     {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4497302140/",
+      "reason": {
+        "ar": "الرابط عبارة عن تنبيه وظيفة عام من موقع توظيف (Job Board) وليس مشروعاً مستقلاً مباشراً.",
+        "en": "The lead is a general job alert from a job board, not a direct freelance project."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4498184217/",
+      "reason": {
+        "ar": "الرابط عبارة عن تنبيه وظيفة عام من موقع توظيف (Job Board) وليس مشروعاً مستقلاً مباشراً.",
+        "en": "The lead is a general job alert from a job board, not a direct freelance project."
+      }
+    },
+    {
       "title": "مستشار تسويق للسوق السعودي – جلسة استشارة ساعة لتطبيق على سلة",
       "url": "https://mostaql.com/project/1296905",
       "reason": {
@@ -175,7 +191,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (342 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 66 skipped: not app/AI work, 39 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (408 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 42 skipped: not app/AI work, 40 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -183,7 +199,7 @@
       },
       {
         "step": "hn",
-        "msg": "28 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 162 replies, 85 want a freelancer, 28 app/AI"
+        "msg": "28 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 13 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 162 replies, 86 want a freelancer, 28 app/AI"
       },
       {
         "step": "verify",
@@ -191,31 +207,31 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 1 sent (HTTP 200 161007ch 30 links; HTTP 200 159566ch 28 links; HTTP 200 164613ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 1 sent (HTTP 200 160984ch 30 links; HTTP 200 159563ch 28 links; HTTP 200 164747ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "27 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 15 (start 11, open 2, push 2), longest gap 192 min, last less than an hour ago (start, v2.0.6)"
+        "msg": "phone checks in last 12h: 12 (push 3, start 9), longest gap 192 min, last less than an hour ago (push, v2.0.6)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:02*startz 23:14*open! 23:15*start 23:16*open 23:51*push 00:41*startz! 03:53*start 06:25*startz! 07:13*startz 08:03*start 08:24*start 08:43*push 09:24*startz 09:53*startz 10:24*startz!"
+        "msg": "times (Amman): 23:51*push 00:41*startz! 03:53*start 06:25*startz! 07:13*startz 08:03*start 08:24*start 08:43*push 09:24*startz 09:53*startz 10:24*startz! 11:13*push"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 23:14 🔷 فريلانس جديد على LinkedIn | 🟡 طلب جديد على خمسات || 00:41 💼 1 فرص شغل جديدة || 06:25 🟢 مشروع جديد على Freelancer || 10:24 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "alerts posted: 00:41 💼 1 فرص شغل جديدة || 06:25 🟢 مشروع جديد على Freelancer || 10:24 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134485ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (err timeout; )"
       },
       {
         "step": "khamsat",
@@ -227,35 +243,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "668 jobs from Gmail alerts (last 5 days)"
+        "msg": "673 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "skipped (on-site): Java Full stack Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Team Lead, Android Core Product - Albuquerque, NM, USA"
+        "msg": "skipped (on-site/hybrid): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
+        "msg": "skipped (5+ years required): Application Developer, Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
+        "msg": "skipped (on-site/hybrid): React Native Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer | Garmin Connect Team"
+        "msg": "post 4497302140: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4498184217: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): UI/UX Engineer (Full Stack)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Application Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer - BeReal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Mobile Developer - Dorset / Hybrid"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile (iOS)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer, Core Discovery"
       },
       {
         "step": "verify",
-        "msg": "2 of 7 new LinkedIn jobs added"
+        "msg": "6 of 16 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -263,15 +307,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Mobile Android Natif - KMP - H/F"
+        "msg": "skipped (not in English or Arabic): Yazılım Uzmanı"
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): مطلوب UI/UX Designer محترف لتصميم مواقع وتطبيقات موبايل"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -279,7 +335,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
