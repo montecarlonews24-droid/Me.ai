@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T00:24:33.023Z",
+  "generatedAt": "2026-12-05T01:12:30.489Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -86,6 +86,14 @@
   ],
   "rejected": [
     {
+      "title": "Junior Mobile App Entwickler (m/w/d) 60.000€",
+      "url": "https://www.linkedin.com/jobs/view/4498559133/",
+      "reason": {
+        "ar": "وظيفة دوام كامل وليست مشروعاً مستقلاً عن بعد، وتتطلب الوجود في ألمانيا.",
+        "en": "Full-time job, not a freelance or remote project for an independent developer, located in Germany."
+      }
+    },
+    {
       "title": "تطوير تطبيق محفظة إلكترونية ونظام حوالات وخدمات مالية",
       "url": "https://mostaql.com/project/1297142",
       "reason": {
@@ -117,7 +125,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (178 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 84 skipped: not app/AI work, 52 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (182 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 94 skipped: not app/AI work, 51 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -133,7 +141,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161871ch 29 links; HTTP 200 156289ch 27 links; HTTP 200 163199ch 26 links; )"
+        "msg": "phone relay last read 2 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161871ch 29 links; HTTP 200 156289ch 27 links; HTTP 200 163199ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -141,11 +149,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 33 (start 12, push 11, open 9, worker 1), longest gap 89 min, last less than an hour ago (start, v2.0.6)"
+        "msg": "phone checks in last 12h: 32 (start 11, push 11, open 9, worker 1), longest gap 89 min, last 1 hours ago (start, v2.0.6)"
       },
       {
         "step": "keeper",
@@ -157,7 +165,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133739ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133739ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -169,15 +177,95 @@
       },
       {
         "step": "linkedin",
-        "msg": "689 jobs from Gmail alerts (last 5 days)"
+        "msg": "692 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Flutter Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr Mobile Developer - Digital Payments Dev (Hybrid)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Full-Stack Engineer (Mobile)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4497526176: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Junior App Native Entwickler (m/w/d) 60.000€"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4358923303: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4498559133: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Flutter Developer (all genders)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Tech Lead, Back-End and Mobile (Kotlin)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Frontend Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): SAP Ui5/Fiori Senior Associate Consultant"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Full-Stack Developer (Frontend Oriented)"
       },
       {
         "step": "verify",
-        "msg": "2 of 2 new LinkedIn jobs added"
+        "msg": "5 of 22 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -185,15 +273,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer – Defence & Emerging Technologies"
+        "msg": "skipped (not an app or AI agent project): Mobile Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Graduate (Solution Engineer)"
+        "msg": "skipped (not in English or Arabic): Développeur Mobile - React Native H/F"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Android / Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): SW Development Engineer 2"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -201,7 +297,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
+        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
