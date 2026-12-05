@@ -1,12 +1,12 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T17:29:08.047Z",
+  "generatedAt": "2026-12-05T18:18:02.517Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص Leads اليوم واختيار مشروع تحويل كتاب إلى تطبيق تعليمي في Mostaql، بينما رُفعت باقي الطلبات إما لكونها مجرد خدمات رفع أو وظائف شركات كبرى تتطلب دواماً كاملاً وخبرات سنوية طويلة.",
-    "en": "Reviewed today's leads and kept the Mostaql book-to-app project, rejecting the rest due to being simple upload requests or corporate full-time roles requiring years of experience."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "تحويل كتاب Oxford Oil& gas for careerإلى تطبيق تعليمي تفاعلي احترافي وذي قيمة",
@@ -31,7 +31,7 @@
       "proposal": "تحويل كتاب النفط والغاز إلى تطبيق تعليمي تفاعلي مقسم إلى وحدات مع مصطلحات واختبارات هو مشروع رائع. أعمل بمساعدة أدوات الذكاء الاصطناعي لبناء التطبيقات وتصميم الواجهات وتنظيم المحتوى التعليمي بالشكل المطلوب للوصول إلى تجربة مستخدم سلسة.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل تتوفر لديك الملفات الصوتية الخاصة بالكتاب جاهزة للتحويل أم سنحتاج إلى توليدها؟",
       "prime": false,
       "foundAt": "2026-12-05T17:29:08.046Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "مطلوب خبير لإنشاء حساب Google Play Console",
@@ -60,6 +60,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Mars Odyssey Story & Visual Plan",
+      "url": "https://www.freelancer.com/projects/creative-writing/Mars-Odyssey-Story-Visual-Plan",
+      "reason": {
+        "ar": "الطلب يتعلق بكتابة القصص والرسم والتصميم البصري لفيلم خيال علمي وليس بتطوير تطبيق أندرويد أو وكيل ذكاء اصطناعي برمجي.",
+        "en": "The request is for creative writing, illustration, and visual planning for a sci-fi film, not for building an Android app or a software AI agent."
+      }
+    },
     {
       "title": "طلب خدمة رفع تطبيق google play",
       "url": "https://khamsat.com/community/requests/801833-%D8%B7%D9%84%D8%A8-%D8%AE%D8%AF%D9%85%D8%A9-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-google-play",
@@ -264,7 +272,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -276,7 +284,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (336 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 65 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (318 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 69 skipped: not app/AI work, 28 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -292,111 +300,47 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162413ch 30 links; HTTP 200 160113ch 28 links; HTTP 200 165830ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 162733ch 29 links; HTTP 200 160112ch 28 links; HTTP 200 165183ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 30 (start 11, open 8, worker 2, push 9), longest gap 70 min, last less than an hour ago (open, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 09:20*startz! 09:33*startz! 10:24*pushz 10:53*pushz 11:34*startz 12:26*workerz 13:03*startz 14:13*startz! 15:02*pushz! 15:52*pushz 16:26*startz 16:40*start 16:41*open 16:43*push 16:46*open 16:46*open 16:46*open 17:16*push 17:31*push 18:10*startz 18:33*pushz 19:34*pushz! 20:14*start! 20:14*open"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 09:33 🔵 مشروع تطبيق جديد على مستقل || 14:13 🔵 مشروع تطبيق جديد على مستقل || 15:02 🔵 مشروع تطبيق جديد على مستقل (+1) || 19:34 🟡 طلب جديد على خمسات (+1) || 20:14 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133810ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133819ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "2 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "723 jobs from Gmail alerts (last 5 days)"
+        "msg": "706 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI First Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer III - Java/AWS/Kafka"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Mobile Core (Android)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498577890: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer, AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Development Engineer - Shopping Personalization AI, Amazon Stores"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Python Platform Engineer (AI InfoSec)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4481199914: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer II, Alexa Shopping, Alexa Shopping - Core"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III-Gen AI/RAG/Python"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498875779: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Associate Software Engineer - Hybrid + Full Benefits!"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer - Space Systems"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4455786980: HTTP 429"
+        "msg": "post 4278041879: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "14 of 25 new LinkedIn jobs added"
+        "msg": "2 of 2 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -404,67 +348,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Software Engineer, TikTok LIVE - Australia"
+        "msg": "skipped (not an app or AI agent project): Dynamics 365 Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Graduate (2027 Stores), Brisbane"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Android Developer (Hybrid - Malaga)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Junior Generative AI Developer"
+        "msg": "skipped (Flutter/React Native/Unity): Flutter Developer Needed: Fix iOS Xcode Build Targets & Android Release Deployme"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Native engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer, Internal Business Processes"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Fullstack AI Developer (Python/React)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Developer - Milano [DIG]"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Algorithm Developer for Radar/Lidar Group"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Software Developer, In-Vehicle Infotainment"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI/ML Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): AI Machine Learning"
-      },
-      {
-        "step": "filter",
-        "msg": "12 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 5 to judge"
+        "msg": "2 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 20: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 4 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
