@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:25:42.216Z",
+  "generatedAt": "2026-12-05T13:26:46.073Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 1 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -32,34 +32,49 @@
       "prime": false,
       "foundAt": "2026-12-03T21:29:16.186Z",
       "fresh": false
-    },
-    {
-      "title": "رفع تطبيق Lovable إلى Apple Store",
-      "url": "https://mostaql.com/project/1296624",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع السلام عليكم لدي مشروع جاهز في lovable وحساب مطور في Apple Store واحتاج شخص عنده خبره يرفع التطبيق مع شروط ابل نظام التشغيل ابل ستور تقنيات التطبيق Lovable المطلوب استلامه رفع التطبيق في متجر ابل ستور بطاق",
-      "fit": 8,
-      "why": {
-        "ar": "العميل يحتاج إلى رفع تطبيق جاهز (تم تطويره عبر Lovable) إلى متجر أبل ستور ومعالجة شروط ومراجعة أبل، وهذا يتطابق تماماً مع خدمة نشر التطبيقات والتعامل مع متطلبات المتاجر.",
-        "en": "The client needs to publish an existing Lovable app to the Apple App Store and handle Apple's requirements, which matches Moe's publishing service."
-      },
-      "watch": {
-        "ar": "تأكد من التفاصيل الفنية للتطبيق (مثل تحويله عبر Capacitor) لضمان عدم رفض أبل له بسبب كونه مجرد رابط داخل غلاف.",
-        "en": "Make sure to review technical details (like wrapping via Capacitor) to avoid Apple rejecting it under web-view rules."
-      },
-      "proposal": "السلام عليكم أخي مشعل، أستطيع مساعدتك في تجهيز تطبيقك وتجهيزه لمتجر أبل ستور مع مراعاة سياسات وشروط أبل لضمان القبول بأفضل شكل ممكن. أعمل باستخدام أدوات التطوير المدعومة بالذكاء الاصطناعي لبناء وإدارة المشاريع بسلاسة. إذا تطلب الأمر تحويل تطبيق الويب إلى نسخة تدعم متطلبات المتاجر بشكل صحيح، يمكنني تنفيذ ذلك باحترافية.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل التطبيق يعتمد على واجهات ويب فقط أم يحتاج إلى أي تعديلات برمجية إضافية قبل الرفع؟",
-      "prime": false,
-      "foundAt": "2026-12-02T13:26:18.163Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "Local Laundry App Marketing -- 2",
+      "url": "https://www.freelancer.com/projects/digital-marketing/Local-Laundry-App-Marketing",
+      "reason": {
+        "ar": "المشروع عبارة عن حملة تسويق رقمي وتحسين محركات البحث (SEO) وليس تطوير تطبيق أندرويد.",
+        "en": "The project is about digital marketing and local SEO, not Android app development."
+      }
+    },
+    {
+      "title": "تطوير وتحديث تطبيق موبايل قائم",
+      "url": "https://mostaql.com/project/1297203",
+      "reason": {
+        "ar": "تعديل وتطوير تطبيق قائم مبرمج مسبقاً لمنصة مرمرك، وهو خارج نطاق بناء تطبيقات جديدة بسيطة أو ويب تو أب.",
+        "en": "Modifying an existing large multi-vendor platform app is outside Moe's scope of building new apps or web-to-app."
+      }
+    },
+    {
+      "title": "مطلوب 12 مختبرًا حقيقيًا لتطبيق أندرويد لاستيفاء شروط جوجل بلاي (14 يومًا)",
+      "url": "https://mostaql.com/project/1297204",
+      "reason": {
+        "ar": "المطلوب توفير مختبرين حقيقيين لتطبيق أندرويد وليس تطوير تطبيق أو ميزة برمجية جديدة.",
+        "en": "The request is to provide real testers for closed testing, not to build an app."
+      }
+    },
+    {
+      "title": "Mobile App Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4480047773/",
+      "reason": {
+        "ar": "وظيفة بدوام كامل في لندن تتطلب عملاً حضورياً أو مهام هندسية شاملة تتجاوز مهام التطوير المستقل عن بعد.",
+        "en": "A full-time job in London requiring advanced enterprise mobile engineering and collaboration beyond freelance scope."
+      }
+    },
+    {
+      "title": "Software Engineer III - Android",
+      "url": "https://www.linkedin.com/jobs/view/4490761113/",
+      "reason": {
+        "ar": "وظيفة دوام كامل بمستوى متقدم (Software Engineer III) في الولايات المتحدة مع متطلبات قيادة وتوجيه مهندسين مبتدئين.",
+        "en": "A senior/mid-level full-time US job requiring leadership, mentoring, and working on a decade-old large modular codebase."
+      }
+    },
     {
       "title": "برمجة تطبيق جوال لمتابعة الوزن خلال العلاج بدواء mounjaro / wegovy",
       "url": "https://mostaql.com/project/1297191",
@@ -192,7 +207,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -204,7 +219,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (369 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 52 skipped: not app/AI work, 30 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (359 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 44 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -212,7 +227,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 15 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 170 replies, 94 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 15 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 171 replies, 94 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -220,31 +235,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 1 sent (HTTP 200 162504ch 30 links; HTTP 200 160116ch 28 links; HTTP 200 164332ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161367ch 31 links; HTTP 200 160116ch 28 links; HTTP 200 165471ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "30 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "3 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 21 (start 11, worker 4, push 3, open 3), longest gap 109 min, last less than an hour ago (start, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 03:22*start 04:34*startz 04:34*workerz 06:23*workerz 06:52*start 07:31*push 08:11*start 08:31*startz 08:35*start 08:35*open 08:35*open 08:43*worker 08:44*open 09:20*startz! 09:33*startz! 10:24*pushz 10:53*pushz 11:34*startz 12:26*workerz 13:03*startz 14:13*startz!"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 09:20 🟢 مشروع جديد على Freelancer || 09:33 🔵 مشروع تطبيق جديد على مستقل || 14:13 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 1 sent (HTTP 200 134792ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134350ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -256,39 +263,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "708 jobs from Gmail alerts (last 5 days)"
+        "msg": "711 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Voice AI Builder/Engineer"
+        "msg": "post 4497705815: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer III"
+        "msg": "skipped (on-site/hybrid): Junior Mobile Developer (m/w/d) 55.000€"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Integration Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer II, iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Software Benchmark Engineer (Remote)"
+        "msg": "skipped (title): Senior Software Engineer, iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Full-Stack Engineer (Azure & AI)"
+        "msg": "skipped (title): Sr. iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498566371: HTTP 429"
+        "msg": "skipped (title): Senior Software Engineer (iOS)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Software Engineer (iOS) - AI Shopping Assistant"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer - BeReal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Software Engineer (Android) - AI Shopping Assistant"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer — React Native"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer & Scrum Master"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (7+ years required): Desktop Software Engineer II"
       },
       {
         "step": "verify",
-        "msg": "3 of 8 new LinkedIn jobs added"
+        "msg": "6 of 17 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -296,31 +327,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (44709)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Full-Stack Engineer Graduate (Corporate Service System - Frontend) - 2027 Sta"
+        "msg": "skipped (not in English or Arabic): クライアントサイドエンジニア"
       },
       {
         "step": "filter",
-        "msg": "skipped (messaging/social/email bot (not an app)): Instagram/Facebook Cat Audience Scraper"
+        "msg": "skipped (not an app or AI agent project): DEVELOPPEUR MOBILE IOS H/F"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): DEVELOPPEUR MOBILE ANDROID H/F"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): تصميم UI/UX لتطبيق موحد لمحلات قطع الغيار وكراجات السيارات ولوحة تحكم إدارية"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 2 to judge"
+        "msg": "1 new Freelancer projects added, 5 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
+        "msg": "Amman hour 16: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
