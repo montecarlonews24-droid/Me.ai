@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:26:13.772Z",
+  "generatedAt": "2026-12-05T11:25:42.216Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -57,34 +57,25 @@
       "prime": false,
       "foundAt": "2026-12-02T13:26:18.163Z",
       "fresh": false
-    },
-    {
-      "title": "خبير في سياسات Google Play لدية خبرة في استعادة الحسابات الموقوفة",
-      "url": "https://mostaql.com/project/1296583",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع أبحث عن مستقل/خبير متمكن من سياسات Google Play ولديه خبرة سابقة في التعامل مع الحسابات الموقوفة (Appeals & Manual Reviews)، لمساعدتي في استعادة لحساب مطور تم إغلاقه نهائياً منذ أكثر من سنة. بسبب مشكلة قامت",
-      "fit": 7,
-      "why": {
-        "ar": "المشروع يتعلق بسياسات Google Play واستعادة الحسابات الموقوفة، وموه لديه خبرة في التعامل مع سياسات المتجر ورفع التطبيقات وحل مشاكلها.",
-        "en": "The project is about Google Play policies and suspended accounts, which aligns with Moe's work with Google Play publishing and rejection fixes."
-      },
-      "watch": {
-        "ar": "تأكد من تفاصيل سبب الإغلاق الأصلي وهل يمكن تقديم استئناف ناجح، وتذكر عدم وضع أي روابط في مستقل.",
-        "en": "Check the exact reason for the suspension and whether an appeal is feasible. Remember: no links on Mostaql."
-      },
-      "proposal": "أهلاً بك، استرجاع الحسابات الموقوفة على Google Play والتعامل مع سياسات المتجر والمراجعات اليدوية يتطلب معرفة دقيقة بالسياسات والإجراءات المطلوبة. لقد قمت بنشر وإدارة عدة تطبيقات على المتجر بنفسي، مثل تطبيق الأذكار Islam Rising وتطبيق الأخبار Peace & Conflict 24. أستطيع مساعدتك في مراجعة حالة الحساب وتقديم طلب الاستئناف بالأدلة المتاحة لديك. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. ما هي المشكلة المحددة أو الرسالة التي أرسلتها جوجل عند الإغلاق النهائي؟",
-      "prime": false,
-      "foundAt": "2026-12-02T09:30:59.477Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "برمجة تطبيق جوال لمتابعة الوزن خلال العلاج بدواء mounjaro / wegovy",
+      "url": "https://mostaql.com/project/1297191",
+      "reason": {
+        "ar": "المشروع يطلب عملاً بـ Flutter أو تطوير التطبيق لمنصتي أندرويد وIOS عبر كود واحد، بينما مو يعتمد تقنيات أخرى ويقدم حل الشراكة لنظام آيوس.",
+        "en": "The project asks for Flutter or multi-platform code, while Moe builds native Android or hybrid webviews and collaborates with an iOS partner for Apple apps."
+      }
+    },
+    {
+      "title": "Android Software Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4438262964/",
+      "reason": {
+        "ar": "الوظيفة تتطلب حضوراً هجينياً (Hybrid) للعمل في مكتب الشركة بمدينة دبلن في إيرلندا، بينما مو يعمل عن بعد فقط من منزله.",
+        "en": "The job requires hybrid in-office work in Dublin, Ireland, while Moe works strictly remotely from home."
+      }
+    },
     {
       "title": "React Developer",
       "url": "https://www.linkedin.com/jobs/view/4498860372/",
@@ -201,7 +192,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -213,7 +204,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (358 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (369 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 52 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -229,27 +220,35 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 162559ch 30 links; HTTP 200 160113ch 28 links; HTTP 200 164621ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 1 sent (HTTP 200 162504ch 30 links; HTTP 200 160116ch 28 links; HTTP 200 164332ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "30 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 21 (start 11, worker 4, push 3, open 3), longest gap 109 min, last less than an hour ago (start, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 03:22*start 04:34*startz 04:34*workerz 06:23*workerz 06:52*start 07:31*push 08:11*start 08:31*startz 08:35*start 08:35*open 08:35*open 08:43*worker 08:44*open 09:20*startz! 09:33*startz! 10:24*pushz 10:53*pushz 11:34*startz 12:26*workerz 13:03*startz 14:13*startz!"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 09:20 🟢 مشروع جديد على Freelancer || 09:33 🔵 مشروع تطبيق جديد على مستقل || 14:13 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134139ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 1 sent (HTTP 200 134792ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -257,47 +256,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "710 jobs from Gmail alerts (last 5 days)"
+        "msg": "708 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Java React Full Stack Developer : Vancouver, Canada ( Onsite and F2F interview)"
+        "msg": "skipped (6+ years required): Voice AI Builder/Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Engineer"
+        "msg": "skipped (3+ years required): Software Engineer III"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497542438: HTTP 429"
+        "msg": "skipped (title): Senior Integration Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Developer"
+        "msg": "skipped (closed): Software Benchmark Engineer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer (In-Person Interview)"
+        "msg": "skipped (title): Lead Full-Stack Engineer (Azure & AI)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (7+ years required): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498801197: HTTP 429"
+        "msg": "post 4498566371: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "5 of 11 new LinkedIn jobs added"
+        "msg": "3 of 8 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -305,23 +296,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
+        "msg": "skipped (not an app or AI agent project): AI Engineer (44709)"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Full-Stack Engineer Graduate (Corporate Service System - Frontend) - 2027 Sta"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (messaging/social/email bot (not an app)): Instagram/Facebook Cat Audience Scraper"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
