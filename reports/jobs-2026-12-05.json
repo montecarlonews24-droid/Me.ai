@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:24:25.409Z",
-  "model": "",
+  "generatedAt": "2026-12-05T05:27:24.648Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 3 open leads from the last 3 days."
@@ -86,6 +86,46 @@
   ],
   "rejected": [
     {
+      "title": "Full-Page Questionnaire Screenshot Capture",
+      "url": "https://www.freelancer.com/projects/content-verification/Full-Page-Questionnaire-Screenshot",
+      "reason": {
+        "ar": "المهمة تتعلق باختبار التطبيقات والتقاط لقطات الشاشة وجمع البيانات، وليس بناء تطبيق أندرويد أو ميزة ذكاء اصطناعي.",
+        "en": "The task is related to app testing, screenshot capture, and data collection, not building an Android app or AI feature."
+      }
+    },
+    {
+      "title": "Travel App UGC Boost",
+      "url": "https://www.freelancer.com/projects/tiktok/Travel-App-UGC-Boost",
+      "reason": {
+        "ar": "المهمة تتعلق بإنشاء فيديوهات تيك توك ومحتوى ترويجي (تسويق وخدمات فيديو)، وليست تطوير تطبيقات.",
+        "en": "The task is related to creating TikTok videos and promotional content (marketing and video services), not app development."
+      }
+    },
+    {
+      "title": "Agentic AI Engineer -Mandatory LCAE",
+      "url": "https://www.linkedin.com/jobs/view/4498548291/",
+      "reason": {
+        "ar": "وظيفة بدوام كامل تتطلب شهادة رسمية محددة (LCAE) وخبرة واسعة وأدوات مثل LangGraph و Deep Agents.",
+        "en": "Full-time job requiring a specific mandatory certification (LCAE) and deep experience with LangGraph and Deep Agents."
+      }
+    },
+    {
+      "title": "AI Agent Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4498585494/",
+      "reason": {
+        "ar": "وظيفة بدوام كامل في شركة في فنلندا لتطوير منصات ذكاء اصطناعي مؤسسية باستخدام بيئات Azure و MCP.",
+        "en": "Full-time job in Finland for developing enterprise AI platforms using Azure and MCP environments."
+      }
+    },
+    {
+      "title": "AI First Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4486532177/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لمهندس أندرويد في كندا ضمن فريق وكود أساسي ضخم لشركة كبيرة.",
+        "en": "Full-time Android engineer role in Canada within a large company's existing codebase and team."
+      }
+    },
+    {
       "title": "Junior Mobile App Entwickler (m/w/d) 60.000€",
       "url": "https://www.linkedin.com/jobs/view/4498559133/",
       "reason": {
@@ -113,7 +153,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -125,7 +165,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (189 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 100 skipped: not app/AI work, 44 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (246 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 37 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -141,7 +181,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161877ch 29 links; HTTP 200 156292ch 27 links; HTTP 200 163207ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 161874ch 29 links; HTTP 200 156292ch 27 links; HTTP 200 163207ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -153,19 +193,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 30 (open 7, push 9, worker 3, start 11), longest gap 109 min, last less than an hour ago (worker, v2.0.6)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 20:33*startz 20:35*open 20:35*open 20:35*start 20:37*open 21:18*pushz 22:13*startz 22:53*pushz! 23:13*startz 23:15*startz 23:23*pushz 23:25*startz 23:29*pushz 23:31*startz 23:32*pushz 23:34*startz 23:42*pushz! 23:43*open 00:31*pushz 02:00*startz! 03:22*start 04:34*startz 04:34*workerz 06:23*workerz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 19:44 🟢 مشروع جديد على Freelancer || 19:44 🔵 مشروع تطبيق جديد على مستقل || 22:53 🟢 مشروع جديد على Freelancer || 23:42 🔵 مشروع تطبيق جديد على مستقل || 02:00 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133989ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134680ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -177,15 +209,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "694 jobs from Gmail alerts (last 5 days)"
+        "msg": "703 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Artificial Intelligence"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (TalenTown İnsan Kaynakları - İşe Alım Ajansı)): AI Platform Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (15+ years required): Software Engineer II – AI Infrastructure - Intelligence & Personalisation"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (6+ years required): Voice AI Technical Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4496114349: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, OIG"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Backend & Distributed Systems (REMOTE)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Developer – Enterprise Microservices and API Systems"
       },
       {
         "step": "verify",
-        "msg": "1 of 1 new LinkedIn jobs added"
+        "msg": "11 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -193,15 +261,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): SW Development Engineer 2"
+        "msg": "skipped (not in English or Arabic): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Développeur Android Kotlin Multiplatform (KMP) (H/F)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Intern, Software Engineer [PDMS-D&M-GDSIMENG]"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI-Native Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack AI Product Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Softwareentwickler KI und Voice (m/w/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer II"
+      },
+      {
+        "step": "filter",
+        "msg": "8 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "2 new Freelancer projects added, 5 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 8: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
