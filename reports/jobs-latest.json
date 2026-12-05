@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-04T22:24:21.893Z",
+  "generatedAt": "2026-12-05T00:24:33.023Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -86,6 +86,14 @@
   ],
   "rejected": [
     {
+      "title": "تطوير تطبيق محفظة إلكترونية ونظام حوالات وخدمات مالية",
+      "url": "https://mostaql.com/project/1297142",
+      "reason": {
+        "ar": "المشروع يتطلب تقنيات لا يستخدمها Moe مثل Flutter و Laravel/Node.js مع PostgreSQL، بالإضافة إلى نظام محاسبي معقد (Double-Entry Ledger) ومحفظة إلكترونية شاملة تتجاوز النطاق البسيط.",
+        "en": "The project requires technologies Moe does not use (Flutter, Laravel/Node.js, PostgreSQL) and involves a complex accounting and digital wallet system beyond his solo app development scope."
+      }
+    },
+    {
       "title": "تنسيق اختبار مغلق للعبة وتطبيق على Google Play",
       "url": "https://mostaql.com/project/1297120",
       "reason": {
@@ -109,7 +117,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (199 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 64 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (178 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 84 skipped: not app/AI work, 52 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -125,11 +133,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 0 sent (HTTP 200 161793ch 29 links; HTTP 200 152614ch 26 links; HTTP 200 162922ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161871ch 29 links; HTTP 200 156289ch 27 links; HTTP 200 163199ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "31 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -137,11 +145,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 33 (start 12, push 11, open 9, worker 1), longest gap 89 min, last less than an hour ago (start, v2.0.6)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 19:44*open! 19:44*open 19:44*worker 20:33*startz 20:35*open 20:35*open 20:35*start 20:37*open 21:18*pushz 22:13*startz 22:53*pushz! 23:13*startz 23:15*startz 23:23*pushz 23:25*startz 23:29*pushz 23:31*startz 23:32*pushz 23:34*startz 23:42*pushz! 23:43*open 00:31*pushz 02:00*startz! 03:22*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 19:44 🟢 مشروع جديد على Freelancer || 19:44 🔵 مشروع تطبيق جديد على مستقل || 22:53 🟢 مشروع جديد على Freelancer || 23:42 🔵 مشروع تطبيق جديد على مستقل || 02:00 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134482ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133739ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -153,15 +169,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "687 jobs from Gmail alerts (last 5 days)"
+        "msg": "689 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "2 of 2 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -169,19 +185,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (sales/project-management/operations (not development)): Commission-Based Appointment Setter / SDR – B2B Agency (Physical Device Farm) – "
+        "msg": "skipped (not an app or AI agent project): Software Engineer – Defence & Emerging Technologies"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Graduate (Solution Engineer)"
+      },
+      {
+        "step": "filter",
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 1: active market americas, 0 prime leads"
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
