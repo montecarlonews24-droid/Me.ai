@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T05:27:24.648Z",
+  "generatedAt": "2026-12-05T07:25:40.737Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -86,6 +86,22 @@
   ],
   "rejected": [
     {
+      "title": "برمجة منصة وتطبيقات متكاملة لحجز تذاكر الطيران عبر APIs محلية وعالمية",
+      "url": "https://mostaql.com/project/1297149",
+      "reason": {
+        "ar": "المشروع عبارة عن منصة حجز طيران ضخمة ومعقدة تتطلب تكامل مع GDS / NDC و APIs متعددة ونظام لوحة تحكم ودفع، وهو أكبر بكثير من حجم المشاريع الفردية التي ينفذها مو.",
+        "en": "The project is a massive and complex flight booking platform requiring GDS/NDC integrations, multi-vendor architecture, and payment systems, which is far beyond the scope of a solo developer."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4495313038/",
+      "reason": {
+        "ar": "الوظيفة تتطلب العمل الحضوري أو الهجين في أمستردام (هولندا)، بينما يعمل مو عن بعد فقط من منزله.",
+        "en": "The job requires on-site or hybrid work in Amsterdam, whereas Moe works remotely from home only."
+      }
+    },
+    {
       "title": "Full-Page Questionnaire Screenshot Capture",
       "url": "https://www.freelancer.com/projects/content-verification/Full-Page-Questionnaire-Screenshot",
       "reason": {
@@ -153,7 +169,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -165,7 +181,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (246 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (327 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 46 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -181,23 +197,31 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 161874ch 29 links; HTTP 200 156292ch 27 links; HTTP 200 163207ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 161998ch 30 links; HTTP 200 160113ch 28 links; HTTP 200 164391ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "30 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 29 (push 8, start 14, open 4, worker 3), longest gap 109 min, last less than an hour ago (push, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 23:29*pushz 23:31*startz 23:32*pushz 23:34*startz 23:42*pushz! 23:43*open 00:31*pushz 02:00*startz! 03:22*start 04:34*startz 04:34*workerz 06:23*workerz 06:52*start 07:31*push 08:11*start 08:31*startz 08:35*start 08:35*open 08:35*open 08:43*worker 08:44*open 09:20*startz! 09:33*startz! 10:24*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 22:53 🟢 مشروع جديد على Freelancer || 23:42 🔵 مشروع تطبيق جديد على مستقل || 02:00 🔵 مشروع تطبيق جديد على مستقل || 09:20 🟢 مشروع جديد على Freelancer || 09:33 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134680ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134253ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -209,51 +233,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "703 jobs from Gmail alerts (last 5 days)"
+        "msg": "705 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Artificial Intelligence"
+        "msg": "skipped (on-site/hybrid): Backend Full Stack Developer (Java/Angular/React)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (TalenTown İnsan Kaynakları - İşe Alım Ajansı)): AI Platform Engineer"
+        "msg": "skipped (4+ years required): AI & Automation Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (15+ years required): Software Engineer II – AI Infrastructure - Intelligence & Personalisation"
+        "msg": "skipped (title): JR and SR AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer"
+        "msg": "skipped (title): JR and SR AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Voice AI Technical Engineer"
+        "msg": "skipped (title): Principal Developer - AI"
       },
       {
         "step": "linkedin",
-        "msg": "post 4496114349: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Engineer I - AI and Agentics"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, OIG"
+        "msg": "skipped (on-site/hybrid): Advanced AI Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Backend & Distributed Systems (REMOTE)"
+        "msg": "skipped (5+ years required): AI Engineer (Bay Area - United States)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Developer – Enterprise Microservices and API Systems"
+        "msg": "skipped (5+ years required): Agentic AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "11 of 19 new LinkedIn jobs added"
+        "msg": "3 of 12 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -261,51 +285,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (AI)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android Kotlin Multiplatform (KMP) (H/F)"
+        "msg": "skipped (not an app or AI agent project): Engineer - Fulfilment"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Intern, Software Engineer [PDMS-D&M-GDSIMENG]"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI-Native Software Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack AI Product Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Softwareentwickler KI und Voice (m/w/d)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II"
-      },
-      {
-        "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 8: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
