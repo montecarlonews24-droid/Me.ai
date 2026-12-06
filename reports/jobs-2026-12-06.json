@@ -1,13 +1,41 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T17:20:05.541Z",
-  "model": "",
+  "generatedAt": "2026-12-06T19:25:40.986Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
+    "ar": "تم فحص الروابط وتبين وجود مشروع واحد مناسب لمتطلبات عمل Moe، بينما تم رفض بقية الروابط بسبب الحاجة لعمل حضوري أو عدم مطابقتها للشروط.",
+    "en": "Leads were reviewed, resulting in one suitable project while others were rejected due to on-site requirements or mismatches."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "Google Play Closed Testing Support",
+      "url": "https://www.freelancer.com/projects/mobile-app-testing/Google-Play-Closed-Testing-Support",
+      "platform": "Freelancer",
+      "market": "",
+      "country": "",
+      "budget": "10-30 USD",
+      "posted": "1 hours ago",
+      "proposals": "10",
+      "flId": 40853365,
+      "postedAt": 1796581298,
+      "bidsAt": "2026-12-06T19:24:03.209Z",
+      "language": "en",
+      "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
+      "fit": 7,
+      "why": {
+        "ar": "المشروع يطلب اختبارات مغلقة لتطبيقات أندرويد على متجر جوجل بلاي قبل النشر، وهو ما يقع ضمن الخدمات التي يقدمها Moe.",
+        "en": "The project asks for Android closed testing support on Google Play before publishing, which matches Moe's services."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل المتطلبات وعدد الحسابات المطلوبة للاختبار لتقديم العرض بدقة.",
+        "en": "Check the exact testing requirements and number of tester accounts needed."
+      },
+      "proposal": "Hello! I can help you set up and run the closed testing process for your Android apps to meet all Google Play requirements smoothly. I build Android apps using AI-assisted development and handle publishing requirements. For reference, I currently have four live apps on Google Play, including Islam Rising and SCANIQ, plus a native Kotlin app called Flicker currently in closed testing. You can try my live apps here:\nhttps://play.google.com/store/apps/developer?id=MonteCarlo+News24\nCould you share how many testers and days are required for this closed test?",
+      "prime": false,
+      "foundAt": "2026-12-06T19:25:40.985Z",
+      "fresh": true
+    },
     {
       "title": "تحويل كتاب Oxford Oil& gas for careerإلى تطبيق تعليمي تفاعلي احترافي وذي قيمة",
       "url": "https://mostaql.com/project/1297261",
@@ -60,6 +88,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "تطبيق توصيل مشاوير للركاب ووتطبيق للكباتن وداش بورد",
+      "url": "https://mostaql.com/project/1297483",
+      "reason": {
+        "ar": "المشروع يتطلب نظام تكنولوجي معقد يتضمن خادم NestJS و قاعدة بيانات PostgreSQL و React Native للعديد من التطبيقات، وهو نطاق أوسع بكثير من إمكانيات مطور واحد يعمل بمفرده على أندرويد بالذكاء الاصطناعي.",
+        "en": "The project requires a complex stack including NestJS, PostgreSQL, and React Native for multiple apps, which exceeds Moe's solo Android and AI-assisted development scope."
+      }
+    },
+    {
+      "title": "Software Engineer, Android, Level 4",
+      "url": "https://www.linkedin.com/jobs/view/4475060201/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة Snap Inc تتطلب العمل في المكتب 4 أيام على الأقل أسبوعياً (Default Together policy) وليست عن بعد.",
+        "en": "Full-time job at Snap Inc requiring 4+ days per week in the office, not remote."
+      }
+    },
+    {
+      "title": "Software Engineer, Android, Level 4",
+      "url": "https://www.linkedin.com/jobs/view/4475045843/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة Snap Inc تتطلب العمل في المكتب 4 أيام على الأقل أسبوعياً وليست عن بعد.",
+        "en": "Full-time job at Snap Inc requiring 4+ days per week in the office, not remote."
+      }
+    },
     {
       "title": "Agentic AI Engineer-remote",
       "url": "https://www.linkedin.com/jobs/view/4493375311/",
@@ -264,7 +316,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -276,7 +328,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (328 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 76 skipped: not app/AI work, 58 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (330 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 49 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -292,55 +344,59 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 163603ch 26 links; HTTP 200 161104ch 28 links; HTTP 200 163261ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 1 sent (HTTP 200 163892ch 26 links; HTTP 200 160163ch 28 links; HTTP 200 165754ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "31 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 20, push 16, worker 2, open 2), longest gap 60 min, last less than an hour ago (start, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 15:12*pushz 15:14*startz 15:22*pushz 15:23*startz 15:28*pushz 15:30*startz 15:31*pushz 15:33*startz 15:40*workerz 15:41*pushz 15:43*startz 15:51*pushz 15:53*startz 16:01*pushz 16:03*open 16:03*start 16:05*open 16:40*pushz 17:20*start 17:27*start 17:38*start 18:13*pushz 19:13*startz 20:03*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134397ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 134620ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "642 jobs from Gmail alerts (last 5 days)"
+        "msg": "655 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Backend Engineer"
+        "msg": "post 4497778944: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Back End Developer"
+        "msg": "skipped (on-site/hybrid): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
       },
       {
         "step": "verify",
-        "msg": "1 of 3 new LinkedIn jobs added"
+        "msg": "10 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -348,15 +404,59 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Back End Developer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer - Open Source Contributions (Remote)"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Java Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Specialist (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Freelance Software Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (web-only (not Android)): مطلوب موقع او تطبيق"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (web-only (not Android)): مطلوب مبرمج مستقل محترف لتطوير تطبيق مرمرك وإنشاء موقع إلكتروني متكامل مرتبط به"
+      },
+      {
+        "step": "filter",
+        "msg": "10 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 22: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
