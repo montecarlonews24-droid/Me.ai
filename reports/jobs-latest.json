@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T04:28:35.958Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-06T06:25:33.493Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 2 open leads from the last 3 days."
@@ -128,7 +128,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -140,7 +140,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work, 60 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (291 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 74 skipped: not app/AI work, 56 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -156,7 +156,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 163474ch 28 links; HTTP 200 161104ch 28 links; HTTP 200 164130ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 163476ch 28 links; HTTP 200 161104ch 28 links; HTTP 200 164129ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -168,11 +168,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 24 (start 12, open 7, push 5), longest gap 188 min, last less than an hour ago (start, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 21:35*start! 21:35*open 22:03*startz 22:43*startz 23:12*startz 23:42*startz 00:12*start 00:12*open 00:12*open 00:12*open 00:12*open 00:12*open 00:41*startz 02:06*push 05:13*pushz 06:02*startz 06:22*pushz 06:52*startz 07:28*push! 08:11*start 08:19*open 08:23*start 08:50*pushz 09:24*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 21:35 🔵 مشروع تطبيق جديد على مستقل || 07:28 🔷 فريلانس جديد على LinkedIn"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135223ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 135121ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -184,51 +192,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "676 jobs from Gmail alerts (last 5 days)"
+        "msg": "677 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498931453: HTTP 429"
+        "msg": "post 4491089342: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Voice AI Engineer -"
+        "msg": "skipped (10+ years required): Integration Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Solution Engineer"
+        "msg": "skipped (on-site/hybrid): Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4482764758: HTTP 429"
+        "msg": "skipped (3+ years required): Software Engineer III - Java/AWS/ MQ connectivity"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497342020: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Agentic Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498915404: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
+        "msg": "skipped (6+ years required): Associate or Vice President Full Stack Engineer"
       },
       {
         "step": "verify",
-        "msg": "5 of 10 new LinkedIn jobs added"
+        "msg": "6 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -236,35 +228,35 @@
       },
       {
         "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Native Software Engineer II, Identity & Trust"
+      },
+      {
+        "step": "filter",
         "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Primary Markets - Full Stack AI Transformation Engineer"
+        "msg": "skipped (not in English or Arabic): AI Engineer - Gen AI"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Loop Engineer"
+        "msg": "skipped (training/consulting (not a delivered app)): Data & AI Consultant"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Loop Engineer"
+        "msg": "skipped (not in English or Arabic): Full-Stack Softwareentwickler Android & .NET (m/w/d)"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer: Internship Opportunities - Ignite Program for People with Dis"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 3 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
