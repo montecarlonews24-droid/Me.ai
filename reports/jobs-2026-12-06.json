@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T08:01:19.233Z",
+  "generatedAt": "2026-12-06T10:29:23.924Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -60,6 +60,38 @@
     }
   ],
   "rejected": [
+    {
+      "title": "منصة تدريب وارشاد مهني ويب و تطبيق هاتف",
+      "url": "https://mostaql.com/project/1292112",
+      "reason": {
+        "ar": "المشروع عبارة عن منصة ويب وتطبيق ضخم جداً وغير مناسب لحجم عمل مستقل يعمل بمفرده من الهاتف.",
+        "en": "The project is a massive web and mobile platform, unsuitable for an independent solo maker working from a phone."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4498967441/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة (Full-time) وليست مشروع عمل حر أو عقد مستقل.",
+        "en": "Full-time company job, not a freelance project or independent contract."
+      }
+    },
+    {
+      "title": "Enterprise AI Agent Development Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4472347732/",
+      "reason": {
+        "ar": "وظيفة دوام كامل وليست مشروع عمل حر أو عقد مستقل.",
+        "en": "Full-time job, not a freelance project or independent contract."
+      }
+    },
+    {
+      "title": "Mobile Application Developer",
+      "url": "https://www.linkedin.com/jobs/view/4497737994/",
+      "reason": {
+        "ar": "وظيفة دوام كامل تتطلب العمل داخل فريق وتذكر تقنيات مثل Flutter و React Native التي لا يستخدمها.",
+        "en": "Full-time job requiring team work and mentioning Flutter or React Native which he does not use."
+      }
+    },
     {
       "title": "Student Motivation App & Book",
       "url": "https://www.freelancer.com/projects/app-development/Student-Motivation-App-Book",
@@ -168,7 +200,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -180,7 +212,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (265 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 68 skipped: not app/AI work, 54 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (291 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 44 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -196,7 +228,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 164973ch 26 links; HTTP 200 161101ch 28 links; HTTP 200 163749ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 164517ch 26 links; HTTP 200 161102ch 28 links; HTTP 200 163740ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -204,19 +236,27 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (start 18, push 18, open 2, worker 2), longest gap 53 min, last less than an hour ago (push, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 11:34*pushz 11:35*startz 11:44*pushz 11:45*startz 11:54*pushz 11:55*startz 12:03*pushz 12:05*startz 12:13*pushz 12:15*startz 12:24*pushz 12:26*startz 12:30*workerz 12:34*pushz 12:36*startz 12:44*pushz 12:46*startz 12:53*pushz 12:55*startz 13:03*pushz 13:04*start 13:13*pushz 13:15*startz 13:23*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 07:28 🔷 فريلانس جديد على LinkedIn || 10:16 🔵 مشروع تطبيق جديد على مستقل || 11:15 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135165ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134392ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -224,79 +264,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "668 jobs from Gmail alerts (last 5 days)"
+        "msg": "662 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI Agent Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497750106: HTTP 429"
+        "msg": "post 4434826469: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4466330223: HTTP 429"
+        "msg": "post 4498936341: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Product Software Engineer - AI"
+        "msg": "skipped (US-based full-time (needs US residence)): iOS Developer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4454801655: HTTP 429"
+        "msg": "post 4347668318: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff software engineer, AI product"
+        "msg": "skipped (on-site/hybrid): AI agent builder"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI/ML Engineer – LLM & Generative AI"
+        "msg": "skipped (5+ years required): AI Transformation Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Python Developer for Map Management"
+        "msg": "skipped (US-based full-time (needs US residence)): Agentic Forward Deployed Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full-Stack Developer, Agent Evaluation Platform"
+        "msg": "post 4472347732: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack AI Engineer"
+        "msg": "skipped (title): Senior Agentic AI Engineer — Healthcare AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Ingénieur(e) senior en IA appliquée"
+        "msg": "skipped (title): Senior Agentic AI Engineer — Healthcare AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI Developer"
+        "msg": "skipped (title): Senior Lead Software Engineer - Python - AI/LLM"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Agentic AI Software Backend & Platform Engineer"
+        "msg": "skipped (title): Principal, AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): AI & Agentic Engineer, Senior"
+        "msg": "skipped (US-based full-time (needs US residence)): AI/ML Engineer (sign-on bonus eligible)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498950147: HTTP 429"
+        "msg": "skipped (title): Applied AI ML Lead - Machine Learning Engineer - Agentic Commerce"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer – AI Native"
+        "msg": "skipped (title): Senior AI Engineer (Hybrid)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Engineer"
+        "msg": "skipped (title): Senior AI & Machine Learning Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Conseiller(ère) principal(e)- Ingénierie IA"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff AI Platform Developer [590]"
       },
       {
         "step": "verify",
-        "msg": "12 of 24 new LinkedIn jobs added"
+        "msg": "10 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -304,59 +356,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer: Python, PyTorch & MLOps | B2B SaaS | Sydney | 5 Days "
+        "msg": "skipped (not an app or AI agent project): Analyst"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Applied AI Engineer: AI Agents, Evals & TypeScript | SaaS Platform | Sydney | 5 "
+        "msg": "skipped (not an app or AI agent project): AI Loop Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): DÉVELOPPEUR / INGÉNIEUR IA GÉNÉRATIVE"
+        "msg": "skipped (not an app or AI agent project): Software Engineer - AI enablement"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Software Developer (Mid-level) - TS/SCI with Polygraph"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Developer"
+        "msg": "skipped (not an app or AI agent project): Captcha Solver Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Azure Engineer (Integrations)"
+        "msg": "skipped (not an app or AI agent project): Software Engineering Student"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Engineer"
+        "msg": "skipped (not an app or AI agent project): iOS Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Core Java Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineering Intern - Applications, Infotainment & Mobile (May - Decembe"
-      },
-      {
-        "step": "filter",
-        "msg": "10 skipped by the app-only filter"
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
