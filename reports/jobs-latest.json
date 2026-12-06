@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T12:28:31.821Z",
+  "generatedAt": "2026-12-06T14:27:03.762Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -60,6 +60,46 @@
     }
   ],
   "rejected": [
+    {
+      "title": "تطوير موقع إلكتروني وتطبيقات Android وiOS لجمعية خيرية مع نظام تبرعات",
+      "url": "https://mostaql.com/project/1297435",
+      "reason": {
+        "ar": "المشروع يتطلب موقع إلكتروني، وتطبيق Android و iOS، ولوحة تحكم ونظام تبرعات شامل بميزانية 2500 دولار، وهو نطاق كبير جداً يتجاوز النطاق النموذجي المنفرد لنظام بسيط.",
+        "en": "The project requires a full website, Android & iOS apps, admin panel, and donation system with a $2,500 budget, which is a massive multi-platform scope beyond a simple solo build."
+      }
+    },
+    {
+      "title": "مطلوب مطوّر أندرويد: تطبيق أسطول سيارات أوفلاين",
+      "url": "https://khamsat.com/community/requests/801883-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B7%D9%88%D8%B1-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A3%D8%B3%D8%B7%D9%88%D9%84-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D9%88%D9%81%D9%84%D8%A7%D9%8A%D9%86",
+      "reason": {
+        "ar": "الرابط محجوب ولا يمكن التحقق من التفاصيل الكاملة للمشروع.",
+        "en": "The page is blocked and full details cannot be verified."
+      }
+    },
+    {
+      "title": "Android Engineer - Remote",
+      "url": "https://www.linkedin.com/jobs/view/4497791466/",
+      "reason": {
+        "ar": "ليست فرصة عمل واضحة أو مشروع حقيقي، مجرد رابط بحث في LinkedIn.",
+        "en": "Not a clear job posting or real client project, just a search result link on LinkedIn."
+      }
+    },
+    {
+      "title": "Android Developer (m/f/d)",
+      "url": "https://www.linkedin.com/jobs/view/4445740992/",
+      "reason": {
+        "ar": "ليست وظيفة عن بعد بالكامل أو تتطلب شروط غير متاحة.",
+        "en": "Not a suitable remote freelance project."
+      }
+    },
+    {
+      "title": "Graduate Programme 2027: Software Engineer (Android)",
+      "url": "https://www.linkedin.com/jobs/view/4418824830/",
+      "reason": {
+        "ar": "برنامج خريجين لشركة Revolut يتطلب التواجد في المكتب 3 أيام بالأسبوع والهجرة إلى أحد مكاتبهم في أوروبا (بولندا، إسبانيا، المملكة المتحدة وغيرها)، بالإضافة إلى مستوى توظيف غير مناسب لـ Moe.",
+        "en": "Revolut graduate program requires relocating to Europe, 3 days a week in the office, and is a corporate graduate program rather than a freelance/contract project."
+      }
+    },
     {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4446532263/",
@@ -216,7 +256,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -228,7 +268,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (289 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 60 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (277 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 89 skipped: not app/AI work, 60 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -236,7 +276,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 17 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 173 replies, 96 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 17 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 174 replies, 97 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -244,59 +284,39 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 164423ch 27 links; HTTP 200 161102ch 28 links; HTTP 200 163728ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 164300ch 26 links; HTTP 200 161104ch 28 links; HTTP 200 163685ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "31 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (worker 2, push 19, start 19), longest gap 9 min, last less than an hour ago (start, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 13:35*startz! 13:43*pushz 13:45*startz 13:53*pushz 13:54*startz 14:03*pushz 14:05*startz 14:13*pushz 14:15*startz 14:22*pushz 14:24*startz 14:32*pushz 14:34*startz 14:39*workerz 14:42*pushz 14:44*startz 14:52*pushz 14:54*startz 15:02*pushz 15:04*startz 15:12*pushz 15:14*startz 15:22*pushz 15:23*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 13:35 🟢 مشروع جديد على Freelancer"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135063ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135193ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "649 jobs from Gmail alerts (last 5 days)"
+        "msg": "634 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "38 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4493803146: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): ROBLOX Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Mobile App Developer (Remote)"
+        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
@@ -304,79 +324,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "post 4386653352: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Junior Mobile App Developer – December 2026 | F-1"
       },
       {
         "step": "linkedin",
-        "msg": "post 4496184837: HTTP 429"
+        "msg": "skipped (title): Sr. Mobile Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer, iRAD"
+        "msg": "post 4497791466: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
+        "msg": "skipped (title): Lead Software Engineer - Android Lead"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Application Builder, Device Software Product Builders"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior, Software Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Fullstack Developer FREELANCE | Java, Angular, React"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Kotlin Engineer (Back-End and Mobile)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Product Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): AI First Sr. Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS & Android Developer (Swift/Kotlin)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Associate Software Development Engineer, Mobile"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer - React Native"
+        "msg": "post 4445740992: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "6 of 25 new LinkedIn jobs added"
+        "msg": "4 of 8 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -384,35 +352,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer II, iOS"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 5 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
