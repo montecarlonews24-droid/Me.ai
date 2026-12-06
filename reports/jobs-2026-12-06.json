@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:24:49.600Z",
+  "generatedAt": "2026-12-06T04:28:35.958Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -61,6 +61,30 @@
   ],
   "rejected": [
     {
+      "title": "USA ONLY: test a $1.99 App Store subscription on iPhone (32 days, $15)",
+      "url": "https://www.freelancer.com/projects/ios/USA-ONLY-test-App-Store",
+      "reason": {
+        "ar": "مشروع اختبار اشتراكات يتطلب التواجد جسدياً في أمريكا مع حساب أمريكي، وهذا لا يطابق عمل مستقل عن بعد.",
+        "en": "App Store testing lead requiring physical presence in the USA with a US payment method."
+      }
+    },
+    {
+      "title": "USA ONLY: test a $1.99 Google Play subscription on Android (32 days, $15)",
+      "url": "https://www.freelancer.com/projects/mobile-app-testing/USA-ONLY-test-Google-Play",
+      "reason": {
+        "ar": "مشروع اختبار اشتراكات Google Play يتطلب التواجد جسدياً في أمريكا مع حساب أمريكي، ولا يناسب عمل مستقل عن بعد.",
+        "en": "Google Play testing lead requiring physical presence in the USA."
+      }
+    },
+    {
+      "title": "Software Engineer II- Copilot, Agents and Platforms",
+      "url": "https://www.linkedin.com/jobs/view/4498915404/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة كبرى (Microsoft) تتطلب عملاً تنافسياً بدوام كامل في المكتب أو مهندساً بخبرات واسعة، وليس مشروعاً حراً.",
+        "en": "Full-time software engineer role at a major corporation, not a freelance project."
+      }
+    },
+    {
       "title": "Cybersecurity Engineer and Remote Tello eSIM Activation Support",
       "url": "https://www.freelancer.com/projects/technical-support/Cybersecurity-Engineer-Remote-Tello-eSIM",
       "reason": {
@@ -104,7 +128,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -116,7 +140,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (247 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 96 skipped: not app/AI work, 50 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work, 60 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -132,7 +156,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 67 projects on the lists, 1 sent (HTTP 200 163469ch 28 links; HTTP 200 161101ch 28 links; HTTP 200 164122ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 163474ch 28 links; HTTP 200 161104ch 28 links; HTTP 200 164130ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -144,19 +168,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 27 (push 7, start 11, open 9), longest gap 188 min, last less than an hour ago (push, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 19:34*pushz! 20:14*start! 20:14*open 20:29*push! 20:29*open 20:43*startz! 20:45*open 20:46*start 21:24*pushz 21:35*start! 21:35*open 22:03*startz 22:43*startz 23:12*startz 23:42*startz 00:12*start 00:12*open 00:12*open 00:12*open 00:12*open 00:12*open 00:41*startz 02:06*push 05:13*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 19:34 🟡 طلب جديد على خمسات (+1) || 20:14 🔵 مشروع تطبيق جديد على مستقل || 20:29 💼 1 فرص شغل جديدة || 20:43 🟢 مشروع جديد على Freelancer || 21:35 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 135152ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135223ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -168,23 +184,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "683 jobs from Gmail alerts (last 5 days)"
+        "msg": "676 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+        "msg": "post 4498931453: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+        "msg": "skipped (6+ years required): Voice AI Engineer -"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+        "msg": "skipped (3+ years required): AI Solution Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4482764758: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4497342020: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Agentic Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4498915404: HTTP 429"
       },
       {
         "step": "linkedin",
@@ -192,43 +224,11 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Applied Software Engineer (Android)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer II - Account Mobile"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Product Engineer - iOS/Swift"
+        "msg": "skipped (title): Senior Mobile Developer"
       },
       {
         "step": "verify",
-        "msg": "1 of 14 new LinkedIn jobs added"
+        "msg": "5 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -236,23 +236,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur iOS expérimenté (H/F)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Primary Markets - Full Stack AI Transformation Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Loop Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Loop Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "2 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
