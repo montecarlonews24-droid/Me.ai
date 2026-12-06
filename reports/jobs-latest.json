@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T00:24:20.391Z",
+  "generatedAt": "2026-12-06T02:24:49.600Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -61,6 +61,14 @@
   ],
   "rejected": [
     {
+      "title": "Cybersecurity Engineer and Remote Tello eSIM Activation Support",
+      "url": "https://www.freelancer.com/projects/technical-support/Cybersecurity-Engineer-Remote-Tello-eSIM",
+      "reason": {
+        "ar": "الطلب يتعلق بدعم فني وتفعيل بطاقات eSIM وخطوط هواتف وليس تطوير تطبيق أندرويد أو ميزة ذكاء اصطناعي أو نشر على جوجل بلاي.",
+        "en": "The request is for technical support and eSIM activation, not for building an Android app, AI feature, or Google Play publishing."
+      }
+    },
+    {
       "title": "Software Engineer II, Android Engineering",
       "url": "https://www.linkedin.com/jobs/view/4418934570/",
       "reason": {
@@ -108,7 +116,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (257 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 66 skipped: not app/AI work, 45 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (247 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 96 skipped: not app/AI work, 50 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -116,7 +124,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 16 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 172 replies, 95 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 16 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 173 replies, 96 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -124,7 +132,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 1 sent (HTTP 200 163469ch 28 links; HTTP 200 161101ch 28 links; HTTP 200 164122ch 27 links; )"
+        "msg": "phone relay last read 2 hours ago: 67 projects on the lists, 1 sent (HTTP 200 163469ch 28 links; HTTP 200 161101ch 28 links; HTTP 200 164122ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -132,15 +140,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 27 (push 7, start 11, open 9), longest gap 188 min, last less than an hour ago (push, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 19:34*pushz! 20:14*start! 20:14*open 20:29*push! 20:29*open 20:43*startz! 20:45*open 20:46*start 21:24*pushz 21:35*start! 21:35*open 22:03*startz 22:43*startz 23:12*startz 23:42*startz 00:12*start 00:12*open 00:12*open 00:12*open 00:12*open 00:12*open 00:41*startz 02:06*push 05:13*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 19:34 🟡 طلب جديد على خمسات (+1) || 20:14 🔵 مشروع تطبيق جديد على مستقل || 20:29 💼 1 فرص شغل جديدة || 20:43 🟢 مشروع جديد على Freelancer || 21:35 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 3 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134969ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 135152ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -152,31 +168,67 @@
       },
       {
         "step": "linkedin",
-        "msg": "693 jobs from Gmail alerts (last 5 days)"
+        "msg": "683 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4484482972: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Digital Senior Android Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4418934570: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Haystack)): Android Engineer"
+        "msg": "skipped (title): Senior Mobile Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Applied Software Engineer (Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer II - Account Mobile"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site): iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Product Engineer - iOS/Swift"
       },
       {
         "step": "verify",
-        "msg": "2 of 4 new LinkedIn jobs added"
+        "msg": "1 of 14 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -184,23 +236,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Engineer, Identity"
+        "msg": "skipped (not in English or Arabic): Développeur iOS expérimenté (H/F)"
       },
       {
         "step": "filter",
-        "msg": "skipped (messaging/social/email bot (not an app)): مطلوب مبرمج متخصص في الذكاء الاصطناعي لربط Claude AI مع WhatsApp Business والمتج"
-      },
-      {
-        "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
+        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
