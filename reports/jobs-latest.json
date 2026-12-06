@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T14:27:03.762Z",
+  "generatedAt": "2026-12-06T16:26:08.937Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -60,6 +60,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Agentic AI Engineer-remote",
+      "url": "https://www.linkedin.com/jobs/view/4493375311/",
+      "reason": {
+        "ar": "الوظيفة تتطلب تدريب نماذج الشبكات العصبية والتعلم الآلي واستخدام أطر عمل مثل PyTorch وTensorFlow، وهو ما لا يقدمه موه.",
+        "en": "The role requires training neural network models, machine learning, and frameworks like PyTorch and TensorFlow, which Moe does not do."
+      }
+    },
     {
       "title": "تطوير موقع إلكتروني وتطبيقات Android وiOS لجمعية خيرية مع نظام تبرعات",
       "url": "https://mostaql.com/project/1297435",
@@ -256,7 +264,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -268,7 +276,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (277 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 89 skipped: not app/AI work, 60 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 66 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -276,7 +284,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 17 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 174 replies, 97 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 174 replies, 97 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -284,7 +292,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 164300ch 26 links; HTTP 200 161104ch 28 links; HTTP 200 163685ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 0 sent (HTTP 200 163845ch 26 links; HTTP 200 161104ch 28 links; HTTP 200 163268ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -296,11 +304,15 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (push 17, start 19, worker 2, open 2), longest gap 60 min, last less than an hour ago (start, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 15:04*startz 15:12*pushz 15:14*startz 15:22*pushz 15:23*startz 15:28*pushz 15:30*startz 15:31*pushz 15:33*startz 15:40*workerz 15:41*pushz 15:43*startz 15:51*pushz 15:53*startz 16:01*pushz 16:03*open 16:03*start 16:05*open 16:40*pushz 17:20*start 17:27*start 17:38*start 18:13*pushz 19:13*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 135193ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134633ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -308,43 +320,47 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "634 jobs from Gmail alerts (last 5 days)"
+        "msg": "639 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): iOS Developer"
+        "msg": "post 4497765313: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Junior Mobile App Developer – December 2026 | F-1"
+        "msg": "skipped (20+ years required): Full Stack Software Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Mobile Engineer, Android"
+        "msg": "skipped (3+ years required): Software Development Engineer, AWS Agentic AI"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497791466: HTTP 429"
+        "msg": "skipped (on-site/hybrid): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer - Android Lead"
+        "msg": "skipped (3+ years required): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4445740992: HTTP 429"
+        "msg": "skipped (5+ years required): AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Generative AI Developer"
       },
       {
         "step": "verify",
-        "msg": "4 of 8 new LinkedIn jobs added"
+        "msg": "5 of 11 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -352,23 +368,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II, iOS"
+        "msg": "skipped (not in English or Arabic): GenAI Engineer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer III, Centerpiece"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer - AI Experiences"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Analyst Programmer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): تصميم UX/UI كامل (Figma) لمنصة جوال وويب لإدارة العقارات المشتركة"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 17: active market americas, 0 prime leads"
+        "msg": "Amman hour 19: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
