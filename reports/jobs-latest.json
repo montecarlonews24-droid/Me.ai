@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T04:28:59.068Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-07T06:26:14.612Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص Leads اليوم، وتم قبول طلب نشر التطبيق على جوجل بلاي بينما رُفضت وظائف الشركات الكبرى التي تطلب دواماً في المكاتب أو شروطاً إضافية.",
-    "en": "Checked today's leads; kept the Google Play publishing request and rejected full-time office-bound corporate jobs."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "أحتاج مطورًا لنشر تطبيقي على Google Play",
@@ -31,7 +31,7 @@
       "proposal": "السلام عليكم، لقد قرأت طلبك بشأن نشر تطبيقك على متجر Google Play. أنا مطور مستقل أستخدم أدوات الذكاء الاصطناعي في مسار التطوير، وسبق لي نشر عدة تطبيقات على المتجر بنجاح مثل تطبيق Islam Rising الذي يستخدمه مستخدمون في 177 دولة. أستطيع مساعدتك في تجهيز ملف المتجر، رفع التطبيق، ومتابعة أي ملاحظات من سياسات جوجل حتى يتم القبول. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل التطبيق جاهز بصيغة AAB أم تحتاج مساعدة في إعداد الحزمة؟",
       "prime": true,
       "foundAt": "2026-12-07T04:28:58.859Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "Google Play Closed Testing Support",
@@ -41,10 +41,10 @@
       "country": "",
       "budget": "10-30 USD",
       "posted": "1 hours ago",
-      "proposals": "19",
+      "proposals": "22",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T04:28:59.068Z",
+      "bidsAt": "2026-12-07T06:26:14.612Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -125,7 +125,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -137,7 +137,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (269 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (305 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 31 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -145,7 +145,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 175 replies, 98 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 176 replies, 99 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -153,7 +153,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162934ch 28 links; HTTP 200 160162ch 28 links; HTTP 200 165739ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 163392ch 28 links; HTTP 200 160162ch 28 links; HTTP 200 166344ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -169,7 +169,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134294ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134361ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -177,47 +177,35 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "657 jobs from Gmail alerts (last 5 days)"
+        "msg": "641 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (mamgo | Talente 🔗 Jobs)): Software Engineer (m/w/d) Java Backend & Android"
+        "msg": "skipped (on-site/hybrid): Platform Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): IT Applications Engineer IV, Java, API, Karate, Quarkus, CI/CD"
+        "msg": "post 4496182932: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
+        "msg": "post 4437315162: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4466386183: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Wealth & Issuing"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior POS Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (emagine)): Android Developer"
+        "msg": "skipped (6+ years required): Software Engineer, Android, Level 5"
       },
       {
         "step": "verify",
-        "msg": "3 of 9 new LinkedIn jobs added"
+        "msg": "4 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -225,23 +213,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Developer (m/f/d) IAM"
+        "msg": "skipped (not an app or AI agent project): Engineer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineering Internship"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Graduate, AWS, 2027 Sydney"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 3 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 1 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 1, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
