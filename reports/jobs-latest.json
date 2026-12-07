@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T01:27:05.049Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-07T03:24:18.713Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 2 open leads from the last 3 days."
@@ -16,10 +16,10 @@
       "country": "",
       "budget": "10-30 USD",
       "posted": "1 hours ago",
-      "proposals": "18",
+      "proposals": "19",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T01:27:05.049Z",
+      "bidsAt": "2026-12-07T03:24:18.713Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -84,7 +84,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -96,7 +96,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (275 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 103 skipped: not app/AI work, 38 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (259 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 94 skipped: not app/AI work, 35 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -112,7 +112,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 1 sent (HTTP 200 162611ch 28 links; HTTP 200 160162ch 28 links; HTTP 200 165732ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 0 sent (HTTP 200 162933ch 28 links; HTTP 200 160162ch 28 links; HTTP 200 165738ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -120,15 +120,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (push 4, start 10), longest gap 122 min, last 1 hours ago (push, v2.0.7)"
+        "msg": "phone checks in last 12h: 10 (start 7, push 3), longest gap 160 min, last less than an hour ago (push, v2.0.7)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 16:40*pushz 17:20*start 17:27*start 17:38*start 18:13*pushz 19:13*startz 20:03*startz 20:53*startz 21:53*pushz! 22:25*startz! 23:32*startz! 00:12*startz 01:31*start 03:32*push"
+        "msg": "times (Amman): 19:13*startz 20:03*startz 20:53*startz 21:53*pushz! 22:25*startz! 23:32*startz! 00:12*startz 01:31*start 03:32*push 06:12*pushz"
       },
       {
         "step": "keeper",
@@ -136,7 +136,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133909ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 134373ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -148,107 +148,23 @@
       },
       {
         "step": "linkedin",
-        "msg": "652 jobs from Gmail alerts (last 5 days)"
+        "msg": "654 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / Australia: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Development Engineer, AWS IAM Identity Center"
+        "msg": "skipped (5+ years required): Full Stack Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Agentic AI Engineer — Healthcare AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal AI Developer, Industry AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): AI Staff Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal AI/ML Engineer – Market Access"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer AI & Agentic Systems"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Lead - AI Engineer - LLM's and Agents"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Lead - AI Engineer - LLM's and Agents"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Developer - Agentic AI Platform"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): GenAI Engineer- R&D and Innovation Center"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer - Agents"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Native Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498986209: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Systems Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer LLM"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Engineer – AI Platform"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Enterprise Knowledge"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Scout Talent)): AI Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Python & AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur.se senior, Développement d’applications IA"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (on-site/hybrid): Java Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 25 new LinkedIn jobs added"
+        "msg": "1 of 3 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -256,31 +172,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
+        "msg": "skipped (not an app or AI agent project): Software Development Graduate, AWS, 2026 Sydney"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Developer - TTMS"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI/ML Engineer, Internal Platforms (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
