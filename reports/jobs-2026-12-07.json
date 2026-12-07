@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T06:26:14.612Z",
-  "model": "",
+  "generatedAt": "2026-12-07T08:24:51.496Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 3 open leads from the last 3 days."
@@ -41,10 +41,10 @@
       "country": "",
       "budget": "10-30 USD",
       "posted": "1 hours ago",
-      "proposals": "22",
+      "proposals": "23",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T06:26:14.612Z",
+      "bidsAt": "2026-12-07T08:24:51.496Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -90,6 +90,46 @@
   ],
   "rejected": [
     {
+      "title": "Stock App Testing Support in GCC",
+      "url": "https://www.freelancer.com/projects/user-experience-research/Stock-App-Testing-Support-GCC",
+      "reason": {
+        "ar": "المشروع عبارة عن اختبار بشري لتطبيق تداول أوراق مالية في الخليج وليس بناء تطبيق أو برمجته.",
+        "en": "The lead is for human user testing of a stock trading app in the GCC, not building an app."
+      }
+    },
+    {
+      "title": "تعديلات على تطبيق UTOW لخدمات الطوارئ ومراجعة الأكواد وتجهيز نسخة نهائية",
+      "url": "https://mostaql.com/project/1297069",
+      "reason": {
+        "ar": "المشروع يطلب مطور Flutter لتعديل تطبيق قائم، وموي لا يعمل بلغة Flutter.",
+        "en": "The project requires a Flutter developer to modify an existing app, and Moe does not use Flutter."
+      }
+    },
+    {
+      "title": "مستشار جودة لإعداد وتطبيق معايير الجودة ومراجعة الإجراءات ووضع خطط التحسين والتطوير",
+      "url": "https://mostaql.com/project/1297429",
+      "reason": {
+        "ar": "المشروع استشارات جودة للمؤسسات التعليمية ولا علاقة له بتطوير التطبيقات.",
+        "en": "The project is about quality consulting for educational institutions, unrelated to app development."
+      }
+    },
+    {
+      "title": "مطلوب خبير في شراء تطبيقات White Label Taxi",
+      "url": "https://mostaql.com/project/1297562",
+      "reason": {
+        "ar": "المشروع استشارة لشراء تطبيق White Label Taxi جاهز، وليس بناء تطبيق جديد.",
+        "en": "The project is seeking advice on buying a White Label Taxi app, not building a custom app."
+      }
+    },
+    {
+      "title": "iOS Developer (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4498971541/",
+      "reason": {
+        "ar": "المشروع خاص بمطور iOS فقط (Swift/UIKit/SwiftUI) بينما موي يطور أندرويد ويدير iOS عبر شريك.",
+        "en": "The project is for a dedicated iOS developer (Swift), while Moe builds Android and delegates iOS to a partner."
+      }
+    },
+    {
       "title": "Software Engineer, Android, Level 4",
       "url": "https://www.linkedin.com/jobs/view/4475047762/",
       "reason": {
@@ -125,7 +165,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -137,7 +177,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (305 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 31 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (357 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 106 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -153,15 +193,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 163392ch 28 links; HTTP 200 160162ch 28 links; HTTP 200 166344ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 162426ch 30 links; HTTP 200 160164ch 28 links; HTTP 200 165289ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "33 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "36 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "3 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -169,7 +209,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134361ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134163ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -181,31 +221,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "641 jobs from Gmail alerts (last 5 days)"
+        "msg": "635 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Platform Engineer"
+        "msg": "skipped (7+ years required): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4496182932: HTTP 429"
+        "msg": "skipped (title): Senior iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4437315162: HTTP 429"
+        "msg": "skipped (title): Sr. IOS Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Software Engineer, Android, Level 5"
+        "msg": "skipped (title): Senior Mobile Engineer (Card & Payment)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer"
       },
       {
         "step": "verify",
-        "msg": "4 of 6 new LinkedIn jobs added"
+        "msg": "2 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -213,27 +257,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Engineer"
+        "msg": "skipped (not an app or AI agent project): Salesforce Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineering Internship"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Graduate, AWS, 2027 Sydney"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 5 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
