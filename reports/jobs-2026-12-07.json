@@ -1,13 +1,38 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T10:27:51.743Z",
+  "generatedAt": "2026-12-07T12:28:12.374Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
+    "ar": "تم فحص Leads اليوم، وتم قبول مشروع مناسب واحد يتطلب تطوير تطبيق ويب وفحص كود تطبيق تم إنشاؤه بالذكاء الاصطناعي، بينما تم رفض بقية الوظائف لكونها دواماً كاملاً أو تتطلب سنوات خبرة طويلة.",
+    "en": "Today's leads were reviewed, accepting one relevant project requiring web and app code review built with AI, while rejecting full-time jobs with high experience requirements."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "فحص واستكمال تطبيق للهاتف اندرويد وابل ولوحة تحكم ويب",
+      "url": "https://mostaql.com/project/1297605",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع مطلوب مبرمج قادر على تطوير تطبيق للهاتف اندرويد وابل ولوحة تحكم ويب المشروع تم عمله بالذكاء الاصطناعي وهو شبه جاهز تقريبا المبرمج عليه يفحص الكود ويضيف بوابات الدفع وغيرها من الاشياء التقنية الاخرى بطاقة ا",
+      "fit": 8,
+      "why": {
+        "ar": "المشروع يطلب فحص كود تطبيق تم إنشاؤه بالذكاء الاصطناعي وإضافات تقنية وبوابات دفع، وهذا يتماشى تماماً مع أسلوب عمل Moe في التطوير بمساعدة الذكاء الاصطناعي.",
+        "en": "The project asks to review and complete an app built with AI and add payment gateways, which matches Moe's AI-assisted development workflow."
+      },
+      "watch": {
+        "ar": "تأكد من نطاق التعديلات المطلوبة على الكود المولد بالذكاء الاصطناعي وبوابات الدفع بدقة قبل الاتفاق النهائي.",
+        "en": "Make sure to clarify the exact scope of required fixes on the AI-generated code and payment gateways before finalizing."
+      },
+      "proposal": "أهلاً بك، اطلعت على مشروعك لفحص الكود واستكمال التطبيق ولوحة الويب التي تم إنشاؤها بالذكاء الاصطناعي. أنا أعمل بتطوير التطبيقات بمساعدة الذكاء الاصطناعي، ويمكنني فحص الكود بالكامل، كشف أي مشاكل محتملة في الأمان أو المعمارية، وربط بوابات الدفع وإعداد التطبيق للإطلاق بشكل سليم.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nما هي بوابات الدفع المحددة التي تود إضافتها وربطها بالتطبيق؟",
+      "prime": false,
+      "foundAt": "2026-12-07T12:28:12.134Z",
+      "fresh": true
+    },
     {
       "title": "أحتاج مطورًا لنشر تطبيقي على Google Play",
       "url": "https://khamsat.com/community/requests/801915-%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%B7%D9%88%D8%B1%D8%A7-%D9%84%D9%86%D8%B4%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D8%B9%D9%84%D9%89-google-play",
@@ -44,7 +69,7 @@
       "proposals": "25",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T10:27:51.743Z",
+      "bidsAt": "2026-12-07T12:28:12.374Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -89,6 +114,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4499229785/",
+      "reason": {
+        "ar": "وظيفة دوام كامل (Full-time) في ألمانيا وتتطلب خبرة مهنية في أندرويد بينما Moe مستقل.",
+        "en": "Full-time job in Germany requiring professional Android experience while Moe is an independent freelancer."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4499255342/",
+      "reason": {
+        "ar": "وظيفة دوام كامل تتطلب 7 سنوات خبرة إجمالية ومواطنة أمريكية.",
+        "en": "Full-time job requiring 7 years of overall experience and US citizenship."
+      }
+    },
+    {
+      "title": "Kotlin Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4499236774/",
+      "reason": {
+        "ar": "مجرد نتيجة بحث عامة (Search result) وليست مشروعاً أو طلباً حقيقياً من عميل.",
+        "en": "Just a search result page, not a real client project or request."
+      }
+    },
     {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4496440255/",
@@ -173,7 +222,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -185,7 +234,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (337 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 31 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (368 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 72 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -193,7 +242,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 176 replies, 99 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 177 replies, 99 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -201,7 +250,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 162423ch 30 links; HTTP 200 156524ch 27 links; HTTP 200 165035ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 161942ch 31 links; HTTP 200 156524ch 27 links; HTTP 200 164771ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -209,19 +258,27 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 19 (push 6, start 12, open 1), longest gap 160 min, last less than an hour ago (start, v2.0.7)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 03:32*push 06:12*pushz 06:42*start! 07:02*start 07:31*push! 07:41*start 08:11*start 09:00*startz 09:26*startz 10:03*pushz 10:53*startz! 11:12*open! 11:12*start 11:34*pushz 12:24*startz 13:27*startz! 14:03*startz 14:51*pushz! 15:11*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 07:31 💼 1 فرص شغل جديدة || 10:53 🔵 مشروع تطبيق جديد على مستقل (+1) || 11:12 🔵 مشروع تطبيق جديد على مستقل || 13:27 🟢 مشروع جديد على Freelancer || 14:51 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133986ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134239ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -229,59 +286,55 @@
       },
       {
         "step": "linkedin",
-        "msg": "624 jobs from Gmail alerts (last 5 days)"
+        "msg": "606 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer - Poland"
+        "msg": "post 4430169446: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (Remote)"
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498984704: HTTP 429"
+        "msg": "skipped (title): Senior Android Engineer, Crypto Expansion"
       },
       {
         "step": "linkedin",
-        "msg": "post 4452569017: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (Executive): Co-Founder & CTO"
+        "msg": "skipped (title): Senior Android Engineer (Kotlin/KMP) - EV Charging - London (hybrid) - Up to £85k + Competitive Bonus"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Mobile Application Developer"
+        "msg": "skipped (title): Lead Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Flutter Developer"
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4496440255: HTTP 429"
+        "msg": "skipped (title): Senior Android Developer (Mission-Critical Push-to-Talk)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III, Mobile (Android), YouTube"
+        "msg": "skipped (title): Senior Software Engineer (all humans) #Java"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498086047: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Scout Talent)): AI Developer"
+        "msg": "post 4499236774: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "5 of 12 new LinkedIn jobs added"
+        "msg": "8 of 16 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -289,35 +342,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): DoD SkillBridge - Honor Role"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Future Commencer Summer Internship Program"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Simulation"
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Software Engineer, Performance Marketing"
+        "msg": "skipped (not in English or Arabic): Mobile Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer (Remote)"
+        "msg": "skipped (not an app or AI agent project): iOS Engineer"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): (Junior) iOS Engineer (m/f/x)"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
