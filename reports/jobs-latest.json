@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T18:26:39.713Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-07T20:25:17.089Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -66,10 +66,10 @@
       "country": "",
       "budget": "10-30 USD",
       "posted": "1 hours ago",
-      "proposals": "26",
+      "proposals": "25",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T18:26:39.713Z",
+      "bidsAt": "2026-12-07T20:25:17.089Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -310,7 +310,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -322,7 +322,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (304 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (287 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 119 skipped: not app/AI work, 33 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -330,7 +330,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 181 replies, 101 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 183 replies, 102 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -338,11 +338,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160481ch 34 links; HTTP 200 156526ch 27 links; HTTP 200 164139ch 29 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 1 sent (HTTP 200 160975ch 32 links; HTTP 200 160184ch 28 links; HTTP 200 164771ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "34 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "35 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -354,71 +354,39 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 133956ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133923ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "linkedin",
-        "msg": "626 jobs from Gmail alerts (last 5 days)"
+        "msg": "606 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498478222: HTTP 429"
+        "msg": "skipped (3+ years required): Product Development Contractor(Temporary)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Android Software Engineer - Wizz"
+        "msg": "skipped (12+ years required): Technology Specialist"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer - W2 only"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4496476360: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Developer"
+        "msg": "post 4498989710: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "5 of 14 new LinkedIn jobs added"
+        "msg": "4 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -426,31 +394,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Developer"
+        "msg": "skipped (not an app or AI agent project): Unreal Engine Developer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Applications Engineer"
+        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Expression of Interest - Software Engineers/Developers - TSPV"
+        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): إنتاج مقدمة للعبة فيديو بأسلوب الأنمي الياباني باستخدام الذكاء الاصطناعي (AI Ani"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
