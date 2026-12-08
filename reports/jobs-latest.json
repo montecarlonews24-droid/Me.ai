@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T12:33:51.382Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-08T14:40:57.072Z",
+  "model": "gemini-3.5-flash-lite",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -69,7 +69,7 @@
       "proposals": "29",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-08T12:33:51.382Z",
+      "bidsAt": "2026-12-08T14:40:57.072Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -114,6 +114,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Global Travel) - 2027 Start",
+      "url": "https://www.linkedin.com/jobs/view/4475398701/",
+      "reason": {
+        "ar": "الرابط عبارة عن إشعار وظيفة لشركة ضخمة (ByteDance) لبرنامج تخرج، وهو ليس طلباً حراً لمشروع تطبيق أو عميل مستقل.",
+        "en": "The lead is a corporate graduate program alert for a large company (ByteDance), not a freelance project or direct client request."
+      }
+    },
+    {
+      "title": "TypeScript Engineer, JS Agent",
+      "url": "https://www.linkedin.com/jobs/view/4498099717/",
+      "reason": {
+        "ar": "الرابط يعود لمنصة تجميع وظائف (Jobgether) وليس طلباً مباشراً من عميل لتنفيذ مشروع محدد.",
+        "en": "The lead is from a job aggregation platform (Jobgether) rather than a direct client request for a specific project."
+      }
+    },
     {
       "title": "Mobile App Entwickler iOS (w/m/d)",
       "url": "https://www.linkedin.com/jobs/view/4435942889/",
@@ -278,7 +294,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 7,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -290,7 +306,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (339 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 33 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (314 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 65 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -298,31 +314,31 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 190 replies, 104 want a freelancer, 31 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 193 replies, 106 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160988ch 32 links; HTTP 200 161826ch 28 links; HTTP 200 166606ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 50 projects on the lists, 0 sent (HTTP 200 160610ch 32 links; HTTP 200 161826ch 28 links; err timeout; )"
       },
       {
         "step": "mostaql",
-        "msg": "35 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "34 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 24 (push 7, start 14, open 3), longest gap 133 min, last less than an hour ago (start, v2.0.9)"
+        "msg": "phone checks in last 12h: 25 (start 15, push 7, open 3), longest gap 61 min, last 1 hours ago (start, v2.0.9)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 03:29*pushz 05:43*startz 06:12*pushz 06:42*push 07:02*push 07:21*start 07:31*start 08:01*start 08:30*startz 08:50*startz 09:04*open 09:05*start 09:05*open 09:23*open! 09:23*push 09:27*push 09:53*push 10:53*startz 11:29*startz 11:53*startz 12:24*startz 13:25*startz 14:24*startz 15:13*startz"
+        "msg": "times (Amman): 06:12*pushz 06:42*push 07:02*push 07:21*start 07:31*start 08:01*start 08:30*startz 08:50*startz 09:04*open 09:05*start 09:05*open 09:23*open! 09:23*push 09:27*push 09:53*push 10:53*startz 11:29*startz 11:53*startz 12:24*startz 13:25*startz 14:24*startz 15:13*startz 16:03*pushz 16:53*startz"
       },
       {
         "step": "keeper",
@@ -330,7 +346,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133894ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133498ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -338,7 +354,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -350,87 +366,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "591 jobs from Gmail alerts (last 5 days)"
+        "msg": "596 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Australia: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4435942889: HTTP 429"
+        "msg": "skipped (10+ years required): Partner Forward Deployed Engineer, Strategic Partners, Google Cloud"
       },
       {
         "step": "linkedin",
-        "msg": "post 4435956568: HTTP 429"
+        "msg": "skipped (5+ years required): Machine Learning Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499820910: HTTP 429"
+        "msg": "skipped (10+ years required): AI Engineer , Agentic AI, Azure & Insurance"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer"
+        "msg": "post 4498651286: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4488936731: HTTP 429"
+        "msg": "skipped (5+ years required): Technology Analyst - GenAI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Engineer, Software, iOS"
+        "msg": "post 4475527124: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Engineer, Software, iOS"
+        "msg": "skipped (3+ years required): AI Engineer - Emirati Talent"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer, Flutter (iOS & Android) - Layla AI"
+        "msg": "post 4475398701: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer, Flutter (iOS & Android) - Layla AI"
+        "msg": "post 4498099717: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
+        "msg": "post 4437904935: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499805667: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer, Social"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (iOS and Android), Retail"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4496465721: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (15+ years required): Software Engineer II - React Native - Consumer Growth"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (6+ years required): Software Engineer, Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4497403768: HTTP 429"
+        "msg": "post 4498676627: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "14 of 25 new LinkedIn jobs added"
+        "msg": "8 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -438,55 +426,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): PHP/Laravel + React Developer"
+        "msg": "skipped (not an app or AI agent project): Salesforce Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Game Developer"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Desenvolvedor de Aplicativos Móveis (Flutter)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer | Remote"
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer - Shopping Personalization AI, Amazon Stores"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Native SDKs)"
+        "msg": "skipped (not an app or AI agent project): Applied AI Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mid Flutter developer | Desde €30K"
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend"
       },
       {
         "step": "filter",
-        "msg": "skipped (web-only (not Android)): مطلوب موقع أو تطبيق"
+        "msg": "skipped (design only (not development)): Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق رَبِّع – لعبة كيرم أونلاين ومنصة ألعاب اجتماعية متكاملة"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "8 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 7 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 7 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-3.5-flash-lite"
       }
     ]
   }
