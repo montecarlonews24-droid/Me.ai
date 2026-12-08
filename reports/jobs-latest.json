@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-07T22:25:49.493Z",
-  "model": "",
+  "generatedAt": "2026-12-08T00:29:42.497Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -66,10 +66,10 @@
       "country": "",
       "budget": "10-30 USD",
       "posted": "1 hours ago",
-      "proposals": "26",
+      "proposals": "27",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-07T22:25:49.493Z",
+      "bidsAt": "2026-12-08T00:29:42.497Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -113,11 +113,36 @@
       "fresh": false
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "title": "Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start",
+      "url": "https://www.linkedin.com/jobs/view/4475060299/",
+      "reason": {
+        "ar": "وظيفة خريجين بشركة كبرى (ByteDance) وليست مشروع مستقل أو عمل حر، وتتطلب لغات برمجة متعددة وخبرة نظم موزعة.",
+        "en": "Graduate role at ByteDance, not a freelance project, and requires enterprise backend systems and specific languages like Golang/Java/Python."
+      }
+    },
+    {
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "url": "https://www.linkedin.com/jobs/view/4418862485/",
+      "reason": {
+        "ar": "وظيفة هندسية متقدمة (Forward Deployed Engineer) بشركة كبرى، تتطلب دواماً كاملاً وخبرة مؤسسية واسعة.",
+        "en": "Full-time forward deployed engineer role at Cohere, not suitable for an independent solo app maker."
+      }
+    },
+    {
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "url": "https://www.linkedin.com/jobs/view/4418825092/",
+      "reason": {
+        "ar": "وظيفة هندسية متقدمة (Forward Deployed Engineer) بشركة كبرى، تتطلب دواماً كاملاً وخبرة مؤسسية واسعة.",
+        "en": "Full-time forward deployed engineer role at Cohere, not suitable for an independent solo app maker."
+      }
+    }
+  ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -129,7 +154,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 131 skipped: not app/AI work, 36 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (219 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 132 skipped: not app/AI work, 52 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -137,7 +162,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 184 replies, 102 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 186 replies, 103 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -145,7 +170,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 161285ch 32 links; HTTP 200 161549ch 28 links; HTTP 200 164828ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161803ch 32 links; HTTP 200 161555ch 28 links; HTTP 200 165132ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -161,7 +186,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133825ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134152ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -173,19 +198,67 @@
       },
       {
         "step": "linkedin",
-        "msg": "605 jobs from Gmail alerts (last 5 days)"
+        "msg": "603 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
+        "msg": "AI App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498619822: HTTP 429"
+        "msg": "post 4499445780: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Applied AI & Custom Agent Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (Jobot)): AI Engineer (Microsoft Copilot Studio & Azure AI Foundry)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): AI Full Stack Software Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Forward Deployed Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Full-Stack Engineer - KDR"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Developer (1007697)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4238977783: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4418862485: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (WTECHIN Software Information Technology and Consultancy)): Artificial Intelligence Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): 1123 - Senior Python Backend Engineer (AI/LLM)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4418825092: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "6 of 6 new LinkedIn jobs added"
+        "msg": "14 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -193,23 +266,7 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer, AI"
-      },
-      {
-        "step": "filter",
         "msg": "skipped (not an app or AI agent project): AI Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Python Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Developer II, Generative AI, Google Cloud"
       },
       {
         "step": "filter",
@@ -217,11 +274,55 @@
       },
       {
         "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): AI-utvecklare till Sparkhouse i Göteborg"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (automation (not an app)): AI and Automation Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Développeur Intelligence Artificielle (IA) / AI Developer (F/H)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer (AI / LLM)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI/Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Native Engineer (AI&Data)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Native Software Engineering"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Applied AI - Software Engineer - EQST"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer - Software Product Engineering"
+      },
+      {
+        "step": "filter",
+        "msg": "11 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 3 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
