@@ -1,310 +1,373 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T05:59:58.086Z",
+  "generatedAt": "2026-12-08T20:56:07.982Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم اختيار أفضل الأفكار العالمية المتوافقة مع مهارات ومحدودية أدوات المطور الفرد (موبايل فقط، تكوين خلال 1-3 أسابيع، بدون سحابة معقدة)، مع استبعاد الأفكار الإقليمية أو ذات المنافسة المشبعة.",
+  "summary": "تم تقييم الأفكار بعناية بناءً على التغيرات العالمية الحديثة واشتراطات المطور المستقل، مع التركيز على التطبيقات العالمية باللغة الإنجليزية وتجنب الأفكار الإقليمية أو المشبعة.",
   "trends": [
-    "انتشار عمليات احتيال استنساخ الأصوات بالذكاء الاصطناعي عبر رسائل البريد الصوتي والمكالمات.",
-    "فرض قوانين حماية المستهلك غرامات على صعوبة إلغاء الاشتراكات الرقمية.",
-    "نمو اقتصاد إعادة البيع والبحث عن مصادر دخل بديلة لمواجهة التضخم."
+    "تصاعد هجمات التصيد الاحتيالي عبر رسائل التوصيل الوهمية استغلالاً لازدهار التجارة الإلكترونية.",
+    "تحديث شركات الطيران سياسات الأمتعة وفرض رسوم جديدة على الحقائب المتوسطة.",
+    "توسع الشركات في سياسات العودة الإلزامية للمكاتب مما زاد من أزمات التنقل اليومي.",
+    "انتشار موجة تطبيقات تنظيم النوم التكيفية لمواجهة الأرق المرتبط بتوتر الشاشات.",
+    "تشديد اللوائح التنظيمية وحظر استخدام البيانات الحيوية وتتبع الخصوصية في المساحات العامة."
   ],
   "world": {
     "signals": [
       {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع حاد في نشاط الاحتيال المالي عبر الرسائل النصية القصيرة والبريد الصوتي المدعوم بالذكاء الاصطناعي (Voice cloning scams) والتي تنتحل صيغة البنوك وشركات الشحن.",
-        "who": "كبار السن والأشخاص غير المتمرسين تقنياً، حيث يفقد الضحايا مدخراتهم الشخصية.",
-        "evidence": "تقارير وكالات حماية المستهلك الدولية والبنك الدولي لعام 2026."
+        "area": "السلامة والمنزل",
+        "change": "تصاعد هجمات التصيد الاحتيالي عبر رسائل التوصيل الوهمية التي تستغل منصات التجارة الإلكترونية",
+        "who": "المتسوقون عبر الإنترنت وأصحاب المنازل الذين يتلقون طروداً بشكل متكرر، حيث يتعرضون لسرقة بيانات بطاقاتهم الائتمانية",
+        "evidence": "تقارير مراكز حماية المستهلك العالمية لعام 2026 حول الاحتيال الرقمي المرتبط بالتوصيل السريع"
       },
       {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع تكاليف الإيجار وتجديد العقود السكنية في المدن الكبرى نتيجة أزمة نقص المعروض العقاري وضغوط التضخم.",
-        "who": "العائلات المستأجرة والموظفون الجدد الذين ينتقلون للعمل في المدن الكبرى.",
-        "evidence": "مؤشرات أسعار الإسكان العالمية في الربع الأخير من عام 2026."
+        "area": "السلامة والمنزل",
+        "change": "ارتفاع تكاليف تأمين المنازل بنسب غير معتادة نتيجة تزايد المخاطر المناخية وتضخم تكاليف إعادة البناء",
+        "who": "أصحاب العقارات والمستأجرون الذين يتحملون زيادات مباشرة في فواتير التأمين السنوية",
+        "evidence": "مؤشرات أسعار التأمين العقاري في أسواق أمريكا الشمالية وأوروبا لشتاء 2026"
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "اعتماد متزايد لوسائل حجب الضوضاء الذكية وتطبيقات إدارة إشعارات الهواتف لمواجهة التشتت الرقمي المزمن.",
-        "who": "الشباب والعاملون عن بُعد الذين يعانون من الإرهاق الرقمي واضطرابات النوم.",
-        "evidence": "إحصاءات استهلاك تطبيقات الرفاهية الرقمية لشتاء 2026."
+        "area": "الجسد والحياة اليومية",
+        "change": "انتشار موجة جديدة من تطبيقات تنظيم النوم المعتمدة على الصوت التكيفي للحد من الأرق المزمن",
+        "who": "العاملون في المكاتب والأشخاص الذين يعانون من توتر الشاشات والعمل عن بعد",
+        "evidence": "إحصائيات متاجر التطبيقات الرقمية لشتاء 2026 ونمو قطاع العافية الرقمية"
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "تغير عادات التسوق الغذائي نحو شراء الأغذية المحلية المخفضة والمجمدة بسبب ارتفاع أسعار اللحوم والخضروات الطازجة.",
-        "who": "ربات البيوت والعائلات ذات الدخل المتوسط.",
-        "evidence": "تقارير قطاع تجارة التجزئة والمستهلكين الصادرة في أواخر 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "فرض رسوم إضافية وخفض المزايا المجانية على خدمات البث التلفزيوني والتطبيقات السحابية المشتركة (Subscriptions fragmentation).",
-        "who": "المستهلكون الذين يعتمدون على الترفيه المنزلي والبرمجيات الخدمية.",
-        "evidence": "إعلانات شركات التكنولوجيا الكبرى وتعديلات أسعار الاشتراكات في نوفمبر وديسمبر 2026."
+        "area": "الجسد والحياة اليومية",
+        "change": "تحديث شركات الطيران الكبرى لسياسات الأمتعة المحمولة وفرض رسوم جديدة على الحقائب ذات الحجم المتوسط",
+        "who": "المسافرون بغرض السياحة أو العمل الذين يضطرون لتعديل عادات التعبئة لتجنب الرسوم الإضافية",
+        "evidence": "إعلانات سياسات شركات الطيران الاقتصادية والتقليدية الصادرة في نهاية 2026"
       },
       {
         "area": "المال والعمل",
-        "change": "شركات عالمية كثيرة تلغي خيار العمل عن بُعد بالكامل وتفرض العودة الإلزامية للمكاتب خمسة أيام أسبوعياً.",
-        "who": "الموظفون الذين انتقلوا للعيش في أرياف ومدن بعيدة خلال السنوات الماضية.",
-        "evidence": "سياسات الموارد البشرية للشركات الكبرى المنشورة في النصف الثاني من 2026."
+        "change": "التحول نحو نماذج التسعير الديناميكي للخدمات الرقمية والاشتراكات الشهرية بناءً على ساعات الاستخدام الفعلي",
+        "who": "المستهلكون العاديون الذين يجدون صعوبة أكبر في توقع فواتير الخدمات الرقمية الشهرية",
+        "evidence": "تقارير الأسواق المالية وتقارير المستهلكين حول اقتصاد الاشتراكات في أواخر 2026"
       },
       {
         "area": "المال والعمل",
-        "change": "نمو كبير في مصادر الدخل البديلة (Side hustles) المعتمدة على إعادة بيع الأثاث والملابس المستعملة عبر المنصات الرقمية.",
-        "who": "الجيل Z والموظفون الباحثون عن دخل إضافي لمواجهة تكاليف المعيشة.",
-        "evidence": "بيانات منصات التجارة التعديلية والثانية (Resale economy) لعام 2026."
+        "change": "توسع الشركات في سياسات العودة الإلزامية للمكاتب (RTO) وتقليص أيام العمل عن بعد بالكامل",
+        "who": "الموظفون الذين أجروا تغييرات سكنية بالابتعاد عن مراكز المدن خلال السنوات الماضية",
+        "evidence": "دراسات سوق العمل العالمية وقرارات الشركات الكبرى بشأن أنماط العمل الهجين في خريف وشتاء 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "ازدياد انتشار منصات إعادة بيع الأجهزة الذكية والأثاث المستعمل مع تراجع القوة الشرائية للسلع الجديدة",
+        "who": "العائلات ذات الدخل المتوسط والشباب الباحثون عن بدائل اقتصادية لتأمين احتياجاتهم المنزلية",
+        "evidence": "تقارير نمو قطاع التجارة الدائرية واقتصاد إعادة البيع (Recommerce) لعام 2026"
       },
       {
         "area": "التكنولوجيا",
-        "change": "إدماج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف المتوسطة لتعمل بدون إنترنت للترجمة والتلخيص.",
-        "who": "مستخدي الهواتف الذكية الجدد الذين يطلبون كفاءة أعلى وسرعة في إنجاز المهام.",
-        "evidence": "إطلاقات الهواتف الذكية في الأسواق العالمية خريف 2026."
+        "change": "دمج ميزات الترجمة الفورية والذكاء الاصطناعي على الأجهزة المحمولة دون الحاجة لإنترنت (On-device AI)",
+        "who": "المستخدمون المهتمون بالخصوصية والمسافرون الذين يحتاجون إلى أدوات مساعدة فورية بلا اتصال",
+        "evidence": "إطلاق معالجات الهواتف الجديدة وتحديثات نظام أندرويد وإي أو إس في أواخر 2026"
       },
       {
         "area": "التكنولوجيا",
-        "change": "توسع خدمات الرسائل عبر الأقمار الصناعية (Satellite messaging) المدمجة في الهواتف الذكية لتشمل مناطق أوسع خارج نطاق التغطية.",
-        "who": "المسافرون وعشاق التخييم وسكان المناطق النائية.",
-        "evidence": "تحديثات أنظمة التشغيل ومزودي الاتصالات في شتاء 2026."
+        "change": "تفعيل ميزات المراسلة عبر الأقمار الصناعية للطوارئ بشكل قياسي في الهواتف الذكية متوسطة النطاق",
+        "who": "المسافرون في المناطق النائية وهواة التخييم والأنشطة الخارجية لتحسين الأمان الشخصي",
+        "evidence": "إعلانات شركات الهواتف الذكية وتوسيع شراكات شبكات الاتصال الفضائي في أواخر 2026"
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "بدء تطبيق قوانين الاتحاد الأوروبي الصارمة المتعلقة بالشفافية الإلزامية لاستخدام الذكاء الاصطناعي وحماية بيانات الأطفال.",
-        "who": "الشركات التقنية والمستخدمون الأوروبيون والأطراف المتعاملة معهم.",
-        "evidence": "التشريعات الرسمية للاتحاد الأوروبي ودخولها حيز التنفيذ الكامل في أواخر 2026."
+        "change": "بدء تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين من الإعلانات المضللة",
+        "who": "المستهلكون الأوروبيون والمتاجر الإلكترونية العالمية التي تستهدف السوق الأوروبي",
+        "evidence": "التشريعات التنفيذية للاتحاد الأوروبي ودخولها حيز التنفيذ في شتاء 2026"
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "فرض غرامات جديدة على المنصات الرقمية التي لا توفر خيارات سهلة لإلغاء الاشتراكات بضغطة زر واحدة (Click-to-Cancel).",
-        "who": "المستهلكون الذين يواجهون صعوبة في إيقاف الخدمات المتكررة.",
-        "evidence": "قرارات هيئات حماية المستهلك الفيدرالية في أسواق رئيسية لسنة 2026."
+        "change": "تشديد اللوائح التنظيمية المتعلقة بالخصوصية وحظر استخدام البيانات الحيوية في المساحات العامة للمدن",
+        "who": "المواطنون وسكان المدن الكبرى الذين يتأثرون بمستويات المراقبة والتحقق الرقمي بالذكاء الاصطناعي",
+        "evidence": "قوانين الخصوصية الرقمية الجديدة المعتمدة في عدد من الولايات الأمريكية والدول الأوروبية خلال 2026"
       },
       {
         "area": "التعلم والهوايات",
-        "change": "الإقبال الواسع على دورات تعلم استخدام أدوات الأتمتة والذكاء الاصطناعي الموجهة لغير المبرمجين (No-code automation).",
-        "who": "العاملون في مجالات الإدارة والتسويق لرفع إنتاجيتهم المهنية.",
-        "evidence": "إحصاءات منصات التعليم الإلكتروني العالمية لشتاء 2026."
+        "change": "إقبال واسع على دورات تعلم مهارات إدارة وتدقيق أدوات الذكاء الاصطناعي التوليدي بدلاً من البرمجة التقليدية",
+        "who": "العاملون والمهنيون الساعون لتطوير مهاراتهم لمواكبة تغير متطلبات سوق العمل",
+        "evidence": "مؤشرات نمو منصات التعليم المهني والتقني عبر الإنترنت في خريف وشتاء 2026"
       },
       {
         "area": "الفضاء والشمس",
-        "change": "نشاط شمسي مرتفع يسبب اضطرابات طفيفة في اتصالات الأقمار الصناعية ونظم الملاحة في بعض المناطق القطبية.",
-        "who": "شركات الطيران وقطاعات الاتصالات المعتمدة على الأقمار الصناعية.",
-        "evidence": "تقارير وكالات الفضاء ورصد الطقس الفضائي لعام 2026."
+        "change": "زيادة نشاط العواصف المغناطيسية الشمسية مما يؤثر أحياناً على دقة أنظمة الملاحة والأقمار الصناعية",
+        "who": "الملاحة البحرية والجوية وهواة تتبع الطقس الفضائي واستخدام خرائط المواقع بدقة عالية",
+        "evidence": "بيانات المراكز العالمية لرصد الطقس الفضائي (NOAA) خلال النصف الثاني من 2026"
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "تزايد وتيرة الظواهر المناخية الحادة التي تفرض على المدن تعديل مواعيد وأنظمة النقل العام والصيانة",
+        "who": "المستخدِمون اليوميون لوسائل النقل العام وسكان المدن المعرضة لتقلبات طقسية مفاجئة",
+        "evidence": "تقارير إدارات الطرق والنقل في المدن الكبرى حول تكيف البنية التحتية في شتاء 2026"
       }
     ],
     "links": [
-      "فرض الشركات العودة الإلزامية للمكاتب (المال والعمل) -> أدى إلى تغييرات في عادات التنقل اليومي والضغط على المواصلات العامة (الجسم والحياة اليومية).",
-      "ارتفاع أسعار الاشتراكات والخدمات الرقمية (المال والعمل) -> دفع المستخدمين للبحث عن أدوات ذكية لإلغاء وتتبع المصاريف (الأمان والمنزل).",
-      "تشريعات حماية المستهلك وقوانين إلغاء الاشتراكات السهلة (القواعد والمجتمع) -> تجبر شركات التطبيقات على إعادة تصميم واجهات المستخدم (التكنولوجيا).",
-      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي (الأمان والمنزل) -> يولد شعوراً بالقلق الرقمي يزيد من الحاجة لتطبيقات العزلة وتقليل الشاشات (الجسم والحياة اليومية)."
+      "فرض سياسات العودة الإلزامية للمكاتب (مال وعمل) أدى إلى زيادة الازدحام اليومي وضغط أوقات التنقل، مما انعكس سلباً على روتين النوم والصحة النفسية (الجسد والحياة اليومية).",
+      "ارتفاع تكاليف المعيشة وتأمين المنازل (السلامة والمنزل والمال والعمل) دفع العائلات للتحول نحو منصات إعادة بيع السلع والأثاث المستعمل بدلاً من الشراء الجديد.",
+      "التطورات التشريعية لحماية الخصوصية وقوانين حماية المستهلك (القواعد والمجتمع) أجبرت شركات التكنولوجيا على معالجة البيانات محلياً على الأجهزة (التكنولوجيا) لتقليل مخاطر تسريب البيانات (السلامة والمنزل)."
     ]
   },
   "ideas": [
     {
-      "name": "VoiceVerify",
-      "signal": "تطور احتيال البريد الصوتي المدعوم بالذكاء الاصطناعي وانتحال صيغة البنوك وشركات الشحن.",
-      "pitch": "تطبيق يفحص الرسائل النصية القصيرة والمكالمات الواردة ويطلب تأكيداً مشفراً للكلمات السرية المتفق عليها عائلياً لتجنب الخداع.",
-      "problem": "فقدان المدخرات الشخصية بسبب رسائل الشحن والبنوك الوهمية المقنعة بأصوات الأقارب.",
-      "audience": "الأشخاص غير المتمرسين تقنياً والعائلات.",
-      "whyNow": "تقارير البنك الدولي ووكالات حماية المستهلك لعام 2026 تسجل قفزة هائلة في قضايا الاحتيال النصي الصوتي.",
-      "novelty": "نظام كلمات سر عائلية مشفرة محلياً للتحقق من الهوية بدون الاعتماد على الخوادم الخارجية.",
+      "name": "PackFit AI",
+      "signal": "تحديث شركات الطيران الكبرى لسياسات الأمتعة المحمولة وفرض رسوم جديدة على الحقائب ذات الحجم المتوسط",
+      "pitch": "مساعد ذكاء اصطناعي يستخدم كاميرا الهاتف لقياس أبعاد حقيبتك بدقة ومقارنتها فورياً مع سياسات شركة الطيران لتجنب الغرامات.",
+      "problem": "المسافرون يتفاجؤون برسوم باهظة في المطار بسبب اختلاف وتشدد قياسات الحقائب المحمولة بين شركات الطيران الاقتصادية.",
+      "audience": "المسافرون بغرض السياحة أو العمل الذين يضطرون لتعديل عادات التعبئة",
+      "whyNow": "تزامناً مع إعلانات سياسات شركات الطيران الجديدة والصارمة بشأن الأمتعة.",
+      "novelty": "استخدام الذكاء الاصطناعي البصري الفوري لمقارنة أبعاد الحقائب مع قاعدة بيانات ضخمة ومحدثة لسياسات الطيران.",
       "competition": "منخفضة",
       "competitors": [
-        "YouMail"
+        "Kayak",
+        "Baggage Size Check"
       ],
-      "edge": "الاعتماد على كلمات سر عائلية مسبقة والتخزين المحلي الكامل للخصوصية المطلقة.",
-      "monetization": "نسخة مدفوعة متميزة لميزات الحماية المتقدمة للعائلة.",
-      "buildDifficulty": "سهل",
+      "edge": "دقة عالية في القياس البصري وتغطية شاملة لسياسات مئات شركات الطيران مع تنبيهات فورية.",
+      "monetization": "اشتراك شهري رمزي أو ميزة مدفوعة لفك قفل شركات الطيران العالمية.",
+      "buildDifficulty": "متوسط",
       "buildDays": 12,
       "score": 9,
-      "firstStep": "تصميم واجهة استقبال المكالمات وإدارة الكلمات السرية المشفرة."
+      "firstScore": 9,
+      "firstStep": "بناء واجهة التقاط الأبعاد بالكاميرا ودمجها مع مكتبة قياسات أساسية لشركات الطيران."
     },
     {
-      "name": "ThriftBite",
-      "signal": "تغير عادات التسوق الغذائي نحو شراء الأغذية المحلية المخفضة والمجمدة بسبب ارتفاع الأسعار.",
-      "pitch": "مساعد تسوق يقارن أسعار المكونات المجمدة والمحلية المتاحة محلياً ويقترح وصفات سريعة واقتصادية.",
-      "problem": "ارتفاع أسعار اللحوم والخضروات الطازجة وضغطها على ميزانية العائلات متوسطة الدخل.",
-      "audience": "ربات البيوت والعائلات ذات الدخل المتوسط.",
-      "whyNow": "تقارير قطاع تجارة التجزئة والمستهلكين الصادرة في أواخر 2026.",
-      "novelty": "الربط المباشر بين أسعار المكونات المجمدة واقترانها بوصفات سريعة موفرة للتكلفة.",
+      "name": "HyperLocal Commute",
+      "signal": "توسع الشركات في سياسات العودة الإلزامية للمكاتب (RTO) وتقليص أيام العمل عن بعد بالكامل",
+      "pitch": "مساعد تنقل ذكي يخطط مواعيد خروجك للمكتب بدقة تفادياً للذروة الناتجة عن تكدس سياسات العودة الإلزامية للشركات.",
+      "problem": "الموظفون الذين انتقلوا للسكن بعيداً عن مراكز المدن يعانون من ضغط الازدحام المروري الحاد وتغير أوقات الذروة.",
+      "audience": "الموظفون الخاضعون لسياسات العودة للمكاتب",
+      "whyNow": "بسبب دراسات سوق العمل العالمية وقرارات الشركات الكبرى بشأن أنماط العمل الهجين.",
+      "novelty": "مراعاة مواعيد الججول الجماعية للشركات الكبرى والتنبؤ بالازدحام المخصص للموظفين.",
       "competition": "منخفضة",
       "competitors": [
-        "SuperCook"
+        "Google Maps",
+        "Waze"
       ],
-      "edge": "التركيز على خيارات الأغذية الاقتصادية والمجمدة وتوفير ميزانية التسوق فوراً.",
-      "monetization": "إعلانات محلية خفيفة أو اشتراك رمزي لإزالة الإعلانات وحفظ الوصفات غير المحدودة.",
+      "edge": "التركيز على توقيتات التكدس المرتبط بسياسات الشركات بدلاً من مجرد الملاحة التقليدية.",
+      "monetization": "إصدار بريميوم للميزات المتقدمة وتنبيهات الجدولة الذكية.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
-      "score": 8,
-      "firstStep": "بناء قاعدة بيانات المكونات المجمدة الأساسية ومحرك اقتراح الوصفات البسيط."
+      "score": 8.5,
+      "firstScore": 8.5,
+      "firstStep": "تطوير خوارزمية حساب أوقات الخروج المثلى بناءً على المدخلات اليدوية والبيانات المرورية الحية."
     },
     {
-      "name": "SubUnsubscribe",
-      "signal": "فرض قوانين حماية المستهلك الجديدة التي تعاقب المنصات التي لا توفر خيارات سهلة لإلغاء الاشتراكات (Click-to-Cancel).",
-      "pitch": "أداة أندرويد ترصد الاشتراكات المتكررة عبر إشعارات الحساب البنكي وتوفر زراً موحداً مباشراً لإلغائها بناءً على التشريعات الجديدة.",
-      "problem": "يواجه المستهلكون صعوبات بالغة في إلغاء الخدمات المتكررة المخفية في المتاجر والتطبيقات السحابية.",
-      "audience": "المستهلكون العالميون الباحثون عن ضبط نفقات الترفيه المنزلي.",
-      "whyNow": "بدء تطبيق غرامات صارمة على الشركات التي تعرقل إلغاء الاشتراكات في أواخر 2026.",
-      "novelty": "توجيه المستهلك للروابط القانونية المباشرة للإلغاء استناداً لقوانين Click-to-Cancel الجديدة.",
+      "name": "SoundSnooze",
+      "signal": "انتشار موجة جديدة من تطبيقات تنظيم النوم المعتمدة على الصوت التكيفي للحد من الأرق المزمن",
+      "pitch": "تطبيق يصنع أصواتاً تكيفية محلية على الهاتف تتفاعل لحظياً مع ضوضاء البيئة المحيطة لتحسين جودة النوم.",
+      "problem": "العاملون يعانون من الأرق المزمن بسبب توتر الشاشات وصعوبة الاسترخاء في البيئات الحضرية الصاخبة.",
+      "audience": "العاملون في المكاتب والأشخاص الذين يعانون من توتر الشاشات والعمل عن بعد",
+      "whyNow": "مع النمو السريع لقطاع العافية الرقمية وتطبيقات الصوت التكيفي.",
+      "novelty": "التفاعل الحي واللحظي مع أصوات البيئة المحيطة عبر الميكروفون وتوليد ترددات مهدئة محلياً.",
       "competition": "متوسطة",
       "competitors": [
-        "Truebill",
-        "Bobby"
+        "Noisli",
+        "White Noise"
       ],
-      "edge": "قراءة إشعارات البنك محلياً وتوفير دليل روابط الإلغاء السريع وفق القوانين الحديثة.",
-      "monetization": "اشتراك شهري رمزي للمتابعة والتنبيه التلقائي.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
-      "score": 8,
-      "firstStep": "برمجة التقاط إشعارات الإيداع والسحب الخاصة بالاشتراكات."
-    },
-    {
-      "name": "ResaleHustle",
-      "signal": "نمو كبير في مصادر الدخل البديلة (Side hustles) المعتمدة على إعادة بيع الأثاث والملابس عبر المنصات الرقمية.",
-      "pitch": "مساعد محلي يلتقط صوراً للمقتنيات القديمة ويقيم سعرها السوقي الفوري وينشئ إعلانات جاهزة للمنصات بنقرة واحدة.",
-      "problem": "الوقت والجهد الكبير المستغرق في تقييم وعرض الأغراض المستعملة للبيع السريع.",
-      "audience": "الجيل Z والموظفون الباحثون عن دخل إضافي لمواجهة تكاليف المعيشة.",
-      "whyNow": "طفرة اقتصاد إعادة البيع (Resale economy) الموثقة في بيانات أواخر 2026.",
-      "novelty": "استخدام الذكاء الاصطناعي المحلي لتحليل الصورة وتوليد الوصف والسعر المقترح في قالب واحد مناسب للمنصات.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Google Lens",
-        "eBay App"
-      ],
-      "edge": "السرعة المطلقة والعمل من الهاتف كاملاً دون الحاجة لمتصفح حاسوب أو خطوات معقدة.",
-      "monetization": "عمولة بسيطة أو رسوم لفتح عدد غير محدود من الإعلانات الاحترافية.",
+      "edge": "الاعتماد الكامل على معالجة الصوت محلياً لتغيير النغمات ديناميكياً بناءً على ضوضاء الغرفة.",
+      "monetization": "نموذج فريتيوم مع مكتبة أصوات متقدمة مدفوعة.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
+      "score": 8,
+      "firstScore": 8,
+      "firstStep": "اختبار مولد الأصوات البرمجي في أندرويد وربطه بمستشعر الميكروفون لقياس الضوضاء المحيطة."
+    },
+    {
+      "name": "BioPrivacy Guard",
+      "signal": "تشديد اللوائح التنظيمية المتعلقة بالخصوصية وحظر استخدام البيانات الحيوية في المساحات العامة للمدن",
+      "pitch": "أداة ذكية تنبهك عند رصد محاولات مسح بياناتك الحيوية أو الوجهية في الأماكن العامة وتوجهك لتفعيل حماية الخصوصية.",
+      "problem": "القلق المتزايد للمواطنين من التتبع الرقمي غير المرخص واستخدام تقنيات التحقق بالذكاء الاصطناعي بالمجال العام.",
+      "audience": "سكان المدن الكبرى المهتمون بحماية خصوصيتهم الرقمية والحيوية",
+      "whyNow": "استجابة لقوانين الخصوصية الرقمية الجديدة المعتمدة في الولايات المتحدة وأوروبا.",
+      "novelty": "اكتشاف إشارات البلوتوث والواي فاي المرتبطة بأنظمة التتبع ونقاط المسح الحيوي في الأماكن العامة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Access Dots",
+        "Hush"
+      ],
+      "edge": "تخصص فريد في كشف أجهزة التتبع البيومتري والمحيطي في المساحات العامة بدلاً من الأذونات الرقمية للتطبيقات فقط.",
+      "monetization": "شراء لمرة واحدة أو اشتراك سنوي للحماية المتقدمة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
       "score": 7.5,
-      "firstStep": "دمج معالج الصور المحلي لتوليد النصوص التسويقية السريعة."
+      "firstScore": 7.5,
+      "firstStep": "برمجة الماسح اللاسلكي المحلي لرصد إشارات أجهزة الاستشعار القريبة في الهاتف."
+    },
+    {
+      "name": "DeliveryShield",
+      "signal": "تصاعد هجمات التصيد الاحتيالي عبر رسائل التوصيل الوهمية التي تستغل منصات التجارة الإلكترونية",
+      "pitch": "تطبيق أندرويد يفحص رسائل SMS الوهمية لشركات الشحن ويطابقها محلياً مع الأكواد الرسمية لتجنب سرقة البيانات.",
+      "problem": "المتسوقون يتلقون رسائل نصية مزيفة تطالبهم بدفع رسوم جمركية وهمية أو تحديث بيانات الطرود عبر روابط خبيثة.",
+      "audience": "المتسوقون عبر الإنترنت وأصحاب المنازل الذين يتلقون طروداً بشكل متكرر",
+      "whyNow": "مع تقارير مراكز حماية المستهلك العالمية التي توثق الانفجار الهائل في احتيال التوصيل السريع.",
+      "novelty": "المطابقة المحلية الفورية مع القوائم الرسمية المحدثة لأكواد شركات الشحن العالمية والمحلية دون رفع البيانات للسحابة.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truecaller",
+        "SMS Shield"
+      ],
+      "edge": "التركيز المطلق على احتيال الطرود والتوصيل مع قاعدة بيانات محلية سريعة وخالية من تتبع السحابة.",
+      "monetization": "إصدار مدفوع للتحديثات التلقائية الفورية وسجل الحماية الشامل.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 7.5,
+      "firstScore": 7.5,
+      "firstStep": "إعداد مُستقبل رسائل SMS في أندرويد لتصفية النصوص المشبوهة المرتبطة بكلمات الشحن مفتاحياً."
     }
   ],
   "rejected": [
     {
-      "name": "CommuteFlow",
-      "reason": "مستوى المنافسة مرتفع جداً مع وجود تطبيقات عملاقة مثل خرائط جوجل وWaze."
+      "name": "EUAdVerify",
+      "reason": "السوق المستهدف أوروبي بحت وتنظيمي بشكل معقد لا يتناسب بسهولة مع تطبيق فردي سريع الإنشاء."
     },
     {
-      "name": "FocusGuard",
-      "reason": "ميزة إدارية مشبعة تماماً في أنظمة التشغيل الحديثة (Android Digital Wellbeing)."
+      "name": "ReGo Marketplace",
+      "reason": "السوق مشبع تماماً بمنصات التجارة وشركات إعادة البيع الكبرى، مما يجعل المنافسة صعبة جداً لمطور منفرد."
     },
     {
-      "name": "SubTracker Pro",
-      "reason": "شديد الشبه بأفكار تم رفضها سابقاً وتتطلب تكاملاً مع بنوك متعددة."
+      "name": "SubPulse",
+      "reason": "الربط مع تفاصيل الفواتير والاشتراكات يتطلب تكاملات بنكية معقدة تتجاوز قدرات المطور الفرد في 3 أسابيع."
     },
     {
-      "name": "AI Prompt Mate",
-      "reason": "يستهدف قطاعاً ضيقاً ولا يقدم ميزة عملية واضحة ضمن قيود الهاتف الفردي."
+      "name": "PromptAuditor AI",
+      "reason": "فكرة تعليمية بحتة وتفتقر للطابع التشغيلي اليومي كتطبيق هاتف ذكي يستخدمه المستخدم باستمرار."
     },
     {
-      "name": "NoCode Workflow",
-      "reason": "معقد جداً للتنفيذ الفردي خلال 3 أسابيع ويقترب من أدوات المطورين الكبيرة."
+      "name": "OnDevice Translate",
+      "reason": "السوق مليء بتطبيقات الترجمة الكبرى (مثل جوجل وديبل) مما يجعل المنافسة شديدة للغاية وعالية الإشباع."
     }
   ],
   "en": {
-    "summary": "The best global ideas compatible with the skills and limited tools of a solo developer (mobile-only, setup within 1-3 weeks, no complex cloud) were selected, while regional or heavily saturated competition ideas were excluded.",
+    "summary": "The ideas were carefully evaluated based on recent global changes and the independent developer's requirements, focusing on global English-language applications while avoiding regional or saturated ideas.",
     "trends": [
-      "The spread of AI voice cloning scams via voicemail and phone calls.",
-      "Consumer protection laws imposing fines for making the cancellation of digital subscriptions difficult.",
-      "The growth of the resale economy and the search for alternative income sources to cope with inflation."
+      "The escalation of phishing attacks via fake delivery messages exploiting the e-commerce boom.",
+      "Airlines updating baggage policies and imposing new fees on medium-sized bags.",
+      "Companies expanding mandatory return-to-office policies, which has increased daily commute crises.",
+      "The proliferation of adaptive sleep regulation apps to combat insomnia related to screen stress.",
+      "Stricter regulations and the ban on the use of biometric data and privacy tracking in public spaces."
     ],
     "ideas": [
       {
-        "name": "VoiceVerify",
-        "signal": "The evolution of AI-powered voicemail fraud and impersonation of banks and shipping companies.",
-        "pitch": "An app that screens incoming text messages and phone calls and requests encrypted confirmation of pre-agreed family passwords to avoid deception.",
-        "problem": "Loss of personal savings due to fake shipping and bank messages disguised as relatives' voices.",
-        "audience": "Tech-inexperienced individuals and families.",
-        "whyNow": "World Bank and consumer protection agency reports for 2026 record a massive surge in voice text scam cases.",
-        "novelty": "A locally encrypted family password system for identity verification without relying on external servers.",
+        "name": "PackFit AI",
+        "signal": "Major airlines updating carry-on baggage policies and imposing new fees for medium-sized bags",
+        "pitch": "An AI assistant that uses your phone camera to accurately measure your bag's dimensions and instantly compare them with airline policies to avoid fines.",
+        "problem": "Travelers are surprised by hefty airport fees due to differing and stricter carry-on baggage measurements among budget airlines.",
+        "audience": "Leisure or business travelers who are forced to adjust their packing habits",
+        "whyNow": "Coinciding with airlines' new and strict baggage policy announcements.",
+        "novelty": "Using instant visual AI to compare bag dimensions with a massive, updated database of airline policies.",
         "competition": "Low",
         "competitors": [
-          "YouMail"
+          "Kayak",
+          "Baggage Size Check"
         ],
-        "edge": "Reliance on pre-arranged family passwords and complete local storage for absolute privacy.",
-        "monetization": "A premium paid version for advanced family protection features.",
-        "buildDifficulty": "Easy",
+        "edge": "High accuracy in visual measurement and comprehensive coverage of hundreds of airline policies with instant alerts.",
+        "monetization": "Nominal monthly subscription or a paid feature to unlock global airlines.",
+        "buildDifficulty": "Medium",
         "buildDays": 12,
         "score": 9,
-        "firstStep": "Design the call reception interface and manage encrypted passwords."
+        "firstScore": 9,
+        "firstStep": "Build the camera dimension capture interface and integrate it with a core airline measurement library."
       },
       {
-        "name": "ThriftBite",
-        "signal": "Changing grocery shopping habits towards buying discounted local and frozen foods due to rising prices.",
-        "pitch": "A shopping assistant that compares the prices of frozen and local ingredients available nearby and suggests quick, economical recipes.",
-        "problem": "High prices of fresh meat and vegetables putting pressure on middle-income family budgets.",
-        "audience": "Housewives and middle-income families.",
-        "whyNow": "Retail and consumer sector reports released in late 2026.",
-        "novelty": "Directly linking frozen ingredient prices and pairing them with quick, cost-saving recipes.",
+        "name": "HyperLocal Commute",
+        "signal": "Companies expanding mandatory return-to-office (RTO) policies and reducing fully remote work days",
+        "pitch": "A smart commute assistant that plans your office departure times precisely to avoid rush hours caused by congested corporate return-to-office policies.",
+        "problem": "Employees who moved away from city centers suffer from severe traffic congestion and changing peak hours.",
+        "audience": "Employees subject to return-to-office policies",
+        "whyNow": "Due to global labor market studies and major corporate decisions regarding hybrid work patterns.",
+        "novelty": "Accounting for major corporations' group scheduling times and predicting custom congestion for employees.",
         "competition": "Low",
         "competitors": [
-          "SuperCook"
+          "Google Maps",
+          "Waze"
         ],
-        "edge": "Focusing on economical and frozen food options and saving the shopping budget immediately.",
-        "monetization": "Light local ads or a nominal subscription to remove ads and save unlimited recipes.",
+        "edge": "Focusing on congestion timings related to corporate policies rather than just traditional navigation.",
+        "monetization": "Premium edition for advanced features and smart schedule alerts.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
-        "score": 8,
-        "firstStep": "Build the core frozen ingredients database and the simple recipe suggestion engine."
+        "score": 8.5,
+        "firstScore": 8.5,
+        "firstStep": "Develop an algorithm to calculate optimal departure times based on manual inputs and live traffic data."
       },
       {
-        "name": "SubUnsubscribe",
-        "signal": "The enforcement of new consumer protection laws penalizing platforms that fail to provide easy subscription cancellation options (Click-to-Cancel).",
-        "pitch": "An Android tool that tracks recurring subscriptions via bank account notifications and provides a direct unified button to cancel them based on new legislation.",
-        "problem": "Consumers face extreme difficulties in canceling recurring services hidden in stores and cloud applications.",
-        "audience": "Global consumers looking to control home entertainment expenses.",
-        "whyNow": "The beginning of strict fines on companies that hinder subscription cancellations in late 2026.",
-        "novelty": "Guiding consumers to direct legal cancellation links based on the new Click-to-Cancel laws.",
+        "name": "SoundSnooze",
+        "signal": "The spread of a new wave of sleep regulation apps based on adaptive sound to reduce chronic insomnia",
+        "pitch": "An app that creates local adaptive sounds on the phone that react instantly to ambient background noise to improve sleep quality.",
+        "problem": "Workers suffer from chronic insomnia due to screen stress and difficulty relaxing in noisy urban environments.",
+        "audience": "Office workers and people suffering from screen stress and remote work",
+        "whyNow": "With the rapid growth of the digital wellness sector and adaptive sound apps.",
+        "novelty": "Live and real-time interaction with ambient environmental sounds via the microphone and locally generating soothing frequencies.",
         "competition": "Medium",
         "competitors": [
-          "Truebill",
-          "Bobby"
+          "Noisli",
+          "White Noise"
         ],
-        "edge": "Reading bank notifications locally and providing a quick cancellation link guide according to modern laws.",
-        "monetization": "A nominal monthly subscription for tracking and automated alerts.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
-        "score": 8,
-        "firstStep": "Program the capture of deposit and withdrawal notifications related to subscriptions."
-      },
-      {
-        "name": "ResaleHustle",
-        "signal": "Significant growth in alternative income sources (side hustles) based on reselling furniture and clothing via digital platforms.",
-        "pitch": "A local assistant that takes photos of old belongings, instantly evaluates their market price, and creates ready-to-use ads for platforms with a single click.",
-        "problem": "The significant time and effort spent on evaluating and displaying used items for quick sale.",
-        "audience": "Gen Z and employees looking for extra income to cope with the cost of living.",
-        "whyNow": "The boom of the resale economy documented in late 2026 data.",
-        "novelty": "Using local AI to analyze the image and generate the description and suggested price in a single template suitable for platforms.",
-        "competition": "Medium",
-        "competitors": [
-          "Google Lens",
-          "eBay App"
-        ],
-        "edge": "Absolute speed and working entirely from the phone without needing a desktop browser or complex steps.",
-        "monetization": "A simple commission or fee to unlock an unlimited number of professional ads.",
+        "edge": "Total reliance on local sound processing to dynamically change tones based on room noise.",
+        "monetization": "Freemium model with a paid advanced sound library.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
+        "score": 8,
+        "firstScore": 8,
+        "firstStep": "Test the programmatic sound generator in Android and link it to the microphone sensor to measure ambient noise."
+      },
+      {
+        "name": "BioPrivacy Guard",
+        "signal": "Tightening privacy regulations and banning the use of biometric data in public city spaces",
+        "pitch": "A smart tool that alerts you when attempts to scan your biometric or facial data in public places are detected and guides you to activate privacy protection.",
+        "problem": "Growing citizen anxiety regarding unlicensed digital tracking and the use of AI verification technologies in public areas.",
+        "audience": "Major city residents interested in protecting their digital and biometric privacy",
+        "whyNow": "In response to new digital privacy laws adopted in the United States and Europe.",
+        "novelty": "Detecting Bluetooth and Wi-Fi signals associated with tracking systems and biometric scanning points in public places.",
+        "competition": "Low",
+        "competitors": [
+          "Access Dots",
+          "Hush"
+        ],
+        "edge": "Unique specialization in detecting biometric and environmental tracking devices in public spaces rather than just app digital permissions.",
+        "monetization": "One-time purchase or annual subscription for advanced protection.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
         "score": 7.5,
-        "firstStep": "Integrate the local image processor to generate quick marketing texts."
+        "firstScore": 7.5,
+        "firstStep": "Program the local wireless scanner to detect nearby sensor device signals on the phone."
+      },
+      {
+        "name": "DeliveryShield",
+        "signal": "The rise of phishing attacks via fake delivery messages exploiting e-commerce platforms",
+        "pitch": "An Android app that scans fake SMS messages from shipping companies and matches them locally with official codes to prevent data theft.",
+        "problem": "Shoppers receive fake text messages demanding they pay bogus customs fees or update parcel details via malicious links.",
+        "audience": "Online shoppers and homeowners who frequently receive packages",
+        "whyNow": "With global consumer protection center reports documenting the massive explosion in express delivery fraud.",
+        "novelty": "Instant local matching with updated official lists of global and local shipping company codes without uploading data to the cloud.",
+        "competition": "Medium",
+        "competitors": [
+          "Truecaller",
+          "SMS Shield"
+        ],
+        "edge": "Absolute focus on parcel and delivery fraud with a fast local database free of cloud tracking.",
+        "monetization": "Paid version for instant automatic updates and comprehensive protection history.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 7.5,
+        "firstScore": 7.5,
+        "firstStep": "Set up an SMS receiver in Android to filter suspicious texts associated with shipping keywords."
       }
     ],
     "rejected": [
       {
-        "name": "CommuteFlow",
-        "reason": "The level of competition is very high with the presence of giant apps like Google Maps and Waze."
+        "name": "EUAdVerify",
+        "reason": "The target market is purely European and complexly regulatory, which does not easily suit a quickly built solo app."
       },
       {
-        "name": "FocusGuard",
-        "reason": "A management feature completely saturated in modern operating systems (Android Digital Wellbeing)."
+        "name": "ReGo Marketplace",
+        "reason": "The market is fully saturated with commerce platforms and major resale companies, making competition very difficult for a solo developer."
       },
       {
-        "name": "SubTracker Pro",
-        "reason": "Very similar to ideas previously rejected and requires integration with multiple banks."
+        "name": "SubPulse",
+        "reason": "Connecting with bill and subscription details requires complex banking integrations that exceed a solo developer's capabilities in 3 weeks."
       },
       {
-        "name": "AI Prompt Mate",
-        "reason": "Targets a narrow niche and does not offer a clear practical feature within individual phone constraints."
+        "name": "PromptAuditor AI",
+        "reason": "A purely educational idea lacking a daily operational nature as a smartphone app used continuously by the user."
       },
       {
-        "name": "NoCode Workflow",
-        "reason": "Too complex for individual execution within 3 weeks and approaches large developer tools."
+        "name": "OnDevice Translate",
+        "reason": "The market is full of major translation apps (like Google and DeepL), making competition extremely fierce and highly saturated."
       }
     ]
   },
@@ -318,11 +381,11 @@
       },
       {
         "step": "world",
-        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الفضاء والشمس"
+        "msg": "14 world changes, 3 cross-links via gemini-2.5-flash: السلامة والمنزل, الجسد والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الفضاء والشمس, الأرض والمناخ"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: VocalShield, SubUnsubscribe, CommuteFlow, VoiceVerify, SubTracker Pro, ResaleHustle, FocusGuard, ThriftBite, AI Prompt Mate, NoCode Workflow"
+        "msg": "10 candidates via gemini-2.5-flash: DeliveryShield, PackFit AI, SubPulse, ReGo Marketplace, SoundSnooze, HyperLocal Commute, OnDevice Translate, EUAdVerify, BioPrivacy Guard, PromptAuditor AI"
       },
       {
         "step": "compete",
@@ -330,7 +393,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 4, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
