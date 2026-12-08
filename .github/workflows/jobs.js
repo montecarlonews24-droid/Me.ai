@@ -685,7 +685,24 @@ function notEnglishOrArabic(title, text = '') {
   return (`${t} ${b}`.match(EN_WORDS) || []).length / words.length < 0.06;
 }
 
+// تقنية مش تبعت Moe مخفية بالوصف، أو مشروع ضخم (سائق + عميل + لوحة تحكم...) بميزانية تحت 500 دولار
+const STACK_OFF = /flutter|فلاتر|فلتر|\bdart\b|react ?native|رياكت ?نيتف|\bexpo\b|laravel|لارافيل|\bphp\b|unity|يونيتي|xamarin|swift ?ui/i;
+const BIG = [/تطبيق (ال)?سائق|driver app/i, /تطبيق (ال)?(عميل|عملاء|ركاب)|customer app|rider app/i, /لوحة (ال)?تحكم|داشبورد|admin panel|dashboard/i,
+  /اوبر|أوبر|uber|bolt|بولت|careem|كريم|talabat|clone|نسخة مطابقة|مطابق لتطبيق/i, /متعدد البائعين|multi.?vendor|marketplace|منصة متكاملة|نظام متكامل/i,
+  /تتبع (ال)?رحلات|live tracking|real.?time tracking|بث مباشر|غرف صوتية|live stream/i, /بوابة دفع|payment gateway|محفظة إلكترونية|wallet/i];
+function budgetMax(b) { return Math.max(0, ...String(b || '').replace(/,/g, '').split(/[^\d.]+/).map(Number).filter(n => n > 0)); }
+function fitReject(l) {
+  const all = `${l.title || ''} ${String(l.pageText || l.summary || '').slice(0, 2500)}`;
+  if (STACK_OFF.test(all)) return 'needs Flutter/React Native/PHP/Unity (not Moe\'s stack)';
+  const hits = BIG.filter(r => r.test(all)).length;
+  let max = budgetMax(l.budget);
+  if (/\/hr/.test(String(l.budget || ''))) max *= 40;
+  if (hits >= 2 && max < 500) return 'full platform (driver/customer apps, dashboard...) with a budget under 500 USD';
+  return '';
+}
+
 function appOnly(l) {
+  { const why = fitReject(l); if (why) return why; }
   const title = String(l.title || '');
   const body = String(l.pageText || l.summary || '').slice(0, 700);
   const all = `${title} ${body}`;
