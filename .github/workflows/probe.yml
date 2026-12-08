@@ -5,11 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36"
-          curl -sL -m 20 -A "$UA" -o p.html -w "HTTP %{http_code} %{size_download}\n" "https://kafiil.com/projects"
-          grep -oE 'href="https://kafiil.com/project/[^"]*"' p.html | sort -u | head -8
-          grep -oE 'href="/project/[^"]*"' p.html | sort -u | head -8
+          curl -sL -m 20 -A "Mozilla/5.0" -o p.html "https://kafiil.com/projects"
           python3 - <<'P'
           import re;h=open('p.html',encoding='utf8',errors='ignore').read()
-          i=h.find('/project/');print(h[max(0,i-1500):i+1500])
+          i=h.find('https://kafiil.com/project/26777');print(re.sub(r'\s+',' ',h[i-2500:i+2500]))
           P
