@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:40:57.072Z",
-  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-08T16:28:56.303Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -69,7 +69,7 @@
       "proposals": "29",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-08T14:40:57.072Z",
+      "bidsAt": "2026-12-08T16:28:56.303Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -114,6 +114,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4497401786/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل وليست مشروع عمل حر أو عقد مستقل.",
+        "en": "This is a full-time corporate job listing, not a freelance or contract project."
+      }
+    },
+    {
+      "title": "Java/Kotlin Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4499899430/",
+      "reason": {
+        "ar": "هذه نتيجة بحث عن وظيفة وليست مشروعاً متاحاً للتقديم الفردي.",
+        "en": "This is a job search result and not an active freelance project."
+      }
+    },
     {
       "title": "Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Global Travel) - 2027 Start",
       "url": "https://www.linkedin.com/jobs/view/4475398701/",
@@ -306,7 +322,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (314 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 65 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (295 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -314,19 +330,19 @@
       },
       {
         "step": "hn",
-        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 193 replies, 106 want a freelancer, 33 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 192 replies, 105 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 50 projects on the lists, 0 sent (HTTP 200 160610ch 32 links; HTTP 200 161826ch 28 links; err timeout; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 158600ch 33 links; HTTP 200 161826ch 28 links; HTTP 200 164752ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "34 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -334,19 +350,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 25 (start 15, push 7, open 3), longest gap 61 min, last 1 hours ago (start, v2.0.9)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 06:12*pushz 06:42*push 07:02*push 07:21*start 07:31*start 08:01*start 08:30*startz 08:50*startz 09:04*open 09:05*start 09:05*open 09:23*open! 09:23*push 09:27*push 09:53*push 10:53*startz 11:29*startz 11:53*startz 12:24*startz 13:25*startz 14:24*startz 15:13*startz 16:03*pushz 16:53*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 09:23 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133498ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133959ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -366,59 +374,99 @@
       },
       {
         "step": "linkedin",
-        "msg": "596 jobs from Gmail alerts (last 5 days)"
+        "msg": "588 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): Partner Forward Deployed Engineer, Strategic Partners, Google Cloud"
+        "msg": "skipped (title): Senior Full-Stack Product Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Machine Learning Engineer"
+        "msg": "skipped (title): Senior Data Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): AI Engineer , Agentic AI, Azure & Insurance"
+        "msg": "skipped (closed): AI Engineer (Microsoft Stack)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498651286: HTTP 429"
+        "msg": "skipped (title): Senior Palantir MDM Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Technology Analyst - GenAI"
+        "msg": "skipped (title): Senior Salesforce Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4475527124: HTTP 429"
+        "msg": "skipped (on-site/hybrid): GO Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Engineer - Emirati Talent"
+        "msg": "skipped (3+ years required): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4475398701: HTTP 429"
+        "msg": "post 4490420451: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498099717: HTTP 429"
+        "msg": "skipped (title): Android Developer - Senior - Freelance - URGENT x2"
       },
       {
         "step": "linkedin",
-        "msg": "post 4437904935: HTTP 429"
+        "msg": "skipped (title): Senior Android Engineer, iRAD"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498676627: HTTP 429"
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499899430: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer | Fintech | Up to £90,000 | Manchester, Hybrid (2 Days)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java Engineer (Node.js is a plus)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineering - Device Data Capture"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (6+ years required): Applications Development Analyst - Vice President"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java Developer"
       },
       {
         "step": "verify",
-        "msg": "8 of 13 new LinkedIn jobs added"
+        "msg": "6 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -426,39 +474,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Salesforce Developer"
+        "msg": "skipped (not in English or Arabic): Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
+        "msg": "skipped (not an app or AI agent project): JAVA Software Engineer, Flights"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Graduate Programme 2027: Software Engineer (Java)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer - Shopping Personalization AI, Amazon Stores"
+        "msg": "skipped (not an app or AI agent project): UAE National - Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (design only (not development)): Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |"
-      },
-      {
-        "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -466,11 +498,11 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 17: active market americas, 0 prime leads"
+        "msg": "Amman hour 19: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-3.5-flash-lite"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
