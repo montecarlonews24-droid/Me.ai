@@ -6,8 +6,10 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36"
-          for u in "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development" "https://www.peopleperhour.com/freelance-jobs?rss=1&filter=mobile%20app" "https://www.guru.com/d/jobs/c/programming-development/sc/mobile-apps/" "https://www.guru.com/rss/jobs/c/programming-development/" "https://kafiil.com/kafiil/projects" "https://kafiil.com/kafiil/projects?category=programming"; do
-            echo "=================== $u"; curl -sL -m 20 -A "$UA" -o p.html -w "HTTP %{http_code} %{size_download}\n" "$u"
-            grep -oE 'href="[^"]*(job|project)[^"]*"' p.html | sort -u | head -15
-            grep -oE '<title>[^<]*|<item>|<link>[^<]*' p.html | head -8
-          done
+          curl -sL -m 20 -A "$UA" -o p.html -w "HTTP %{http_code} %{size_download}\n" "https://kafiil.com/projects"
+          grep -oE 'href="https://kafiil.com/project/[^"]*"' p.html | sort -u | head -8
+          grep -oE 'href="/project/[^"]*"' p.html | sort -u | head -8
+          python3 - <<'P'
+          import re;h=open('p.html',encoding='utf8',errors='ignore').read()
+          i=h.find('/project/');print(h[max(0,i-1500):i+1500])
+          P
