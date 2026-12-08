@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T04:30:18.798Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-08T05:17:41.202Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -69,7 +69,7 @@
       "proposals": "28",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-08T04:30:18.798Z",
+      "bidsAt": "2026-12-08T05:17:41.202Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -166,7 +166,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -178,7 +178,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (228 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 131 skipped: not app/AI work, 43 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 123 skipped: not app/AI work, 40 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -186,7 +186,7 @@
       },
       {
         "step": "hn",
-        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 188 replies, 104 want a freelancer, 31 app/AI"
+        "msg": "31 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 18 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 189 replies, 104 want a freelancer, 31 app/AI"
       },
       {
         "step": "verify",
@@ -194,7 +194,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161802ch 32 links; HTTP 200 161555ch 28 links; HTTP 200 165129ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161801ch 32 links; HTTP 200 161556ch 28 links; HTTP 200 165131ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -206,19 +206,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 16 (start 7, open 3, push 5, worker 1), longest gap 155 min, last less than an hour ago (start, v2.0.7)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 20:24*start 20:36*open! 20:36*start 20:38*open 20:38*open 21:26*push! 21:43*start 23:43*startz 02:18*startz! 03:24*worker 03:29*pushz 05:43*startz 06:12*pushz 06:42*push 07:02*push 07:21*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 20:36 🔵 مشروع تطبيق جديد على مستقل || 21:26 🟡 طلب جديد على خمسات || 02:18 🟢 مشروع جديد على Freelancer"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134066ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134127ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -230,63 +222,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "594 jobs from Gmail alerts (last 5 days)"
+        "msg": "588 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Generative AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498635077: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4492679554: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Engineer - Machine Learning"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Engineer I, AI Agents"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4496451645: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (10+ years required): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Robert Half)): AI Engineer -Leading Company!"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Applied AI Engineer | LLMs | RAG | Claude Code | Hybrid | London, UK"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4494343022: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Systems Engineer"
+        "msg": "post 4499444893: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "6 of 14 new LinkedIn jobs added"
+        "msg": "1 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -294,35 +242,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Applied AI Engineer – CEO Office"
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer II"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (m/f/d)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer | GenAI"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
