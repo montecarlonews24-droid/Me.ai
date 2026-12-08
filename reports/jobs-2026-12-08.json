@@ -1,12 +1,12 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T18:27:47.548Z",
+  "generatedAt": "2026-12-08T19:12:05.469Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص Leads اليوم، وتم رفض أغلبها لأسباب تتعلق بمتطلبات الدوام الحضوري أو عدم تطابق المهارات، مع الاحتفاظ بفرصة مناسبة على مستقل.",
-    "en": "Checked today's leads; most were rejected due to on-site requirements or mismatched skills, keeping one valid project on Mostaql."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 4 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "بناء نظام إلكتروني متكامل من خلال Google Apps Script و Google Sheets",
@@ -31,7 +31,7 @@
       "proposal": "السلام عليكم. لقد قرأت طلبك لإنشاء نظام إلكتروني متكامل للصحة المدرسية باستخدام Google Apps Script وGoogle Sheets مع واجهة عربية ودعم كامل لاتجاه RTL لوحات تحكم ومتابعة التقارير. أنا أطور التطبيقات باستخدام أدوات التطوير المساعدة بالذكاء الاصطناعي لضمان السرعة والدقة في بناء الأنظمة وإدارتها.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل تفضل أن نبدأ أولاً بلوحة التحكم الرئيسية ومؤشرات الأداء أم بصفحات المراكز الصحية؟",
       "prime": false,
       "foundAt": "2026-12-08T18:27:47.441Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "فحص واستكمال تطبيق للهاتف اندرويد وابل ولوحة تحكم ويب",
@@ -94,7 +94,7 @@
       "proposals": "30",
       "flId": 40853365,
       "postedAt": 1796581298,
-      "bidsAt": "2026-12-08T18:27:47.547Z",
+      "bidsAt": "2026-12-08T19:12:05.469Z",
       "language": "en",
       "summary": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing",
       "fit": 7,
@@ -114,6 +114,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Agentic AI Engineer _Mandatory LCAE Certification",
+      "url": "https://www.linkedin.com/jobs/view/4499871258/",
+      "reason": {
+        "ar": "الوظيفة تتطلب شهادة معتمدة رسمية (LCAE) وخبرة في LangGraph و Deep Agents و LangSmith و RAG متقدمة، وهي أدوات ومسارات لا يستخدمها موء.",
+        "en": "The job requires formal LCAE certification and experience with LangGraph, Deep Agents, LangSmith, and advanced RAG, which are tools and pipelines Moe does not use."
+      }
+    },
     {
       "title": "Kotlin Engineer (Remote)",
       "url": "https://www.linkedin.com/jobs/view/4499897141/",
@@ -334,7 +342,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -346,7 +354,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (325 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 53 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (290 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 63 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -354,7 +362,7 @@
       },
       {
         "step": "hn",
-        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 192 replies, 105 want a freelancer, 33 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 193 replies, 105 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
@@ -362,11 +370,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 158919ch 33 links; HTTP 200 161826ch 28 links; HTTP 200 164373ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 2 sent (HTTP 200 159839ch 31 links; HTTP 200 161826ch 28 links; HTTP 200 163968ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "32 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "33 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -374,15 +382,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 16 (push 3, start 13), longest gap 72 min, last less than an hour ago (start, v2.0.9)"
+        "msg": "phone checks in last 12h: 15 (start 14, push 1), longest gap 72 min, last less than an hour ago (start, v2.0.9)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 09:27*push 09:53*push 10:53*startz 11:29*startz 11:53*startz 12:24*startz 13:25*startz 14:24*startz 15:13*startz 16:03*pushz 16:53*startz 17:53*startz 18:51*startz 19:29*startz 20:00*startz 21:13*startz"
+        "msg": "times (Amman): 10:53*startz 11:29*startz 11:53*startz 12:24*startz 13:25*startz 14:24*startz 15:13*startz 16:03*pushz 16:53*startz 17:53*startz 18:51*startz 19:29*startz 20:00*startz 21:13*startz 21:54*start!"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 21:54 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133839ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133412ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -402,7 +414,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "586 jobs from Gmail alerts (last 5 days)"
+        "msg": "582 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
@@ -410,43 +422,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "post 4498675883: HTTP 429"
+        "msg": "skipped (on-site/hybrid): GenAI Engineer - Arabic Speaking"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Java React Full Stack Developer : Vancouver, Canada ( Onsite and F2F interview)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4499897141: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Mobile Architect"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (15+ years required): Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (8+ years required): Mobile Developer (iOS & Android)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): Android Engineer (Kotlin and Java)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498677405: HTTP 429"
+        "msg": "skipped (3+ years required): Software Engineer - AI Solutions"
       },
       {
         "step": "verify",
-        "msg": "6 of 12 new LinkedIn jobs added"
+        "msg": "3 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -454,15 +438,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): DEVELOPPEUR MOBILE"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Forward Deployed Engineer, Agentic Platform"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Engineer (Remote)"
+        "msg": "skipped (not in English or Arabic): Agentic AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Developer (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): بناء تطبيق دردشة صوتية متكامل وموقع شحن وكالات"
       },
       {
         "step": "filter",
@@ -470,15 +454,15 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
+        "msg": "Amman hour 22: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
