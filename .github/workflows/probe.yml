@@ -1,0 +1,13 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36"
+          for u in "https://www.peopleperhour.com/freelance-jobs/technology-programming/mobile-app-development" "https://www.peopleperhour.com/freelance-jobs?rss=1&filter=mobile%20app" "https://www.guru.com/d/jobs/c/programming-development/sc/mobile-apps/" "https://www.guru.com/rss/jobs/c/programming-development/" "https://kafiil.com/kafiil/projects" "https://kafiil.com/kafiil/projects?category=programming"; do
+            echo "=================== $u"; curl -sL -m 20 -A "$UA" -o p.html -w "HTTP %{http_code} %{size_download}\n" "$u"
+            grep -oE 'href="[^"]*(job|project)[^"]*"' p.html | sort -u | head -15
+            grep -oE '<title>[^<]*|<item>|<link>[^<]*' p.html | head -8
+          done
