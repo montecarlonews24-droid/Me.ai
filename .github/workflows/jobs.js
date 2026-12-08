@@ -439,6 +439,54 @@ async function keeperReport() {
   } catch (e) { log('keeper', e.message); }
 }
 const mostaqlRelayFeed = () => relayFeed('Mostaql', 'mostaql');
+// ---------- كفيل (kafiil.com): منصة عربية، بتفتح لسيرفرات GitHub مباشرة، ومنافستها أقل من مستقل ----------
+function arAgeHours(t) {
+  t = String(t || '');
+  const n = Number((t.match(/\d+/) || [])[0]) || 1;
+  if (/ثاني|لحظ|الآن/.test(t)) return 0;
+  if (/دقيق/.test(t)) return n / 60;
+  if (/ساعتين/.test(t)) return 2;
+  if (/ساع/.test(t)) return n;
+  if (/يومين/.test(t)) return 48;
+  if (/يوم|أيام/.test(t)) return 24 * n;
+  return 999;
+}
+async function kafiilFeed() {
+  const list = [];
+  const seenIds = new Set();
+  let off = 0, crowded = 0, old = 0;
+  for (const pg of [1, 2, 3]) {
+    try {
+      const r = await fetch(`https://kafiil.com/projects?page=${pg}`, { headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36', 'Accept-Language': 'ar' } });
+      if (!r.ok) { log('kafiil', `page ${pg}: HTTP ${r.status}`); break; }
+      const h = await r.text();
+      for (const box of h.split('class="project-box').slice(1)) {
+        const m = box.match(/href="(https:\/\/kafiil\.com\/project\/(\d+)-[^"]*)"[^>]*class="name[^"]*"[^>]*>([\s\S]*?)<\/a>/);
+        if (!m || seenIds.has(m[2])) continue;
+        seenIds.add(m[2]);
+        const head = m[3];
+        if (!/مفتوح/.test(head)) continue;                       // مكتمل أو مغلق
+        const title = head.replace(/<span[\s\S]*?<\/span>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        const when = (box.match(/fa-clock"><\/i>\s*([^<]+)/) || [])[1] || '';
+        const offers = Number((box.match(/fa-hand-holding-usd"><\/i>\s*(\d+)/) || [])[1] || 0);
+        const price = ((box.match(/class="price"[^>]*>\s*([^<]+)/) || [])[1] || '').trim();
+        const text = ((box.match(/class="info-content">\s*([\s\S]*?)<\/p>/) || [])[1] || '').replace(/<[^>]+>/g, ' ').replace(/&amp;[a-z]+;|&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
+        const tags = [...box.matchAll(/class="hashtag">\s*<i[^>]*><\/i>\s*([^<]+)/g)].map(x => x[1].trim()).join(', ');
+        const hours = arAgeHours(when);
+        if (hours > 72) { old++; continue; }
+        if (offers > 15) { crowded++; continue; }
+        if (!AR_RELEVANT.test(`${title} ${tags} ${text.slice(0, 300)}`) || AR_OFF.test(title)) { off++; continue; }
+        list.push({
+          title, url: m[1], market: 'arab', platform: 'Kafiil', country: '', budget: price,
+          posted: when.trim(), proposals: String(offers), postedAt: Math.round(Date.now() / 1000 - hours * 3600),
+          language: 'ar', summary: text.slice(0, 220), pageText: `${tags} | ${text}`.slice(0, 1800)
+        });
+      }
+    } catch (e) { log('kafiil', e.message); break; }
+  }
+  log('kafiil', `${list.length} open app projects (last 3 days; ${off} skipped: not app/AI, ${crowded} skipped: over 15 offers, ${old} skipped: older)`);
+  return list;
+}
 const khamsatRelayFeed = () => relayFeed('Khamsat', 'khamsat', { filter: true });
 
 // ---------- Hacker News ----------
@@ -668,7 +716,7 @@ function honestWhy(t) {
   return kept || '';
 }
 // مستقل وخمسات بيرفضوا أي عرض فيه رابط: منشيل الروابط ومنحط جملة معرض الأعمال بدالها
-const NO_LINK_PLATFORMS = /^(mostaql|khamsat)$/i;
+const NO_LINK_PLATFORMS = /^(mostaql|khamsat)$|kafiil/i;
 function noLinks(p, platform) {
   if (!NO_LINK_PLATFORMS.test(String(platform || ''))) return p;
   let t = String(p || '');
@@ -883,6 +931,14 @@ function linkedinBlock(p) {
   }).slice(0, 10);
   kh.forEach(l => checked.push(l));
   log('verify', `${kh.length} new Khamsat requests added from the phone`);
+  const kf = (await kafiilFeed()).filter(l => {
+    const u = clean(l.url);
+    if (seen.has(u) || dupes.has(u)) return false;
+    dupes.add(u);
+    return true;
+  }).slice(0, 10);
+  kf.forEach(l => checked.push(l));
+  log('verify', `${kf.length} new Kafiil projects added`);
   const li = [...(await linkedinFeed()), ...(await linkedinSearch())].filter(l => {
     const u = clean(l.url);
     if (seen.has(u) || dupes.has(u)) return false;
@@ -949,7 +1005,7 @@ For every KEPT lead (max 10, best first), write a ready-to-send proposal:
 - Only mention skills from the "CAN deliver" list. Never write that he is skilled, adept, experienced or an expert in anything outside it. Never stretch an app as proof of a skill it does not show.
 - If you cannot write an honest proposal without claiming a skill he does not have, REJECT the lead instead.
 - Include the portfolio link once, on its own line, introduced naturally (e.g. "You can try my live apps here:" or "تقدر تجرب تطبيقاتي المنشورة من هون:").
-- EXCEPTION: for Mostaql and Khamsat leads (platform Mostaql or Khamsat) do NOT write any link or URL at all, because these sites block proposals that contain links. Instead write one sentence like "تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي."
+- EXCEPTION: for Mostaql, Khamsat and Kafiil leads (platform Mostaql, Khamsat or Kafiil) do NOT write any link or URL at all, because these sites block proposals that contain links. Instead write one sentence like "تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي."
 - End with one specific question about their project.
 
 Respond with ONLY JSON:
