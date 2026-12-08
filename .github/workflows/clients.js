@@ -80,7 +80,7 @@ async function page(url) {
 const BAD_MAIL = /\.(png|jpe?g|gif|webp|svg)$|example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|@(?:2x|3x)/i;
 // إيميل شكله غلط: كلمة معروفة ولازق فيها حرف أو حرفين (managementl@, infoo@): غالباً النص بالموقع التصق ببعضه
 const ROLE_WORDS = 'info|contact|hello|enquiries|enquiry|inquiries|sales|bookings?|reservations?|admin|office|team|support|care|orders|marketing|management|reception|accounts|hr|mail';
-const GLUED = new RegExp(`^(?:${ROLE_WORDS})[a-z]{1,2}@`, 'i');
+const GLUED = new RegExp(`^(?:${ROLE_WORDS})[a-z]@`, 'i');
 function suspicious(e) {
   const local = String(e || '').split('@')[0].toLowerCase();
   return GLUED.test(e) || /^\d|\.\.|^[._-]|[._-]$/.test(local) || local.length > 40;
