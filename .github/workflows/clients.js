@@ -78,12 +78,25 @@ async function page(url) {
   } catch { return ''; }
 }
 const BAD_MAIL = /\.(png|jpe?g|gif|webp|svg)$|example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|@(?:2x|3x)/i;
+// إيميل شكله غلط: كلمة معروفة ولازق فيها حرف أو حرفين (managementl@, infoo@): غالباً النص بالموقع التصق ببعضه
+const ROLE_WORDS = 'info|contact|hello|enquiries|enquiry|inquiries|sales|bookings?|reservations?|admin|office|team|support|care|orders|marketing|management|reception|accounts|hr|mail';
+const GLUED = new RegExp(`^(?:${ROLE_WORDS})[a-z]{1,2}@`, 'i');
+function suspicious(e) {
+  const local = String(e || '').split('@')[0].toLowerCase();
+  return GLUED.test(e) || /^\d|\.\.|^[._-]|[._-]$/.test(local) || local.length > 40;
+}
 function emails(html, domain) {
-  const found = new Set();
+  // أول إشي: روابط mailto، لأنها مكتوبة كاملة ومضبوطة. النص العادي آخر حل
+  const links = new Set();
+  for (const m of String(html || '').matchAll(/mailto:([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/gi)) {
+    const e = decodeURIComponent(m[1]).toLowerCase();
+    if (!BAD_MAIL.test(e) && !suspicious(e)) links.add(e);
+  }
+  const found = new Set(links);
   const decoded = html.replace(/&#64;|\[at\]|\(at\)/gi, '@').replace(/%40/g, '@');
   for (const m of decoded.matchAll(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g)) {
     const e = m[0].toLowerCase().replace(/^mailto:/, '');
-    if (!BAD_MAIL.test(e) && e.length < 80) found.add(e);
+    if (!links.size && !BAD_MAIL.test(e) && !suspicious(e) && e.length < 80) found.add(e);
   }
   const list = [...found];
   const role = /^(info|contact|hello|hi|enquir|inquir|sales|booking|bookings|reservations|admin|office|team|support|care|orders|marketing)/;
@@ -229,12 +242,33 @@ async function send() {
     if (!dom) return false;
     try { const mx = await dns.resolveMx(dom); return mx.length > 0; } catch { return false; }
   }
+  // 🛑 حماية الحساب: إذا الإيميلات المرتجعة صارت أكثر من 10% (من آخر 10 وطالع)، منوقف الإرسال ومنبعت تنبيه لنفس الإيميل
+  if (!s.guardSince) s.guardSince = new Date().toISOString();
+  const recent = s.items.filter(x => x.sentAt && x.sentAt >= s.guardSince);
+  const bounced = recent.filter(x => x.status === 'bounced').length;
+  if (recent.length >= 10 && bounced / recent.length > 0.10) {
+    if (!s.paused) {
+      s.paused = new Date().toISOString();
+      try {
+        const nm = require('nodemailer');
+        await nm.createTransport({ host: 'smtp.gmail.com', port: 465, secure: true, auth: { user: USER, pass: PASS } }).sendMail({
+          from: `"Me.ai Client Scout" <${USER}>`, to: USER,
+          subject: '🛑 كشّاف الزباين وقف الإرسال',
+          text: `انبعت ${recent.length} إيميل ورجع منهم ${bounced} (${Math.round(bounced / recent.length * 100)}%). وقفت الإرسال عشان ما يتضرر الحساب.\nاحكي مع Claude عشان يراجع الإيميلات ويرجّع الإرسال.`
+        });
+      } catch (e) { log('alert mail failed', e.message); }
+      log(`PAUSED: ${bounced}/${recent.length} bounced`);
+    }
+    save(s); return;
+  }
+  if (s.paused) { log('paused'); save(s); return; }
   let it = null;
   for (const x of s.items) {
     if (x.status !== 'queued') continue;
     const h = localHour(x.tz), dow = localDow(x.tz);
     const weekend = x.lang === 'ar' ? ['Fri', 'Sat'] : ['Sat', 'Sun'];
     if (!(h >= 9 && h < 17 && !weekend.includes(dow))) continue;
+    if (suspicious(x.email)) { x.status = 'invalid'; log('suspicious address, skipped', x.email); continue; }
     if (!(await mailOk(x.email))) { x.status = 'invalid'; log('no mail server, skipped', x.email); continue; }
     it = x; break;
   }
