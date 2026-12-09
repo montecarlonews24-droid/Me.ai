@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T13:28:09.554Z",
+  "generatedAt": "2026-12-09T15:25:04.466Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -114,6 +114,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "JUNIOR AI ENGINEER / JUNIOR AI AGENT DEVELOPER",
+      "url": "https://www.linkedin.com/jobs/view/4497964330/",
+      "reason": {
+        "ar": "الوظيفة تتطلب خبرة حتى سنتين، وأدوات مثل LangChain و LangGraph وقواعد بيانات Vector و Python، وهي خارج نطاق عمل موه (هو لا يستخدم LangChain أو بايثون في تطوير التطبيقات، بل يبني وكلاء خاصين به مثل Me.ai على GitHub Actions). كما أنها وظيفة دوام كامل لشركة كبرى.",
+        "en": "The role requires up to 2 years of experience, Python, LangChain, LangGraph, and vector databases, which are outside Moe's stack. It is also a full-time corporate job."
+      }
+    },
     {
       "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
       "url": "https://news.ycombinator.com/item?id=50717119",
@@ -270,7 +278,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 6,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -282,7 +290,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (334 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 76 skipped: not app/AI work, 47 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (319 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 46 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -290,23 +298,23 @@
       },
       {
         "step": "hn",
-        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 197 replies, 105 want a freelancer, 34 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 197 replies, 104 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
-        "msg": "5 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 159352ch 28 links; HTTP 200 161816ch 28 links; HTTP 200 162199ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 159287ch 28 links; HTTP 200 161816ch 28 links; HTTP 200 163540ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "28 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -314,7 +322,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 132810ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 132965ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -334,59 +342,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "558 jobs from Gmail alerts (last 5 days)"
+        "msg": "555 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer II"
+        "msg": "skipped (on-site/hybrid): Software Developer 1"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer II"
+        "msg": "skipped (on-site): Full-Stack Software Engineer – Fintech & AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
+        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4456266788: HTTP 429"
+        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Android Engineer (Kotlin and Java)"
+        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499871895: HTTP 429"
+        "msg": "skipped (title): (Senior) Flutter Developer | HR SaaS | Teilzeit | Full Remote DE"
       },
       {
         "step": "linkedin",
-        "msg": "post 4490499884: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (on-site/hybrid): AI Software Engineer - Full Stack Developer (React)"
       },
       {
         "step": "verify",
-        "msg": "5 of 13 new LinkedIn jobs added"
+        "msg": "5 of 12 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -394,35 +386,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Concepteur(trice) logiciel - Flutter/Dart"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Python Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
+        "msg": "skipped (automation (not an app)): AI-First Developer (Internal Tools & Automation)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU — My team is loo"
+        "msg": "skipped (not an app or AI agent project): AI Engineer — Deep Tech AI Security"
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $400"
+        "msg": "skipped (not in English or Arabic): Full Stack AI Engineer / Applied AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "skipped (AI engineering (not an app)): Computer Vision & Edge AI Engineer للعمل على جزء الـ Edge Processing"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 6 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 16: active market europe, 0 prime leads"
+        "msg": "Amman hour 18: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
