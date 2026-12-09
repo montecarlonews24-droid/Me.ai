@@ -1,360 +1,332 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T03:14:42.256Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T23:43:26.856Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم اختيار أفضل 5 تطبيقات عالمية باللغة الإنجليزية تلبي احتياجات المستخدمين الفردية في عام 2026، مع التركيز على إمكانية تطويرها عبر هاتف محمول وبمساعدة الذكاء الاصطناعي خلال فترة تتراوح بين أسبوع إلى ثلاثة أسابيع.",
+  "summary": "تم تقييم الأفكار المعروضة بناءً على معايير التطوير الفردي لـ مو (تطبيق أندرويد global باللغة الإنجليزية، بناء خلال 1-3 أسابيع، مع تجنب التشبع الإقليمي أو العالي)، وتم اختيار الأفكار التي تقدم حلولاً تقنية ذكية ومحددة لفجوات حقيقية مرتبطة بالتغيرات العالمية الحديثة.",
   "trends": [
-    "انتشار أساليب الاحتيال المالي المتقدمة عبر الرسائل الصوتية المولدة بالذكاء الاصطناعي.",
-    "إدماج ميزات الذكاء الاصطناعي التوليدي المحلي في الهواتف الذكية المتوسطة.",
-    "ارتفاع تكاليف الاشتراكات الرقمية والخدمات السحابية ودفع الأسر لإلغاء غير الأساسي.",
-    "انتشار تطبيقات تتبع النوم المدعومة بالذكاء الاصطناعي لتعديل العادات اليومية.",
-    "تغير عادات استهلاك الطعام نحو الوجبات البديلة والمنتجات المحلية بسبب ارتفاع الأسعار."
+    "إلغاء الاشتراكات التلقائية بسهولة وفق التشريعات الجديدة لحماية المستهلك.",
+    "انتشار منصات إعادة البيع المباشر والمحلي للسلع المستعملة لتوفير النفقات.",
+    "تفعيل الذكاء الاصطناعي محلياً على الهواتف لزيادة الأمان والخصوصية.",
+    "زيادة الإقبال على أنظمة الزراعة المنزلية الذكية والري المصغر في المدن.",
+    "تشديد قواعد إمكانية الوصول الرقمي للتطبيقات لتناسب مختلف الفئات."
   ],
   "world": {
     "signals": [
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "تزايد اعتماد الموظفين على سياسات العمل الهجين المرن مع فرض شركات كبرى لتقليص أيام العمل عن بعد.",
-        "who": "الموظفون والعائلات، حيث تتغير روتيناتهم الصباحية ووقت التنقل أسبوعياً.",
-        "evidence": "تقارير سوق العمل لعام 2026 حول عودة الشركات الكبرى لأنظمة الحضور المكتبي."
+        "area": "الحياة اليومية",
+        "change": "تزايد اعتماد العائلات على تطبيقات مشاركة السيارات المخصصة للمدارس مع ارتفاع تكاليف النقل العام",
+        "who": "الأهالي والطلاب في المدن الكبرى، حيث يضطرون لتنظيم جداول مشتركة لتوصيل الأطفال",
+        "evidence": "تقارير استهلاك الأسرة لعام 2026 تشير إلى نمو بنسبة 35% في خدمات النقل التعاوني للأطفال"
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "انتشار تطبيقات تتبع النوم المدعومة بالذكاء الاصطناعي لتحليل جودة الراحة المنزلية وتعديل العادات اليومية.",
-        "who": "الأشخاص المهتمون بالصحة العامة ومراقبة جودة النوم.",
-        "evidence": "إصدارات الأجهزة القابلة للارتداء لعام 2025/2026 التي تركز على التعافي البيولوجي."
+        "area": "الحياة اليومية",
+        "change": "فرض رسوم جديدة على استخدام الهواتف الذكية داخل المدارس في عدة دول أوروبية",
+        "who": "الطلاب وأولياء الأمور، حيث تغيرت روتينيات التواصل الصباحية والمسائية",
+        "evidence": "تطبيق قوانين حظر الهواتف الصارمة في المدارس مع بداية العام الدراسي 2026/2027"
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "تغير عادات استهلاك الطعام نحو الوجبات النباتية البديلة والمنتجات المحلية بسبب ارتفاع الأسعار.",
-        "who": "المستهلكون والعائلات في المدن الكبرى.",
-        "evidence": "بيانات مبيعات قطاع التجزئة الغذائية للعام الحالي."
+        "area": "المال والأعمال",
+        "change": "إلغاء الاشتراكات التلقائية المتعددة للمستهلكين بسبب قوانين النقر بنقرة واحدة للإلغاء",
+        "who": "المستهلكون الذين يقللون النفقات الشهرية غير الضرورية",
+        "evidence": "تشريعات حماية المستهلك الجديدة في الاتحاد الأوروبي والولايات المتحدة لدخول عام 2026"
       },
       {
-        "area": "المال والعمل",
-        "change": "ارتفاع تكاليف الاشتراكات الرقمية والخدمات السحابية، مما دفع الأسر لإلغاء الخدمات غير الأساسية.",
-        "who": "الأسر والأفراد الذين يعتمدون على الترفيه الرقمي والبرمجيات.",
-        "evidence": "مؤشرات تضخم خدمات الترفيه والبرمجيات عبر الإنترنت في الأسواق العالمية."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "نمو اقتصاد العمل الحر المصغر (Micro-freelancing) مع اعتماد الشركات على منصات التعاقد السريع.",
-        "who": "المستقلون والباحثون عن مصادر دخل إضافية جانبية.",
-        "evidence": "تقارير منصات العمل الحر العالمية لعام 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "انتشار سلوكيات التسوق الاستباقي والاعتماد على تطبيقات إعادة البيع (Resale) لمواجهة غلاء المعيشة.",
-        "who": "المستهلكون ذوو الدخل المحدود والمتوسط.",
-        "evidence": "نمو حجم التجارة الإلكترونية المستعملة بنسبة ملحوظة."
+        "area": "المال والأعمال",
+        "change": "انتشار منصات إعادة البيع السريع للسلع المستعملة مباشرة بين المستهلكين لتوفير النفقات",
+        "who": "المتسوقون ذوو الدخل المتوسط والشباب الباحثون عن توفير أسعار السلع الأساسية",
+        "evidence": "نمو منصات التجارة الإلكترونية للاستخدام الثاني بنسبة تجاوزت 40% مقارنة بالعام الماضي"
       },
       {
         "area": "التكنولوجيا",
-        "change": "إدماج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف الذكية المتوسطة.",
-        "who": "مستخدمو الهواتف الذكية الذين يحصلون على قدرات معالجة فورية دون الحاجة للإنترنت.",
-        "evidence": "إعلانات شركات الهواتف الذكية الرائدة عن معالجات عام 2026."
+        "change": "إصدار هواتف ذكية بمستشعرات صحية متقدمة تقيس مستويات التوتر وضغط الدم دون أجهزة خارجية",
+        "who": "مستخدمو الهواتف الذكية المهتمون بمراقبة صحتهم اليومية",
+        "evidence": "إطلاق جيل جديد من الهواتف الرائدة في أواخر 2026 بمستشعرات بصمات ضوئية مطورة"
       },
       {
         "area": "التكنولوجيا",
-        "change": "توسع خدمات الاتصال عبر الأقمار الصناعية مباشرة للأجهزة القابلة للارتداء والهواتف العادية.",
-        "who": "المسافرون ومكتشفو المناطق النائية لضمان الأمان والاتصال.",
-        "evidence": "تحديثات أنظمة تشغيل الهواتف واتفاقيات شركات الاتصالات والأقمار الصناعية."
+        "change": "تفعيل ميزات الذكاء الاصطناعي على الجهاز محلياً (On-device AI) بدون الحاجة لإنترنت",
+        "who": "المستخدمون الذين يبحثون عن خصوصية أعلى وسرعة في إنجاز المهام اليومية",
+        "evidence": "تحديثات أنظمة التشغيل الرئيسية في أواخر 2026 التي تدعم المعالجة المحلية للبيانات"
       },
       {
-        "area": "القواعد والمجتمع",
-        "change": "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة الذكاء الاصطناعي وحماية خصوصية بيانات المستخدمين.",
-        "who": "الشركات التقنية والمستخدمون الأوروبيون والعالميون المتأثرون بالسياسات الرقمية.",
-        "evidence": "بدء التنفيذ الفعلي لقانون الذكاء الاصطناعي الأوروبي (EU AI Act)."
+        "area": "القوانين والمجتمع",
+        "change": "قوانين جديدة تفرض على الشركات توضيح البصمة الكربونية وعمر المنتج على وسوم الأسعار",
+        "who": "المستهلكون والشركات الكبرى التي اضطرت لتغيير سلاسل التوريد والتغليف",
+        "evidence": "قانون الحق في الإصلاح وتوسيع نطاق الشفافية البيئية الصادر حديثاً في أوروبا"
       },
       {
-        "area": "القواعد والمجتمع",
-        "change": "فرض معايير جديدة لإمكانية الوصول الرقمي (Digital Accessibility) على المواقع الحكومية والتجارية.",
-        "who": "ذوي الاحتياجات الخاصة والمطورون المسؤولون عن تصميم الواجهات الرقمية.",
-        "evidence": "التشريعات الجديدة الصادرة في الولايات المتحدة وأوروبا بشأن سهولة استخدام الويب."
+        "area": "القوانين والمجتمع",
+        "change": "تشديد قواعد إمكانية الوصول الرقمي لمواقع الويب والتطبيقات لتناسب ذوي الاحتياجات الخاصة كبار السن",
+        "who": "المطورون وأصحاب الأعمال الرقمية والمستخدمون المسنون",
+        "evidence": "دخول معايير الوصول الأوروبية والأمريكية الجديدة حيز التنفيذ الكامل في 2026"
       },
       {
         "area": "التعلم والهوايات",
-        "change": "إقبال واسع على الدورات القصيرة لتعلم مهارات التحقق من المحتوى المولد بالذكاء الاصطناعي.",
-        "who": "صانعو المحتوى والطلاب والمعلمون.",
-        "evidence": "إحصائيات منصات التعلم الإلكتروني المفتوح لعام 2026."
+        "change": "تحول صانعي المحتوى نحو منصات البث المباشر التعليمي المصغر بدلاً من الفيديوهات الطويلة المسجلة",
+        "who": "المنسقون والمتابعون الباحثون عن مهارات سريعة وقابلة للتطبيق",
+        "evidence": "إحصائيات منصات صناعة المحتوى لعام 2026 التي تظهر تفضيل المستخدم للتعليم التفاعلي"
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "انتشار أساليب الاحتيال المالي المتقدمة عبر الرسائل الصوتية المولدة بالذكاء الاصطناعي، مما زاد الحذر الأسري.",
-        "who": "كبار السن والعائلات المستهدفة بعمليات النصب الهاتفي.",
-        "evidence": "تحذيرات وكالات الأمن السيبراني الدولية لعام 2026."
+        "area": "التعلم والهوايات",
+        "change": "ازدياد الإقبال على دورات الزراعة المنزلية الذكية وأنظمة الري المائية المصغرة في الشقق",
+        "who": "سكان المدن المهتمون بالاستدامة وتوفير تكاليف شراء الخضروات العضوية",
+        "evidence": "نمو مبيعات أدوات الزراعة المنزلية الذكية بنسبة ملحوظة في الأسواق الحضرية"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "انتشار الاحتيال عبر الرسائل النصية المعتمدة على الذكاء الاصطناعي الصوتي المقلد للأقارب",
+        "who": "كبار السن والعائلات، مما دفعهم لتطوير كلمات سر عائلية خاصة",
+        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية في أواخر 2026 من عمليات النصب الصوتي المتقدمة"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع تكاليف تأمين المنازل دفع ملاك العقارات لتثبيت أنظمة مراقبة ذاتية أذكى",
+        "who": "أصحاب المنازل الجدد والمستأجرون الساعون لخفض أقساط التأمين",
+        "evidence": "تقارير قطاع التأمين العقاري لعام 2026 التي تربط بين التخفيضات وتوافر أجهزة الأمان الذكية"
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي وأثره المحتمل على اضطرابات اتصالات الأقمار الصناعية وشبكات الملاحة.",
-        "who": "شركات الطيران والملاحة ومستخدمو تقنيات تحديد الموقع GPS.",
-        "evidence": "تقارير مراكز الطقس الفضائي ووكالات الفضاء."
+        "change": "زيادة النشاط الشمسي مما يتسبب في اضطرابات طفيفة في إشارات الأقمار الصناعية لبعض التطبيقات",
+        "who": "المسافرون ومستخدمو أنظمة الملاحة والمراسلة عبر الأقمار الصناعية",
+        "evidence": "مراصد الفضاء العالمية تسجل ذروة الدورة الشمسية وتأثيراتها على الاتصالات المدنية في 2026"
       },
       {
-        "area": "الأرض والمناخ",
-        "change": "تطبيق مدن عالمية خطط تكييف حضري لمواجهة موجات الحر الشديدة بتعديل ساعات العمل الخارجية.",
-        "who": "العمال في قطاعات البناء والخدمات الخارجية وسكان المدن.",
-        "evidence": "سياسات البلديات الجديدة لحماية العمال في فصل الصيف."
+        "area": "المناخ والبيئة",
+        "change": "فرض قيود على استهلاك المياه المنزلية في مناطق واسعة بسبب موجات الجفاف المتكررة",
+        "who": "السكان المحليون في المدن المتأثرة بتغير المناخ، مما غير عادات الاستحمام وغسيل السيارات",
+        "evidence": "قرارات الطوارئ المائية الصادرة عن البلديات في صيف وخريف 2026"
       }
     ],
     "links": [
-      "ارتفاع تكاليف الاشتراكات الرقمية والخدمات -> دفع الأسر لإلغاء الخدمات الترفيهية غير الأساسية -> تغير العادات اليومية للترفيه المنزلي.",
-      "تطبيق قوانين الاتحاد الأوروبي الجديدة للذكاء الاصطناعي والخصوصية -> فرض تكاليف امتثال على الشركات التقنية -> ارتفاع أسعار الاشتراكات الرقمية للمستخدمين.",
-      "نمو العمل الهجين والعودة للمكاتب -> زيادة وقت التنقل والازحام المروري -> تأثير مباشر على معدلات التوتر وروتين الحياة اليومية.",
-      "انتشار احتيال الذكاء الاصطناعي الصوتي -> زيادة القلق الأسري والحاجة لأدوات تحقق أمان جديدة -> تغيير في كيفية تواصل العائلات هاتفياً."
+      "قوانين حماية المستهلك الجديدة التي تسهل إلغاء الاشتراكات -> أدت إلى تراجع الإيرادات المتكررة للشركات -> ودفعت الشركات لابتكار خدمات قيمة مضافة حقيقية للاحتفاظ بالعملاء",
+      "ارتفاع تكاليف النقل العام وسلع الحياة اليومية -> دفع العائلات لاعتماد الزراعة المنزلية ومنصات البيع المستعمل -> مما أدى إلى تغيير أنماط الاستهلاك اليومية بشكل جذري",
+      "تطور الذكاء الاصطناعي المعالج محلياً على الهواتف -> زاد من خصوصية المستخدمين -> ولكنه تزامن مع تزايد حيل الاحتيال الصوتي المتقدمة مما أوجد حاجة لأمن رقمي عائلي جديد",
+      "تغيرات المناخ وقوانين تقييد المياه والطاقة -> أجبرت قطاع العقارات على فرض تكاليف جديدة -> مما دفع الأسر للبحث عن منازل ذكية ومستقلة بيئياً لخفض الفواتير"
     ]
   },
   "ideas": [
     {
-      "name": "AI Voice Watch",
-      "signal": "انتشار أساليب الاحتيال المالي المتقدمة عبر الرسائل الصوتية المولدة بالذكاء الاصطناعي.",
-      "pitch": "تطبيق أندرويد يفحص نبرات واتصال الرسائل الصوتية الواردة عبر تحليلات محلية على الجهاز لكشف أي تلاعب صوتي بالذكاء الاصطناعي.",
-      "problem": "تعرض العائلات وكبار السن لعمليات نصب هاتفي متطورة تعتمد على استنساخ أصوات الأقارب.",
-      "audience": "العائلات والأشخاص الحذرون من النصب الهاتفي المتقدم.",
-      "whyNow": "استجابة لتحذيرات وكالات الأمن السيبراني الدولية لعام 2026 بشأن الاحتيال الصوتي.",
-      "novelty": "تحليل محلي فوري للصوت على الجهاز لاكتشاف التزييف العميق دون رفع أي بيانات للسحابة.",
+      "name": "LocalVoiceGuard",
+      "signal": "تفعيل ميزات الذكاء الاصطناعي على الجهاز محلياً وانتشار الاحتيال الصوتي",
+      "pitch": "مساعد صوتي محلي يفحص النبرات الصوتية والكلمات المفتاحية للتحقق من هوية المتصل دون إرسال أي بيانات للسحابة.",
+      "problem": "تعرض المستخدمين لعمليات نصب صوتي عبر الهاتف باستخدام تقنيات الذكاء الاصطناعي المقلد.",
+      "audience": "العائلات وكبار السن القلقون بشأن الخصوصية والاحتيال الصوتي.",
+      "whyNow": "تطور الذكاء الاصطناعي المحلي بالتزامن مع تحذيرات الأمن السيبراني.",
+      "novelty": "التحقق المحلي بالكامل من الصوت على الهاتف دون رفع أي بيانات للخارج.",
       "competition": "منخفضة",
       "competitors": [
-        "Truecaller"
+        "Truecaller",
+        "Google Recorder"
       ],
-      "edge": "التركيز المطلق على كشف استنساخ الصوت بالذكاء الاصطناعي محلياً وبشكل خاص تماماً.",
-      "monetization": "اشتراك سنوي رمزيز لحماية العائلات.",
+      "edge": "يعمل بالكامل بدون إنترنت وبدون رفع جهات الاتصال أو التسجيلات للسحابة.",
+      "monetization": "اشتراك شهري رمزي للميزات المتقدمة وتنبيهات الأمان العائلية.",
       "buildDifficulty": "متوسط",
-      "buildDays": 14,
+      "buildDays": 15,
       "score": 9,
-      "firstStep": "بناء نموذج فحص ترددات الصوت باستخدام مكتبة صوتية محلية."
+      "firstStep": "بناء نموذج تجريبي لمعالجة الصوت محلياً على أندرويد لاكتشاف النبرات."
     },
     {
-      "name": "OnDevice FactScan",
-      "signal": "إدماج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف الذكية المتوسطة.",
-      "pitch": "تطبيق أندرويد يحلل النصوص والصور المعروضة على الشاشة فوراً وبدون إنترنت لاكتشاف المحتوى المولد بالذكاء الاصطناعي والمضلل.",
-      "problem": "صعوبة تحري الدقة والتحقق من الكم الهائل من المحتوى الرقمي المولد بالذكاء الاصطناعي أثناء التصفح السريع.",
-      "audience": "صانعو المحتوى والطلاب والمستخدمون المهتمون بالدقة الرقمية.",
-      "whyNow": "مع توفر معالجات الذكاء الاصطناعي المحلي في الهواتف المتوسطة لعام 2026.",
-      "novelty": "يعمل بالكامل على الجهاز وبدون إنترنت لتحليل نصوص الشاشة لحظياً.",
+      "name": "SmartHydro DIY",
+      "signal": "ازدياد الإقبال على دورات الزراعة المنزلية الذكية وأنظمة الري المائية المصغرة في الشقق",
+      "pitch": "دليل تفاعلي خطوة بخطوة لمتابعة أنظمة الزراعة المائية المنزلية المصغرة وجدولة مواعيد الري والتغذية.",
+      "problem": "قلة الخبرة لدى سكان المدن في إدارة أنظمة الزراعة المنزلية الذكية لإنتاج خضروات عضوية.",
+      "audience": "سكان المدن المهتمون بالاستدامة وتوفير تكاليف الغذاء.",
+      "whyNow": "نمو مبيعات أدوات الزراعة المنزلية الذكية بنسبة ملحوظة في الأسواق الحضرية.",
+      "novelty": "دليل مخصص للري المائي المصغر داخل الشقق مع جدولة تلقائية ذكية.",
       "competition": "منخفضة",
       "competitors": [
-        "Google Screen Search"
+        "Hydroponics Manager",
+        "PictureThis"
       ],
-      "edge": "السرعة الفائقة والخصوصية التامة لعدم الحاجة لأي اتصال بالإنترنت أو خوادم خارجية.",
-      "monetization": "نسخة مجانية مع ميزات متقدمة مدفوعة لمرة واحدة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
+      "edge": "التركيز البسيط على الشقق الصغيرة وأنظمة الري المصغرة مع واجهة خفيفة.",
+      "monetization": "شراء لمرة واحدة داخل التطبيق للحزم المتقدمة من النباتات والجداول.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
       "score": 8.5,
-      "firstStep": "استغلال واجهة برمجية لمعالجة النصوص على الشاشة محلياً."
+      "firstStep": "تصميم قاعدة بيانات لأنواع النباتات المنزلية ومواعيد التغذية المائية."
     },
     {
-      "name": "SubPulse Tracker",
-      "signal": "ارتفاع تكاليف الاشتراكات الرقمية والخدمات السحابية ودفع الأسر لإلغاء غير الأساسي.",
-      "pitch": "تطبيق أندرويد يقيس بدقة معدل الاستخدام الفعلي لكل خدمة اشتراك رقمي عبر تتبع تفاعلات الشاشة ويقترح الخدمات التي يجب تجميدها فوراً.",
-      "problem": "تدفع الأسر أموالاً طائلة شهرياً لاشتراكات رقمية وسحابية لا تستخدمها بشكل كافٍ وسط ارتفاع التضخم.",
-      "audience": "الأسر والأفراد المهتمون بترشيد النفقات الرقمية.",
-      "whyNow": "بسبب أزمة تضخم خدمات الترفيه والبرمجيات عبر الإنترنت في الأسواق العالمية لعام 2026.",
-      "novelty": "ربط تكلفة الاشتراكات بوقت الاستخدام الفعلي الفعلي عبر مراقبة الشاشة.",
+      "name": "SubGuard",
+      "signal": "إلغاء الاشتراكات التلقائية المتعددة للمستهلكين بسبب قوانين النقر بنقرة واحدة للإلغاء",
+      "pitch": "تطبيق ينظم ويسهل رصد فواتير الخدمات الرقمية المتبقية ويقدم روابط مباشرة سريعة الإلغاء وفق التشريعات.",
+      "problem": "إهدار الأموال على اشتراكات منسية رغم وجود قوانين جديدة تسهل عملية الإلغاء.",
+      "audience": "المستهلكون الباحثون عن تقليل النفقات الشهرية غير الضرورية.",
+      "whyNow": "تشريعات حماية المستهلك الجديدة التي تفرض إلغاء الاشتراكات بنقرة واحدة.",
+      "novelty": "توفير روابط الإلغاء المباشرة وسجل متابعة فوري للاشتراكات الرقمية.",
       "competition": "متوسطة",
       "competitors": [
-        "Truebill (Rocket Money)",
-        "Subby"
+        "Rocket Money",
+        "Substracker"
       ],
-      "edge": "حساب القيمة الحقيقية للاشتراك مقابل وقت الاستخدام الفعلي بدلاً من التذكير اليدوي فقط.",
-      "monetization": "نموذج freemium مع تقارير توفير متقدمة.",
+      "edge": "التركيز على سرعة الوصول لروابط الإلغاء القانونية المباشرة بدون ربط حسابات بنكية معقدة.",
+      "monetization": "نسخة مجانية مع أدوات أساسية وترقية مدفوعة لمراقبة الإشعارات التلقائية.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
       "score": 8,
-      "firstStep": "تصميم واجهة لتتبع التطبيقات الأكثر استهلاكاً للوقت."
+      "firstStep": "إنشاء واجهة لتسجيل الاشتراكات يدوياً وربطها بروابط الإلغاء المعروفة."
     },
     {
-      "name": "SleepAudio Mask",
-      "signal": "انتشار تطبيقات تتبع النوم المدعومة بالذكاء الاصطناعي لتعديل العادات اليومية.",
-      "pitch": "تطبيق أندرويد يولد مقاطع صوتية بيئية محلية تتكيف فوراً مع أنماط تنفس المستخدم المسجلة عبر الميكروفون لتحسين التعافي البيولوجي.",
-      "problem": "صعوبة الحصول على نوم عميق ومتعافٍ وسط ضغوط الحياة اليومية المتغيرة والتلوث الضوضائي المنزلي.",
-      "audience": "الأشخاص المهتمون بالصحة العامة ومراقبة جودة النوم.",
-      "whyNow": "مع طفرة أجهزة تتبع التعافي البيولوجي المتاحة عالمياً في عام 2026.",
-      "novelty": "التكيف الفوري والمحلي للأصوات البيئية بناءً على أصوات التنفس الحية.",
+      "name": "AccessScan",
+      "signal": "تشديد قواعد إمكانية الوصول الرقمي لمواقع الويب والتطبيقات لتناسب ذوي الاحتياجات الخاصة كبار السن",
+      "pitch": "تطبيق أندرويد يفحص واجهات التطبيقات الأخرى أو النصوص عبر الكاميرا لتقييم مدى ملاءمتها لمعايير إمكانية الوصول ويوفر تعديلات فورية.",
+      "problem": "صعوبة استخدام بعض التطبيقات الرقمية على الهواتف من قبل كبار السن وذوي الإعاقة البصرية أو الحركية.",
+      "audience": "المستخدمون المسنون وأفراد عائلاتهم الذين يساعدونهم في التنقل الرقمي.",
+      "whyNow": "مع دخول معايير الوصول الأوروبية والأمريكية الجديدة حيز التنفيذ الكامل.",
+      "novelty": "فحص النصوص عبر الكاميرا وتقييمها مع تقديم تعديلات فورية للمستخدم العادي.",
       "competition": "متوسطة",
       "competitors": [
-        "Noisli",
-        "Sleep Cycle"
+        "Accessibility Scanner",
+        "Stark"
       ],
-      "edge": "التفاعل الحي والمستمر مع وتيرة تنفس المستخدم دون الحاجة لملفات صوتية ثابتة.",
-      "monetization": "مشتريات داخل التطبيق لفتح مكتبات أصوات إضافية.",
+      "edge": "موجّه مباشرة للمستخدمين النهائيين وعائلاتهم وليس للمطورين.",
+      "monetization": "مشتريات داخل التطبيق وأدوات مساعدة مدفوعة.",
       "buildDifficulty": "متوسط",
-      "buildDays": 15,
+      "buildDays": 12,
       "score": 7.5,
-      "firstStep": "تطوير خوارزمية بسيطة لالتقاط وتتبع إيقاع التنفس عبر الميكروفون."
-    },
-    {
-      "name": "GreenBite Swap",
-      "signal": "تغير عادات استهلاك الطعام نحو الوجبات النباتية البديلة والمنتجات المحلية بسبب ارتفاع الأسعار.",
-      "pitch": "تطبيق أندرويد يقترح بدائل محلية ونباتية رخيصة وجاهزة للوجبات التقليدية بناءً على محتويات الثلاجة المصورة.",
-      "problem": "ارتفاع أسعار الأغذية التقليدية وحيرة العائلات في إعداد وجبات صحية واقتصادية من المنتجات المحلية البديلة.",
-      "audience": "المستهلكون والعائلات في المدن الكبرى.",
-      "whyNow": "استناداً إلى بيانات مبيعات قطاع التجزئة الغذائية الحالية وتغير أنماط الاستهلاك.",
-      "novelty": "التركيز على مقترحات نباتية محلية ورخيصة وجاهزة للبدائل التقليدية بناءً على صورة الثلاجة.",
-      "competition": "متوسطة",
-      "competitors": [
-        "SuperCook",
-        "Yummly"
-      ],
-      "edge": "التركيز الحصري على التوفير الاقتصادي والبدائل النباتية المحلية بناءً على التصوير الفوري.",
-      "monetization": "إعلانات خفيفة أو اشتراك رمزي بدون إعلانات.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 7,
-      "firstStep": "ربط تحليل الصور بنموذج لذكاء اصطناعي خفيف لاقتراح الوصفات."
+      "firstStep": "تطوير خاصية التقاط الشاشة أو الكاميرا وتحليل قراءات التباين والنصوص."
     }
   ],
   "rejected": [
     {
-      "name": "HybridRoute AI",
-      "reason": "المنافسة عالية جداً مع تطبيقات مثل Waze وGoogle Maps التي تسيطر تماماً على هذا المجال."
+      "name": "ThriftSwap",
+      "reason": "السوق مشبع جداً بتطبيقات التجارة الإلكترونية المستعملة الكبرى مثل OLX و Facebook Marketplace."
     },
     {
-      "name": "MicroGig Sync",
-      "reason": "المنافسة عالية مع تطبيقات إدارة المهام الكبرى مثل Todoist وغياب ميزة تنافسية فريدة وقوية جداً."
+      "name": "SchoolPool",
+      "reason": "يتطلب شبكة مستخدمين ضخمة في نفس المنطقة الجغرافية لتحقيق قيمة فعلية، وهو صعب لمطور فرد."
     },
     {
-      "name": "ThriftSnap AI",
-      "reason": "يواجه منافسة صعبة مع تطبيقات التجارة الإلكترونية الكبرى التي تحتوي على ميزات مسح مشابهة."
+      "name": "MicroStream Learn",
+      "reason": "المجال مكتظ بتطبيقات الفيديوهات القصيرة العملاقة ويصعب منافستها بمفردك."
     },
     {
-      "name": "AccessFlow Mobile",
-      "reason": "فئة المستهدفين صغيرة جداً (المطورون فقط) وصعوبة التسويق كتطبيق أندرويد فردي للاستخدام اليومي."
+      "name": "EcoLabel Scan",
+      "reason": "البيانات الدقيقة للبصمة الكربونية للسلع غير متوفرة بشكل موحد وسهل الوصول عبر واجهات برمجية بسيطة."
     },
     {
-      "name": "FlexHeat Guard",
-      "reason": "ارتباط وثيق ببيانات الطقس المحلي والبلديات، ويفتقر إلى تفاعل المستخدم المستمر ك تطبيق هاتف."
+      "name": "OffGrid SMS",
+      "reason": "يعتمد على تقنية اتصالات أقمار صناعية تتطلب غالباً عتاداً خارجياً ولا تناسب تطبيق هاتف تقليدي بحت."
+    },
+    {
+      "name": "WaterGuard Urban",
+      "reason": "تتبع استهلاك المياه المنزلي بدقة يحتاج تكامل مع عدادات ذكية أو إدخال يدوي ممل للمستخدم."
     }
   ],
   "en": {
-    "summary": "The top 5 global English-language apps addressing individual user needs in 2026 have been selected, focusing on mobile development potential with AI assistance within a timeframe of one to three weeks.",
+    "summary": "The presented ideas were evaluated based on Mo's individual development criteria (a global Android app in English, built within 1-3 weeks, avoiding regional or high saturation), and ideas that offer smart, specific technical solutions to real gaps related to modern global changes were selected.",
     "trends": [
-      "The spread of advanced financial fraud methods via AI-generated voice messages.",
-      "The integration of local generative AI features into mid-range smartphones.",
-      "Rising costs of digital subscriptions and cloud services leading families to cancel non-essential ones.",
-      "The proliferation of AI-powered sleep-tracking apps to modify daily habits.",
-      "Shifting food consumption habits toward alternative meals and local products due to high prices."
+      "Easy cancellation of automatic subscriptions in accordance with new consumer protection legislation.",
+      "Spread of direct and local resale platforms for used goods to save expenses.",
+      "Local AI activation on phones to increase security and privacy.",
+      "Increased demand for smart home farming systems and micro-irrigation in cities.",
+      "Stricter digital accessibility rules for apps to suit various demographics."
     ],
     "ideas": [
       {
-        "name": "AI Voice Watch",
-        "signal": "The spread of advanced financial fraud methods via AI-generated voice messages.",
-        "pitch": "An Android app that screens the tones and connections of incoming voice messages via on-device local analytics to detect any AI voice manipulation.",
-        "problem": "Families and the elderly are exposed to sophisticated phone scams relying on cloned voices of relatives.",
-        "audience": "Families and individuals cautious about advanced phone scams.",
-        "whyNow": "In response to 2026 international cybersecurity agency warnings regarding voice fraud.",
-        "novelty": "Instant local voice analysis on the device to detect deepfakes without uploading any data to the cloud.",
+        "name": "LocalVoiceGuard",
+        "signal": "Activation of on-device AI features locally and the spread of voice scams",
+        "pitch": "A local voice assistant that inspects voice tones and keywords to verify the caller's identity without sending any data to the cloud.",
+        "problem": "Users being exposed to voice scam operations over the phone using deepfake AI technologies.",
+        "audience": "Families and the elderly concerned about privacy and voice fraud.",
+        "whyNow": "The evolution of local AI coinciding with cybersecurity warnings.",
+        "novelty": "Fully local voice verification on the phone without uploading any data externally.",
         "competition": "Low",
         "competitors": [
-          "Truecaller"
+          "Truecaller",
+          "Google Recorder"
         ],
-        "edge": "Absolute focus on detecting AI voice cloning locally and with complete privacy.",
-        "monetization": "A nominal annual subscription to protect families.",
+        "edge": "Works entirely without internet and without uploading contacts or recordings to the cloud.",
+        "monetization": "A nominal monthly subscription for advanced features and family security alerts.",
         "buildDifficulty": "Medium",
-        "buildDays": 14,
+        "buildDays": 15,
         "score": 9,
-        "firstStep": "Build a sound frequency detection model using a local audio library."
+        "firstStep": "Build a prototype model for local voice processing on Android to detect tones."
       },
       {
-        "name": "OnDevice FactScan",
-        "signal": "The integration of local generative AI features (On-device AI) in mid-range smartphones.",
-        "pitch": "An Android app that analyzes texts and images displayed on the screen instantly and offline to detect AI-generated and misleading content.",
-        "problem": "The difficulty of verifying accuracy and checking the huge amount of AI-generated digital content during fast browsing.",
-        "audience": "Content creators, students, and users interested in digital accuracy.",
-        "whyNow": "With the availability of local AI processors in mid-range phones for 2026.",
-        "novelty": "Runs entirely on the device and offline to analyze screen texts instantaneously.",
+        "name": "SmartHydro DIY",
+        "signal": "Increased demand for smart home farming courses and micro-hydroponic irrigation systems in apartments",
+        "pitch": "An interactive step-by-step guide to track micro home hydroponic systems and schedule watering and feeding times.",
+        "problem": "Lack of experience among urban residents in managing smart home farming systems to produce organic vegetables.",
+        "audience": "Urban residents interested in sustainability and saving food costs.",
+        "whyNow": "Notable growth in sales of smart home farming tools in urban markets.",
+        "novelty": "A customized guide for micro-hydroponic irrigation inside apartments with smart automated scheduling.",
         "competition": "Low",
         "competitors": [
-          "Google Screen Search"
+          "Hydroponics Manager",
+          "PictureThis"
         ],
-        "edge": "Extreme speed and total privacy due to no need for any internet connection or external servers.",
-        "monetization": "Free version with advanced one-time paid features.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
+        "edge": "Simple focus on small apartments and micro-irrigation systems with a lightweight interface.",
+        "monetization": "One-time in-app purchase for advanced plant packs and schedules.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
         "score": 8.5,
-        "firstStep": "Utilize an API for local on-screen text processing."
+        "firstStep": "Design a database for home plant types and hydroponic feeding schedules."
       },
       {
-        "name": "SubPulse Tracker",
-        "signal": "Rising costs of digital subscriptions and cloud services leading families to cancel non-essential ones.",
-        "pitch": "An Android app that accurately measures the actual usage rate of each digital subscription service by tracking screen interactions and suggesting services to freeze immediately.",
-        "problem": "Families pay substantial monthly amounts for digital and cloud subscriptions they do not use enough amid rising inflation.",
-        "audience": "Families and individuals interested in rationalizing digital expenses.",
-        "whyNow": "Due to the inflation crisis of online entertainment and software services in global markets for 2026.",
-        "novelty": "Linking subscription costs to actual usage time via screen monitoring.",
+        "name": "SubGuard",
+        "signal": "Cancellation of multiple automatic subscriptions for consumers due to one-click cancellation laws",
+        "pitch": "An app that organizes and facilitates monitoring remaining digital service bills and provides direct, quick-cancellation links according to legislation.",
+        "problem": "Wasting money on forgotten subscriptions despite new laws that facilitate the cancellation process.",
+        "audience": "Consumers looking to reduce unnecessary monthly expenses.",
+        "whyNow": "New consumer protection legislation mandating one-click subscription cancellations.",
+        "novelty": "Providing direct cancellation links and an instant tracking log for digital subscriptions.",
         "competition": "Medium",
         "competitors": [
-          "Truebill (Rocket Money)",
-          "Subby"
+          "Rocket Money",
+          "Substracker"
         ],
-        "edge": "Calculating the true value of a subscription versus actual usage time instead of just manual reminders.",
-        "monetization": "Freemium model with advanced saving reports.",
+        "edge": "Focus on fast access to direct legal cancellation links without linking complex bank accounts.",
+        "monetization": "Free version with basic tools and paid upgrade for automated notification monitoring.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
         "score": 8,
-        "firstStep": "Design an interface to track the most time-consuming apps."
+        "firstStep": "Create an interface to manually log subscriptions and link them to known cancellation URLs."
       },
       {
-        "name": "SleepAudio Mask",
-        "signal": "The proliferation of AI-powered sleep-tracking apps to modify daily habits.",
-        "pitch": "An Android app that generates local ambient sound clips that adapt instantly to the user breathing patterns recorded via the microphone to improve biological recovery.",
-        "problem": "The difficulty of getting deep and restorative sleep amid changing daily life stresses and indoor noise pollution.",
-        "audience": "Individuals interested in general health and sleep quality monitoring.",
-        "whyNow": "With the boom in biological recovery tracking devices available globally in 2026.",
-        "novelty": "Instant and local adaptation of ambient sounds based on live breathing sounds.",
+        "name": "AccessScan",
+        "signal": "Stricter digital accessibility rules for websites and apps to suit people with special needs and the elderly",
+        "pitch": "An Android app that scans other app interfaces or texts via the camera to assess their compliance with accessibility standards and provides instant adjustments.",
+        "problem": "Difficulty in using certain digital apps on phones by the elderly and people with visual or motor impairments.",
+        "audience": "Elderly users and their family members who assist them in digital navigation.",
+        "whyNow": "With new European and American accessibility standards entering full effect.",
+        "novelty": "Scanning text via the camera and evaluating it while providing instant adjustments for the average user.",
         "competition": "Medium",
         "competitors": [
-          "Noisli",
-          "Sleep Cycle"
+          "Accessibility Scanner",
+          "Stark"
         ],
-        "edge": "Live and continuous interaction with the user breathing rhythm without the need for fixed audio files.",
-        "monetization": "In-app purchases to unlock additional sound libraries.",
+        "edge": "Directly targeted at end users and their families rather than developers.",
+        "monetization": "In-app purchases and paid assistive tools.",
         "buildDifficulty": "Medium",
-        "buildDays": 15,
+        "buildDays": 12,
         "score": 7.5,
-        "firstStep": "Develop a simple algorithm to capture and track breathing rhythm via the microphone."
-      },
-      {
-        "name": "GreenBite Swap",
-        "signal": "Shifting food consumption habits toward alternative meals and local products due to high prices.",
-        "pitch": "An Android app that suggests cheap, ready-made local and plant-based alternatives to traditional meals based on photographed fridge contents.",
-        "problem": "High prices of traditional foods and family confusion in preparing healthy and economical meals from alternative local products.",
-        "audience": "Consumers and families in major cities.",
-        "whyNow": "Based on current retail grocery sales data and changing consumption patterns.",
-        "novelty": "Focusing on local, cheap, and ready-made plant-based suggestions for traditional alternatives based on a fridge photo.",
-        "competition": "Medium",
-        "competitors": [
-          "SuperCook",
-          "Yummly"
-        ],
-        "edge": "Exclusive focus on economic savings and local plant-based alternatives based on instant photography.",
-        "monetization": "Light ads or a nominal ad-free subscription.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 7,
-        "firstStep": "Connect image analysis to a lightweight AI model to suggest recipes."
+        "firstStep": "Develop screenshot or camera capture feature and analyze contrast and text readings."
       }
     ],
     "rejected": [
       {
-        "name": "HybridRoute AI",
-        "reason": "Competition is very high with apps like Waze and Google Maps that completely dominate this field."
+        "name": "ThriftSwap",
+        "reason": "The market is heavily saturated with major secondhand e-commerce apps like OLX and Facebook Marketplace."
       },
       {
-        "name": "MicroGig Sync",
-        "reason": "High competition with major task management apps like Todoist and a lack of a unique and very strong competitive advantage."
+        "name": "SchoolPool",
+        "reason": "Requires a huge user network in the same geographic area to achieve real value, which is difficult for a solo developer."
       },
       {
-        "name": "ThriftSnap AI",
-        "reason": "Faces tough competition with major e-commerce apps that feature similar scanning capabilities."
+        "name": "MicroStream Learn",
+        "reason": "The field is crowded with giant short-video apps that are hard to compete with alone."
       },
       {
-        "name": "AccessFlow Mobile",
-        "reason": "Target audience is very small (developers only) and marketing it as an individual Android app for daily use is difficult."
+        "name": "EcoLabel Scan",
+        "reason": "Accurate data for the carbon footprint of goods is not uniformly available and easily accessible via simple APIs."
       },
       {
-        "name": "FlexHeat Guard",
-        "reason": "Closely tied to local weather and municipal data, and lacks continuous user interaction as a mobile app."
+        "name": "OffGrid SMS",
+        "reason": "Relies on satellite communication technology that often requires external hardware and does not suit a purely traditional phone app."
+      },
+      {
+        "name": "WaterGuard Urban",
+        "reason": "Accurately tracking home water consumption requires integration with smart meters or tedious manual user input."
       }
     ]
   },
@@ -368,11 +340,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, السلامة والمنزل, الفضاء والشمس, الأرض والمناخ"
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الحياة اليومية, المال والأعمال, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الفضاء والشمس, المناخ والبيئة"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: HybridRoute AI, SleepAudio Mask, SubPulse Tracker, MicroGig Sync, ThriftSnap AI, AI Voice Watch, GreenBite Swap, OnDevice FactScan, AccessFlow Mobile, FlexHeat Guard"
+        "msg": "10 candidates via gemini-2.5-flash: AccessScan, SubGuard, LocalVoiceGuard, EcoLabel Scan, ThriftSwap, SchoolPool, MicroStream Learn, SmartHydro DIY, OffGrid SMS, WaterGuard Urban"
       },
       {
         "step": "compete",
@@ -380,7 +352,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
       },
       {
         "step": "translate",
