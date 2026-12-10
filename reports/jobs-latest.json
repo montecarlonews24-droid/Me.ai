@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T00:26:21.457Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-10T02:27:01.246Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 3 open leads from the last 3 days."
@@ -129,7 +129,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -141,7 +141,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (222 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 35 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (198 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 32 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -157,7 +157,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 158733ch 28 links; HTTP 200 161820ch 28 links; HTTP 200 162770ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 158735ch 28 links; HTTP 200 161820ch 28 links; HTTP 200 162773ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -169,15 +169,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 15, start 18, worker 4, alarm 3), longest gap 43 min, last 1 hours ago (push, v2.0.9)"
+        "msg": "phone checks in last 12h: 40 (push 14, start 16, worker 5, alarm 5), longest gap 43 min, last 1 hours ago (push, v2.0.9)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 22:34*push 22:35*start 22:44*push 22:45*start 22:54*pushz 22:55*startz 23:02*worker 23:03*pushz 23:06*startz 23:13*pushz 23:15*startz 23:25*pushz 23:26*startz 23:28*pushz 23:30*startz 00:06z 00:34*workerz 00:34*workerz 00:35*startz 01:18z 01:34*pushz 01:36*startz 02:18z 02:34*push"
+        "msg": "times (Amman): 23:06*startz 23:13*pushz 23:15*startz 23:25*pushz 23:26*startz 23:28*pushz 23:30*startz 00:06z 00:34*workerz 00:34*workerz 00:35*startz 01:18z 01:34*pushz 01:36*startz 02:18z 02:34*push 02:35*startz 03:05z 03:35*workerz 03:37*startz 04:18z 04:40*workerz 04:42*startz 04:44*pushz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133110ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133055ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -201,71 +201,95 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Frontend Developer & Mobile Developers - Dorset"
+        "msg": "post 4500610088: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer - W2 Only"
+        "msg": "skipped (5+ years required): Full Stack Developer | React, TypeScript & Python"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Randstad Digital Americas)): Android Mobile Developer"
+        "msg": "skipped (title): Senior Software Engineer, Mobile, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Developer with Angular"
+        "msg": "skipped (title): Senior Software Engineer, Mobile, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Randstad Digital Americas)): Android Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Mobile Developer- FLEX/ CONTRACT"
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Entry to Mid Level Mobile App Developer"
+        "msg": "skipped (title): Senior Mobile Software Engineer (Android) - Olo App"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engiineer – Android"
+        "msg": "skipped (title): Senior Android SW Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer – Android"
+        "msg": "skipped (title): Senior Mobile App Developer (Kotlin)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer (Saudi National)"
+        "msg": "skipped (title): Lead Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "skipped (title): Senior Flutter Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499389273: HTTP 429"
+        "msg": "skipped (title): Senior Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer iOS & Android (Kotlin) Brussels (Freelance)"
+        "msg": "skipped (title): Senior Full Stack Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (Android / Flutter)"
+        "msg": "skipped (title): Sr Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer Poland (m/f/d)"
+        "msg": "skipped (title): Sr. Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Client SDK Team"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Mobile Engineer, Simplii Technology"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (Android)"
       },
       {
         "step": "verify",
-        "msg": "7 of 21 new LinkedIn jobs added"
+        "msg": "5 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -273,27 +297,27 @@
       },
       {
         "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4 Bitmoji"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Yazılım Stajyeri"
+      },
+      {
+        "step": "filter",
         "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Application Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Mobilapputvecklare"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador/a iOS"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS AI Builder"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time — Virtusan is a device-a"
+        "msg": "skipped (not in English or Arabic): Sustaind | LegalTech | Bielefeld | Remote — AI agents with performance guarantee"
       },
       {
         "step": "filter",
@@ -301,15 +325,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
