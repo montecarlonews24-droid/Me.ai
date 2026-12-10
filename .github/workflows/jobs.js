@@ -854,6 +854,10 @@ function linkedinBlock(p) {
   if (AGGREGATOR.test(p.company || '')) return `job board (${p.company})`;
   if (AGENCY.test(p.company || '') && !freelance && !/contract|freelance|temporary/i.test(p.type || '')) return `recruitment agency (${p.company})`;
   if (/\bhybrid\b|on-?site (role|position|only)|this (is an? )?(on-?site|hybrid)|in-office|must relocate|relocation required/i.test(`${p.place || ''} ${String(p.text || '').slice(0, 1500)}`)) return 'on-site/hybrid';
+  // دوام بالمكتب مكتوب بجمل تانية: "5 days a week in office"، "within the vicinity of Durham"
+  if (/\bin[- ]office\b|days? (a|per) week in (the )?office|general vicinity|commut(e|ing) distance|must (be|live|reside) (with)?in .{0,40}(vicinity|area|miles)/i.test(String(p.text || '').slice(0, 3000))) return 'office days / must live nearby';
+  // بدهم تصريح عمل أمريكي أو جنسية: Moe ما بيقدر
+  if (/authori[sz](ation|ed) to work in the (us|u\.s\.|united states)|(does not|doesn't|cannot|unable to) (offer|provide|sponsor)[^.]{0,30}(visa|sponsorship)|no (visa )?sponsorship|without (requiring )?(visa )?sponsorship|us citizens? only|green card holders?|security clearance/i.test(String(p.text || ''))) return 'needs US work authorization';
   // "Onsite" مكتوبة لحالها بالوصف (متل Deloitte) = دوام بالمكتب
   if (/(^|\n|\s)on-?site\s*(\n|$)|\bonsite\b(?! (visits?|meetings?))/i.test(String(p.text || '').slice(0, 1500))) return 'on-site';
   // وظيفة دوام كامل بأمريكا (حتى لو Remote): بتطلب إقامة أو تصريح عمل أمريكي، إلا إذا فريلانس/عقد أو مفتوحة لكل العالم
