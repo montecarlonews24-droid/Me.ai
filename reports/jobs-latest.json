@@ -1,13 +1,38 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T07:29:02.275Z",
-  "model": "",
+  "generatedAt": "2026-12-10T07:49:10.466Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
+    "ar": "تم مراجعة 4 فرص؛ تم رفض 3 لكونها غير مناسبة أو تتطلب خبرة كبيرة، وقبول فرصة واحدة لترقية المساعد الذكي إلى نظام وكلاء متعددين.",
+    "en": "Reviewed 4 leads; 3 were rejected due to mismatch or high seniority requirements, and 1 was kept for upgrading an AI chatbot to a multi-agent system."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "تطوير الذكاء الاصطناعي من Chatbot إلى منظومة AI Agents",
+      "url": "https://mostaql.com/project/1298177",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع أرغب في تطوير الذكاء الاصطناعي الموجود حالياً في النظام من مجرد Chatbot إلى منظومة Multi-Agent AI System تعمل بشكل تلقائي ومستقل، وتتكون من أربع وظائف: **1. مشرف التشغيل (AI Operations Supervisor)** - فهم ",
+      "fit": 8,
+      "why": {
+        "ar": "المشروع يطلب تطوير منظومة AI Agents للعمل بشكل تلقائي ومستقل، وهذا يتطابق تماماً مع نظام الذكاء الاصطناعي اليومي Me.ai الذي بناه Moe باستخدام Gemini والبحث على GitHub Actions.",
+        "en": "The project asks to develop a Multi-Agent AI System that works automatically and independently, which matches Moe's own daily AI agent Me.ai built with Gemini and web search on GitHub Actions."
+      },
+      "watch": {
+        "ar": "تأكد من توضيح كيف سيتم تنفيذ الوكلاء الأربعة وبنيتهم التقنية بشكل دقيق.",
+        "en": "Make sure to clarify how the four agents and their technical architecture will be implemented precisely."
+      },
+      "proposal": "مشروع تطوير منظومة Multi-Agent AI System للعمل بشكل تلقائي ومستقل وتحليل البيانات وإصدار التقارير مهم جداً. أنا أطور أنظمة الذكاء الاصطناعي بمساعدة أدوات الذكاء الاصطناعي، ومثالي على ذلك هو نظام Me.ai الخاص بي والذي يعمل كوكيل بحث يومي باستخدام Gemini والبحث على الويب عبر GitHub Actions بدون خادم منفصل. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل النظام الحالي يعتمد على واجهة برمجة معينة مثل Gemini أو OpenAI؟",
+      "prime": true,
+      "foundAt": "2026-12-10T07:49:10.465Z",
+      "fresh": true
+    },
     {
       "title": "بناء نظام إلكتروني متكامل من خلال Google Apps Script و Google Sheets",
       "url": "https://mostaql.com/project/1297794",
@@ -60,6 +85,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "تصميم وبرمجة تطبيق ألعاب جماعية احترافي مثل جواكر وجاكارو كنج",
+      "url": "https://www.freelancer.com/projects/game-design/project-40859513",
+      "reason": {
+        "ar": "المشروع عبارة عن لعبة جماعية ضخمة بمستوى جواكر مع رسومات ثلاثية الأبعاد ونظام سيرفرات متكامل، والميزانية المعروضة صغيرة جداً مقارنة بحجم وحجم عمل اللعبة.",
+        "en": "The project is for a massive multiplayer game like Jawaker with 3D graphics and full backend servers, and the budget is way too small for such scope."
+      }
+    },
+    {
+      "title": "Mobile Application Developer — Partner Apps",
+      "url": "https://www.linkedin.com/jobs/view/4491791775/",
+      "reason": {
+        "ar": "الوظيفة تتطلب مستوى خبرة Mid-Senior ولمدة سنة على الأقل في شركة أمن سيبراني وتعديل تطبيقات شريكة متعددة، وهذا لا يناسب العمل الحر المستقل لـ Moe.",
+        "en": "The job requires Mid-Senior level experience and working in a cybersecurity company on partner app rebranding, which doesn't fit Moe's independent freelance work."
+      }
+    },
+    {
+      "title": "Mobile Apps Developer",
+      "url": "https://www.linkedin.com/jobs/view/4500644992/",
+      "reason": {
+        "ar": "الرابط عبارة عن نتيجة بحث عامة (search result) وليست فرصة عمل محددة أو مشروع حقيقي يمكن التقديم عليه.",
+        "en": "The link is a general search result page, not a specific job posting or real project that can be applied to."
+      }
+    },
     {
       "title": "Tuneping | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tuneping.com — Tuneping keeps a live index of what tens of th",
       "url": "https://news.ycombinator.com/item?id=50728622",
@@ -128,7 +177,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -140,7 +189,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (307 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 74 skipped: not app/AI work, 24 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (319 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -156,31 +205,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 158729ch 28 links; HTTP 200 161822ch 28 links; HTTP 200 162769ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 1 sent (HTTP 200 158826ch 28 links; HTTP 200 161839ch 28 links; HTTP 200 162513ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "27 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 17, push 19, worker 2, open 2), longest gap 64 min, last less than an hour ago (push, v2.1.0)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 07:32*push 07:33*start 07:41*push 07:43*start 07:52*push 07:53*worker 08:01*push 08:03*start 08:11*push 08:13*start 08:21*push 08:23*start 08:31*pushz 08:33*startz 08:41*pushz 08:43*startz 08:51*pushz 08:53*startz 08:57*workerz 09:01*pushz 09:02*startz 09:10*open 09:19*open 10:24*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 07:14 🔷 فريلانس جديد على LinkedIn"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133426ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133685ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -200,71 +241,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "565 jobs from Gmail alerts (last 5 days)"
+        "msg": "560 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Generative AI Engineer"
+        "msg": "skipped (title): Senior Mobile Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): AI Solutions Engineer"
+        "msg": "skipped (title): Senior Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500274210: HTTP 429"
+        "msg": "skipped (5+ years required): Mobile Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500494106: HTTP 429"
+        "msg": "skipped (title): Senior Mobile App Engineer (AI Native)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500656303: HTTP 429"
+        "msg": "post 4500644992: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer"
+        "msg": "post 4498366674: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500067611: HTTP 429"
+        "msg": "skipped (title): Senior Salesforce Developer / Technical Lead"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): GoLang Developer"
+        "msg": "skipped (title): Senior Software Engineer (React Native)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Full Stack Engineer"
+        "msg": "skipped (title): Sr. Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer, iOS"
+        "msg": "skipped (title): Staff iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer, iOS"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, React Native"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
+        "msg": "skipped (title): Senior iOS Engineer"
       },
       {
         "step": "verify",
-        "msg": "6 of 16 new LinkedIn jobs added"
+        "msg": "4 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -272,35 +301,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Java Developer - AI Trainer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Frontend)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full-Stack Engineer (12 Month FTC)"
+        "msg": "skipped (not an app or AI agent project): OutSystems Low-Code Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Arabic Web Developer & Marketing Technology Specialist (Native Arabic Speaker)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): بناء تطبيق وصلني"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): IOS Payments Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer II - Generative & Agentic AI"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Associate ServiceNow AI Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 1 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
