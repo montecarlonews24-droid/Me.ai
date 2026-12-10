@@ -1,13 +1,38 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T20:28:18.791Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T22:25:42.488Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص جميع العروض والوظائف اليوم؛ رفض معظمها بسبب متطلبات الدوام الكامل أو الشركات الكبرى أو لغات برمجة خارج نطاق عمل مو, وتم قبول عرض تدريب مناسب.",
-    "en": "Reviewed all leads today; most were rejected due to full-time/senior requirements, corporate policies, or unsupported tech stacks, and one relevant training lead was accepted."
+    "ar": "تم العرض على مشروع واحد لتحويل موقع إلى تطبيق أندرويد وآيفون وتم قبوله.",
+    "en": "One lead for website-to-app on Android and iOS was reviewed and kept."
   },
   "fresh": 1,
   "leads": [
+    {
+      "title": "مطلوب مبرمج متميز لعمل تطبيق ايفون واندرويد لموقع",
+      "url": "https://khamsat.com/community/requests/802104-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%85%D8%AA%D9%85%D9%8A%D8%B2-%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%8A%D9%81%D9%88%D9%86-%D9%88%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%84%D9%85%D9%88%D9%82%D8%B9",
+      "platform": "Khamsat",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "",
+      "fit": 8,
+      "why": {
+        "ar": "المشروع يطلب تطبيق أندرويد وآيفون لموقع، وهو مجال أساسي يغطيه محمد بأسلوب التطوير بمساعدة الذكاء الاصطناعي مع شريكه لتسليم نسخة الآيفون.",
+        "en": "The project asks for an Android and iOS app for a website, which Moe builds using AI-assisted development and delivers iOS through his partner."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل الموقع وهل يحتاج تحويله مباشرة لـ WebView أو واجهات خاصة.",
+        "en": "Check if the website needs a direct WebView wrap or custom native screens."
+      },
+      "proposal": "السلام عليكم، تحويل موقعك إلى تطبيق أندرويد وآيفون جاهز لنبدأ فيه. أنا مطور مستقل من عمان، وأقوم ببناء التطبيقات عبر التطوير المدعوم بالذكاء الاصطناعي. أبني تطبيق الأندرويد بنفسي، ويقوم شريكي الموثوق بتصميم ونشر نسخة الآيفون على حساب أبل الخاص بك ليكون كل شيء بجهة اتصال واحدة. سعر حزمة أندرويد وآيفون كـ WebView يبدأ عادة من 250 إلى 380 دولاراً (مع رسوم حساب أبل التي تدفعها بنفسك). تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل الموقع جاهز ومتجاوب بالكامل مع الهواتف حالياً؟",
+      "prime": false,
+      "foundAt": "2026-12-10T22:25:42.485Z",
+      "fresh": true
+    },
     {
       "title": "تعليم QGIS في تطبيقات الزراعة الدقيقة (التربة، الإجهاد، التسميد)",
       "url": "https://mostaql.com/project/1298276",
@@ -31,7 +56,7 @@
       "proposal": "السلام عليكم، لقد قرأت طلبك لتعلم وتوظيف تقنيات نظم المعلومات الجغرافية في التطبيقات الزراعية، وأستطيع مساعدتك في فهم هذا المجال وتقديم جلسات تدريبية عملية ومبسطة خطوة بخطوة أونلاين عبر Zoom أو Meet باللغة العربية.\n\nأعمل في تطوير التطبيقات والحلول التقنية، وتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nما هي الأمثلة أو البيانات الخاصة بالمزارع التي تفضل أن نطبق عليها أولاً؟",
       "prime": false,
       "foundAt": "2026-12-10T20:28:18.790Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "تطوير الذكاء الاصطناعي من Chatbot إلى منظومة AI Agents",
@@ -84,252 +109,11 @@
       "fresh": false
     }
   ],
-  "rejected": [
-    {
-      "title": "15 Mins Job! Film my FINISHED app on YOUR OWN Apple TV + iPhone (no development) -- 2",
-      "url": "https://www.freelancer.com/projects/iphone-app-development/Mins-Job-Film-FINISHED-app",
-      "reason": {
-        "ar": "الطلب يتطلب امتلاك أجهزة محددة (Apple TV و iPhone و كاميرا تصوير) لتصوير تطبيق جاهز وليس تطوير تطبيق.",
-        "en": "The request requires filming an existing app using specific physical devices (Apple TV and iPhone), not app development."
-      }
-    },
-    {
-      "title": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-t",
-      "url": "https://news.ycombinator.com/item?id=50841946",
-      "reason": {
-        "ar": "وظيفة برمجة دوام كامل أو جزئي بشركة مع عقد عمل محلي ورواتب سنوية، تتطلب خبرات متقدمة.",
-        "en": "Full-time or part-time company employment contract with local benefits, requiring senior experience."
-      }
-    },
-    {
-      "title": "Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional — Pump Up lets you agentic workflows that gr",
-      "url": "https://news.ycombinator.com/item?id=50739801",
-      "reason": {
-        "ar": "مطلوب صانع محتوى ومنشئ فيديوهات لمنصة Pump Up وليس تطوير تطبيق أندرويد.",
-        "en": "Requires content creators and video makers for Pump Up, not Android app development."
-      }
-    },
-    {
-      "title": "iOS Developer",
-      "url": "https://www.linkedin.com/jobs/view/4500819539/",
-      "reason": {
-        "ar": "وظيفة مخصصة لمطور iOS بمستوى خبرة (Mid-Senior) في شركة بوارشاوا، ومو لا يقدم خدمات iOS مستقلة بدون شريكه.",
-        "en": "Mid-Senior iOS Developer role in Poland, and Moe does not take iOS-only native Swift work."
-      }
-    },
-    {
-      "title": "AI Scientist - Agentic AI",
-      "url": "https://www.linkedin.com/jobs/view/4500463902/",
-      "reason": {
-        "ar": "وظيفة دوام كامل بمستوى متقدم في بنك Westpac متخصصة في الذكاء الاصطناعي وبنوك البيانات.",
-        "en": "Full-time senior/advanced AI Scientist role at Westpac Group with corporate requirements."
-      }
-    },
-    {
-      "title": "AI Scientist - Agentic AI",
-      "url": "https://www.linkedin.com/jobs/view/4500472386/",
-      "reason": {
-        "ar": "وظيفة دوام كامل بمستوى متقدم في بنك Westpac متخصصة في الذكاء الاصطناعي وبنوك البيانات.",
-        "en": "Full-time senior/advanced AI Scientist role at Westpac Group with corporate requirements."
-      }
-    },
-    {
-      "title": "Agentic AI Software Backend & Platform Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4474982433/",
-      "reason": {
-        "ar": "وظيفة هندسية متقدمة في شركة سيمينز للأنظمة الصناعية والمنصات الخلفية.",
-        "en": "Advanced engineering position at Siemens for industrial backend and platform engineering."
-      }
-    },
-    {
-      "title": "Kotlin Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4473070326/",
-      "reason": {
-        "ar": "وظيفة تقييم ردود الذكاء الاصطناعي بلغة Kotlin تتطلب خبرة لا تقل عن سنتين وشهادة جامعية في علوم الحاسب.",
-        "en": "Kotlin AI training/evaluation role requiring 2+ years of hands-on experience and a CS degree."
-      }
-    },
-    {
-      "title": "Test Android App in Spain & France",
-      "url": "https://www.freelancer.com/projects/mobile-app-testing/Test-Android-App-Spain-France",
-      "reason": {
-        "ar": "الطلب يتطلب أن يكون المختبر متواجداً فعلياً في إسبانيا أو فرنسا للوصول إلى حسابات متجر جوجل بلاي المحلية هناك، وهو غير مناسب لعمل موسى عن بعد من الأردن.",
-        "en": "The request requires the tester to be physically located in Spain or France to access local Google Play accounts, which does not fit Moe's remote setup from Jordan."
-      }
-    },
-    {
-      "title": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa",
-      "url": "https://news.ycombinator.com/item?id=50840520",
-      "reason": {
-        "ar": "هذا إعلان لمؤسس مشارك تقني (Technical Co-Founder) في شركة ناشئة مع مسابقة وشروط معقدة، وليس مشروعاً هندسياً مستقلاً أو عملاً حراً مباشراً لموسى.",
-        "en": "This is a technical co-founder listing for a startup with a contest and complex requirements, not a direct freelance project or contract job."
-      }
-    },
-    {
-      "title": "مطلوب عمل شرح تطبيق اندرويد ونشره على قناتك",
-      "url": "https://khamsat.com/community/requests/802090-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%B9%D9%85%D9%84-%D8%B4%D8%B1%D8%AD-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%88%D9%86%D8%B4%D8%B1%D9%87-%D8%B9%D9%84%D9%89-%D9%82%D9%86%D8%A7%D8%AA%D9%83",
-      "reason": {
-        "ar": "الطلب عبارة عن عمل شرح فيديو لتطبيق على قناة يوتيوب وليس بناء تطبيق أو خدمة برمجية مما يقدمه موسى.",
-        "en": "The request is for making a video explanation/review of an app on a YouTube channel, not building an app or a software service."
-      }
-    },
-    {
-      "title": "Bulgarian App Review Writing",
-      "url": "https://www.freelancer.com/projects/content-writing/Bulgarian-App-Review-Writing",
-      "reason": {
-        "ar": "مطلوب كتابة تقييمات لتطبيقات بلغارية وليس تطوير تطبيق.",
-        "en": "The project is for writing Bulgarian app reviews, not app development."
-      }
-    },
-    {
-      "title": "Sell Business App in Jordan",
-      "url": "https://www.freelancer.com/projects/sales/Sell-Business-App-Jordan",
-      "reason": {
-        "ar": "مطلوب خدمات مبيعات وتسويق وتطوير أعمال لتطبيق تجاري في الأردن وليس بناء التطبيق.",
-        "en": "The client is looking for sales and business development services in Jordan, not app development."
-      }
-    },
-    {
-      "title": "Windows Proxy Privacy App Development -- 2",
-      "url": "https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-Privacy-App-Development",
-      "reason": {
-        "ar": "مطلوب تطبيق سطح مكتب لنظام ويندوز مع حماية DNS وكتش فيز، وموه يبني تطبيقات أندرويد فقط.",
-        "en": "The project is for a Windows desktop proxy privacy app, whereas Moe only builds Android apps."
-      }
-    },
-    {
-      "title": "Kotlin Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4473055788/",
-      "reason": {
-        "ar": "وظيفة عقد تتطلب خبرة سنتين أو أكثر في كوتلن وسنيور لتقييم الذكاء الاصطناعي، وموه لا يذكر سنوات خبرة.",
-        "en": "Contract role requiring 2+ years of Kotlin experience and reviewing AI responses."
-      }
-    },
-    {
-      "title": "1251 Android Developer for Navigation App",
-      "url": "https://www.linkedin.com/jobs/view/4498396866/",
-      "reason": {
-        "ar": "إعلان وظيفة ضمن قائمة شغورات (LinkedIn job board) وليس مشروعاً مستقلاً مباشراً.",
-        "en": "LinkedIn job board vacancy rather than a direct freelance project."
-      }
-    },
-    {
-      "title": "1251 Android Developer for Navigation App",
-      "url": "https://www.linkedin.com/jobs/view/4498700614/",
-      "reason": {
-        "ar": "إعلان وظيفة ضمن قائمة شغورات (LinkedIn job board) وليس مشروعاً مستقلاً مباشراً.",
-        "en": "LinkedIn job board vacancy rather than a direct freelance project."
-      }
-    },
-    {
-      "title": "بناء تطبيق appstore و android",
-      "url": "https://mostaql.com/project/1298216",
-      "reason": {
-        "ar": "المشروع يشترط حفظ كافة البيانات حصرياً على خوادم أو حساب استضافة يمتلكه العميل وحده وعدم تخزين أي شيء لدى المطور، بالإضافة إلى نظام متكامل مع لوحة تحكم ويب وإدارة صلاحيات واسعة تفوق نطاق خدمات تطبيق الأندرويد البسيطة.",
-        "en": "The project strictly requires keeping all data exclusively on the client's own servers and hosting accounts without storing anything with the developer, alongside a full web admin panel exceeding a simple mobile app scope."
-      }
-    },
-    {
-      "title": "AI Agentic Developer",
-      "url": "https://www.linkedin.com/jobs/view/4491307988/",
-      "reason": {
-        "ar": "وظيفة دوام كامل في شركة كبرى تشترط عدة سنوات خبرة مهنية وتقنيات مثل .NET و Python و Angular و Terraform وعمل هجين في سراييفو.",
-        "en": "A full-time corporate job requiring several years of professional experience, specific technologies like .NET/Python/Angular/Terraform, and hybrid work in Sarajevo."
-      }
-    },
-    {
-      "title": "AI Agentic Developer",
-      "url": "https://www.linkedin.com/jobs/view/4491317532/",
-      "reason": {
-        "ar": "وظيفة دوام كامل في شركة كبرى تشترط عدة سنوات خبرة مهنية وتقنيات مثل .NET و Python و Angular و Terraform وعمل هجين في تيرانا.",
-        "en": "A full-time corporate job requiring several years of professional experience, specific technologies like .NET/Python/Angular/Terraform, and hybrid work in Tirana."
-      }
-    },
-    {
-      "title": "Android Engineer, Government Products",
-      "url": "https://www.linkedin.com/jobs/view/4409627770/",
-      "reason": {
-        "ar": "وظيفة دوام كامل في شركة روبن هود، وليس مشروعاً حراً.",
-        "en": "Full-time job at Robinhood, not a freelance project."
-      }
-    },
-    {
-      "title": "SVC Software Engineer - Android",
-      "url": "https://www.linkedin.com/jobs/view/4484235035/",
-      "reason": {
-        "ar": "وظيفة مهندس برمجيات دوام كامل في بنك الاحتياطي الفيدرالي.",
-        "en": "Full-time software engineer job at the Federal Reserve Bank."
-      }
-    },
-    {
-      "title": "Software Engineer - Android",
-      "url": "https://www.linkedin.com/jobs/view/4476935325/",
-      "reason": {
-        "ar": "وظيفة مهندس أندرويد دوام كامل في فينمو/بايبال تتطلب خبرة مؤسسية وتواجد واستيفاء معايير الشركات الكبرى.",
-        "en": "Full-time Android engineer job at Venmo/PayPal requiring corporate experience."
-      }
-    },
-    {
-      "title": "Java/Kotlin Software Engineer - Manchester",
-      "url": "https://www.linkedin.com/jobs/view/4289780923/",
-      "reason": {
-        "ar": "وظيفة هجينة تتطلب التواجد في مكتب مانشستر 2-3 أيام في الأسبوع.",
-        "en": "Hybrid role requiring office presence in Manchester 2-3 days a week."
-      }
-    },
-    {
-      "title": "Android Developers for DRTV",
-      "url": "https://www.linkedin.com/jobs/view/4500802128/",
-      "reason": {
-        "ar": "إعلان توظيف لمهندسي أندرويد في هيئة الإذاعة الدنماركية، وليس مشروعاً حراً عن بعد.",
-        "en": "Job opening for Android developers at DR, not a remote freelance project."
-      }
-    },
-    {
-      "title": "تصميم وبرمجة تطبيق ألعاب جماعية احترافي مثل جواكر وجاكارو كنج",
-      "url": "https://www.freelancer.com/projects/game-design/project-40859513",
-      "reason": {
-        "ar": "المشروع عبارة عن لعبة جماعية ضخمة بمستوى جواكر مع رسومات ثلاثية الأبعاد ونظام سيرفرات متكامل، والميزانية المعروضة صغيرة جداً مقارنة بحجم وحجم عمل اللعبة.",
-        "en": "The project is for a massive multiplayer game like Jawaker with 3D graphics and full backend servers, and the budget is way too small for such scope."
-      }
-    },
-    {
-      "title": "Mobile Application Developer — Partner Apps",
-      "url": "https://www.linkedin.com/jobs/view/4491791775/",
-      "reason": {
-        "ar": "الوظيفة تتطلب مستوى خبرة Mid-Senior ولمدة سنة على الأقل في شركة أمن سيبراني وتعديل تطبيقات شريكة متعددة، وهذا لا يناسب العمل الحر المستقل لـ Moe.",
-        "en": "The job requires Mid-Senior level experience and working in a cybersecurity company on partner app rebranding, which doesn't fit Moe's independent freelance work."
-      }
-    },
-    {
-      "title": "Mobile Apps Developer",
-      "url": "https://www.linkedin.com/jobs/view/4500644992/",
-      "reason": {
-        "ar": "الرابط عبارة عن نتيجة بحث عامة (search result) وليست فرصة عمل محددة أو مشروع حقيقي يمكن التقديم عليه.",
-        "en": "The link is a general search result page, not a specific job posting or real project that can be applied to."
-      }
-    },
-    {
-      "title": "Tuneping | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tuneping.com — Tuneping keeps a live index of what tens of th",
-      "url": "https://news.ycombinator.com/item?id=50728622",
-      "reason": {
-        "ar": "هذا عرض تسويق بالعمولة (Affiliate program) وليس مشروع تطوير تطبيقات حقيقي.",
-        "en": "This is an affiliate program lead, not a real app development project."
-      }
-    },
-    {
-      "title": "Tapelark | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tapelark.com — Tapelark is a desktop recorder for the Mac, Wi",
-      "url": "https://news.ycombinator.com/item?id=50728576",
-      "reason": {
-        "ar": "هذا عرض تسويق بالعمولة (Affiliate program) لبرنامج سطح مكتب، وليس مشروع تطوير تطبيقات اندرويد.",
-        "en": "This is an affiliate program for a desktop recorder, not an Android app project."
-      }
-    }
-  ],
+  "rejected": [],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 9,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -341,7 +125,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (301 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (287 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -349,15 +133,15 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 212 replies, 111 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 213 replies, 111 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
-        "msg": "4 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 159535ch 28 links; HTTP 200 157739ch 27 links; HTTP 200 162689ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 159815ch 28 links; HTTP 200 157740ch 27 links; HTTP 200 161915ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -365,35 +149,35 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (open 9, push 12, start 14, worker 4, alarm 1), longest gap 49 min, last less than an hour ago (alarm, v2.1.0)"
+        "msg": "phone checks in last 12h: 40 (start 19, worker 3, push 17, alarm 1), longest gap 40 min, last 1 hours ago (start, v2.1.0)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 21:03*pushz 21:05*startz 21:13*pushz 21:15*startz 21:20*workerz 21:23*pushz 21:25*startz 21:33*pushz 21:34*startz 21:43*pushz 21:44*startz 21:52*pushz 21:54*startz 22:02*pushz 22:04*startz 22:12*pushz 22:14*startz 22:21*workerz 22:24*startz 22:32*pushz 22:34*startz 22:42*pushz 22:42*startz! 23:22"
+        "msg": "times (Amman): 22:32*pushz 22:34*startz 22:42*pushz 22:42*startz! 23:22 23:25*push 23:27*start 23:28*push 23:29*start 23:35*push! 23:37*start 23:45*pushz 23:47*startz 23:55*pushz! 23:57*startz 00:05*push 00:07*startz 00:15*pushz 00:17*startz 00:23*workerz 00:24*pushz 00:26*startz 00:34*pushz 00:35*start"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 19:13 🟡 طلب جديد على خمسات || 20:13 🟢 مشروع جديد على Freelancer || 22:42 🟢 مشروع جديد على Freelancer"
+        "msg": "alerts posted: 22:42 🟢 مشروع جديد على Freelancer || 23:35 💼 1 فرص شغل جديدة || 23:55 🟡 طلب جديد على خمسات"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133916ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133631ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 3 skipped: over 15 offers, 20 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 2 skipped: over 15 offers, 20 skipped: older)"
       },
       {
         "step": "verify",
@@ -405,59 +189,31 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer - Mobile"
+        "msg": "skipped (title): Senior Android Developer – Kotlin Multiplatform & AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): iOS Engineer"
+        "msg": "skipped (on-site/hybrid): IOS Payments Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (8+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "post 4499711251: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Fullstack with Automation"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Developer, AI Innovation"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (15+ years required): Applied AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (Remote)"
+        "msg": "skipped (US-based full-time (needs US residence)): iOS Developer (Remote)"
       },
       {
         "step": "verify",
-        "msg": "13 of 25 new LinkedIn jobs added"
+        "msg": "1 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -465,63 +221,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Developer – Mobile (React Native)"
+        "msg": "skipped (not an app or AI agent project): iOS Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Forward Deployed Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Audio DSP Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Applications Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Software Developer, Lyft Urban Solutions"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Product Intern"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer - Mid Level (iOS & Flutter) - M/H/NB"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client "
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Cribl | Staff / Senior Staff Software Engineer, AI Systems | REMOTE (US) | Full-"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Commercial PC and Mobile App Development"
-      },
-      {
-        "step": "filter",
-        "msg": "11 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 9 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 23: active market americas, 0 prime leads"
+        "msg": "Amman hour 1: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 8 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 0 via gemini-2.5-flash"
       }
     ]
   }
