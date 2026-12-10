@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T04:28:09.017Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-10T07:29:02.275Z",
+  "model": "",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -56,31 +56,6 @@
       "proposal": "أهلاً بك، اطلعت على مشروعك لفحص الكود واستكمال التطبيق ولوحة الويب التي تم إنشاؤها بالذكاء الاصطناعي. أنا أعمل بتطوير التطبيقات بمساعدة الذكاء الاصطناعي، ويمكنني فحص الكود بالكامل، كشف أي مشاكل محتملة في الأمان أو المعمارية، وربط بوابات الدفع وإعداد التطبيق للإطلاق بشكل سليم.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nما هي بوابات الدفع المحددة التي تود إضافتها وربطها بالتطبيق؟",
       "prime": false,
       "foundAt": "2026-12-07T12:28:12.134Z",
-      "fresh": false
-    },
-    {
-      "title": "أحتاج مطورًا لنشر تطبيقي على Google Play",
-      "url": "https://khamsat.com/community/requests/801915-%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%B7%D9%88%D8%B1%D8%A7-%D9%84%D9%86%D8%B4%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D8%B9%D9%84%D9%89-google-play",
-      "platform": "Khamsat",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "",
-      "fit": 9,
-      "why": {
-        "ar": "الطلب يتعلق بنشر تطبيق على Google Play وهو ضمن ما يقدمه Moe بشكل مباشر.",
-        "en": "The request is for publishing an app on Google Play, which directly matches Moe's services."
-      },
-      "watch": {
-        "ar": "تأكد من سبب الرفض السابق من جوجل إن وُجد لتفاديه.",
-        "en": "Make sure to check the previous Google rejection reason if any to avoid it."
-      },
-      "proposal": "السلام عليكم، لقد قرأت طلبك بشأن نشر تطبيقك على متجر Google Play. أنا مطور مستقل أستخدم أدوات الذكاء الاصطناعي في مسار التطوير، وسبق لي نشر عدة تطبيقات على المتجر بنجاح مثل تطبيق Islam Rising الذي يستخدمه مستخدمون في 177 دولة. أستطيع مساعدتك في تجهيز ملف المتجر، رفع التطبيق، ومتابعة أي ملاحظات من سياسات جوجل حتى يتم القبول. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل التطبيق جاهز بصيغة AAB أم تحتاج مساعدة في إعداد الحزمة؟",
-      "prime": true,
-      "foundAt": "2026-12-07T04:28:58.859Z",
       "fresh": false
     }
   ],
@@ -153,7 +128,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -165,7 +140,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (234 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 28 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (307 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 74 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -177,15 +152,15 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 158735ch 28 links; HTTP 200 161820ch 28 links; HTTP 200 162771ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 158729ch 28 links; HTTP 200 161822ch 28 links; HTTP 200 162769ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "27 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -193,19 +168,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (worker 4, start 17, alarm 5, push 14), longest gap 43 min, last less than an hour ago (start, v2.0.9)"
+        "msg": "phone checks in last 12h: 40 (start 17, push 19, worker 2, open 2), longest gap 64 min, last less than an hour ago (push, v2.1.0)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 05:18z 05:45*workerz 05:47*startz 05:53*pushz 05:54*startz 06:02*pushz 06:05*startz 06:13*pushz! 06:14*startz 06:22*pushz 06:24*startz 06:33*pushz 06:34*startz 06:42*pushz 06:44*startz 06:52*pushz 06:52*pushz 06:54*startz 07:02*push 07:04*start 07:12*push 07:14*start! 07:22*push 07:23*start"
+        "msg": "times (Amman): 07:32*push 07:33*start 07:41*push 07:43*start 07:52*push 07:53*worker 08:01*push 08:03*start 08:11*push 08:13*start 08:21*push 08:23*start 08:31*pushz 08:33*startz 08:41*pushz 08:43*startz 08:51*pushz 08:53*startz 08:57*workerz 09:01*pushz 09:02*startz 09:10*open 09:19*open 10:24*pushz"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 06:13 🔷 فريلانس جديد على LinkedIn || 07:14 🔷 فريلانس جديد على LinkedIn"
+        "msg": "alerts posted: 07:14 🔷 فريلانس جديد على LinkedIn"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133649ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133426ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -217,7 +192,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 4 skipped: over 15 offers, 21 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 3 skipped: over 15 offers, 21 skipped: older)"
       },
       {
         "step": "verify",
@@ -225,39 +200,71 @@
       },
       {
         "step": "linkedin",
-        "msg": "575 jobs from Gmail alerts (last 5 days)"
+        "msg": "565 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498305226: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Generative AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500258815: HTTP 429"
+        "msg": "skipped (10+ years required): AI Solutions Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4466194030: HTTP 429"
+        "msg": "post 4500274210: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499333253: HTTP 429"
+        "msg": "post 4500494106: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Engineer, Software, iOS"
+        "msg": "post 4500656303: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer, iOS- UberEat Mobile Platform"
+        "msg": "skipped (on-site/hybrid): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4500067611: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): GoLang Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Full Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr Software Engineer, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr Software Engineer, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, React Native"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
       },
       {
         "step": "verify",
-        "msg": "8 of 10 new LinkedIn jobs added"
+        "msg": "6 of 16 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -265,55 +272,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Java Developer within CRM Application Development | SEB Kort, Solna or Neu Isenb"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Java Developer - AI Trainer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer - 2027"
+        "msg": "skipped (not an app or AI agent project): Full-Stack Engineer (12 Month FTC)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Development Graduate, 2027 Melbourne"
+        "msg": "skipped (marketing/sales/content (not development)): Arabic Web Developer & Marketing Technology Specialist (Native Arabic Speaker)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
+        "msg": "skipped (not an app or AI agent project): IOS Payments Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer II - Generative & Agentic AI"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
+        "msg": "skipped (not an app or AI agent project): Associate ServiceNow AI Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Trivium China | Senior Full Stack Developer – Data Systems and Services | REMOTE"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): Google Play testers: 12-15 real devices (TV with Play Store + phones), 14 days, "
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 3 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
