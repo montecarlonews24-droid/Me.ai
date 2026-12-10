@@ -1,332 +1,300 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T23:43:26.856Z",
+  "generatedAt": "2026-12-10T07:22:10.545Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار المعروضة بناءً على معايير التطوير الفردي لـ مو (تطبيق أندرويد global باللغة الإنجليزية، بناء خلال 1-3 أسابيع، مع تجنب التشبع الإقليمي أو العالي)، وتم اختيار الأفكار التي تقدم حلولاً تقنية ذكية ومحددة لفجوات حقيقية مرتبطة بالتغيرات العالمية الحديثة.",
+  "summary": "تم تقييم الأفكار بعناية واختيار أفضل التطبيقات العالمية باللغة الإنجليزية التي تتناسب مع قدرات مطور فرد يعمل على الهاتف خلال 1 إلى 3 أيام، مع استبعاد التطبيقات الإقليمية أو المشبعة تماماً.",
   "trends": [
-    "إلغاء الاشتراكات التلقائية بسهولة وفق التشريعات الجديدة لحماية المستهلك.",
-    "انتشار منصات إعادة البيع المباشر والمحلي للسلع المستعملة لتوفير النفقات.",
-    "تفعيل الذكاء الاصطناعي محلياً على الهواتف لزيادة الأمان والخصوصية.",
-    "زيادة الإقبال على أنظمة الزراعة المنزلية الذكية والري المصغر في المدن.",
-    "تشديد قواعد إمكانية الوصول الرقمي للتطبيقات لتناسب مختلف الفئات."
+    "فرض رسوم جديدة على الاشتراكات الرقمية وزيادة أسعار الخدمات السحابية.",
+    "انتشار أساليب الاحتيال الصوتي المتقدمة عبر الذكاء الاصطناعي.",
+    "إلزام مصنعي الهواتف بدمج الذكاء الاصطناعي المحلي لمعالجة البيانات."
   ],
   "world": {
     "signals": [
       {
-        "area": "الحياة اليومية",
-        "change": "تزايد اعتماد العائلات على تطبيقات مشاركة السيارات المخصصة للمدارس مع ارتفاع تكاليف النقل العام",
-        "who": "الأهالي والطلاب في المدن الكبرى، حيث يضطرون لتنظيم جداول مشتركة لتوصيل الأطفال",
-        "evidence": "تقارير استهلاك الأسرة لعام 2026 تشير إلى نمو بنسبة 35% في خدمات النقل التعاوني للأطفال"
+        "area": "المال والعمل",
+        "change": "فرض رسوم جديدة على الاشتراكات الرقمية وتطبيقات البث السحابي وزيادة أسعار الخدمات السحابية بنسبة تتراوح بين 10% إلى 15%.",
+        "who": "المستهلكون العاديون الذين يعتمدون على الخدمات الرقمية الشهرية والترفيهية.",
+        "evidence": "تقارير الأسواق المالية وتحديثات التسعير لمنصات البث الرقمي في أواخر عام 2026."
       },
       {
-        "area": "الحياة اليومية",
-        "change": "فرض رسوم جديدة على استخدام الهواتف الذكية داخل المدارس في عدة دول أوروبية",
-        "who": "الطلاب وأولياء الأمور، حيث تغيرت روتينيات التواصل الصباحية والمسائية",
-        "evidence": "تطبيق قوانين حظر الهواتف الصارمة في المدارس مع بداية العام الدراسي 2026/2027"
+        "area": "المال والعمل",
+        "change": "تحول الشركات الكبرى نحو فرض سياسات عمل هجينة أكثر صرامة مع تقليص أيام العمل عن بُعد بالكامل.",
+        "who": "الموظفون عن بُعد والعاملون المستقلون الذين اضطروا لإعادة تنظيم وسائل النقل ومصاريف المعيشة.",
+        "evidence": "إحصاءات سوق العمل ومؤشرات الحضور المؤسسي لنهاية عام 2026."
       },
       {
-        "area": "المال والأعمال",
-        "change": "إلغاء الاشتراكات التلقائية المتعددة للمستهلكين بسبب قوانين النقر بنقرة واحدة للإلغاء",
-        "who": "المستهلكون الذين يقللون النفقات الشهرية غير الضرورية",
-        "evidence": "تشريعات حماية المستهلك الجديدة في الاتحاد الأوروبي والولايات المتحدة لدخول عام 2026"
-      },
-      {
-        "area": "المال والأعمال",
-        "change": "انتشار منصات إعادة البيع السريع للسلع المستعملة مباشرة بين المستهلكين لتوفير النفقات",
-        "who": "المتسوقون ذوو الدخل المتوسط والشباب الباحثون عن توفير أسعار السلع الأساسية",
-        "evidence": "نمو منصات التجارة الإلكترونية للاستخدام الثاني بنسبة تجاوزت 40% مقارنة بالعام الماضي"
+        "area": "المال والعمل",
+        "change": "انتشار منصات إعادة البيع والتجارة التشاركية للملابس والإلكترونيات المستعملة كبديل أساسي للشراء الجديد بسبب ارتفاع التضخم.",
+        "who": "المتسوقون الباحثون عن توفير النفقات وأصحاب الأعمال الصغيرة في قطاع إعادة التدوير.",
+        "evidence": "بيانات منصات التجارة الإلكترونية المستعملة لعام 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إصدار هواتف ذكية بمستشعرات صحية متقدمة تقيس مستويات التوتر وضغط الدم دون أجهزة خارجية",
-        "who": "مستخدمو الهواتف الذكية المهتمون بمراقبة صحتهم اليومية",
-        "evidence": "إطلاق جيل جديد من الهواتف الرائدة في أواخر 2026 بمستشعرات بصمات ضوئية مطورة"
+        "change": "إلزام الشركات المصنعة للهواتف الذكية بدمج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) لمعالجة البيانات دون الحاجة للإنترنت.",
+        "who": "مستخدمو الهواتف الذكية الجدد الذين يلاحظون تحسناً في الخصوصية وسرعة معالجة المهام.",
+        "evidence": "معايير قطاع الهواتف المحمولة وتحديثات أنظمة التشغيل في أواخر 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "تفعيل ميزات الذكاء الاصطناعي على الجهاز محلياً (On-device AI) بدون الحاجة لإنترنت",
-        "who": "المستخدمون الذين يبحثون عن خصوصية أعلى وسرعة في إنجاز المهام اليومية",
-        "evidence": "تحديثات أنظمة التشغيل الرئيسية في أواخر 2026 التي تدعم المعالجة المحلية للبيانات"
+        "change": "توسيع نطاق خدمات المراسلة عبر الأقمار الصناعية لتشمل الطوارئ والرسائل النصية العادية في الهواتف المتاحة للأسواق الشعبية.",
+        "who": "المسافرون ومسؤولو السلامة في المناطق النائية دون تغطية شبكات المحمول التقليدية.",
+        "evidence": "إعلانات شركات الاتصالات الكبرى ومصنعي الأجهزة في النصف الثاني من 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "إطلاق واجهات برمجة تطبيقات (APIs) جديدة تتيح للمطورين دمج القياسات الحيوية المتقدمة عبر الساعات الذكية مباشرة في التطبيقات اليومية.",
+        "who": "المطورون والمستخدمون المهتمون بمتابعة الصحة العامة وتطبيقات اللياقة.",
+        "evidence": "تحديثات وثائق المطورين لأنظمة التشغيل الذكية في خريف 2026."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "قوانين جديدة تفرض على الشركات توضيح البصمة الكربونية وعمر المنتج على وسوم الأسعار",
-        "who": "المستهلكون والشركات الكبرى التي اضطرت لتغيير سلاسل التوريد والتغليف",
-        "evidence": "قانون الحق في الإصلاح وتوسيع نطاق الشفافية البيئية الصادر حديثاً في أوروبا"
+        "change": "بدء تطبيق قوانين جديدة للخصوصية الرقمية وحماية البيانات الشخصية تمنع الشركات من تتبع المستخدمين دون موافقة صريحة مفصلة.",
+        "who": "المستخدمون العاديون والشركات التقنية التي اضطروا لتغيير واجهات الموافقة على ملفات تعريف الارتباط.",
+        "evidence": "التشريعات التنظيمية الجديدة الصادرة في الاتحاد الأوروبي والولايات المتحدة لعام 2026."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تشديد قواعد إمكانية الوصول الرقمي لمواقع الويب والتطبيقات لتناسب ذوي الاحتياجات الخاصة كبار السن",
-        "who": "المطورون وأصحاب الأعمال الرقمية والمستخدمون المسنون",
-        "evidence": "دخول معايير الوصول الأوروبية والأمريكية الجديدة حيز التنفيذ الكامل في 2026"
+        "change": "فرض معايير جديدة لإمكانية الوصول الرقمي للمواقع الإلكترونية والتطبيقات لتخدم ذوي الاحتياجات الخاصة وكبار السن.",
+        "who": "مطورو الويب وأصحاب الأعمال التجارية عبر الإنترنت والمستخدمون ذوو الإعاقة.",
+        "evidence": "قوانين التوافق الرقمي واللوائح التنظيمية المعمول بها في أواخر 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "تحول صانعي المحتوى نحو منصات البث المباشر التعليمي المصغر بدلاً من الفيديوهات الطويلة المسجلة",
-        "who": "المنسقون والمتابعون الباحثون عن مهارات سريعة وقابلة للتطبيق",
-        "evidence": "إحصائيات منصات صناعة المحتوى لعام 2026 التي تظهر تفضيل المستخدم للتعليم التفاعلي"
+        "change": "نمو هائل في منصات التعلم المصغر (Micro-learning) لمهارات الذكاء الاصطناعي التطبيقي وصناعة المحتوى الرقمي السريع.",
+        "who": "الشباب والباحثون عن تطوير مهارات سريعة لزيادة الدخل دون الحاجة لدورات طويلة.",
+        "evidence": "تقارير منصات التعليم الإلكتروني واتجاهات البحث في أواخر 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "ازدياد الإقبال على دورات الزراعة المنزلية الذكية وأنظمة الري المائية المصغرة في الشقق",
-        "who": "سكان المدن المهتمون بالاستدامة وتوفير تكاليف شراء الخضروات العضوية",
-        "evidence": "نمو مبيعات أدوات الزراعة المنزلية الذكية بنسبة ملحوظة في الأسواق الحضرية"
+        "change": "ازدياد الإقبال على الزراعة المنزلية الحضرية والزراعة العمودية المصغرة داخل الشقق السكنية لمواجهة أسعار المواد الغذائية.",
+        "who": "العائلات وهواة الزراعة الحضرية.",
+        "evidence": "زيادة مبيعات معدات الزراعة المنزلية الذكية والبذور خلال النصف الثاني من 2026."
       },
       {
-        "area": "الأمان والمنزل",
-        "change": "انتشار الاحتيال عبر الرسائل النصية المعتمدة على الذكاء الاصطناعي الصوتي المقلد للأقارب",
-        "who": "كبار السن والعائلات، مما دفعهم لتطوير كلمات سر عائلية خاصة",
-        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية في أواخر 2026 من عمليات النصب الصوتي المتقدمة"
+        "area": "السلامة والمنزل",
+        "change": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الأصوات بالذكاء الاصطناعي، مما دفع الناس لاستخدام كلمات مرور صوتية عائلية.",
+        "who": "العائلات وكبار السن المستهدفون باتصالات الاحتيال الهاتفي.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني ومنمات حماية المستهلك في أواخر 2026."
       },
       {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع تكاليف تأمين المنازل دفع ملاك العقارات لتثبيت أنظمة مراقبة ذاتية أذكى",
-        "who": "أصحاب المنازل الجدد والمستأجرون الساعون لخفض أقساط التأمين",
-        "evidence": "تقارير قطاع التأمين العقاري لعام 2026 التي تربط بين التخفيضات وتوافر أجهزة الأمان الذكية"
+        "area": "السلامة والمنزل",
+        "change": "ارتفاع تكاليف الصيانة المنزلية واستهلاك الطاقة، مما أدى لانتشار أجهزة التحكم الذكية بالمنزل لترشيد الاستهلاك.",
+        "who": "أصحاب المنازل والمستأجرون الساعون لتقليل فواتير الخدمات الشهرية.",
+        "evidence": "مؤشرات فواتير الطاقة المنزلية وأسعار الأجهزة الذكية لعام 2026."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "اعتماد برامج رقمية جديدة للحد من إدمان الشاشات عبر فرض قيود تلقائية على التطبيقات في أوقات العمل والمساء.",
+        "who": "الأفراد والعائلات التي تسعى لتحسين جودة النوم وتقليل التوتر.",
+        "evidence": "تحديثات ميزات الرفاهية الرقمية في الهواتف الذكية لعام 2026."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تغير العادات الغذائية نحو المنتجات المحلية البديلة بسبب ارتفاع أسعار الشحن واللحوم المستوردة.",
+        "who": "المستهلكون والمطاعم المحلية.",
+        "evidence": "تقارير قطاع تجارة التجزئة الغذائية في أواخر 2026."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي مما يتسبب في اضطرابات طفيفة في إشارات الأقمار الصناعية لبعض التطبيقات",
-        "who": "المسافرون ومستخدمو أنظمة الملاحة والمراسلة عبر الأقمار الصناعية",
-        "evidence": "مراصد الفضاء العالمية تسجل ذروة الدورة الشمسية وتأثيراتها على الاتصالات المدنية في 2026"
+        "change": "زيادة النشاط الشمسي (Solar Maximum) مما يسبب اضطرابات طفيفة متوقعة في إشارات الأقمار الصناعية وشبكات الاتصالات اللاسلكية أحياناً.",
+        "who": "مستخدمو خدمات الملاحة الفضائية والاتصالات عبر الأقمار الصناعية.",
+        "evidence": "بيانات وكالات الفضاء ومراصد الطقس الفضائي لنهاية عام 2026."
       },
       {
         "area": "المناخ والبيئة",
-        "change": "فرض قيود على استهلاك المياه المنزلية في مناطق واسعة بسبب موجات الجفاف المتكررة",
-        "who": "السكان المحليون في المدن المتأثرة بتغير المناخ، مما غير عادات الاستحمام وغسيل السيارات",
-        "evidence": "قرارات الطوارئ المائية الصادرة عن البلديات في صيف وخريف 2026"
+        "change": "تطبيق مدن عالمية لقيود صارمة على حركة السيارات التقليدية داخل مراكز المدن للحد من الانبعاثات، مما غيّر عادات التنقل اليومي.",
+        "who": "السكان والموظفون المعتمدون على السيارات الخاصة في المدن الكبرى.",
+        "evidence": "قرارات البلديات الحضرية وقوانين التنقل النظيف المعمول بها في أواخر 2026."
       }
     ],
     "links": [
-      "قوانين حماية المستهلك الجديدة التي تسهل إلغاء الاشتراكات -> أدت إلى تراجع الإيرادات المتكررة للشركات -> ودفعت الشركات لابتكار خدمات قيمة مضافة حقيقية للاحتفاظ بالعملاء",
-      "ارتفاع تكاليف النقل العام وسلع الحياة اليومية -> دفع العائلات لاعتماد الزراعة المنزلية ومنصات البيع المستعمل -> مما أدى إلى تغيير أنماط الاستهلاك اليومية بشكل جذري",
-      "تطور الذكاء الاصطناعي المعالج محلياً على الهواتف -> زاد من خصوصية المستخدمين -> ولكنه تزامن مع تزايد حيل الاحتيال الصوتي المتقدمة مما أوجد حاجة لأمن رقمي عائلي جديد",
-      "تغيرات المناخ وقوانين تقييد المياه والطاقة -> أجبرت قطاع العقارات على فرض تكاليف جديدة -> مما دفع الأسر للبحث عن منازل ذكية ومستقلة بيئياً لخفض الفواتير"
+      "زيادة أسعار الاشتراكات الرقمية والخدمات السحابية (مال وعمل) تؤدي إلى لجوء المستهلكين لأجهزة ذكية أقل كلفة مع الاعتماد على الذكاء الاصطناعي المحلي (تكنولوجيا) لتقليل استهلاك البيانات.",
+      "تقليص سياسات العمل عن بُعد والعودة للمكاتب (مال وعمل) يرفع من معدلات التوتر والازحام المروري، مما يدفع الأفراد للبحث عن أدوات رقمية للرفاهية الرقمية وتنظيم النوم (الجسم والحياة اليومية).",
+      "انتشار حيل الاحتيال الصوتي عبر الذكاء الاصطناعي (السلامة والمنزل) يفرض على العائلات ابتكار كلمات سر وأعراف تواصل عائلية جديدة لحماية كبار السن والأطفال (قوانين ومجتمع).",
+      "فرض مدن عالمية لقيود على السيارات التقليدية (المناخ والبيئة) يجبر السكان على تعديل روتين التنقل اليومي والاعتماد على وسائل نقل بديلة وتطبيقات مشاركة الرحلات (الحياة اليومية)."
     ]
   },
   "ideas": [
     {
-      "name": "LocalVoiceGuard",
-      "signal": "تفعيل ميزات الذكاء الاصطناعي على الجهاز محلياً وانتشار الاحتيال الصوتي",
-      "pitch": "مساعد صوتي محلي يفحص النبرات الصوتية والكلمات المفتاحية للتحقق من هوية المتصل دون إرسال أي بيانات للسحابة.",
-      "problem": "تعرض المستخدمين لعمليات نصب صوتي عبر الهاتف باستخدام تقنيات الذكاء الاصطناعي المقلد.",
-      "audience": "العائلات وكبار السن القلقون بشأن الخصوصية والاحتيال الصوتي.",
-      "whyNow": "تطور الذكاء الاصطناعي المحلي بالتزامن مع تحذيرات الأمن السيبراني.",
-      "novelty": "التحقق المحلي بالكامل من الصوت على الهاتف دون رفع أي بيانات للخارج.",
+      "name": "VoiceKey Guard",
+      "signal": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الأصوات بالذكاء الاصطناعي واستخدام كلمات مرور صوتية عائلية",
+      "pitch": "تطبيق أندرويد محلي ينشئ ويتحقق من كلمات المرور الصوتية المشفرة بين أفراد العائلة أثناء المكالمات الواردة غير المألوفة دون تخزين أي تسجيلات سحابياً.",
+      "problem": "تزايد عمليات الاحتيال الصوتي المتقدمة بالذكاء الاصطناعي التي توقع العائلات وكبار السن في فخ المكالمات المزيفة.",
+      "audience": "العائلات وكبار السن المستهدفون باتصالات الاحتيال الهاتفي عالمياً.",
+      "whyNow": "تصاعد تحذيرات الأمن السيبراني بشأن الاحتيال الصوتي يستدعي وجود حماية فورية على الهاتف.",
+      "novelty": "استخدام التحقق الصوتي المحلي المشفر بدون الاعتماد على أي خوادم خارجية.",
       "competition": "منخفضة",
       "competitors": [
         "Truecaller",
-        "Google Recorder"
+        "Pindrop"
       ],
-      "edge": "يعمل بالكامل بدون إنترنت وبدون رفع جهات الاتصال أو التسجيلات للسحابة.",
-      "monetization": "اشتراك شهري رمزي للميزات المتقدمة وتنبيهات الأمان العائلية.",
+      "edge": "التحقق من المكالمات المجهولة عبر كلمات مرور صوتية مشفرة محلياً بين أفراد العائلة بدون سحابة.",
+      "monetization": "اشتراك سنوي رمزى لعائلات متعددة.",
       "buildDifficulty": "متوسط",
-      "buildDays": 15,
+      "buildDays": 14,
       "score": 9,
-      "firstStep": "بناء نموذج تجريبي لمعالجة الصوت محلياً على أندرويد لاكتشاف النبرات."
+      "firstStep": "برمجة نظام التسجيل الصوتي المحلي وتشفير الكلمات المفتاحية."
     },
     {
-      "name": "SmartHydro DIY",
-      "signal": "ازدياد الإقبال على دورات الزراعة المنزلية الذكية وأنظمة الري المائية المصغرة في الشقق",
-      "pitch": "دليل تفاعلي خطوة بخطوة لمتابعة أنظمة الزراعة المائية المنزلية المصغرة وجدولة مواعيد الري والتغذية.",
-      "problem": "قلة الخبرة لدى سكان المدن في إدارة أنظمة الزراعة المنزلية الذكية لإنتاج خضروات عضوية.",
-      "audience": "سكان المدن المهتمون بالاستدامة وتوفير تكاليف الغذاء.",
-      "whyNow": "نمو مبيعات أدوات الزراعة المنزلية الذكية بنسبة ملحوظة في الأسواق الحضرية.",
-      "novelty": "دليل مخصص للري المائي المصغر داخل الشقق مع جدولة تلقائية ذكية.",
+      "name": "HybridPace Flow",
+      "signal": "تحول الشركات الكبرى نحو فرض سياسات عمل هجينة أكثر صرامة مع تقليص أيام العمل عن بُعد",
+      "pitch": "مساعد ذكاء اصطناعي محلي على الهاتف ينسق أوقات التنقل الصباحية والمسائية مع جداول العمل الهجين المتغيرة لتجنب الإرهاق وتنظيم أوقات الراحة.",
+      "problem": "العودة الإجبارية للمكاتب وسياسات العمل الهجينة الصارمة تسبب ضغطاً نفسياً وإرهاقاً يومياً للموظفين الذين اعتادوا مرونة العمل عن بُعد.",
+      "audience": "الموظفون والعاملون الهجينون في المدن الكبرى حول العالم.",
+      "whyNow": "تزايد قيود العمل الهجين أدى لارتفاع مستويات التوتر اليومي وحاجة الملحة لأدوات تنظيم وإدارة طاقة الموظفين.",
+      "novelty": "الربط التلقائي بين مواعيد النقل العام ومستويات الإرهاق اليومية محلياً.",
       "competition": "منخفضة",
       "competitors": [
-        "Hydroponics Manager",
-        "PictureThis"
+        "Google Calendar",
+        "Clockwise"
       ],
-      "edge": "التركيز البسيط على الشقق الصغيرة وأنظمة الري المصغرة مع واجهة خفيفة.",
-      "monetization": "شراء لمرة واحدة داخل التطبيق للحزم المتقدمة من النباتات والجداول.",
+      "edge": "مساعد محلي يربط بين أوقات التنقل وجداول العمل الهجين لتجنب الإرهاق بدون إرسال البيانات للخارج.",
+      "monetization": "شراء لمرة واحدة للميزات المتقدمة.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
       "score": 8.5,
-      "firstStep": "تصميم قاعدة بيانات لأنواع النباتات المنزلية ومواعيد التغذية المائية."
+      "firstStep": "تصميم واجهة جدولة التنقل وربطها بالتقويم المحلي."
     },
     {
-      "name": "SubGuard",
-      "signal": "إلغاء الاشتراكات التلقائية المتعددة للمستهلكين بسبب قوانين النقر بنقرة واحدة للإلغاء",
-      "pitch": "تطبيق ينظم ويسهل رصد فواتير الخدمات الرقمية المتبقية ويقدم روابط مباشرة سريعة الإلغاء وفق التشريعات.",
-      "problem": "إهدار الأموال على اشتراكات منسية رغم وجود قوانين جديدة تسهل عملية الإلغاء.",
-      "audience": "المستهلكون الباحثون عن تقليل النفقات الشهرية غير الضرورية.",
-      "whyNow": "تشريعات حماية المستهلك الجديدة التي تفرض إلغاء الاشتراكات بنقرة واحدة.",
-      "novelty": "توفير روابط الإلغاء المباشرة وسجل متابعة فوري للاشتراكات الرقمية.",
-      "competition": "متوسطة",
+      "name": "AccessFlow Mobile",
+      "signal": "فرض معايير جديدة لإمكانية الوصول الرقمي للمواقع الإلكترونية والتطبيقات لتخدم ذوي الاحتياجات الخاصة وكبار السن",
+      "pitch": "تطبيق يختص بفحص واجهات التطبيقات المثبتة محلياً على الهاتف وتقديم إعدادات تسهيل وصول مخصصة وكبيرة الحجم لكبار السن وذوي الإعاقة البصرية.",
+      "problem": "عجز الكثير من تطبيقات الهاتف عن تلبية معايير إمكانية الوصول الجديدة بدقة، مما يصعب استخدامها على كبار السن.",
+      "audience": "كبار السن والمستخدمون ذوو الاحتياجات الخاصة وأفراد عائلاتهم.",
+      "whyNow": "دخول تشريعات إمكانية الوصول الرقمي حيز التنفيذ يفرض على الجميع تكييف هواتفهم مع هذه المعايير.",
+      "novelty": "فحص التطبيقات الخارجية المخصصة وتقديم واجهات تراكب ملائمة لذوي الإعاقة.",
+      "competition": "منخفضة",
       "competitors": [
-        "Rocket Money",
-        "Substracker"
+        "Android Accessibility Suite",
+        "Big Launcher"
       ],
-      "edge": "التركيز على سرعة الوصول لروابط الإلغاء القانونية المباشرة بدون ربط حسابات بنكية معقدة.",
-      "monetization": "نسخة مجانية مع أدوات أساسية وترقية مدفوعة لمراقبة الإشعارات التلقائية.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 8,
-      "firstStep": "إنشاء واجهة لتسجيل الاشتراكات يدوياً وربطها بروابط الإلغاء المعروفة."
-    },
-    {
-      "name": "AccessScan",
-      "signal": "تشديد قواعد إمكانية الوصول الرقمي لمواقع الويب والتطبيقات لتناسب ذوي الاحتياجات الخاصة كبار السن",
-      "pitch": "تطبيق أندرويد يفحص واجهات التطبيقات الأخرى أو النصوص عبر الكاميرا لتقييم مدى ملاءمتها لمعايير إمكانية الوصول ويوفر تعديلات فورية.",
-      "problem": "صعوبة استخدام بعض التطبيقات الرقمية على الهواتف من قبل كبار السن وذوي الإعاقة البصرية أو الحركية.",
-      "audience": "المستخدمون المسنون وأفراد عائلاتهم الذين يساعدونهم في التنقل الرقمي.",
-      "whyNow": "مع دخول معايير الوصول الأوروبية والأمريكية الجديدة حيز التنفيذ الكامل.",
-      "novelty": "فحص النصوص عبر الكاميرا وتقييمها مع تقديم تعديلات فورية للمستخدم العادي.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Accessibility Scanner",
-        "Stark"
-      ],
-      "edge": "موجّه مباشرة للمستخدمين النهائيين وعائلاتهم وليس للمطورين.",
-      "monetization": "مشتريات داخل التطبيق وأدوات مساعدة مدفوعة.",
+      "edge": "فحص واجهات التطبيقات المثبتة محلياً وتقديم إعدادات مخصصة لكبار السن وذوي الإعاقة البصرية.",
+      "monetization": "نسخة مجانية مع ميزات مخصصة مدفوعة.",
       "buildDifficulty": "متوسط",
       "buildDays": 12,
+      "score": 8,
+      "firstStep": "استخدام ميزات AccessibilityService في أندرويد لاكتشاف عناصر الواجهة."
+    },
+    {
+      "name": "OnDevice LocalSkill",
+      "signal": "نمو هائل في منصات التعلم المصغر (Micro-learning) لمهارات الذكاء الاصطناعي التطبيقي وصناعة المحتوى",
+      "pitch": "تطبيق يقدم دروساً تعليمية قصيرة مدتها دقيقتان يومياً تعمل بالكامل بدون إنترنت باستخدام نماذج ذكاء اصطناعي خفيفة على الجهاز.",
+      "problem": "ضيق الوقت وصعوبة تخصيص ساعات طويلة لدورات التعلم التقليدية لزيادة الدخل وتحسين المهارات.",
+      "audience": "الشباب والباحثون عن تطوير مهارات سريعة لزيادة الدخل في أوقات الفراغ.",
+      "whyNow": "ازدياد الحاجة للتعلم السريع والمصغر لتلبية متغيرات سوق العمل الحديث.",
+      "novelty": "تقديم محتوى تعليمي تفاعلي يعتمد بالكامل على نماذج ذكاء اصطناعي على الجهاز بدون اتصال.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Blinkist",
+        "SoloLearn"
+      ],
+      "edge": "دروس يومية قصيرة تعمل بالكامل بدون إنترنت باستخدام نماذج ذكاء اصطناعي خفيفة على الجهاز.",
+      "monetization": "إلغاء الإعلانات عبر دفع لمرة واحدة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
       "score": 7.5,
-      "firstStep": "تطوير خاصية التقاط الشاشة أو الكاميرا وتحليل قراءات التباين والنصوص."
+      "firstStep": "تجهيز مكتبة محتوى تعليمي صغيرة وتكامل نموذج ذكاء اصطناعي محلي."
     }
   ],
   "rejected": [
     {
-      "name": "ThriftSwap",
-      "reason": "السوق مشبع جداً بتطبيقات التجارة الإلكترونية المستعملة الكبرى مثل OLX و Facebook Marketplace."
-    },
-    {
-      "name": "SchoolPool",
-      "reason": "يتطلب شبكة مستخدمين ضخمة في نفس المنطقة الجغرافية لتحقيق قيمة فعلية، وهو صعب لمطور فرد."
-    },
-    {
-      "name": "MicroStream Learn",
-      "reason": "المجال مكتظ بتطبيقات الفيديوهات القصيرة العملاقة ويصعب منافستها بمفردك."
-    },
-    {
-      "name": "EcoLabel Scan",
-      "reason": "البيانات الدقيقة للبصمة الكربونية للسلع غير متوفرة بشكل موحد وسهل الوصول عبر واجهات برمجية بسيطة."
-    },
-    {
-      "name": "OffGrid SMS",
-      "reason": "يعتمد على تقنية اتصالات أقمار صناعية تتطلب غالباً عتاداً خارجياً ولا تناسب تطبيق هاتف تقليدي بحت."
-    },
-    {
-      "name": "WaterGuard Urban",
-      "reason": "تتبع استهلاك المياه المنزلي بدقة يحتاج تكامل مع عدادات ذكية أو إدخال يدوي ممل للمستخدم."
+      "name": "UrbanCrop Pocket",
+      "reason": "تم رفض الفكرة لأن مستوى المنافسة في قطاع العناية بالنباتات وتطبيقات الزراعة مرتفع جداً (عالية)."
     }
   ],
   "en": {
-    "summary": "The presented ideas were evaluated based on Mo's individual development criteria (a global Android app in English, built within 1-3 weeks, avoiding regional or high saturation), and ideas that offer smart, specific technical solutions to real gaps related to modern global changes were selected.",
+    "summary": "The ideas were carefully evaluated and the best global English applications suited for the capabilities of a solo developer working on a phone within 1 to 3 days were selected, while regional or completely saturated applications were excluded.",
     "trends": [
-      "Easy cancellation of automatic subscriptions in accordance with new consumer protection legislation.",
-      "Spread of direct and local resale platforms for used goods to save expenses.",
-      "Local AI activation on phones to increase security and privacy.",
-      "Increased demand for smart home farming systems and micro-irrigation in cities.",
-      "Stricter digital accessibility rules for apps to suit various demographics."
+      "Imposing new fees on digital subscriptions and increasing cloud service prices.",
+      "Spread of advanced AI-powered voice fraud methods.",
+      "Mandating phone manufacturers to integrate local AI for data processing."
     ],
     "ideas": [
       {
-        "name": "LocalVoiceGuard",
-        "signal": "Activation of on-device AI features locally and the spread of voice scams",
-        "pitch": "A local voice assistant that inspects voice tones and keywords to verify the caller's identity without sending any data to the cloud.",
-        "problem": "Users being exposed to voice scam operations over the phone using deepfake AI technologies.",
-        "audience": "Families and the elderly concerned about privacy and voice fraud.",
-        "whyNow": "The evolution of local AI coinciding with cybersecurity warnings.",
-        "novelty": "Fully local voice verification on the phone without uploading any data externally.",
+        "name": "VoiceKey Guard",
+        "signal": "Spread of new fraud methods relying on AI voice cloning and using family voice passwords",
+        "pitch": "A local Android application that generates and verifies encrypted voice passwords between family members during unfamiliar incoming calls without storing any recordings in the cloud.",
+        "problem": "Increase in advanced AI voice scams that trap families and the elderly in fake calls.",
+        "audience": "Families and the elderly targeted by phone scam calls globally.",
+        "whyNow": "Escalating cybersecurity warnings regarding voice fraud call for immediate phone protection.",
+        "novelty": "Using encrypted local voice verification without relying on any external servers.",
         "competition": "Low",
         "competitors": [
           "Truecaller",
-          "Google Recorder"
+          "Pindrop"
         ],
-        "edge": "Works entirely without internet and without uploading contacts or recordings to the cloud.",
-        "monetization": "A nominal monthly subscription for advanced features and family security alerts.",
+        "edge": "Verifying unknown calls via locally encrypted voice passwords between family members without the cloud.",
+        "monetization": "Nominal annual subscription for multiple families.",
         "buildDifficulty": "Medium",
-        "buildDays": 15,
+        "buildDays": 14,
         "score": 9,
-        "firstStep": "Build a prototype model for local voice processing on Android to detect tones."
+        "firstStep": "Program the local voice recording system and encrypt keywords."
       },
       {
-        "name": "SmartHydro DIY",
-        "signal": "Increased demand for smart home farming courses and micro-hydroponic irrigation systems in apartments",
-        "pitch": "An interactive step-by-step guide to track micro home hydroponic systems and schedule watering and feeding times.",
-        "problem": "Lack of experience among urban residents in managing smart home farming systems to produce organic vegetables.",
-        "audience": "Urban residents interested in sustainability and saving food costs.",
-        "whyNow": "Notable growth in sales of smart home farming tools in urban markets.",
-        "novelty": "A customized guide for micro-hydroponic irrigation inside apartments with smart automated scheduling.",
+        "name": "HybridPace Flow",
+        "signal": "Major corporations shifting towards imposing stricter hybrid work policies while reducing remote work days",
+        "pitch": "A local AI assistant on the phone that coordinates morning and evening commute times with changing hybrid work schedules to avoid burnout and organize break times.",
+        "problem": "Mandatory return to offices and strict hybrid work policies cause psychological stress and daily fatigue for employees accustomed to remote work flexibility.",
+        "audience": "Employees and hybrid workers in major cities around the world.",
+        "whyNow": "Increased hybrid work restrictions have led to rising levels of daily stress and an urgent need for tools to organize and manage employee energy.",
+        "novelty": "Automatic linking between public transport schedules and daily fatigue levels locally.",
         "competition": "Low",
         "competitors": [
-          "Hydroponics Manager",
-          "PictureThis"
+          "Google Calendar",
+          "Clockwise"
         ],
-        "edge": "Simple focus on small apartments and micro-irrigation systems with a lightweight interface.",
-        "monetization": "One-time in-app purchase for advanced plant packs and schedules.",
+        "edge": "A local assistant connecting commute times and hybrid work schedules to avoid burnout without sending data outward.",
+        "monetization": "One-time purchase for advanced features.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
         "score": 8.5,
-        "firstStep": "Design a database for home plant types and hydroponic feeding schedules."
+        "firstStep": "Design the commute scheduling interface and link it with the local calendar."
       },
       {
-        "name": "SubGuard",
-        "signal": "Cancellation of multiple automatic subscriptions for consumers due to one-click cancellation laws",
-        "pitch": "An app that organizes and facilitates monitoring remaining digital service bills and provides direct, quick-cancellation links according to legislation.",
-        "problem": "Wasting money on forgotten subscriptions despite new laws that facilitate the cancellation process.",
-        "audience": "Consumers looking to reduce unnecessary monthly expenses.",
-        "whyNow": "New consumer protection legislation mandating one-click subscription cancellations.",
-        "novelty": "Providing direct cancellation links and an instant tracking log for digital subscriptions.",
-        "competition": "Medium",
+        "name": "AccessFlow Mobile",
+        "signal": "Imposing new digital accessibility standards for websites and applications to serve people with special needs and the elderly",
+        "pitch": "An application specialized in inspecting app interfaces installed locally on the phone and providing customized, large-sized accessibility settings for the elderly and visually impaired.",
+        "problem": "The inability of many mobile apps to accurately meet new accessibility standards, making them difficult for the elderly to use.",
+        "audience": "The elderly, users with special needs, and their family members.",
+        "whyNow": "The entry into force of digital accessibility legislation compels everyone to adapt their phones to these standards.",
+        "novelty": "Inspecting dedicated external apps and providing appropriate overlay interfaces for the disabled.",
+        "competition": "Low",
         "competitors": [
-          "Rocket Money",
-          "Substracker"
+          "Android Accessibility Suite",
+          "Big Launcher"
         ],
-        "edge": "Focus on fast access to direct legal cancellation links without linking complex bank accounts.",
-        "monetization": "Free version with basic tools and paid upgrade for automated notification monitoring.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 8,
-        "firstStep": "Create an interface to manually log subscriptions and link them to known cancellation URLs."
-      },
-      {
-        "name": "AccessScan",
-        "signal": "Stricter digital accessibility rules for websites and apps to suit people with special needs and the elderly",
-        "pitch": "An Android app that scans other app interfaces or texts via the camera to assess their compliance with accessibility standards and provides instant adjustments.",
-        "problem": "Difficulty in using certain digital apps on phones by the elderly and people with visual or motor impairments.",
-        "audience": "Elderly users and their family members who assist them in digital navigation.",
-        "whyNow": "With new European and American accessibility standards entering full effect.",
-        "novelty": "Scanning text via the camera and evaluating it while providing instant adjustments for the average user.",
-        "competition": "Medium",
-        "competitors": [
-          "Accessibility Scanner",
-          "Stark"
-        ],
-        "edge": "Directly targeted at end users and their families rather than developers.",
-        "monetization": "In-app purchases and paid assistive tools.",
+        "edge": "Inspecting locally installed app interfaces and providing customized settings for the elderly and visually impaired.",
+        "monetization": "Free version with customized paid features.",
         "buildDifficulty": "Medium",
         "buildDays": 12,
+        "score": 8,
+        "firstStep": "Use Android AccessibilityService features to discover UI elements."
+      },
+      {
+        "name": "OnDevice LocalSkill",
+        "signal": "Massive growth in micro-learning platforms for applied AI and content creation skills",
+        "pitch": "An application offering short, two-minute daily educational lessons that work completely offline using lightweight on-device AI models.",
+        "problem": "Lack of time and difficulty dedicating long hours to traditional learning courses to increase income and improve skills.",
+        "audience": "Youth and those seeking to develop quick skills to increase income in their free time.",
+        "whyNow": "Increased need for rapid micro-learning to meet the variables of the modern job market.",
+        "novelty": "Providing interactive educational content relying entirely on on-device AI models without a connection.",
+        "competition": "Low",
+        "competitors": [
+          "Blinkist",
+          "SoloLearn"
+        ],
+        "edge": "Short daily lessons working completely offline using lightweight on-device AI models.",
+        "monetization": "Ad removal via a one-time payment.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
         "score": 7.5,
-        "firstStep": "Develop screenshot or camera capture feature and analyze contrast and text readings."
+        "firstStep": "Prepare a small educational content library and integrate a local AI model."
       }
     ],
     "rejected": [
       {
-        "name": "ThriftSwap",
-        "reason": "The market is heavily saturated with major secondhand e-commerce apps like OLX and Facebook Marketplace."
-      },
-      {
-        "name": "SchoolPool",
-        "reason": "Requires a huge user network in the same geographic area to achieve real value, which is difficult for a solo developer."
-      },
-      {
-        "name": "MicroStream Learn",
-        "reason": "The field is crowded with giant short-video apps that are hard to compete with alone."
-      },
-      {
-        "name": "EcoLabel Scan",
-        "reason": "Accurate data for the carbon footprint of goods is not uniformly available and easily accessible via simple APIs."
-      },
-      {
-        "name": "OffGrid SMS",
-        "reason": "Relies on satellite communication technology that often requires external hardware and does not suit a purely traditional phone app."
-      },
-      {
-        "name": "WaterGuard Urban",
-        "reason": "Accurately tracking home water consumption requires integration with smart meters or tedious manual user input."
+        "name": "UrbanCrop Pocket",
+        "reason": "The idea was rejected because the level of competition in the plant care and agriculture apps sector is very high."
       }
     ]
   },
@@ -340,11 +308,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الحياة اليومية, المال والأعمال, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الفضاء والشمس, المناخ والبيئة"
+        "msg": "16 world changes, 4 cross-links via gemini-2.5-flash: المال والعمل, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, السلامة والمنزل, الجسم والحياة اليومية, الفضاء والشمس, المناخ والبيئة"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: AccessScan, SubGuard, LocalVoiceGuard, EcoLabel Scan, ThriftSwap, SchoolPool, MicroStream Learn, SmartHydro DIY, OffGrid SMS, WaterGuard Urban"
+        "msg": "10 candidates via gemini-2.5-flash: CloudFee Watch, HybridPace Flow, ScreenCurfew AI, AccessFlow Mobile, VoiceKey Guard, ThriftCycle Map, OnDevice LocalSkill, UrbanCrop Pocket, ConsentClick Shield, LocalBite Swap"
       },
       {
         "step": "compete",
@@ -352,7 +320,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 4, rejected 1 via gemini-2.5-flash"
       },
       {
         "step": "translate",
