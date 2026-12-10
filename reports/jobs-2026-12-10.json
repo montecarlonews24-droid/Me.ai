@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T11:31:02.179Z",
+  "generatedAt": "2026-12-10T13:27:29.592Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -57,34 +57,33 @@
       "prime": false,
       "foundAt": "2026-12-08T18:27:47.441Z",
       "fresh": false
-    },
-    {
-      "title": "فحص واستكمال تطبيق للهاتف اندرويد وابل ولوحة تحكم ويب",
-      "url": "https://mostaql.com/project/1297605",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع مطلوب مبرمج قادر على تطوير تطبيق للهاتف اندرويد وابل ولوحة تحكم ويب المشروع تم عمله بالذكاء الاصطناعي وهو شبه جاهز تقريبا المبرمج عليه يفحص الكود ويضيف بوابات الدفع وغيرها من الاشياء التقنية الاخرى بطاقة ا",
-      "fit": 8,
-      "why": {
-        "ar": "المشروع يطلب فحص كود تطبيق تم إنشاؤه بالذكاء الاصطناعي وإضافات تقنية وبوابات دفع، وهذا يتماشى تماماً مع أسلوب عمل Moe في التطوير بمساعدة الذكاء الاصطناعي.",
-        "en": "The project asks to review and complete an app built with AI and add payment gateways, which matches Moe's AI-assisted development workflow."
-      },
-      "watch": {
-        "ar": "تأكد من نطاق التعديلات المطلوبة على الكود المولد بالذكاء الاصطناعي وبوابات الدفع بدقة قبل الاتفاق النهائي.",
-        "en": "Make sure to clarify the exact scope of required fixes on the AI-generated code and payment gateways before finalizing."
-      },
-      "proposal": "أهلاً بك، اطلعت على مشروعك لفحص الكود واستكمال التطبيق ولوحة الويب التي تم إنشاؤها بالذكاء الاصطناعي. أنا أعمل بتطوير التطبيقات بمساعدة الذكاء الاصطناعي، ويمكنني فحص الكود بالكامل، كشف أي مشاكل محتملة في الأمان أو المعمارية، وربط بوابات الدفع وإعداد التطبيق للإطلاق بشكل سليم.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nما هي بوابات الدفع المحددة التي تود إضافتها وربطها بالتطبيق؟",
-      "prime": false,
-      "foundAt": "2026-12-07T12:28:12.134Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "بناء تطبيق appstore و android",
+      "url": "https://mostaql.com/project/1298216",
+      "reason": {
+        "ar": "المشروع يشترط حفظ كافة البيانات حصرياً على خوادم أو حساب استضافة يمتلكه العميل وحده وعدم تخزين أي شيء لدى المطور، بالإضافة إلى نظام متكامل مع لوحة تحكم ويب وإدارة صلاحيات واسعة تفوق نطاق خدمات تطبيق الأندرويد البسيطة.",
+        "en": "The project strictly requires keeping all data exclusively on the client's own servers and hosting accounts without storing anything with the developer, alongside a full web admin panel exceeding a simple mobile app scope."
+      }
+    },
+    {
+      "title": "AI Agentic Developer",
+      "url": "https://www.linkedin.com/jobs/view/4491307988/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة كبرى تشترط عدة سنوات خبرة مهنية وتقنيات مثل .NET و Python و Angular و Terraform وعمل هجين في سراييفو.",
+        "en": "A full-time corporate job requiring several years of professional experience, specific technologies like .NET/Python/Angular/Terraform, and hybrid work in Sarajevo."
+      }
+    },
+    {
+      "title": "AI Agentic Developer",
+      "url": "https://www.linkedin.com/jobs/view/4491317532/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة كبرى تشترط عدة سنوات خبرة مهنية وتقنيات مثل .NET و Python و Angular و Terraform وعمل هجين في تيرانا.",
+        "en": "A full-time corporate job requiring several years of professional experience, specific technologies like .NET/Python/Angular/Terraform, and hybrid work in Tirana."
+      }
+    },
     {
       "title": "Android Engineer, Government Products",
       "url": "https://www.linkedin.com/jobs/view/4409627770/",
@@ -217,7 +216,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -229,7 +228,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (372 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 41 skipped: not app/AI work, 20 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (366 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 47 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -237,23 +236,23 @@
       },
       {
         "step": "hn",
-        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 206 replies, 106 want a freelancer, 33 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 208 replies, 107 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "3 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 0 sent (HTTP 200 158582ch 30 links; HTTP 200 161838ch 28 links; HTTP 200 162685ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 158247ch 30 links; HTTP 200 153786ch 26 links; HTTP 200 161732ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "28 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -261,11 +260,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133467ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133661ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -281,87 +280,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "547 jobs from Gmail alerts (last 5 days)"
+        "msg": "560 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4363533886: HTTP 429"
+        "msg": "skipped (6+ years required): Backend Developer- R&D and Innovation Center"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Game Developer - New Grad"
+        "msg": "post 4498385298: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4409627770: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Generative AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4484235035: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Agentic AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, AI Transformation"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer – AI Systems"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (on-site/hybrid): Software Engineer II - Full-stack Developer with Anthropic Experience"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Developer"
+        "msg": "skipped (closed): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500802128: HTTP 429"
+        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (f/m/x)"
+        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497992561: HTTP 429"
+        "msg": "skipped (title): Freelance Senior Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - AAP Core -Hybrid"
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer – Java"
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (title): Lead AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (Android)"
+        "msg": "skipped (title): Engineer, Sr Engineer, IT AI"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500666323: HTTP 429"
+        "msg": "skipped (title): Senior Applied AI Engineer | LLMs | RAG | Claude Code | Hybrid | London, UK"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Java Engineer"
+        "msg": "skipped (title): (Senior) AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Social and Store (Services), Unpublished R&D Product"
+        "msg": "skipped (title): Applied AIML Lead-Platform AI Acceleration"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "8 of 20 new LinkedIn jobs added"
+        "msg": "7 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -369,31 +372,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android TV – Android Studio - Paris, France (H/F)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Applied Emerging Talent (2027)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Game Developer"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (automation (not an app)): Software Engineer – AI Automation"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Perry Street Software | Senior Ruby Developer; Senior Mobile Developer | Remote "
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): yeet | Chicago, IL / Remote | Full-Time — Building a dynamic runtime on top of t"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com — Spr"
+      },
+      {
+        "step": "filter",
+        "msg": "8 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
+        "msg": "Amman hour 16: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
