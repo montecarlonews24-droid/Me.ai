@@ -1,12 +1,12 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T07:49:10.466Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-10T09:26:01.269Z",
+  "model": "",
   "summary": {
-    "ar": "تم مراجعة 4 فرص؛ تم رفض 3 لكونها غير مناسبة أو تتطلب خبرة كبيرة، وقبول فرصة واحدة لترقية المساعد الذكي إلى نظام وكلاء متعددين.",
-    "en": "Reviewed 4 leads; 3 were rejected due to mismatch or high seniority requirements, and 1 was kept for upgrading an AI chatbot to a multi-agent system."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "تطوير الذكاء الاصطناعي من Chatbot إلى منظومة AI Agents",
@@ -31,7 +31,7 @@
       "proposal": "مشروع تطوير منظومة Multi-Agent AI System للعمل بشكل تلقائي ومستقل وتحليل البيانات وإصدار التقارير مهم جداً. أنا أطور أنظمة الذكاء الاصطناعي بمساعدة أدوات الذكاء الاصطناعي، ومثالي على ذلك هو نظام Me.ai الخاص بي والذي يعمل كوكيل بحث يومي باستخدام Gemini والبحث على الويب عبر GitHub Actions بدون خادم منفصل. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل النظام الحالي يعتمد على واجهة برمجة معينة مثل Gemini أو OpenAI؟",
       "prime": true,
       "foundAt": "2026-12-10T07:49:10.465Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "بناء نظام إلكتروني متكامل من خلال Google Apps Script و Google Sheets",
@@ -177,7 +177,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -189,7 +189,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (319 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 54 skipped: not app/AI work, 20 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -197,7 +197,7 @@
       },
       {
         "step": "hn",
-        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 204 replies, 106 want a freelancer, 33 app/AI"
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 205 replies, 106 want a freelancer, 33 app/AI"
       },
       {
         "step": "verify",
@@ -205,15 +205,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 1 sent (HTTP 200 158826ch 28 links; HTTP 200 161839ch 28 links; HTTP 200 162513ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 158725ch 29 links; HTTP 200 161837ch 28 links; HTTP 200 162687ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "29 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "28 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -221,11 +221,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133685ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133683ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -233,7 +233,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 3 skipped: over 15 offers, 21 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 2 skipped: over 15 offers, 22 skipped: older)"
       },
       {
         "step": "verify",
@@ -241,59 +241,31 @@
       },
       {
         "step": "linkedin",
-        "msg": "560 jobs from Gmail alerts (last 5 days)"
+        "msg": "550 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Australia: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
+        "msg": "post 4500649729: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
+        "msg": "post 4500660359: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Mobile Application Developer"
+        "msg": "skipped (title): Technical Lead / Solutions Architect (Banking)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile App Engineer (AI Native)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500644992: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4498366674: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Salesforce Developer / Technical Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer (React Native)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "4 of 13 new LinkedIn jobs added"
+        "msg": "2 of 4 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -301,15 +273,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Frontend)"
+        "msg": "skipped (training/consulting (not a delivered app)): Pega Consultant (KYC/AML + Banking)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): OutSystems Low-Code Developer"
+        "msg": "skipped (not an app or AI agent project): Developer Programmer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): بناء تطبيق وصلني"
+        "msg": "skipped (not an app or AI agent project): Tello eSIM Activation"
       },
       {
         "step": "filter",
@@ -317,15 +289,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 1 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
