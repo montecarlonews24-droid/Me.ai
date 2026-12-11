@@ -1,360 +1,356 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T02:00:08.171Z",
+  "generatedAt": "2026-12-11T08:54:30.690Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم اختيار أفضل الأفكار التي تستغل تقنيات الذكاء الاصطناعي المحلي على أندرويد وتلبي احتياجات عالمية ملحة، مع استبعاد التطبيقات المشبعة أو ذات النطاق الإقليمي الضيق.",
+  "summary": "تم اختيار أفكار عالمية باللغة الإنجليزية تلبي احتياجات المستخدمين الفرديين على أندرويد بناءً على التغيرات التقنية والقانونية الحديثة، مع التركيز على التطبيقات القابلة للتنفيذ في غضون أيام وبأعلى معايير الخصوصية والمنع المحلي.",
   "trends": [
-    "توسّع ميزات الذكاء الاصطناعي على الأجهزة المحمولة وارتفاع عمليات الاحتيال الصوتي.",
-    "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية.",
-    "ارتفاع تكاليف صيانة المنازل والطاقة ودفع العائلات للأتمتة الموفرة."
+    "توسع ميزات الذكاء الاصطناعي المدمج على الأجهزة المحمولة لمعالجة البيانات دون إنترنت.",
+    "تفعيل قواعد أوروبية صارمة جديدة لحماية البيانات الشخصية ومكافحة التتبع الخوارزمي.",
+    "زيادة الضغط على الاشتراكات الرقمية الفردية وارتفاع تكاليف المعيشة عالمياً.",
+    "انتشار احتيال التزييف العميق للأصوات في الاتصالات الشخصية والعائلية."
   ],
   "world": {
     "signals": [
       {
         "area": "التكنولوجيا",
-        "change": "توسع ميزات الذكاء الاصطناعي على الأجهزة المحمولة (On-device AI) والرسائل عبر الأقمار الصناعية لتصبح مدمجة بشكل افتراضي في تحديثات أندرويد الحديثة.",
-        "who": "مستخدمو الهواتف الذكية ومطورو التطبيقات الذين يستفيدون من واجهات برمجة التطبيقات الجديدة لمعالجة البيانات محلياً دون إنترنت.",
-        "evidence": "إعلانات جوجل وسامسونج بشأن ميزات الذكاء الاصطناعي المحلي وتحديثات نظام أندرويد لعام 2026."
+        "change": "توسع ميزات الذكاء الاصطناعي المدمج على الأجهزة (On-device AI) في هواتف أندرويد الحديثة لتنفيذ المهام دون إنترنت",
+        "who": "مستخدمو الهواتف الذكية الذين يعتمدون على السرعة والخصوصية في المعالجة الفورية",
+        "evidence": "إعلانات نظام أندرويد وتحديثات المعالجات في أواخر 2026"
       },
       {
         "area": "التكنولوجيا",
-        "change": "إصدار واجهات برمجة تطبيقات (APIs) جديدة تتيح للمطورين بناء تطبيقات تعتمد على الحواسيب الشخصية والهواتف لدمج أدوات الإنتاجية المعتمدة على النماذج اللغوية الكبيرة.",
-        "who": "المبرمجون ومصممو التطبيقات والأشخاص الذين يعتمدون على أتمتة المهام اليومية.",
-        "evidence": "وثائق المطورين الرسمية لمنصات أندرويد وأنظمة التشغيل الرئيسية الصادرة مؤخراً."
+        "change": "إتاحة الرسائل عبر الأقمار الصناعية بشكل أوسع للمستخدمين العاديين في المناطق النائية",
+        "who": "المسافرون ومطورو التطبيقات الذين يحتاجون إلى توفير اتصال دائم بالطوارئ",
+        "evidence": "تكامل خدمات الأقمار الصناعية مع أنظمة التشغيل الرئيسية خلال النصف الثاني من 2026"
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تطبيق لوائح الاتحاد الأوروبي الجديدة المتعلقة بالخصوصية وحرية اختيار المتاجر الرقمية، مما يجبر شركات التقنية الكبرى على تغيير واجهات المستخدم وسياسات البيانات.",
-        "who": "المواطنون في الاتحاد الأوروبي والشركات التقنية العالمية التي تقدم خدماتها هناك.",
-        "evidence": "قانون الأسواق الرقمية الأوروبي (DMA) والتشريعات التنفيذية المعمول بها حتى نهاية 2026."
+        "change": "تفعيل القواعد الأوروبية الجديدة الخاصة بحماية البيانات الشخصية للذكاء الاصطناعي والتصدي للتتبع الرقمي",
+        "who": "الشركات التقنية والمواطنون الأوروبيون والشركات العاملة في القارة",
+        "evidence": "تشريعات الاتحاد الأوروبي الجديدة المنفذة في خريف 2026"
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "نمو منصات صناعة المحتوى المعتمدة على أدوات تحرير الفيديو التلقائية المدعومة بالذكاء الاصطناعي",
+        "who": "صناع المحتوى المبتدئون والهواة الساعون لزيادة الإنتاجية بسرعة",
+        "evidence": "إحصائيات استخدام أدوات المبدعين في منصات البث المختلفة لعام 2026"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "انتشار أساليب الاحتيال المتقدمة باستخدام التزييف العميق (Deepfake) للأصوات في الاتصالات الهاتفية العائلية",
+        "who": "العائلات وكبار السن المعرضون لعمليات النصب المالي السريع",
+        "evidence": "تحذيرات وكالات الأمن السيبراني الدولية الصادرة في نوفمبر وديسمبر 2026"
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "انتشار تطبيقات تنظيم النوم وإدارة وقت الشاشة للأطفال كأداة إلزامية داخل العائلات",
+        "who": "الآباء والأمهات وأطفالهم لمواجهة إدمان الشاشات الرقمية",
+        "evidence": "تقارير الرفاهية الرقمية واتجاهات الأسر العالمية لعام 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "زيادة الضغط على الاشتراكات الرقمية الفردية ودفع المستهلكين نحو حزم الخدمات المشتركة (Bundles)",
+        "who": "المستهلكون وأصحاب الدخل المحدود الذين يواجهون ارتفاع تكاليف المعيشة",
+        "evidence": "تقارير تضخم قطاع الترفيه والخدمات السحابية في أواخر 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "صعود نظام العمل الهجين المرن مع فرض بعض الشركات سياسات جديدة للعودة الجزئية للمكاتب",
+        "who": "العالمون عن بُعد والموظفون الإداريون",
+        "evidence": "بيانات سوق العمل العالمي للربع الأخير من 2026"
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "طرح واجهات برمجة تطبيقات (APIs) جديدة للمستشعرات الصحية المتقدمة في الساعات الذكية",
+        "who": "مطور تطبيقات الصحة واللياقة البدنية والمستخدمون المهتمون بصحتهم",
+        "evidence": "مؤتمرات مطوري أنظمة الساعات الذكية في خريف 2026"
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تشديد القوانين في عدة ولايات أمريكية وأوروبية بشأن حماية القاصرين على منصات التواصل الاجتماعي وفرض التحقق من العمر.",
-        "who": "الأهالي والمراهقون ومنصات الوسائط الاجتماعية التي اضطرت لتعديل أنظمة التسجيل فيها.",
-        "evidence": "تقارير تشريعية وقوانين حماية طفولة الإنترنت الصادرة في أواخر 2025 وبداية 2026."
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "انتشار منصات التعلم المصغر المدعومة بالذكاء الاصطناعي لتعليم مهارات رقمية سريعة مثل هندسة الأوامر والتحليل البصري للبيانات.",
-        "who": "المهنيون الطامحون لتطوير مهاراتهم بسرعة والباحثون عن مصادر دخل إضافية.",
-        "evidence": "إحصائيات منصات التعلم الإلكتروني الكبرى وزيادة الإقبال على دورات المهارات الرقمية القصيرة."
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "نمو اقتصاد صناع المحتوى عبر بث ألعاب الفيديو التفاعلية والمحتوى التعليمي القصير باستخدام أدوات تحرير آلية متطورة.",
-        "who": "صناع المحتوى الصغار والهواة الذين يسعون لبناء جمهور رقمي.",
-        "evidence": "تقارير منصات البث المباشر وشبكات التواصل الاجتماعي لعام 2026."
-      },
-      {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع وتيرة الاحتيال عبر الرسائل النصية والمكالمات المزيفة المولدة بالذكاء الاصطناعي (Voice Cloning)، مما دفع الأسر لاعتماد أدوات تحقق جديدة.",
-        "who": "كبار السن وعامة المستخدمين المعرضين لعمليات النصب المالي.",
-        "evidence": "تحذيرات وكالات الأمن السيبراني الرسمية في أمريكا وأوروبا خلال الأشهر الأخيرة."
-      },
-      {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع تكاليف صيانة المنازل والطاقة دفع العائلات نحو تبسيط أنظمة التدفئة والاعتماد على الأتمتة المنزلية الموفرة للطاقة.",
-        "who": "أصحاب المنازل والمستأجرون الذين يبحثون عن خفض فواتير الخدمات.",
-        "evidence": "مؤشرات أسعار الطاقة المنزلية وتقارير مبيعات الأجهزة الذكية الموفرة للطاقة."
+        "change": "تطبيق قوانين جديدة للشفافية في خوارزميات التسوق الإلكتروني لمنع التلاعب بالأسعار الوهمية",
+        "who": "المتسوقون عبر الإنترنت وأصحاب المتاجر الرقمية",
+        "evidence": "قوانين حماية المستهلك الجديدة في أسواق رئيسية مع نهاية 2026"
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تزايد الاعتماد على تطبيقات تتبع النوم وضوضاء الخلفية لمواجهة ضغوط الحياة الحضرية واضطرابات النوم.",
-        "who": "العاملون بدوام كامل والأشخاص الذين يعانون من التوتر المستمر.",
-        "evidence": "نمو تحميل تطبيقات الصحة العقلية والنوم وارتفاع مبيعات الأجهزة القابلة للارتداء المخصصة للصحة."
+        "change": "تزايد الاعتماد على تطبيقات تتبع عادات الحيوانات الأليفة وصحتها المنزلية",
+        "who": "أصحاب الحيوانات الأليفة والعائلات المدنية",
+        "evidence": "نمو سوق منتجات العناية الذكية بالحيوانات في 2026"
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "تغيير في عادات التسوق الغذائي واتجاه الأسر نحو شراء المنتجات المحلية أو زراعة جزء من الخضروات منزلياً لمواجهة ارتفاع أسعار الغذاء.",
-        "who": "الأسر وربات البيوت والمهتمون بالاستدامة المنزلية.",
-        "evidence": "تقارير أسواق التجزئة ومؤشرات التضخم الغذائي العالمية."
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي وتأثيره المحتمل على بعض شبكات الاتصالات الأقمار الصناعية قصيرة المدى",
+        "who": "شركات الاتصالات ومستخدمو الإنترنت الفضائي في المناطق النائية",
+        "evidence": "مراصد الفضاء ووكالات الفضاء العالمية في أواخر 2026"
       },
       {
-        "area": "المال والعمل",
-        "change": "استمرار الشركات في تبسيط نماذج العمل الهجين (Hybrid Work) مع فرض أدوات مراقبة إنتاجية جديدة أثارت نقاشات حول الخصوصية.",
-        "who": "الموظفون عن بعد ومديرو الشركات في قطاع التكنولوجيا والخدمات.",
-        "evidence": "إحصائيات سوق العمل الهجين واستطلاعات الرأي المهنية لعام 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية والاعتماد على التطبيقات المجانية أو المشتركة.",
-        "who": "المستهلكون العاديون وشركات البث الترفيهي والبرمجيات.",
-        "evidence": "بيانات الشركات المالكة لخدمات البث والاشتراكات حول معدلات إلغاء الخدمات في 2026."
-      },
-      {
-        "area": "الفضاء والشمس (ثانوي)",
-        "change": "تسجيل نشاط شمسي مرتفع أدى إلى ظهور أضواء قطبية في خطوط عرض غير معتادة وتأثيرات طفيفة على اتصالات الأقمار الصناعية.",
-        "who": "هواة الفلك والمشغلون لشبكات الاتصالات اللاسلكية.",
-        "evidence": "بيانات وكالة الفضاء الأمريكية (NASA) والإدارة الوطنية للمحيطات والغلاف الجوي (NOAA)."
-      },
-      {
-        "area": "المناخ والطقس (ثانوي)",
-        "change": "تواتر الظواهر المناخية الحادة التي دفعت المدن الكبرى لتحديث أنظمة الإنذار المبكر والتحذيرات على الهواتف.",
-        "who": "السكان في المناطق المعرضة للفيضانات وموجات الحرارة.",
-        "evidence": "تقارير الأرصاد الجوية العالمية ومنظومات الطوارئ المدنية في 2026."
+        "area": "الأرض والمناخ",
+        "change": "تغير مواسم الزراعة المنزلية والشرفات نتيجة تقلبات الطقس غير المعتادة في الشتاء",
+        "who": "هواة الزراعة المنزلية ومحبو النباتات",
+        "evidence": "بيانات الأرصاد الجوية العالمية لموسم شتاء 2026"
       }
     ],
     "links": [
-      "فرض قوانين الخصوصية الجديدة (القوانين والمجتمع) أجبر شركات التقنية على تعديل واجهات الهواتف (التكنولوجيا)، مما أثر على طريقة تتبع المستخدمين للإعلانات وقلل من إيرادات بعض التطبيقات المجانية.",
-      "ارتفاع أسعار المعيشة وفواتير الطاقة (المال والعمل والأمان) دفع العائلات لتغيير عاداتهم الاستهلاكية واعتماد الزراعة المنزلية البسيطة وتوفير الطاقة (الجسم والحياة اليومية).",
-      "انتشار عمليات الاحتيال الصوتي عبر الذكاء الاصطناعي (الأمان) أدى إلى زيادة قلق الأسر ودفعهم لتغيير روتين التواصل العائلي واستخدام كلمات مرور صوتية خاصة (الحياة اليومية).",
-      "التحول نحو العمل الهجين (المال والعمل) تسبب في زيادة شعور بعض العاملين بالعزلة، مما انعكس على زيادة الإقبال على الهوايات الجماعية والأنشطة الرقمية التفاعلية (التعلم والهوايات والجسم)."
+      "توسع ميزات الذكاء الاصطناعي على الأجهزة (التكنولوجيا) أدى إلى زيادة الحاجة لحماية البيانات الشخصية عبر قوانين جديدة (القوانين والمجتمع).",
+      "ارتفاع تكاليف الاشتراكات الرقمية والخدمات (المال والعمل) دفع العائلات للبحث عن حزم مشتركة وتطبيقات لإدارة الميزانية المنزلية (الأمان والمنزل).",
+      "زيادة وقت الشاشة والاعتماد على التقنية (الحياة اليومية) تطلب ابتكار أدوات رقابة ونوم جديدة لمواجهة إجهاد العيون واضطرابات النوم (الجسم والحياة اليومية).",
+      "انتشار احتيال التزييف العميق للأصوات (الأمان والمنزل) جعل المستخدمين يعيدون النظر في خصوصية بياناتهم على الهواتف والأجهزة الذكية (التكنولوجيا)."
     ]
   },
   "ideas": [
     {
-      "name": "LocalVoicePass",
-      "signal": "توسّع ميزات الذكاء الاصطناعي على الأجهزة (On-device AI) وارتفاع عمليات الاحتيال الصوتي (Voice Cloning)",
-      "pitch": "تطبيق أندرويد يستفيد من المعالجة المحلية للذكاء الاصطناعي لإنشاء وتوليد 'مرور صوتي' مشفر وخاص للعائلة، يُمكّن أفراد الأسرة من التحقق من هويات بعضهم البعض في المكالمات المفاجئة دون رفع أي بيانات للسحابة.",
-      "problem": "الاحتيال المالي المتزايد عبر المكالمات المزيفة المولدة بالذكاء الاصطناعي والتي تقلد أصوات أفراد العائلة.",
-      "audience": "الأهالي وكبار السن والأشخاص المعرضون لعمليات النصب المالي الهاتفي عالمياً.",
-      "whyNow": "مع انتشار تقنيات استنساخ الأصوات والاعتماد المتزايد على شرائح معالجة الذكاء الاصطناعي المدمجة في أندرويد.",
-      "novelty": "توليد بصمة صوتية مشفرة بالكامل على الجهاز للتحقق العائلي دون خوادم خارجية.",
+      "name": "LocalVoiceShield",
+      "signal": "توسع ميزات الذكاء الاصطناعي المدمج على الأجهزة وتزايد احتيال التزييف العميق للأصوات",
+      "pitch": "تطبيق أندرويد يفحص نبرات الأصوات في الاتصالات عبر نموذج ذكاء اصطناعي يعمل بالكامل على الجهاز ودون إنترنت لاكتشاف التزييف العميق.",
+      "problem": "تزايد عمليات النصب الهاتفي عبر استنساخ أصوات أفراد العائلة بواسطة الذكاء الاصطناعي.",
+      "audience": "العائلات وكبار السن المستخدمون للهواتف الذكية عالمياً",
+      "whyNow": "مع تصاعد تحذيرات الأمن السيبراني بشأن احتيال الأصوات وزيادة قدرات المعالجة المحلية للهواتف.",
+      "novelty": "يعمل محلياً بالكامل على الجهاز دون رفع أي تسجيلات صوتية للخوادم السحابية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "McAfee Scam Protection",
+        "Truecaller AI"
+      ],
+      "edge": "الخصوصية المطلقة ومعالجة المكالمات في الوقت الفعلي دون اتصال بالإنترنت.",
+      "monetization": "اشتراك سنوي رمزي لميزات الحماية المتقدمة وتنبيهات العائلة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 9.5,
+      "firstStep": "إعداد نموذج معالجة الصوت المحلي (On-device audio processing) واختبار دقة اكتشاف التزييف."
+    },
+    {
+      "name": "EUData Vault",
+      "signal": "تفعيل القواعد الأوروبية الجديدة الخاصة بحماية البيانات الشخصية للذكاء الاصطناعي",
+      "pitch": "مساعد محلي على الهاتف ينبه المستخدم تلقائياً عند قيام أي تطبيق بنقل بيانات حساسة لتدريب نماذج الذكاء الاصطناعي.",
+      "problem": "تتبع البيانات الشخصية الرقمية واستخدامها دون موافقة صريحة في تدريب خوارزميات الذكاء الاصطناعي.",
+      "audience": "المستخدمون المهتمون بالخصوصية الرقمية في أوروبا والعالم",
+      "whyNow": "تزامنًا مع تفعيل تشريعات الاتحاد الأوروبي الصارمة لحماية بيانات الذكاء الاصطناعي.",
+      "novelty": "التركيز تحديداً على اكتشاف وتنبيه نقل البيانات لتدريب خوارزميات الذكاء الاصطناعي وليست الإعلانات العامة فقط.",
       "competition": "منخفضة",
       "competitors": [
-        "Signal",
-        "Bitwarden"
+        "NetGuard",
+        "DuckDuckGo App Tracking Protection"
       ],
-      "edge": "عدم وجود تطبيقات مخصصة بالكامل لتوليد كلمات مرور أو مرور صوتي محلي خاص بالعائلة للتحقق من الهوية أثناء المكالمات الهاتفية دون سحابة.",
-      "monetization": "اشتراك سنوي رمزى لميزات الأمان المتقدمة.",
+      "edge": "كشف مخصص لعمليات نقل بيانات الذكاء الاصطناعي مع تنبيهات فورية شفافة.",
+      "monetization": "نموذج مجاني أساسي مع ميزات حماية متقدمة مدفوعة (Freemium).",
       "buildDifficulty": "متوسط",
       "buildDays": 12,
       "score": 9,
-      "firstStep": "بناء نموذج محلي لالتقاط البصمة الصوتية والتحقق منها عبر واجهات الذكاء الاصطناعي في أندرويد."
+      "firstStep": "برمجة خدمة VPN محلية خفيفة على أندرويد لرصد حركة اتصالات التطبيقات الخارجية."
     },
     {
-      "name": "SubRotator Lite",
-      "signal": "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية",
-      "pitch": "أداة أندرويد محلية تدير جدولاً زمنياً ذكياً لتناوب الاشتراكات الرقمية وتسهيل تجميدها وتفعيلها المؤقت لتوفير النفقات الشهرية دون فقدان البيانات المهمة.",
-      "problem": "ارتفاع فواتير الاشتراكات الرقمية المتعددة وعدم القدرة على متابعة إلغائها أو إيقافها مؤقتاً.",
-      "audience": "المستهلكون العاديون والطلاب والعائلات في الدول ذات التكاليف المعيشية المرتفعة.",
-      "whyNow": "اتجاه المستهلكين عالمياً لتقليص الاشتراكات غير الضرورية في ظل الضغوط الاقتصادية.",
-      "novelty": "إدارة محلية بالكامل لجدولة تجميد الاشتراكات دون ربط الحسابات المصرفية سحابياً.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Truebill (Rocket Money)",
-        "Bobby"
-      ],
-      "edge": "أداة محلية بالكامل تدير جدول تناوب وتجميد الاشتراكات الرقمية لتوفير المال دون الحاجة لربط البنك سحابياً.",
-      "monetization": "شراء لمرة واحدة للميزات الاحترافية وجدولة التناوب.",
-      "buildDifficulty": "سهل",
-      "buildDays": 8,
-      "score": 8.5,
-      "firstStep": "تصميم قاعدة بيانات محلية لتتبع خدمات الاشتراكات ومواعيد تجديدها والإشعارات."
-    },
-    {
-      "name": "EcoHome DIY",
-      "signal": "ارتفاع تكاليف صيانة المنازل والطاقة دفع العائلات نحو تبسيط أنظمة التدفئة والأتمتة المنزلية الموفرة",
-      "pitch": "تطبيق أندرويد يوفر إرشادات بصرية فورية عبر كاميرا الهاتف لفحص عزل النوافذ والأبواب واكتشاف هدر الطاقة في المنازل مع خطوات إصلاح منزلية اقتصادية.",
-      "problem": "ارتفاع فواتير الطاقة والخدمات المنزلية وصعوبة معرفة أسباب الهدر الحراري في المنازل.",
-      "audience": "أصحاب المنازل والمستأجرون الساعون لخفض فواتير الخدمات وطاقة التدفئة والتبريد.",
-      "whyNow": "أزمة أسعار الطاقة المنزلية واتجاه المستهلكين للأتمتة والحلول الموفرة البسيطة.",
-      "novelty": "استخدام رؤية الكمبيوتر على الهاتف لتحليل عزل المنزل واكتشاف تسريب الطاقة بصرياً.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Homezada",
-        "EnergyBot"
-      ],
-      "edge": "استخدام كاميرا الهاتف لتقديم إرشادات بصرية فورية لاكتشاف هدر الطاقة وعزل المنازل مع خطوات إصلاح اقتصادية.",
-      "monetization": "إصدار مدفوع يفتح أدوات الفحص المتقدمة ودليل الإصلاح الشامل.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 14,
-      "score": 8,
-      "firstStep": "تطوير نموذج خفيف لمعالجة الصور عبر الكاميرا لتحديد حواف النوافذ والأبواب."
-    },
-    {
-      "name": "CrisisAlert Urban",
-      "signal": "تواتر الظواهر المناخية الحادة التي دفعت المدن الكبرى لتحديث أنظمة الإنذار المبكر والتحذيرات على الهواتف",
-      "pitch": "تطبيق أندرويد محلي يجمع إشعارات الطوارئ الحكومية والطقس الحاد ويعرض خطط إخلاء وتواصل سريعة وخفيفة تعمل بالبلوتوث والرسائل المحلية عند انقطاع الشبكات.",
-      "problem": "تأخر وصول تنبيهات الطوارئ وتشتت المعلومات في أوقات الظواهر المناخية الحادة.",
-      "audience": "السكان في المناطق المعرضة للفيضانات وموجات الطقس القاسي عالمياً.",
-      "whyNow": "زيادة تواتر الظواهر المناخية الحادة وتحديث أنظمة الإنذار المبكر على الهواتف.",
-      "novelty": "الاعتماد على الاتصال المحلي بالبلوتوث وشبكات P2P للعمل لحظة انقطاع الإنترنت بالكامل.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Red Cross Emergency Apps",
-        "Bridgefy"
-      ],
-      "edge": "تطبيق طوارئ محلي يجمع إشعارات الطوارئ ويعمل كلياً بدون إنترنت عبر البلوتوث والرسائل المحلية عند انقطاع الشبكات.",
-      "monetization": "تبرعات اختيارية وميزات تنبيه متقدمة مدفوعة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
-      "score": 7.5,
-      "firstStep": "برمجة نظام التواصل المحلي عبر البلوتوث وتخزين خرائط الإخلاء أوفلاين."
-    },
-    {
-      "name": "MicroSkill Snap",
-      "signal": "انتشار منصات التعلم المصغر المدعومة بالذكاء الاصطناعي للんですけど ومهارات هندسة الأوامر والتحليل البصري",
-      "pitch": "تطبيق أندرويد يقدم جلسات تعليمية رقمية مدتها دقيقتان يومياً حول المهارات التقنية السريعة، مستخدماً كاميرا الهاتف لتحليل وتدريب المستخدم على أدوات التحليل البصري وهندسة الأوامر على الجهاز.",
-      "problem": "صعوبة إيجاد وقت كافٍ لتعلم مهارات رقمية جديدة وسط ضغوط الحياة اليومية والعمل.",
-      "audience": "المهنيون الطامحون لتطوير مهاراتهم بسرعة والباحثون عن مصادر دخل إضافية عالمياً.",
-      "whyNow": "النمو الهائل في إقبال المستخدمين على التعلم المصغر واحتياج سوق العمل لمهارات رقمية فورية.",
-      "novelty": "دمج الدروس الدقيقة جداً (أقل من دقيقتين) مع تحليل الشاشة بالكاميرا لتطبيق المهارة فوراً.",
+      "name": "BundleShare Manager",
+      "signal": "زيادة الضغط على الاشتراكات الرقمية الفردية ودفع المستهلكين نحو حزم الخدمات المشتركة",
+      "pitch": "أداة أندرويد لتنظيم وتوزيع تكاليف الاشتراكات العائلية المشتركة وتذكير الأفراد بمواعيد التجديد والاستهلاك المشترك.",
+      "problem": "ارتفاع تكاليف المعيشة وتشتت فواتير الاشتراكات الرقمية الفردية المتعددة.",
+      "audience": "المستهلكون وأصحاب الدخل المحدود والعائلات عالمياً",
+      "whyNow": "بسبب تقارير تضخم قطاع الترفيه والخدمات السحابية وزادة الحاجة لتقليل النفقات.",
+      "novelty": "إدارة الاشتراكات المشتركة وتوزيع الحصص المالية وتتبع الاستهلاك الفردي داخل الحزمة في تطبيق واحد.",
       "competition": "متوسطة",
       "competitors": [
-        "Duolingo",
-        "Sololearn"
+        "Splid",
+        "Subscribr"
       ],
-      "edge": "الدمج بين الجلسات السريعة جداً والتحليل البصري المحلي عبر الكاميرا لتعلم هندسة الأوامر والتقنيات.",
-      "monetization": "اشتراك شهري للمسارات المتقدمة واختبارات المهارات.",
+      "edge": "الدمج بين تتبع الاشتراكات الرقمية وتوزيع تكلفتها العائلية مع إدارة الاستهلاك والتذكير.",
+      "monetization": "شراء لمرة واحدة لفتح الميزات الكاملة وإدارة أكثر من باحث مشترك.",
+      "buildDifficulty": "سهل",
+      "buildDays": 7,
+      "score": 8.5,
+      "firstStep": "تصميم واجهة إدخال الاشتراكات وحساب حصص الأفراد تلقائياً."
+    },
+    {
+      "name": "ScreenFade Kids",
+      "signal": "انتشار تطبيقات تنظيم النوم وإدارة وقت الشاشة للأطفال كأداة إلزامية داخل العائلات",
+      "pitch": "تطبيق يقلل تدريجياً سطوع الشاشة ويحول ألوانها إلى درجات دافئة لمنع إدمان ألعاب الهاتف قبل النوم بناءً على إيقاع الجسم البيولوجي.",
+      "problem": "اضطرابات النوم لدى الأطفال والمراهقين بسبب الاستخدام المفرط للشاشات ليلاً.",
+      "audience": "الآباء والأمهات والأطفال عالمياً",
+      "whyNow": "مع تزايد تركيز تقارير الرفاهية الرقمية واتجاهات الأسر العالمية نحو حلول إدمان الشاشات.",
+      "novelty": "التدرج البيولوجي التلقائي المرتبط بأوقات النوم المحددة من الأهل للتحكم بألعاب الأطفال دون إزعاج مفاجئ.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Google Family Link",
+        "Twilight"
+      ],
+      "edge": "دمج التحكم التدريجي في السطوع والألوان مع أوقات النوم المخصصة للأطفال لمنع نوبات الغضب المفاجئة.",
+      "monetization": "اشتراك شهري للعائلات.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8,
+      "firstStep": "استخدام واجهات برمجة التطبيقات الخاصة بالتحكم في إضاءة الشاشة (Overlay permissions) في أندرويد."
+    },
+    {
+      "name": "FairPrice Audit",
+      "signal": "تطبيق قوانين جديدة للشفافية في خوارزميات التسوق الإلكتروني لمنع التلاعب بالأسعار الوهمية",
+      "pitch": "تطبيق يفحص صفحات المنتجات عبر المتصفح المصغر ويكشف تاريخ تغيرات السعر الخوارزمي للتأكد من حقيقة التخفيضات.",
+      "problem": "تعرض المتسوقين للتلاعب بالأسعار الوهمية وعروض التخفيضات الوهمية عبر المتاجر الرقمية.",
+      "audience": "المتسوقون عبر الإنترنت عالمياً",
+      "whyNow": "بالتوازي مع تطبيق قوانين حماية المستهلك الجديدة للشفافية الرقمية.",
+      "novelty": "متصفح مصغر مدمج يفحص تاريخ الأسعار لحظياً أثناء تصفح المتاجر على الهاتف.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Keepa",
+        "Fakespot"
+      ],
+      "edge": "ملاءمة المتصفح المصغر للهواتف الذكية وتوفير كشف سريع ومباشر للتخفيضات الوهمية.",
+      "monetization": "عمولة تابعة (Affiliate) بديلة أو اشتراك شهري لميزات الفحص المتقدم.",
       "buildDifficulty": "متوسط",
-      "buildDays": 12,
-      "score": 7,
-      "firstStep": "تصميم واجهة الدروس السريعة وهيكلة محتوى التعلم المصغر."
+      "buildDays": 14,
+      "score": 7.5,
+      "firstStep": "بناء متصفح مصغر (WebView) مع إضافة سكربت لتحليل عناصر صفحة المنتج."
     }
   ],
   "rejected": [
     {
-      "name": "MicroStreamer Mini",
-      "reason": "السوق مشبع جداً بتطبيقات التحرير والبث العملاقة مثل CapCut، ويصعب منافستها بمفردك."
+      "name": "AutoClip AI Maker",
+      "reason": "مستوى المنافسة مرتفع جداً (عالية) لوجود تطبيقات عملاقة مثل CapCut وQuik."
     },
     {
-      "name": "ConsentClick Shield",
-      "reason": "يعتمد على تتبع واجهات التطبيقات الخارجية، وقد تخالف طريقته سياسات متجر Google Play."
+      "name": "SensorPace Health",
+      "reason": "مستوى المنافسة مرتفع وصعوبة ربط وتوحيد مستشعرات الأجهزة المختلفة تستهلك وقتاً أطول من 3 أسابيع."
     },
     {
-      "name": "DeskSync Focus",
-      "reason": "يتعامل مع أنظمة مراقبة الشركات والموظفين وهو مجال معقد ويحتاج تكاملاً مع برمجيات سطح المكتب المؤسسية."
+      "name": "PetHabit Care",
+      "reason": "الاعتماد الكامل على تحليل أصوات وحركات الحيوانات عبر الهاتف قد يكون غير دقيق تقنياً ومكلف التطوير لفرد واحد."
     },
     {
-      "name": "LocalAura Sleep",
-      "reason": "المجال عالي التشبع وفيه تطبيقات ضخمة جداً لتتبع النوم وضوضاء الخلفية."
+      "name": "BalconyCrop Guide",
+      "reason": "ارتباط وثيق بالطقس المحلي وتنوع النباتات العالمية يجعل بناء تطبيق عالمي ناجح بمعزل عن المنطقة أمراً صعباً لمطور واحد."
     },
     {
-      "name": "UrbanCrop Local",
-      "reason": "تطبيقات الزراعة مثل Plantix تسيطر بقوة على السوق العالمي وتتطلب قواعد بيانات ضخمة للنباتات."
+      "name": "HybridDesk Flow",
+      "reason": "سوق أدوات إدارة الإنتاجية والتقويم مزدحم جداً ولا يقدم ميزة تنافسية كافية."
     }
   ],
   "en": {
-    "summary": "The best ideas leveraging local on-device AI technologies on Android to address urgent global needs have been selected, while saturated or narrowly regional applications have been excluded.",
+    "summary": "Global English-language ideas tailored for individual Android users have been selected based on recent technological and legal shifts, focusing on actionable apps that can be built within days with the highest standards of privacy and local processing.",
     "trends": [
-      "Expansion of mobile AI features and a rise in voice scams.",
-      "Shift in consumer behavior toward cutting unnecessary monthly digital subscriptions.",
-      "Rising home maintenance and energy costs driving families toward cost-saving automation."
+      "Expansion of built-in on-device AI features for data processing without internet access.",
+      "Enforcement of strict new European regulations to protect personal data and combat algorithmic tracking.",
+      "Increased pressure on individual digital subscriptions and rising global living costs.",
+      "Spread of deepfake voice scams in personal and family communications."
     ],
     "ideas": [
       {
-        "name": "LocalVoicePass",
-        "signal": "Expansion of on-device AI features and rise in voice cloning scams",
-        "pitch": "An Android application that utilizes local AI processing to generate and create an encrypted, family-only 'voice pass', enabling family members to verify each other's identities during unexpected calls without uploading any data to the cloud.",
-        "problem": "Increasing financial fraud via fake AI-generated calls imitating family members' voices.",
-        "audience": "Parents, seniors, and individuals vulnerable to telephone financial scams globally.",
-        "whyNow": "With the spread of voice cloning technologies and the increasing reliance on embedded AI processing chips in Android.",
-        "novelty": "Generating a fully encrypted voiceprint on the device for family verification without external servers.",
+        "name": "LocalVoiceShield",
+        "signal": "Expansion of on-device AI features and the rise of deepfake voice scams",
+        "pitch": "An Android app that scans voice tones during calls using an AI model running entirely on-device and offline to detect deepfakes.",
+        "problem": "The rise of phone scams involving the AI cloning of family members' voices.",
+        "audience": "Families and elderly smartphone users globally",
+        "whyNow": "Amid rising cybersecurity warnings regarding voice scams and increased on-device processing capabilities.",
+        "novelty": "Operates entirely locally on the device without uploading any voice recordings to cloud servers.",
+        "competition": "Medium",
+        "competitors": [
+          "McAfee Scam Protection",
+          "Truecaller AI"
+        ],
+        "edge": "Absolute privacy and real-time call processing without an internet connection.",
+        "monetization": "A nominal annual subscription for advanced protection features and family alerts.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 9.5,
+        "firstStep": "Set up the on-device audio processing model and test deepfake detection accuracy."
+      },
+      {
+        "name": "EUData Vault",
+        "signal": "Enforcement of new European rules protecting personal data for artificial intelligence",
+        "pitch": "A local on-phone assistant that automatically alerts the user when any app transfers sensitive data to train AI models.",
+        "problem": "Tracking personal digital data and using it without explicit consent to train AI algorithms.",
+        "audience": "Users interested in digital privacy in Europe and worldwide",
+        "whyNow": "Coinciding with the enforcement of strict European Union legislation protecting AI data.",
+        "novelty": "Focusing specifically on detecting and alerting data transfers for AI algorithm training rather than general ads.",
         "competition": "Low",
         "competitors": [
-          "Signal",
-          "Bitwarden"
+          "NetGuard",
+          "DuckDuckGo App Tracking Protection"
         ],
-        "edge": "The absence of apps entirely dedicated to generating local family passwords or voice passes for identity verification during phone calls without the cloud.",
-        "monetization": "A nominal annual subscription for advanced security features.",
+        "edge": "Dedicated detection of AI data transfers with transparent instant alerts.",
+        "monetization": "A basic free model with paid advanced protection features (Freemium).",
         "buildDifficulty": "Medium",
         "buildDays": 12,
         "score": 9,
-        "firstStep": "Build a local model to capture the voiceprint and verify it via Android AI interfaces."
+        "firstStep": "Program a lightweight local VPN service on Android to monitor external app connection traffic."
       },
       {
-        "name": "SubRotator Lite",
-        "signal": "Shift in consumer behavior toward cutting unnecessary monthly digital subscriptions",
-        "pitch": "A local Android tool that manages a smart schedule for rotating digital subscriptions and facilitates freezing and temporarily activating them to save monthly expenses without losing important data.",
-        "problem": "High bills from multiple digital subscriptions and the inability to track their cancellation or temporary suspension.",
-        "audience": "Regular consumers, students, and families in countries with high living costs.",
-        "whyNow": "Global consumer trend to cut unnecessary subscriptions amid economic pressures.",
-        "novelty": "Fully local management for scheduling subscription freezes without linking bank accounts to the cloud.",
-        "competition": "Low",
-        "competitors": [
-          "Truebill (Rocket Money)",
-          "Bobby"
-        ],
-        "edge": "A fully local tool that manages a rotation and freeze schedule for digital subscriptions to save money without needing to link the bank to the cloud.",
-        "monetization": "A one-time purchase for pro features and rotation scheduling.",
-        "buildDifficulty": "Easy",
-        "buildDays": 8,
-        "score": 8.5,
-        "firstStep": "Design a local database to track subscription services, renewal dates, and notifications."
-      },
-      {
-        "name": "EcoHome DIY",
-        "signal": "Rising home maintenance and energy costs driving families toward simplified heating systems and cost-saving home automation",
-        "pitch": "An Android application that provides instant visual guidance via the phone camera to inspect window and door insulation and detect energy waste in homes with economical DIY repair steps.",
-        "problem": "High energy bills and home utility costs, and the difficulty of identifying the causes of thermal waste in homes.",
-        "audience": "Homeowners and renters looking to lower utility bills and heating/cooling energy.",
-        "whyNow": "Home energy price crisis and consumer shift toward automation and simple cost-saving solutions.",
-        "novelty": "Using computer vision on the phone to analyze home insulation and visually detect energy leaks.",
-        "competition": "Low",
-        "competitors": [
-          "Homezada",
-          "EnergyBot"
-        ],
-        "edge": "Using the phone camera to provide instant visual guidance to detect energy waste and home insulation with economical repair steps.",
-        "monetization": "A paid version unlocking advanced scanning tools and a comprehensive repair guide.",
-        "buildDifficulty": "Medium",
-        "buildDays": 14,
-        "score": 8,
-        "firstStep": "Develop a lightweight image processing model via the camera to identify window and door edges."
-      },
-      {
-        "name": "CrisisAlert Urban",
-        "signal": "Frequency of severe weather phenomena prompting major cities to update early warning and phone alert systems",
-        "pitch": "A local Android application that aggregates government emergency notifications and severe weather alerts, displaying fast and lightweight evacuation and communication plans that work via Bluetooth and local messaging when networks go down.",
-        "problem": "Delayed receipt of emergency alerts and information scattering during severe weather events.",
-        "audience": "Residents in areas prone to floods and severe weather waves globally.",
-        "whyNow": "Increasing frequency of severe weather phenomena and updates to early warning systems on phones.",
-        "novelty": "Reliance on local Bluetooth connectivity and P2P networks to function the moment internet access is completely lost.",
-        "competition": "Low",
-        "competitors": [
-          "Red Cross Emergency Apps",
-          "Bridgefy"
-        ],
-        "edge": "A local emergency app that aggregates emergency notifications and works entirely without internet via Bluetooth and local messaging when networks fail.",
-        "monetization": "Optional donations and advanced paid alert features.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
-        "score": 7.5,
-        "firstStep": "Program the local communication system via Bluetooth and store offline evacuation maps."
-      },
-      {
-        "name": "MicroSkill Snap",
-        "signal": "Spread of AI-powered micro-learning platforms for software development, prompt engineering, and visual analysis",
-        "pitch": "An Android application providing two-minute daily digital learning sessions on fast technical skills, using the phone camera to analyze and train the user on visual analysis tools and prompt engineering on the device.",
-        "problem": "Difficulty finding enough time to learn new digital skills amidst daily life and work pressures.",
-        "audience": "Professionals aspiring to rapidly develop their skills and those seeking additional sources of income globally.",
-        "whyNow": "Massive growth in user interest in micro-learning and the labor market's need for instant digital skills.",
-        "novelty": "Merging ultra-short lessons (under two minutes) with camera screen analysis to apply the skill immediately.",
+        "name": "BundleShare Manager",
+        "signal": "Increased pressure on individual digital subscriptions driving consumers toward bundled shared services",
+        "pitch": "An Android tool to organize and split the costs of shared family subscriptions and remind individuals of renewal dates and shared consumption.",
+        "problem": "Rising living costs and scattered bills for multiple individual digital subscriptions.",
+        "audience": "Consumers, low-income individuals, and families globally",
+        "whyNow": "Due to reports of inflation in the entertainment and cloud services sector and the growing need to reduce expenses.",
+        "novelty": "Managing shared subscriptions, distributing financial shares, and tracking individual consumption within the bundle in a single app.",
         "competition": "Medium",
         "competitors": [
-          "Duolingo",
-          "Sololearn"
+          "Splid",
+          "Subscribr"
         ],
-        "edge": "Combining ultra-fast sessions with local visual analysis via the camera to learn prompt engineering and technologies.",
-        "monetization": "Monthly subscription for advanced tracks and skill assessments.",
+        "edge": "Combining digital subscription tracking and family cost-sharing with consumption management and reminders.",
+        "monetization": "A one-time purchase to unlock full features and manage more shared plans.",
+        "buildDifficulty": "Easy",
+        "buildDays": 7,
+        "score": 8.5,
+        "firstStep": "Design the subscription entry interface and automatically calculate individual shares."
+      },
+      {
+        "name": "ScreenFade Kids",
+        "signal": "The spread of sleep organization apps and screen time management for children as a mandatory tool within families",
+        "pitch": "An app that gradually reduces screen brightness and shifts colors to warm tones to prevent phone game addiction before bedtime based on the body's biological rhythm.",
+        "problem": "Sleep disorders in children and adolescents due to excessive nighttime screen use.",
+        "audience": "Parents and children globally",
+        "whyNow": "With a growing focus on digital wellbeing reports and global family trends toward screen addiction solutions.",
+        "novelty": "Automatic biological grading tied to bedtime set by parents to control kids' games without sudden disruption.",
+        "competition": "Medium",
+        "competitors": [
+          "Google Family Link",
+          "Twilight"
+        ],
+        "edge": "Combining gradual brightness and color control with custom bedtimes for kids to prevent sudden tantrums.",
+        "monetization": "A monthly subscription for families.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 8,
+        "firstStep": "Use screen lighting control APIs (overlay permissions) in Android."
+      },
+      {
+        "name": "FairPrice Audit",
+        "signal": "Implementation of new transparency laws in e-commerce algorithms to prevent fake pricing manipulation",
+        "pitch": "An app that scans product pages via a mini browser and reveals the history of algorithmic price changes to verify the reality of discounts.",
+        "problem": "Shoppers exposed to fake pricing manipulation and fake discount offers across digital stores.",
+        "audience": "Online shoppers globally",
+        "whyNow": "In parallel with the enforcement of new consumer protection laws for digital transparency.",
+        "novelty": "An embedded mini browser that instantly checks price history while browsing stores on the phone.",
+        "competition": "Medium",
+        "competitors": [
+          "Keepa",
+          "Fakespot"
+        ],
+        "edge": "Suitability of the mini browser for smartphones and providing quick, direct detection of fake discounts.",
+        "monetization": "Alternative affiliate commission or a monthly subscription for advanced scanning features.",
         "buildDifficulty": "Medium",
-        "buildDays": 12,
-        "score": 7,
-        "firstStep": "Design the quick lessons interface and structure micro-learning content."
+        "buildDays": 14,
+        "score": 7.5,
+        "firstStep": "Build a mini browser (WebView) with an added script to analyze product page elements."
       }
     ],
     "rejected": [
       {
-        "name": "MicroStreamer Mini",
-        "reason": "The market is heavily saturated with giant editing and streaming apps like CapCut, making it hard to compete alone."
+        "name": "AutoClip AI Maker",
+        "reason": "The level of competition is very high due to the presence of giant apps like CapCut and Quik."
       },
       {
-        "name": "ConsentClick Shield",
-        "reason": "It relies on tracking external app interfaces, and its method may violate Google Play Store policies."
+        "name": "SensorPace Health",
+        "reason": "High level of competition and the difficulty of connecting and unifying various device sensors takes longer than 3 weeks."
       },
       {
-        "name": "DeskSync Focus",
-        "reason": "It deals with corporate and employee monitoring systems, which is a complex field requiring integration with enterprise desktop software."
+        "name": "PetHabit Care",
+        "reason": "Complete reliance on analyzing animal sounds and movements via phone may be technically inaccurate and costly to develop for a single individual."
       },
       {
-        "name": "LocalAura Sleep",
-        "reason": "The field is highly saturated with very large apps for sleep tracking and background noise."
+        "name": "BalconyCrop Guide",
+        "reason": "Close ties to local weather and diverse global plants make building a successful global app independent of region difficult for a single developer."
       },
       {
-        "name": "UrbanCrop Local",
-        "reason": "Agriculture apps like Plantix strongly dominate the global market and require massive plant databases."
+        "name": "HybridDesk Flow",
+        "reason": "The productivity and calendar management tools market is extremely crowded and does not offer a sufficient competitive edge."
       }
     ]
   },
@@ -368,11 +364,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس (ثانوي), المناخ والطقس (ثانوي)"
+        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس, الأرض والمناخ"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: LocalVoicePass, MicroSkill Snap, SubRotator Lite, LocalAura Sleep, UrbanCrop Local, DeskSync Focus, ConsentClick Shield, MicroStreamer Mini, EcoHome DIY, CrisisAlert Urban"
+        "msg": "10 candidates via gemini-2.5-flash: LocalVoiceShield, BundleShare Manager, ScreenFade Kids, EUData Vault, AutoClip AI Maker, SensorPace Health, FairPrice Audit, PetHabit Care, BalconyCrop Guide, HybridDesk Flow"
       },
       {
         "step": "compete",
