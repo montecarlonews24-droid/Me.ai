@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T00:28:24.718Z",
+  "generatedAt": "2026-12-11T00:54:06.850Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -111,6 +111,22 @@
   ],
   "rejected": [
     {
+      "title": "Windows Proxy App Development",
+      "url": "https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-App-Development",
+      "reason": {
+        "ar": "المشروع يتطلب تطوير تطبيق مكتبي لنظام ويندوز (Windows Proxy App)، وموء يطور تطبيقات أندرويد فقط.",
+        "en": "The project requires developing a Windows desktop application, and Moe only builds Android apps."
+      }
+    },
+    {
+      "title": "Grow App Sales on TikTok & YouTube",
+      "url": "https://www.freelancer.com/projects/content-creation/Grow-App-Sales-TikTok-YouTube",
+      "reason": {
+        "ar": "هذا عرض لتسويق التطبيقات على تيك توك اليوتيوب (Social Media Marketing)، وليس لبرمجة أو تطوير التطبيقات.",
+        "en": "This is an app marketing and social media promotion gig on TikTok and YouTube, not app development."
+      }
+    },
+    {
       "title": "Kotlin Engineer",
       "url": "https://www.linkedin.com/jobs/view/4475551227/",
       "reason": {
@@ -122,7 +138,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -134,7 +150,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (249 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 103 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -142,15 +158,15 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 213 replies, 111 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 214 replies, 111 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 0 sent (HTTP 200 160571ch 28 links; HTTP 200 157740ch 27 links; HTTP 200 161961ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160577ch 28 links; HTTP 200 157740ch 27 links; HTTP 200 161966ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -162,11 +178,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 15, start 18, worker 4, alarm 3), longest gap 40 min, last 1 hours ago (start, v2.1.0)"
+        "msg": "phone checks in last 12h: 40 (start 17, push 14, worker 5, alarm 4), longest gap 40 min, last less than an hour ago (start, v2.1.0)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:27*start 23:28*push 23:29*start 23:35*push! 23:37*start 23:45*pushz 23:47*startz 23:55*pushz! 23:57*startz 00:05*push 00:07*startz 00:15*pushz 00:17*startz 00:23*workerz 00:24*pushz 00:26*startz 00:34*pushz 00:35*start 01:06z 01:36*worker! 01:38*startz 02:18z 02:38*workerz 02:40*startz"
+        "msg": "times (Amman): 23:45*pushz 23:47*startz 23:55*pushz! 23:57*startz 00:05*push 00:07*startz 00:15*pushz 00:17*startz 00:23*workerz 00:24*pushz 00:26*startz 00:34*pushz 00:35*start 01:06z 01:36*worker! 01:38*startz 02:18z 02:38*workerz 02:40*startz 03:18z 03:38*push 03:39*worker 03:43*push 03:45*start"
       },
       {
         "step": "keeper",
@@ -174,7 +190,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133926ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 133550ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -194,75 +210,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "589 jobs from Gmail alerts (last 5 days)"
+        "msg": "597 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
+        "msg": "skipped (on-site/hybrid): Software Developer, AI Innovation"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Application Developer"
+        "msg": "skipped (5+ years required): Software Engineer, Algo Team"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer (Associate)"
+        "msg": "skipped (3+ years required): Copilot Studio Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499686749: HTTP 429"
+        "msg": "post 4492136773: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498787717: HTTP 429"
+        "msg": "skipped (title): Senior Software Engineer, Global Banking Loans"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498793152: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Upstart Bank"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Application Developer, Mobile (Flutter, Dart)"
+        "msg": "skipped (3+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Developer"
+        "msg": "skipped (4+ years required): Software Engineer (Java)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer - Runtime SDKs"
+        "msg": "skipped (title): Senior Java Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (Kotlin) - Minnesota, MN (Onsite)"
+        "msg": "skipped (3+ years required): Backend Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (TalentHop)): Android Engineer Remote"
+        "msg": "post 4500805070: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer; Infotainment & AI"
+        "msg": "skipped (title): Senior Staff Software Engineer - Mobile(Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "skipped (title): Staff Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer (m/f/x)"
+        "msg": "skipped (title): Java/Kotlin Lead Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer (m/f/x)"
+        "msg": "skipped (title): Senior AML/IT Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (HiredBuddy)): Back End Developer"
       },
       {
         "step": "verify",
-        "msg": "8 of 20 new LinkedIn jobs added"
+        "msg": "11 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -270,47 +290,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mid Flutter developer | Desde €30K"
+        "msg": "skipped (not in English or Arabic): Développeur(euse)- Applications Mobiles"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): DEVELOPPEUR MOBILE ANDROID H/F"
+        "msg": "skipped (not in English or Arabic): Développeur(se) Logiciel Android, Lyft Solutions Urbaines"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Junior Software Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer III, Datapath, Google Cloud"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): React Front-End Developer – Geospatial & GIS"
+        "msg": "skipped (not an app or AI agent project): Backend Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Associate AI Software Engineer"
+        "msg": "skipped (not an app or AI agent project): Mobile Developer | Remote"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer - Remote"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Jr. Software Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Builder - Italian Market"
       },
       {
         "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): Google Play Closed Testers Needed"
+        "msg": "skipped (not in English or Arabic): AI-udvikler i PET med flair for lyd og sprog"
       },
       {
         "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Associate Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Full Stack Developer – Agentic AI"
+      },
+      {
+        "step": "filter",
+        "msg": "11 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "2 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
@@ -318,7 +346,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
