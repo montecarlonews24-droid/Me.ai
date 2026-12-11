@@ -1,13 +1,38 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T18:27:23.691Z",
+  "generatedAt": "2026-12-11T20:27:15.006Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 5 open leads from the last 3 days."
+    "ar": "تم فحص Leads اليوم، وتم قبول مشروع بناء تطبيق الأذان على Mostaql ورفض الوظائف الأخرى بسبب متطلبات الدوام أو خبرة طويلة.",
+    "en": "Checked today's leads, accepted the Mostaql adhan app project, and rejected the rest due to location, full-time requirements, or senior experience levels."
   },
-  "fresh": 0,
+  "fresh": 1,
   "leads": [
+    {
+      "title": "مطلوب مبرمج أندرويد لبناء تطبيق أذان (كوتلن) ونشره على جوجل بلاي",
+      "url": "https://mostaql.com/project/1298428",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع السلام عليكم، عندي تطبيق أذان جاهز التصميم والمواصفات (٥ شاشات + ملف مواصفات PDF)، وعايز حد يبنيه وينشره على جوجل بلاي. الأساس: نسخة Al-Azan المفتوحة المصدر (ريبو meypod/al-azan-compose، كوتلن Compose، رخص",
+      "fit": 8,
+      "why": {
+        "ar": "المشروع يطلب بناء تطبيق أذان بـ 5 شاشات وKotlin Compose مع تشغيل الصوت في الخلفية والنشر على جوجل بلاي، وهو مناسب تماماً لمهارات Moe في بناء وتطوير تطبيقات أندرويد.",
+        "en": "The project asks to build an adhan app with 5 screens using Kotlin Compose, background audio, and Google Play publishing, fitting Moe's Android development scope."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل تشغيل الصوت والأذكار والموبايل صامت على أجهزة شاومي وأوبو.",
+        "en": "Make sure to check the exact requirements for background audio and silent mode handling on Xiaomi and Oppo devices."
+      },
+      "proposal": "السلام عليكم صالح، قريت تفاصيل مشروعك وجاهز لبناء تطبيق أذان صالح باستخدام Kotlin Compose والتعامل مع تشغيل الصوت والأذكار في الخلفية بحسب متطلباتك، مع النشر على حسابك بجوجل بلاي. أبني تطبيقات أندرويد باستخدام أدوات التطوير المدعومة بالذكاء الاصطناعي.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل ملف المواصفات (PDF) يحتوي على تفاصيل دقيقة لشاشات الأذكار والإعدادات؟",
+      "prime": false,
+      "foundAt": "2026-12-11T20:27:15.004Z",
+      "fresh": true
+    },
     {
       "title": "تطوير تطبيق جوال للتنظيم وحفظ المعلومات",
       "url": "https://mostaql.com/project/1298343",
@@ -107,34 +132,33 @@
       "prime": true,
       "foundAt": "2026-12-10T07:49:10.465Z",
       "fresh": false
-    },
-    {
-      "title": "بناء نظام إلكتروني متكامل من خلال Google Apps Script و Google Sheets",
-      "url": "https://mostaql.com/project/1297794",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع أرغب في إنشاء نظام إلكتروني متكامل للصحة المدرسية من الصفر، باستخدام Google Apps Script وGoogle Sheets. النظام مخصص لإدارة ومتابعة 21 مركزًا صحيًا في محافظة الرس، وسيكون استخدام النظام وإدارة البيانات من ق",
-      "fit": 8,
-      "why": {
-        "ar": "مشروع بناء نظام إلكتروني متكامل للرعاية الصحية مع واجهة عربية واتجاه RTL، وهو ما يتطابق مع قدرته على بناء تطبيقات ويب وخدمات عربية، وقد تم تقديم عرض يتناسب مع المتطلبات.",
-        "en": "A project to build an integrated health system with Arabic UI and RTL support, matching his web/app capabilities."
-      },
-      "watch": {
-        "ar": "تأكد من تفاصيل التكامل مع Google Sheets و Google Apps Script.",
-        "en": "Make sure to confirm the details of integration with Google Sheets and Google Apps Script."
-      },
-      "proposal": "السلام عليكم. لقد قرأت طلبك لإنشاء نظام إلكتروني متكامل للصحة المدرسية باستخدام Google Apps Script وGoogle Sheets مع واجهة عربية ودعم كامل لاتجاه RTL لوحات تحكم ومتابعة التقارير. أنا أطور التطبيقات باستخدام أدوات التطوير المساعدة بالذكاء الاصطناعي لضمان السرعة والدقة في بناء الأنظمة وإدارتها.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل تفضل أن نبدأ أولاً بلوحة التحكم الرئيسية ومؤشرات الأداء أم بصفحات المراكز الصحية؟",
-      "prime": false,
-      "foundAt": "2026-12-08T18:27:47.441Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "Kotlin Engineer (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4501383443/",
+      "reason": {
+        "ar": "وظيفة للعمل على حل مشاكلك Kotlin لنموذج الذكاء الاصطناعي وتتطلب شهادة جامعية وخبرة عملية واسعة.",
+        "en": "Kotlin engineering role for LLM prompts requiring a degree and professional hands-on experience."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4500137838/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في أمستردام تتطلب العمل في المكتب (hybrid/on-site) وخبرة واسعة مع عدة تقنيات و فرق عمل.",
+        "en": "Full-time hybrid Android developer job in Amsterdam requiring team work in office."
+      }
+    },
+    {
+      "title": "Software Engineer 1, Mobile Apps - Kotlin exposure required",
+      "url": "https://www.linkedin.com/jobs/view/4458581381/",
+      "reason": {
+        "ar": "وظيفة موبايل كاملة (Software Engineer 1) في شركة كبرى وتتطلب مقابلة وتواجد.",
+        "en": "Full-time software engineer job at a major hotel company."
+      }
+    },
     {
       "title": "1251 Android Developer for Navigation App",
       "url": "https://www.linkedin.com/jobs/view/4498709391/",
@@ -295,7 +319,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (297 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 103 skipped: not app/AI work, 24 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (302 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 90 skipped: not app/AI work, 31 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -303,7 +327,7 @@
       },
       {
         "step": "hn",
-        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 217 replies, 113 want a freelancer, 34 app/AI"
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 219 replies, 114 want a freelancer, 34 app/AI"
       },
       {
         "step": "verify",
@@ -311,23 +335,31 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 161022ch 29 links; HTTP 200 162222ch 28 links; HTTP 200 163974ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 2 sent (HTTP 200 161334ch 29 links; HTTP 200 162222ch 28 links; HTTP 200 164386ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (start 21, push 17, worker 1, open 1), longest gap 100 min, last less than an hour ago (start, v2.1.0)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 16:45*startz 16:54*pushz 16:55*startz 17:03*pushz 17:05*startz 17:13*pushz 17:15*startz 17:24*pushz 17:26*startz 17:34*pushz 17:36*startz 17:37*worker 17:44*pushz 17:46*startz 17:54*pushz 17:55*startz 18:03*pushz 18:05*startz! 18:06*open 19:03*pushz 19:53*startz 20:43*startz 21:43*startz 23:24*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 18:05 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134569ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 133844ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -339,7 +371,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 2 skipped: over 15 offers, 17 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 3 skipped: over 15 offers, 17 skipped: older)"
       },
       {
         "step": "verify",
@@ -347,15 +379,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "613 jobs from Gmail alerts (last 5 days)"
+        "msg": "610 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Engineer, Android"
+        "msg": "skipped (4+ years required): Software Engineer (Full-Stack), Arabic Literacy & Localization"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4458581381: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (8+ years required): Android Engineer, WhatsApp"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (office days / must live nearby): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer - Kotlin (m/f/d)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer - Kotlin (m/f/d)"
       },
       {
         "step": "linkedin",
@@ -363,15 +419,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "post 4498709391: HTTP 429"
+        "msg": "skipped (title): Senior Android Engineer – Learning Experience (all genders)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4492148444: HTTP 429"
+        "msg": "skipped (title): Senior Android Engineer (Kotlin/KMP) - EV Charging - London (hybrid) - Up to £85k + Competitive Bonus"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior ML Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Expert - MarTech"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer II (Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer / iOS/Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile Development Productivity"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile Development Productivity"
       },
       {
         "step": "verify",
-        "msg": "11 of 13 new LinkedIn jobs added"
+        "msg": "5 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -379,35 +471,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer | Remote"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer Analyst (React Native)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Expression of Interest - Technical Directors and R&D Engineers - Netflix Animati"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Product Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI/ML Engineer, Internal Platforms (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تعديل ورفع تطبيق فيديوهات قصيرة مثل كواي (أندرويد) مع لوحة تحكم"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer - Enterprise"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed AI Engineer, Travel Intelligence"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -415,11 +491,11 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
+        "msg": "Amman hour 23: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
