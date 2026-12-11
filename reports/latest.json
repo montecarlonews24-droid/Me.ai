@@ -1,300 +1,360 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T07:22:10.545Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T02:00:08.171Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار بعناية واختيار أفضل التطبيقات العالمية باللغة الإنجليزية التي تتناسب مع قدرات مطور فرد يعمل على الهاتف خلال 1 إلى 3 أيام، مع استبعاد التطبيقات الإقليمية أو المشبعة تماماً.",
+  "summary": "تم اختيار أفضل الأفكار التي تستغل تقنيات الذكاء الاصطناعي المحلي على أندرويد وتلبي احتياجات عالمية ملحة، مع استبعاد التطبيقات المشبعة أو ذات النطاق الإقليمي الضيق.",
   "trends": [
-    "فرض رسوم جديدة على الاشتراكات الرقمية وزيادة أسعار الخدمات السحابية.",
-    "انتشار أساليب الاحتيال الصوتي المتقدمة عبر الذكاء الاصطناعي.",
-    "إلزام مصنعي الهواتف بدمج الذكاء الاصطناعي المحلي لمعالجة البيانات."
+    "توسّع ميزات الذكاء الاصطناعي على الأجهزة المحمولة وارتفاع عمليات الاحتيال الصوتي.",
+    "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية.",
+    "ارتفاع تكاليف صيانة المنازل والطاقة ودفع العائلات للأتمتة الموفرة."
   ],
   "world": {
     "signals": [
       {
-        "area": "المال والعمل",
-        "change": "فرض رسوم جديدة على الاشتراكات الرقمية وتطبيقات البث السحابي وزيادة أسعار الخدمات السحابية بنسبة تتراوح بين 10% إلى 15%.",
-        "who": "المستهلكون العاديون الذين يعتمدون على الخدمات الرقمية الشهرية والترفيهية.",
-        "evidence": "تقارير الأسواق المالية وتحديثات التسعير لمنصات البث الرقمي في أواخر عام 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تحول الشركات الكبرى نحو فرض سياسات عمل هجينة أكثر صرامة مع تقليص أيام العمل عن بُعد بالكامل.",
-        "who": "الموظفون عن بُعد والعاملون المستقلون الذين اضطروا لإعادة تنظيم وسائل النقل ومصاريف المعيشة.",
-        "evidence": "إحصاءات سوق العمل ومؤشرات الحضور المؤسسي لنهاية عام 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "انتشار منصات إعادة البيع والتجارة التشاركية للملابس والإلكترونيات المستعملة كبديل أساسي للشراء الجديد بسبب ارتفاع التضخم.",
-        "who": "المتسوقون الباحثون عن توفير النفقات وأصحاب الأعمال الصغيرة في قطاع إعادة التدوير.",
-        "evidence": "بيانات منصات التجارة الإلكترونية المستعملة لعام 2026."
+        "area": "التكنولوجيا",
+        "change": "توسع ميزات الذكاء الاصطناعي على الأجهزة المحمولة (On-device AI) والرسائل عبر الأقمار الصناعية لتصبح مدمجة بشكل افتراضي في تحديثات أندرويد الحديثة.",
+        "who": "مستخدمو الهواتف الذكية ومطورو التطبيقات الذين يستفيدون من واجهات برمجة التطبيقات الجديدة لمعالجة البيانات محلياً دون إنترنت.",
+        "evidence": "إعلانات جوجل وسامسونج بشأن ميزات الذكاء الاصطناعي المحلي وتحديثات نظام أندرويد لعام 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إلزام الشركات المصنعة للهواتف الذكية بدمج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) لمعالجة البيانات دون الحاجة للإنترنت.",
-        "who": "مستخدمو الهواتف الذكية الجدد الذين يلاحظون تحسناً في الخصوصية وسرعة معالجة المهام.",
-        "evidence": "معايير قطاع الهواتف المحمولة وتحديثات أنظمة التشغيل في أواخر 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "توسيع نطاق خدمات المراسلة عبر الأقمار الصناعية لتشمل الطوارئ والرسائل النصية العادية في الهواتف المتاحة للأسواق الشعبية.",
-        "who": "المسافرون ومسؤولو السلامة في المناطق النائية دون تغطية شبكات المحمول التقليدية.",
-        "evidence": "إعلانات شركات الاتصالات الكبرى ومصنعي الأجهزة في النصف الثاني من 2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "إطلاق واجهات برمجة تطبيقات (APIs) جديدة تتيح للمطورين دمج القياسات الحيوية المتقدمة عبر الساعات الذكية مباشرة في التطبيقات اليومية.",
-        "who": "المطورون والمستخدمون المهتمون بمتابعة الصحة العامة وتطبيقات اللياقة.",
-        "evidence": "تحديثات وثائق المطورين لأنظمة التشغيل الذكية في خريف 2026."
+        "change": "إصدار واجهات برمجة تطبيقات (APIs) جديدة تتيح للمطورين بناء تطبيقات تعتمد على الحواسيب الشخصية والهواتف لدمج أدوات الإنتاجية المعتمدة على النماذج اللغوية الكبيرة.",
+        "who": "المبرمجون ومصممو التطبيقات والأشخاص الذين يعتمدون على أتمتة المهام اليومية.",
+        "evidence": "وثائق المطورين الرسمية لمنصات أندرويد وأنظمة التشغيل الرئيسية الصادرة مؤخراً."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "بدء تطبيق قوانين جديدة للخصوصية الرقمية وحماية البيانات الشخصية تمنع الشركات من تتبع المستخدمين دون موافقة صريحة مفصلة.",
-        "who": "المستخدمون العاديون والشركات التقنية التي اضطروا لتغيير واجهات الموافقة على ملفات تعريف الارتباط.",
-        "evidence": "التشريعات التنظيمية الجديدة الصادرة في الاتحاد الأوروبي والولايات المتحدة لعام 2026."
+        "change": "تطبيق لوائح الاتحاد الأوروبي الجديدة المتعلقة بالخصوصية وحرية اختيار المتاجر الرقمية، مما يجبر شركات التقنية الكبرى على تغيير واجهات المستخدم وسياسات البيانات.",
+        "who": "المواطنون في الاتحاد الأوروبي والشركات التقنية العالمية التي تقدم خدماتها هناك.",
+        "evidence": "قانون الأسواق الرقمية الأوروبي (DMA) والتشريعات التنفيذية المعمول بها حتى نهاية 2026."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "فرض معايير جديدة لإمكانية الوصول الرقمي للمواقع الإلكترونية والتطبيقات لتخدم ذوي الاحتياجات الخاصة وكبار السن.",
-        "who": "مطورو الويب وأصحاب الأعمال التجارية عبر الإنترنت والمستخدمون ذوو الإعاقة.",
-        "evidence": "قوانين التوافق الرقمي واللوائح التنظيمية المعمول بها في أواخر 2026."
+        "change": "تشديد القوانين في عدة ولايات أمريكية وأوروبية بشأن حماية القاصرين على منصات التواصل الاجتماعي وفرض التحقق من العمر.",
+        "who": "الأهالي والمراهقون ومنصات الوسائط الاجتماعية التي اضطرت لتعديل أنظمة التسجيل فيها.",
+        "evidence": "تقارير تشريعية وقوانين حماية طفولة الإنترنت الصادرة في أواخر 2025 وبداية 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "نمو هائل في منصات التعلم المصغر (Micro-learning) لمهارات الذكاء الاصطناعي التطبيقي وصناعة المحتوى الرقمي السريع.",
-        "who": "الشباب والباحثون عن تطوير مهارات سريعة لزيادة الدخل دون الحاجة لدورات طويلة.",
-        "evidence": "تقارير منصات التعليم الإلكتروني واتجاهات البحث في أواخر 2026."
+        "change": "انتشار منصات التعلم المصغر المدعومة بالذكاء الاصطناعي لتعليم مهارات رقمية سريعة مثل هندسة الأوامر والتحليل البصري للبيانات.",
+        "who": "المهنيون الطامحون لتطوير مهاراتهم بسرعة والباحثون عن مصادر دخل إضافية.",
+        "evidence": "إحصائيات منصات التعلم الإلكتروني الكبرى وزيادة الإقبال على دورات المهارات الرقمية القصيرة."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "ازدياد الإقبال على الزراعة المنزلية الحضرية والزراعة العمودية المصغرة داخل الشقق السكنية لمواجهة أسعار المواد الغذائية.",
-        "who": "العائلات وهواة الزراعة الحضرية.",
-        "evidence": "زيادة مبيعات معدات الزراعة المنزلية الذكية والبذور خلال النصف الثاني من 2026."
+        "change": "نمو اقتصاد صناع المحتوى عبر بث ألعاب الفيديو التفاعلية والمحتوى التعليمي القصير باستخدام أدوات تحرير آلية متطورة.",
+        "who": "صناع المحتوى الصغار والهواة الذين يسعون لبناء جمهور رقمي.",
+        "evidence": "تقارير منصات البث المباشر وشبكات التواصل الاجتماعي لعام 2026."
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الأصوات بالذكاء الاصطناعي، مما دفع الناس لاستخدام كلمات مرور صوتية عائلية.",
-        "who": "العائلات وكبار السن المستهدفون باتصالات الاحتيال الهاتفي.",
-        "evidence": "تحذيرات وكالات الأمن السيبراني ومنمات حماية المستهلك في أواخر 2026."
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع وتيرة الاحتيال عبر الرسائل النصية والمكالمات المزيفة المولدة بالذكاء الاصطناعي (Voice Cloning)، مما دفع الأسر لاعتماد أدوات تحقق جديدة.",
+        "who": "كبار السن وعامة المستخدمين المعرضين لعمليات النصب المالي.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني الرسمية في أمريكا وأوروبا خلال الأشهر الأخيرة."
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "ارتفاع تكاليف الصيانة المنزلية واستهلاك الطاقة، مما أدى لانتشار أجهزة التحكم الذكية بالمنزل لترشيد الاستهلاك.",
-        "who": "أصحاب المنازل والمستأجرون الساعون لتقليل فواتير الخدمات الشهرية.",
-        "evidence": "مؤشرات فواتير الطاقة المنزلية وأسعار الأجهزة الذكية لعام 2026."
-      },
-      {
-        "area": "الجسم والحياة اليومية",
-        "change": "اعتماد برامج رقمية جديدة للحد من إدمان الشاشات عبر فرض قيود تلقائية على التطبيقات في أوقات العمل والمساء.",
-        "who": "الأفراد والعائلات التي تسعى لتحسين جودة النوم وتقليل التوتر.",
-        "evidence": "تحديثات ميزات الرفاهية الرقمية في الهواتف الذكية لعام 2026."
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع تكاليف صيانة المنازل والطاقة دفع العائلات نحو تبسيط أنظمة التدفئة والاعتماد على الأتمتة المنزلية الموفرة للطاقة.",
+        "who": "أصحاب المنازل والمستأجرون الذين يبحثون عن خفض فواتير الخدمات.",
+        "evidence": "مؤشرات أسعار الطاقة المنزلية وتقارير مبيعات الأجهزة الذكية الموفرة للطاقة."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تغير العادات الغذائية نحو المنتجات المحلية البديلة بسبب ارتفاع أسعار الشحن واللحوم المستوردة.",
-        "who": "المستهلكون والمطاعم المحلية.",
-        "evidence": "تقارير قطاع تجارة التجزئة الغذائية في أواخر 2026."
+        "change": "تزايد الاعتماد على تطبيقات تتبع النوم وضوضاء الخلفية لمواجهة ضغوط الحياة الحضرية واضطرابات النوم.",
+        "who": "العاملون بدوام كامل والأشخاص الذين يعانون من التوتر المستمر.",
+        "evidence": "نمو تحميل تطبيقات الصحة العقلية والنوم وارتفاع مبيعات الأجهزة القابلة للارتداء المخصصة للصحة."
       },
       {
-        "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي (Solar Maximum) مما يسبب اضطرابات طفيفة متوقعة في إشارات الأقمار الصناعية وشبكات الاتصالات اللاسلكية أحياناً.",
-        "who": "مستخدمو خدمات الملاحة الفضائية والاتصالات عبر الأقمار الصناعية.",
-        "evidence": "بيانات وكالات الفضاء ومراصد الطقس الفضائي لنهاية عام 2026."
+        "area": "الجسم والحياة اليومية",
+        "change": "تغيير في عادات التسوق الغذائي واتجاه الأسر نحو شراء المنتجات المحلية أو زراعة جزء من الخضروات منزلياً لمواجهة ارتفاع أسعار الغذاء.",
+        "who": "الأسر وربات البيوت والمهتمون بالاستدامة المنزلية.",
+        "evidence": "تقارير أسواق التجزئة ومؤشرات التضخم الغذائي العالمية."
       },
       {
-        "area": "المناخ والبيئة",
-        "change": "تطبيق مدن عالمية لقيود صارمة على حركة السيارات التقليدية داخل مراكز المدن للحد من الانبعاثات، مما غيّر عادات التنقل اليومي.",
-        "who": "السكان والموظفون المعتمدون على السيارات الخاصة في المدن الكبرى.",
-        "evidence": "قرارات البلديات الحضرية وقوانين التنقل النظيف المعمول بها في أواخر 2026."
+        "area": "المال والعمل",
+        "change": "استمرار الشركات في تبسيط نماذج العمل الهجين (Hybrid Work) مع فرض أدوات مراقبة إنتاجية جديدة أثارت نقاشات حول الخصوصية.",
+        "who": "الموظفون عن بعد ومديرو الشركات في قطاع التكنولوجيا والخدمات.",
+        "evidence": "إحصائيات سوق العمل الهجين واستطلاعات الرأي المهنية لعام 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية والاعتماد على التطبيقات المجانية أو المشتركة.",
+        "who": "المستهلكون العاديون وشركات البث الترفيهي والبرمجيات.",
+        "evidence": "بيانات الشركات المالكة لخدمات البث والاشتراكات حول معدلات إلغاء الخدمات في 2026."
+      },
+      {
+        "area": "الفضاء والشمس (ثانوي)",
+        "change": "تسجيل نشاط شمسي مرتفع أدى إلى ظهور أضواء قطبية في خطوط عرض غير معتادة وتأثيرات طفيفة على اتصالات الأقمار الصناعية.",
+        "who": "هواة الفلك والمشغلون لشبكات الاتصالات اللاسلكية.",
+        "evidence": "بيانات وكالة الفضاء الأمريكية (NASA) والإدارة الوطنية للمحيطات والغلاف الجوي (NOAA)."
+      },
+      {
+        "area": "المناخ والطقس (ثانوي)",
+        "change": "تواتر الظواهر المناخية الحادة التي دفعت المدن الكبرى لتحديث أنظمة الإنذار المبكر والتحذيرات على الهواتف.",
+        "who": "السكان في المناطق المعرضة للفيضانات وموجات الحرارة.",
+        "evidence": "تقارير الأرصاد الجوية العالمية ومنظومات الطوارئ المدنية في 2026."
       }
     ],
     "links": [
-      "زيادة أسعار الاشتراكات الرقمية والخدمات السحابية (مال وعمل) تؤدي إلى لجوء المستهلكين لأجهزة ذكية أقل كلفة مع الاعتماد على الذكاء الاصطناعي المحلي (تكنولوجيا) لتقليل استهلاك البيانات.",
-      "تقليص سياسات العمل عن بُعد والعودة للمكاتب (مال وعمل) يرفع من معدلات التوتر والازحام المروري، مما يدفع الأفراد للبحث عن أدوات رقمية للرفاهية الرقمية وتنظيم النوم (الجسم والحياة اليومية).",
-      "انتشار حيل الاحتيال الصوتي عبر الذكاء الاصطناعي (السلامة والمنزل) يفرض على العائلات ابتكار كلمات سر وأعراف تواصل عائلية جديدة لحماية كبار السن والأطفال (قوانين ومجتمع).",
-      "فرض مدن عالمية لقيود على السيارات التقليدية (المناخ والبيئة) يجبر السكان على تعديل روتين التنقل اليومي والاعتماد على وسائل نقل بديلة وتطبيقات مشاركة الرحلات (الحياة اليومية)."
+      "فرض قوانين الخصوصية الجديدة (القوانين والمجتمع) أجبر شركات التقنية على تعديل واجهات الهواتف (التكنولوجيا)، مما أثر على طريقة تتبع المستخدمين للإعلانات وقلل من إيرادات بعض التطبيقات المجانية.",
+      "ارتفاع أسعار المعيشة وفواتير الطاقة (المال والعمل والأمان) دفع العائلات لتغيير عاداتهم الاستهلاكية واعتماد الزراعة المنزلية البسيطة وتوفير الطاقة (الجسم والحياة اليومية).",
+      "انتشار عمليات الاحتيال الصوتي عبر الذكاء الاصطناعي (الأمان) أدى إلى زيادة قلق الأسر ودفعهم لتغيير روتين التواصل العائلي واستخدام كلمات مرور صوتية خاصة (الحياة اليومية).",
+      "التحول نحو العمل الهجين (المال والعمل) تسبب في زيادة شعور بعض العاملين بالعزلة، مما انعكس على زيادة الإقبال على الهوايات الجماعية والأنشطة الرقمية التفاعلية (التعلم والهوايات والجسم)."
     ]
   },
   "ideas": [
     {
-      "name": "VoiceKey Guard",
-      "signal": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الأصوات بالذكاء الاصطناعي واستخدام كلمات مرور صوتية عائلية",
-      "pitch": "تطبيق أندرويد محلي ينشئ ويتحقق من كلمات المرور الصوتية المشفرة بين أفراد العائلة أثناء المكالمات الواردة غير المألوفة دون تخزين أي تسجيلات سحابياً.",
-      "problem": "تزايد عمليات الاحتيال الصوتي المتقدمة بالذكاء الاصطناعي التي توقع العائلات وكبار السن في فخ المكالمات المزيفة.",
-      "audience": "العائلات وكبار السن المستهدفون باتصالات الاحتيال الهاتفي عالمياً.",
-      "whyNow": "تصاعد تحذيرات الأمن السيبراني بشأن الاحتيال الصوتي يستدعي وجود حماية فورية على الهاتف.",
-      "novelty": "استخدام التحقق الصوتي المحلي المشفر بدون الاعتماد على أي خوادم خارجية.",
+      "name": "LocalVoicePass",
+      "signal": "توسّع ميزات الذكاء الاصطناعي على الأجهزة (On-device AI) وارتفاع عمليات الاحتيال الصوتي (Voice Cloning)",
+      "pitch": "تطبيق أندرويد يستفيد من المعالجة المحلية للذكاء الاصطناعي لإنشاء وتوليد 'مرور صوتي' مشفر وخاص للعائلة، يُمكّن أفراد الأسرة من التحقق من هويات بعضهم البعض في المكالمات المفاجئة دون رفع أي بيانات للسحابة.",
+      "problem": "الاحتيال المالي المتزايد عبر المكالمات المزيفة المولدة بالذكاء الاصطناعي والتي تقلد أصوات أفراد العائلة.",
+      "audience": "الأهالي وكبار السن والأشخاص المعرضون لعمليات النصب المالي الهاتفي عالمياً.",
+      "whyNow": "مع انتشار تقنيات استنساخ الأصوات والاعتماد المتزايد على شرائح معالجة الذكاء الاصطناعي المدمجة في أندرويد.",
+      "novelty": "توليد بصمة صوتية مشفرة بالكامل على الجهاز للتحقق العائلي دون خوادم خارجية.",
       "competition": "منخفضة",
       "competitors": [
-        "Truecaller",
-        "Pindrop"
+        "Signal",
+        "Bitwarden"
       ],
-      "edge": "التحقق من المكالمات المجهولة عبر كلمات مرور صوتية مشفرة محلياً بين أفراد العائلة بدون سحابة.",
-      "monetization": "اشتراك سنوي رمزى لعائلات متعددة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 14,
-      "score": 9,
-      "firstStep": "برمجة نظام التسجيل الصوتي المحلي وتشفير الكلمات المفتاحية."
-    },
-    {
-      "name": "HybridPace Flow",
-      "signal": "تحول الشركات الكبرى نحو فرض سياسات عمل هجينة أكثر صرامة مع تقليص أيام العمل عن بُعد",
-      "pitch": "مساعد ذكاء اصطناعي محلي على الهاتف ينسق أوقات التنقل الصباحية والمسائية مع جداول العمل الهجين المتغيرة لتجنب الإرهاق وتنظيم أوقات الراحة.",
-      "problem": "العودة الإجبارية للمكاتب وسياسات العمل الهجينة الصارمة تسبب ضغطاً نفسياً وإرهاقاً يومياً للموظفين الذين اعتادوا مرونة العمل عن بُعد.",
-      "audience": "الموظفون والعاملون الهجينون في المدن الكبرى حول العالم.",
-      "whyNow": "تزايد قيود العمل الهجين أدى لارتفاع مستويات التوتر اليومي وحاجة الملحة لأدوات تنظيم وإدارة طاقة الموظفين.",
-      "novelty": "الربط التلقائي بين مواعيد النقل العام ومستويات الإرهاق اليومية محلياً.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Google Calendar",
-        "Clockwise"
-      ],
-      "edge": "مساعد محلي يربط بين أوقات التنقل وجداول العمل الهجين لتجنب الإرهاق بدون إرسال البيانات للخارج.",
-      "monetization": "شراء لمرة واحدة للميزات المتقدمة.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 8.5,
-      "firstStep": "تصميم واجهة جدولة التنقل وربطها بالتقويم المحلي."
-    },
-    {
-      "name": "AccessFlow Mobile",
-      "signal": "فرض معايير جديدة لإمكانية الوصول الرقمي للمواقع الإلكترونية والتطبيقات لتخدم ذوي الاحتياجات الخاصة وكبار السن",
-      "pitch": "تطبيق يختص بفحص واجهات التطبيقات المثبتة محلياً على الهاتف وتقديم إعدادات تسهيل وصول مخصصة وكبيرة الحجم لكبار السن وذوي الإعاقة البصرية.",
-      "problem": "عجز الكثير من تطبيقات الهاتف عن تلبية معايير إمكانية الوصول الجديدة بدقة، مما يصعب استخدامها على كبار السن.",
-      "audience": "كبار السن والمستخدمون ذوو الاحتياجات الخاصة وأفراد عائلاتهم.",
-      "whyNow": "دخول تشريعات إمكانية الوصول الرقمي حيز التنفيذ يفرض على الجميع تكييف هواتفهم مع هذه المعايير.",
-      "novelty": "فحص التطبيقات الخارجية المخصصة وتقديم واجهات تراكب ملائمة لذوي الإعاقة.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Android Accessibility Suite",
-        "Big Launcher"
-      ],
-      "edge": "فحص واجهات التطبيقات المثبتة محلياً وتقديم إعدادات مخصصة لكبار السن وذوي الإعاقة البصرية.",
-      "monetization": "نسخة مجانية مع ميزات مخصصة مدفوعة.",
+      "edge": "عدم وجود تطبيقات مخصصة بالكامل لتوليد كلمات مرور أو مرور صوتي محلي خاص بالعائلة للتحقق من الهوية أثناء المكالمات الهاتفية دون سحابة.",
+      "monetization": "اشتراك سنوي رمزى لميزات الأمان المتقدمة.",
       "buildDifficulty": "متوسط",
       "buildDays": 12,
-      "score": 8,
-      "firstStep": "استخدام ميزات AccessibilityService في أندرويد لاكتشاف عناصر الواجهة."
+      "score": 9,
+      "firstStep": "بناء نموذج محلي لالتقاط البصمة الصوتية والتحقق منها عبر واجهات الذكاء الاصطناعي في أندرويد."
     },
     {
-      "name": "OnDevice LocalSkill",
-      "signal": "نمو هائل في منصات التعلم المصغر (Micro-learning) لمهارات الذكاء الاصطناعي التطبيقي وصناعة المحتوى",
-      "pitch": "تطبيق يقدم دروساً تعليمية قصيرة مدتها دقيقتان يومياً تعمل بالكامل بدون إنترنت باستخدام نماذج ذكاء اصطناعي خفيفة على الجهاز.",
-      "problem": "ضيق الوقت وصعوبة تخصيص ساعات طويلة لدورات التعلم التقليدية لزيادة الدخل وتحسين المهارات.",
-      "audience": "الشباب والباحثون عن تطوير مهارات سريعة لزيادة الدخل في أوقات الفراغ.",
-      "whyNow": "ازدياد الحاجة للتعلم السريع والمصغر لتلبية متغيرات سوق العمل الحديث.",
-      "novelty": "تقديم محتوى تعليمي تفاعلي يعتمد بالكامل على نماذج ذكاء اصطناعي على الجهاز بدون اتصال.",
+      "name": "SubRotator Lite",
+      "signal": "تغير سلوك المستهلكين نحو تقليص الاشتراكات الرقمية الشهرية غير الضرورية",
+      "pitch": "أداة أندرويد محلية تدير جدولاً زمنياً ذكياً لتناوب الاشتراكات الرقمية وتسهيل تجميدها وتفعيلها المؤقت لتوفير النفقات الشهرية دون فقدان البيانات المهمة.",
+      "problem": "ارتفاع فواتير الاشتراكات الرقمية المتعددة وعدم القدرة على متابعة إلغائها أو إيقافها مؤقتاً.",
+      "audience": "المستهلكون العاديون والطلاب والعائلات في الدول ذات التكاليف المعيشية المرتفعة.",
+      "whyNow": "اتجاه المستهلكين عالمياً لتقليص الاشتراكات غير الضرورية في ظل الضغوط الاقتصادية.",
+      "novelty": "إدارة محلية بالكامل لجدولة تجميد الاشتراكات دون ربط الحسابات المصرفية سحابياً.",
       "competition": "منخفضة",
       "competitors": [
-        "Blinkist",
-        "SoloLearn"
+        "Truebill (Rocket Money)",
+        "Bobby"
       ],
-      "edge": "دروس يومية قصيرة تعمل بالكامل بدون إنترنت باستخدام نماذج ذكاء اصطناعي خفيفة على الجهاز.",
-      "monetization": "إلغاء الإعلانات عبر دفع لمرة واحدة.",
+      "edge": "أداة محلية بالكامل تدير جدول تناوب وتجميد الاشتراكات الرقمية لتوفير المال دون الحاجة لربط البنك سحابياً.",
+      "monetization": "شراء لمرة واحدة للميزات الاحترافية وجدولة التناوب.",
+      "buildDifficulty": "سهل",
+      "buildDays": 8,
+      "score": 8.5,
+      "firstStep": "تصميم قاعدة بيانات محلية لتتبع خدمات الاشتراكات ومواعيد تجديدها والإشعارات."
+    },
+    {
+      "name": "EcoHome DIY",
+      "signal": "ارتفاع تكاليف صيانة المنازل والطاقة دفع العائلات نحو تبسيط أنظمة التدفئة والأتمتة المنزلية الموفرة",
+      "pitch": "تطبيق أندرويد يوفر إرشادات بصرية فورية عبر كاميرا الهاتف لفحص عزل النوافذ والأبواب واكتشاف هدر الطاقة في المنازل مع خطوات إصلاح منزلية اقتصادية.",
+      "problem": "ارتفاع فواتير الطاقة والخدمات المنزلية وصعوبة معرفة أسباب الهدر الحراري في المنازل.",
+      "audience": "أصحاب المنازل والمستأجرون الساعون لخفض فواتير الخدمات وطاقة التدفئة والتبريد.",
+      "whyNow": "أزمة أسعار الطاقة المنزلية واتجاه المستهلكين للأتمتة والحلول الموفرة البسيطة.",
+      "novelty": "استخدام رؤية الكمبيوتر على الهاتف لتحليل عزل المنزل واكتشاف تسريب الطاقة بصرياً.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Homezada",
+        "EnergyBot"
+      ],
+      "edge": "استخدام كاميرا الهاتف لتقديم إرشادات بصرية فورية لاكتشاف هدر الطاقة وعزل المنازل مع خطوات إصلاح اقتصادية.",
+      "monetization": "إصدار مدفوع يفتح أدوات الفحص المتقدمة ودليل الإصلاح الشامل.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 8,
+      "firstStep": "تطوير نموذج خفيف لمعالجة الصور عبر الكاميرا لتحديد حواف النوافذ والأبواب."
+    },
+    {
+      "name": "CrisisAlert Urban",
+      "signal": "تواتر الظواهر المناخية الحادة التي دفعت المدن الكبرى لتحديث أنظمة الإنذار المبكر والتحذيرات على الهواتف",
+      "pitch": "تطبيق أندرويد محلي يجمع إشعارات الطوارئ الحكومية والطقس الحاد ويعرض خطط إخلاء وتواصل سريعة وخفيفة تعمل بالبلوتوث والرسائل المحلية عند انقطاع الشبكات.",
+      "problem": "تأخر وصول تنبيهات الطوارئ وتشتت المعلومات في أوقات الظواهر المناخية الحادة.",
+      "audience": "السكان في المناطق المعرضة للفيضانات وموجات الطقس القاسي عالمياً.",
+      "whyNow": "زيادة تواتر الظواهر المناخية الحادة وتحديث أنظمة الإنذار المبكر على الهواتف.",
+      "novelty": "الاعتماد على الاتصال المحلي بالبلوتوث وشبكات P2P للعمل لحظة انقطاع الإنترنت بالكامل.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Red Cross Emergency Apps",
+        "Bridgefy"
+      ],
+      "edge": "تطبيق طوارئ محلي يجمع إشعارات الطوارئ ويعمل كلياً بدون إنترنت عبر البلوتوث والرسائل المحلية عند انقطاع الشبكات.",
+      "monetization": "تبرعات اختيارية وميزات تنبيه متقدمة مدفوعة.",
       "buildDifficulty": "متوسط",
       "buildDays": 15,
       "score": 7.5,
-      "firstStep": "تجهيز مكتبة محتوى تعليمي صغيرة وتكامل نموذج ذكاء اصطناعي محلي."
+      "firstStep": "برمجة نظام التواصل المحلي عبر البلوتوث وتخزين خرائط الإخلاء أوفلاين."
+    },
+    {
+      "name": "MicroSkill Snap",
+      "signal": "انتشار منصات التعلم المصغر المدعومة بالذكاء الاصطناعي للんですけど ومهارات هندسة الأوامر والتحليل البصري",
+      "pitch": "تطبيق أندرويد يقدم جلسات تعليمية رقمية مدتها دقيقتان يومياً حول المهارات التقنية السريعة، مستخدماً كاميرا الهاتف لتحليل وتدريب المستخدم على أدوات التحليل البصري وهندسة الأوامر على الجهاز.",
+      "problem": "صعوبة إيجاد وقت كافٍ لتعلم مهارات رقمية جديدة وسط ضغوط الحياة اليومية والعمل.",
+      "audience": "المهنيون الطامحون لتطوير مهاراتهم بسرعة والباحثون عن مصادر دخل إضافية عالمياً.",
+      "whyNow": "النمو الهائل في إقبال المستخدمين على التعلم المصغر واحتياج سوق العمل لمهارات رقمية فورية.",
+      "novelty": "دمج الدروس الدقيقة جداً (أقل من دقيقتين) مع تحليل الشاشة بالكاميرا لتطبيق المهارة فوراً.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Duolingo",
+        "Sololearn"
+      ],
+      "edge": "الدمج بين الجلسات السريعة جداً والتحليل البصري المحلي عبر الكاميرا لتعلم هندسة الأوامر والتقنيات.",
+      "monetization": "اشتراك شهري للمسارات المتقدمة واختبارات المهارات.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 7,
+      "firstStep": "تصميم واجهة الدروس السريعة وهيكلة محتوى التعلم المصغر."
     }
   ],
   "rejected": [
     {
-      "name": "UrbanCrop Pocket",
-      "reason": "تم رفض الفكرة لأن مستوى المنافسة في قطاع العناية بالنباتات وتطبيقات الزراعة مرتفع جداً (عالية)."
+      "name": "MicroStreamer Mini",
+      "reason": "السوق مشبع جداً بتطبيقات التحرير والبث العملاقة مثل CapCut، ويصعب منافستها بمفردك."
+    },
+    {
+      "name": "ConsentClick Shield",
+      "reason": "يعتمد على تتبع واجهات التطبيقات الخارجية، وقد تخالف طريقته سياسات متجر Google Play."
+    },
+    {
+      "name": "DeskSync Focus",
+      "reason": "يتعامل مع أنظمة مراقبة الشركات والموظفين وهو مجال معقد ويحتاج تكاملاً مع برمجيات سطح المكتب المؤسسية."
+    },
+    {
+      "name": "LocalAura Sleep",
+      "reason": "المجال عالي التشبع وفيه تطبيقات ضخمة جداً لتتبع النوم وضوضاء الخلفية."
+    },
+    {
+      "name": "UrbanCrop Local",
+      "reason": "تطبيقات الزراعة مثل Plantix تسيطر بقوة على السوق العالمي وتتطلب قواعد بيانات ضخمة للنباتات."
     }
   ],
   "en": {
-    "summary": "The ideas were carefully evaluated and the best global English applications suited for the capabilities of a solo developer working on a phone within 1 to 3 days were selected, while regional or completely saturated applications were excluded.",
+    "summary": "The best ideas leveraging local on-device AI technologies on Android to address urgent global needs have been selected, while saturated or narrowly regional applications have been excluded.",
     "trends": [
-      "Imposing new fees on digital subscriptions and increasing cloud service prices.",
-      "Spread of advanced AI-powered voice fraud methods.",
-      "Mandating phone manufacturers to integrate local AI for data processing."
+      "Expansion of mobile AI features and a rise in voice scams.",
+      "Shift in consumer behavior toward cutting unnecessary monthly digital subscriptions.",
+      "Rising home maintenance and energy costs driving families toward cost-saving automation."
     ],
     "ideas": [
       {
-        "name": "VoiceKey Guard",
-        "signal": "Spread of new fraud methods relying on AI voice cloning and using family voice passwords",
-        "pitch": "A local Android application that generates and verifies encrypted voice passwords between family members during unfamiliar incoming calls without storing any recordings in the cloud.",
-        "problem": "Increase in advanced AI voice scams that trap families and the elderly in fake calls.",
-        "audience": "Families and the elderly targeted by phone scam calls globally.",
-        "whyNow": "Escalating cybersecurity warnings regarding voice fraud call for immediate phone protection.",
-        "novelty": "Using encrypted local voice verification without relying on any external servers.",
+        "name": "LocalVoicePass",
+        "signal": "Expansion of on-device AI features and rise in voice cloning scams",
+        "pitch": "An Android application that utilizes local AI processing to generate and create an encrypted, family-only 'voice pass', enabling family members to verify each other's identities during unexpected calls without uploading any data to the cloud.",
+        "problem": "Increasing financial fraud via fake AI-generated calls imitating family members' voices.",
+        "audience": "Parents, seniors, and individuals vulnerable to telephone financial scams globally.",
+        "whyNow": "With the spread of voice cloning technologies and the increasing reliance on embedded AI processing chips in Android.",
+        "novelty": "Generating a fully encrypted voiceprint on the device for family verification without external servers.",
         "competition": "Low",
         "competitors": [
-          "Truecaller",
-          "Pindrop"
+          "Signal",
+          "Bitwarden"
         ],
-        "edge": "Verifying unknown calls via locally encrypted voice passwords between family members without the cloud.",
-        "monetization": "Nominal annual subscription for multiple families.",
-        "buildDifficulty": "Medium",
-        "buildDays": 14,
-        "score": 9,
-        "firstStep": "Program the local voice recording system and encrypt keywords."
-      },
-      {
-        "name": "HybridPace Flow",
-        "signal": "Major corporations shifting towards imposing stricter hybrid work policies while reducing remote work days",
-        "pitch": "A local AI assistant on the phone that coordinates morning and evening commute times with changing hybrid work schedules to avoid burnout and organize break times.",
-        "problem": "Mandatory return to offices and strict hybrid work policies cause psychological stress and daily fatigue for employees accustomed to remote work flexibility.",
-        "audience": "Employees and hybrid workers in major cities around the world.",
-        "whyNow": "Increased hybrid work restrictions have led to rising levels of daily stress and an urgent need for tools to organize and manage employee energy.",
-        "novelty": "Automatic linking between public transport schedules and daily fatigue levels locally.",
-        "competition": "Low",
-        "competitors": [
-          "Google Calendar",
-          "Clockwise"
-        ],
-        "edge": "A local assistant connecting commute times and hybrid work schedules to avoid burnout without sending data outward.",
-        "monetization": "One-time purchase for advanced features.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 8.5,
-        "firstStep": "Design the commute scheduling interface and link it with the local calendar."
-      },
-      {
-        "name": "AccessFlow Mobile",
-        "signal": "Imposing new digital accessibility standards for websites and applications to serve people with special needs and the elderly",
-        "pitch": "An application specialized in inspecting app interfaces installed locally on the phone and providing customized, large-sized accessibility settings for the elderly and visually impaired.",
-        "problem": "The inability of many mobile apps to accurately meet new accessibility standards, making them difficult for the elderly to use.",
-        "audience": "The elderly, users with special needs, and their family members.",
-        "whyNow": "The entry into force of digital accessibility legislation compels everyone to adapt their phones to these standards.",
-        "novelty": "Inspecting dedicated external apps and providing appropriate overlay interfaces for the disabled.",
-        "competition": "Low",
-        "competitors": [
-          "Android Accessibility Suite",
-          "Big Launcher"
-        ],
-        "edge": "Inspecting locally installed app interfaces and providing customized settings for the elderly and visually impaired.",
-        "monetization": "Free version with customized paid features.",
+        "edge": "The absence of apps entirely dedicated to generating local family passwords or voice passes for identity verification during phone calls without the cloud.",
+        "monetization": "A nominal annual subscription for advanced security features.",
         "buildDifficulty": "Medium",
         "buildDays": 12,
-        "score": 8,
-        "firstStep": "Use Android AccessibilityService features to discover UI elements."
+        "score": 9,
+        "firstStep": "Build a local model to capture the voiceprint and verify it via Android AI interfaces."
       },
       {
-        "name": "OnDevice LocalSkill",
-        "signal": "Massive growth in micro-learning platforms for applied AI and content creation skills",
-        "pitch": "An application offering short, two-minute daily educational lessons that work completely offline using lightweight on-device AI models.",
-        "problem": "Lack of time and difficulty dedicating long hours to traditional learning courses to increase income and improve skills.",
-        "audience": "Youth and those seeking to develop quick skills to increase income in their free time.",
-        "whyNow": "Increased need for rapid micro-learning to meet the variables of the modern job market.",
-        "novelty": "Providing interactive educational content relying entirely on on-device AI models without a connection.",
+        "name": "SubRotator Lite",
+        "signal": "Shift in consumer behavior toward cutting unnecessary monthly digital subscriptions",
+        "pitch": "A local Android tool that manages a smart schedule for rotating digital subscriptions and facilitates freezing and temporarily activating them to save monthly expenses without losing important data.",
+        "problem": "High bills from multiple digital subscriptions and the inability to track their cancellation or temporary suspension.",
+        "audience": "Regular consumers, students, and families in countries with high living costs.",
+        "whyNow": "Global consumer trend to cut unnecessary subscriptions amid economic pressures.",
+        "novelty": "Fully local management for scheduling subscription freezes without linking bank accounts to the cloud.",
         "competition": "Low",
         "competitors": [
-          "Blinkist",
-          "SoloLearn"
+          "Truebill (Rocket Money)",
+          "Bobby"
         ],
-        "edge": "Short daily lessons working completely offline using lightweight on-device AI models.",
-        "monetization": "Ad removal via a one-time payment.",
+        "edge": "A fully local tool that manages a rotation and freeze schedule for digital subscriptions to save money without needing to link the bank to the cloud.",
+        "monetization": "A one-time purchase for pro features and rotation scheduling.",
+        "buildDifficulty": "Easy",
+        "buildDays": 8,
+        "score": 8.5,
+        "firstStep": "Design a local database to track subscription services, renewal dates, and notifications."
+      },
+      {
+        "name": "EcoHome DIY",
+        "signal": "Rising home maintenance and energy costs driving families toward simplified heating systems and cost-saving home automation",
+        "pitch": "An Android application that provides instant visual guidance via the phone camera to inspect window and door insulation and detect energy waste in homes with economical DIY repair steps.",
+        "problem": "High energy bills and home utility costs, and the difficulty of identifying the causes of thermal waste in homes.",
+        "audience": "Homeowners and renters looking to lower utility bills and heating/cooling energy.",
+        "whyNow": "Home energy price crisis and consumer shift toward automation and simple cost-saving solutions.",
+        "novelty": "Using computer vision on the phone to analyze home insulation and visually detect energy leaks.",
+        "competition": "Low",
+        "competitors": [
+          "Homezada",
+          "EnergyBot"
+        ],
+        "edge": "Using the phone camera to provide instant visual guidance to detect energy waste and home insulation with economical repair steps.",
+        "monetization": "A paid version unlocking advanced scanning tools and a comprehensive repair guide.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 8,
+        "firstStep": "Develop a lightweight image processing model via the camera to identify window and door edges."
+      },
+      {
+        "name": "CrisisAlert Urban",
+        "signal": "Frequency of severe weather phenomena prompting major cities to update early warning and phone alert systems",
+        "pitch": "A local Android application that aggregates government emergency notifications and severe weather alerts, displaying fast and lightweight evacuation and communication plans that work via Bluetooth and local messaging when networks go down.",
+        "problem": "Delayed receipt of emergency alerts and information scattering during severe weather events.",
+        "audience": "Residents in areas prone to floods and severe weather waves globally.",
+        "whyNow": "Increasing frequency of severe weather phenomena and updates to early warning systems on phones.",
+        "novelty": "Reliance on local Bluetooth connectivity and P2P networks to function the moment internet access is completely lost.",
+        "competition": "Low",
+        "competitors": [
+          "Red Cross Emergency Apps",
+          "Bridgefy"
+        ],
+        "edge": "A local emergency app that aggregates emergency notifications and works entirely without internet via Bluetooth and local messaging when networks fail.",
+        "monetization": "Optional donations and advanced paid alert features.",
         "buildDifficulty": "Medium",
         "buildDays": 15,
         "score": 7.5,
-        "firstStep": "Prepare a small educational content library and integrate a local AI model."
+        "firstStep": "Program the local communication system via Bluetooth and store offline evacuation maps."
+      },
+      {
+        "name": "MicroSkill Snap",
+        "signal": "Spread of AI-powered micro-learning platforms for software development, prompt engineering, and visual analysis",
+        "pitch": "An Android application providing two-minute daily digital learning sessions on fast technical skills, using the phone camera to analyze and train the user on visual analysis tools and prompt engineering on the device.",
+        "problem": "Difficulty finding enough time to learn new digital skills amidst daily life and work pressures.",
+        "audience": "Professionals aspiring to rapidly develop their skills and those seeking additional sources of income globally.",
+        "whyNow": "Massive growth in user interest in micro-learning and the labor market's need for instant digital skills.",
+        "novelty": "Merging ultra-short lessons (under two minutes) with camera screen analysis to apply the skill immediately.",
+        "competition": "Medium",
+        "competitors": [
+          "Duolingo",
+          "Sololearn"
+        ],
+        "edge": "Combining ultra-fast sessions with local visual analysis via the camera to learn prompt engineering and technologies.",
+        "monetization": "Monthly subscription for advanced tracks and skill assessments.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 7,
+        "firstStep": "Design the quick lessons interface and structure micro-learning content."
       }
     ],
     "rejected": [
       {
-        "name": "UrbanCrop Pocket",
-        "reason": "The idea was rejected because the level of competition in the plant care and agriculture apps sector is very high."
+        "name": "MicroStreamer Mini",
+        "reason": "The market is heavily saturated with giant editing and streaming apps like CapCut, making it hard to compete alone."
+      },
+      {
+        "name": "ConsentClick Shield",
+        "reason": "It relies on tracking external app interfaces, and its method may violate Google Play Store policies."
+      },
+      {
+        "name": "DeskSync Focus",
+        "reason": "It deals with corporate and employee monitoring systems, which is a complex field requiring integration with enterprise desktop software."
+      },
+      {
+        "name": "LocalAura Sleep",
+        "reason": "The field is highly saturated with very large apps for sleep tracking and background noise."
+      },
+      {
+        "name": "UrbanCrop Local",
+        "reason": "Agriculture apps like Plantix strongly dominate the global market and require massive plant databases."
       }
     ]
   },
@@ -308,11 +368,11 @@
       },
       {
         "step": "world",
-        "msg": "16 world changes, 4 cross-links via gemini-2.5-flash: المال والعمل, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, السلامة والمنزل, الجسم والحياة اليومية, الفضاء والشمس, المناخ والبيئة"
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس (ثانوي), المناخ والطقس (ثانوي)"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: CloudFee Watch, HybridPace Flow, ScreenCurfew AI, AccessFlow Mobile, VoiceKey Guard, ThriftCycle Map, OnDevice LocalSkill, UrbanCrop Pocket, ConsentClick Shield, LocalBite Swap"
+        "msg": "10 candidates via gemini-2.5-flash: LocalVoicePass, MicroSkill Snap, SubRotator Lite, LocalAura Sleep, UrbanCrop Local, DeskSync Focus, ConsentClick Shield, MicroStreamer Mini, EcoHome DIY, CrisisAlert Urban"
       },
       {
         "step": "compete",
@@ -320,7 +380,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 4, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
