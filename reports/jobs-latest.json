@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T05:26:20.821Z",
-  "model": "",
+  "generatedAt": "2026-12-11T07:25:40.683Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -111,6 +111,14 @@
   ],
   "rejected": [
     {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4499100459/",
+      "reason": {
+        "ar": "الإعلان عبارة عن تنبيه وظيفة خلف تسجيل الدخول وليس مشروعاً أو عرض عمل حقيقياً يمكن التقدم له.",
+        "en": "The lead is behind a LinkedIn login wall and lacks a complete, actionable job or project description."
+      }
+    },
+    {
       "title": "Windows Proxy App Development",
       "url": "https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-App-Development",
       "reason": {
@@ -138,7 +146,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -150,7 +158,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (307 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 33 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (334 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 100 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -158,19 +166,19 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 215 replies, 112 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" 19 replies, 0 want a freelancer, 0 app/AI | hiring: \"Ask HN: Who is hiring? (December 2026)\" 216 replies, 112 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160577ch 28 links; HTTP 200 157740ch 27 links; HTTP 200 161968ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160095ch 29 links; HTTP 200 163169ch 28 links; HTTP 200 162880ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -178,11 +186,15 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (start 19, push 19, worker 2), longest gap 10 min, last less than an hour ago (worker, v2.1.0)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 08:28*startz 08:34*pushz 08:36*startz 08:44*pushz 08:46*startz 08:53*pushz 08:54*startz 09:03*pushz 09:05*startz 09:13*pushz 09:15*startz 09:24*pushz 09:26*startz 09:34*pushz 09:36*startz 09:44*pushz 09:46*startz 09:54*pushz 09:55*startz 10:03*pushz 10:05*startz 10:14*pushz 10:15*startz 10:16*workerz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134120ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 134234ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -202,55 +214,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "616 jobs from Gmail alerts (last 5 days)"
+        "msg": "615 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Full Stack Engineer - Perth"
+        "msg": "skipped (office days / must live nearby): Product Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498782326: HTTP 429"
+        "msg": "skipped (6+ years required): Builder / Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): ForgeRock IAM & Java Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer 2 - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "post 4499100459: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Developer"
+        "msg": "skipped (needs US work authorization): Software Engineer - AI Platform"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Developer"
+        "msg": "skipped (title): Sr. Software Developer - Android Apps"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer - W2 Contract"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Developer (Only W2) Hybrid in San Jose, California"
+        "msg": "skipped (title): Senior Android Automotive HMI Engineer"
       },
       {
         "step": "verify",
-        "msg": "8 of 17 new LinkedIn jobs added"
+        "msg": "4 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -258,47 +258,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (Remote)"
+        "msg": "skipped (web/other stack (not Android)): Principle .Net Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Developer (React) (Remote)"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer | Remote"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Application Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer – Sports Video"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling S"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
