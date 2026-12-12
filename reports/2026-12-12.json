@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T01:55:14.435Z",
+  "model": "gemini-2.5-flash",
+  "summary": "تم تقييم الأفكار بعناية واختيار التطبيقات العالمية التي تناسب مطوراً مستقلاً يعمل بالهاتف مع الذكاء الاصطناعي، مع التركيز على الأسواق الغربية وتجنب التطبيقات الإقليمية أو المشبعة.",
+  "trends": [
+    "تصاعد هجمات التصيد الصوتي بالذكاء الاصطناعي مما يستدعي حلول حماية فورية.",
+    "تشديد الشركات لسياسات العودة للمكاتب مما أدى إلى خلق فجوة في تنظيم الوقت والهوايات.",
+    "انتشار أسواق إعادة البيع (Recommerce) لمواجهة التضخم وزيادة الحاجة لأدوات بيع ذكية.",
+    "توسع انتشار معالجات الذكاء الاصطناعي على الأجهزة المحمولة لتشغيل أدوات محلية بالكامل."
+  ],
+  "world": {
+    "signals": [
+      {
+        "area": "القوانين والمجتمع",
+        "change": "تفعيل قواعد الاتحاد الأوروبي الجديدة لملصقات الشحن الموحدة (USB-C) لجميع الأجهزة الإلكترونية الصغيرة",
+        "who": "المستهلكون والمصنعون في أوروبا والعالم، حيث تتغير عادات شراء الشواحن",
+        "evidence": "توجيه الاتحاد الأوروبي بشأن الشاحن الموحد الذي دخل حيز التنفيذ الكامل"
+      },
+      {
+        "area": "القوانين والمجتمع",
+        "change": "فرض قوانين صارمة للخصوصية في الولايات المتحدة (قوانين ولايات متعددة لحماية بيانات المستهلك)",
+        "who": "الشركات التقنية والمستخدمون الأفراد الذين يضطرون لضبط إعدادات الخصوصية بشكل متكرر",
+        "evidence": "قوانين حماية البيانات الجديدة في كاليفورنيا وتكساس وفيرجينيا لعام 2026"
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "انتشار منصات التعلم المصغر المدعومة بالذكاء الاصطناعي التوليدي لاكتساب مهارات مهنية سريعة",
+        "who": "المهنيون والهواة الراغبون في تطوير مهاراتهم دون الالتحاق بدورات طويلة",
+        "evidence": "تقارير منصات التعليم الإلكتروني الكبرى عن نمو الدورات القصيرة في 2026"
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "عودة الإقبال على الهوايات اليدوية التناظرية (صناعة الفخار والخياطة المنزلية) كنوع من التخلص من سمية الشاشات",
+        "who": "الجيل الناشئ والبالغون الباحثون عن تقليل التوتر الرقمي",
+        "evidence": "ارتفاع مبيعات أدوات الحرف اليدوية في المتاجر المحلية عبر الإنترنت"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تصاعد هجمات التصيد الاحتيالي الصوتي المقلد بالذكاء الاصطناعي (Deepfake Voice Scams)",
+        "who": "العائلات وكبار السن المعرضون لخداعهم باتصالات وهمية من أفراد العائلة",
+        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية في أواخر 2025 وبداية 2026"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع تكاليف التأمين المنزلي وصيانة العقارات بسبب التغيرات المناخية المتطرفة",
+        "who": "أصحاب المنازل والمستأجرون الذين يتحملون زيادات ملحوظة في الفواتير",
+        "evidence": "تقارير قطاع التأمين العالمي لارتفاع أقساط التأمين السنوية"
+      },
+      {
+        "area": "الجسد والحياة اليومية",
+        "change": "انتشار ظاهرة المقاهي الخالية من الهواتف الذكية لتشجيع التفاعل الاجتماعي المباشر",
+        "who": "الرواد والشباب الباحثون عن تقليل العزلة الاجتماعية",
+        "evidence": "افتتاح فروع جديدة لسلاسل مقاهي تطبق حظر استخدام الهواتف في مدن أوروبية وأمريكية كبرى"
+      },
+      {
+        "area": "الجسد والحياة اليومية",
+        "change": "تزايد اعتماد العائلات على تطبيقات تنظيم الوجبات المنزلية للتعامل مع غلاء أسعار المطاعم",
+        "who": "الآباء والأمهات والموظفون الباحثون عن توفير الوقت والمال",
+        "evidence": "نمو تحميل تطبيقات التخطيط الغذائي والطبخ المنزلي"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "تشديد الشركات لسياسات العودة إلى المكاتب وإلغاء العمل عن بُعد بشكل كامل",
+        "who": "الموظفون الذين يواجهون تكاليف إضافية للنقل وضغطاً في تنظيم الوقت",
+        "evidence": "قرارات الشركات الكبرى متعددة الجنسيات بإنهاء العمل المرن في 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "نمو حاد في سوق إعادة بيع الأجهزة والملابس المستعملة (Recommerce) لمواجهة التضخم",
+        "who": "المستهلكون الباحثون عن بدائل اقتصادية ومستدامة للتسوق",
+        "evidence": "أرقام نمو منصات البيع الثحي والمستعمل مثل Vinted وDepop"
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "دمج ميزات الذكاء الاصطناعي المحلي (On-device AI) بشكل افتراضي في الهواتف الذكية المتوسطة",
+        "who": "مستخدمو الهواتف الذكية الذين يستفيدون من الترجمة الفورية والتلخيص بدون إنترنت",
+        "evidence": "إطلاق جيل جديد من معالجات الهواتف الاقتصادية الداعمة للنماذج اللغوية الصغيرة"
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "توسيع نطاق الرسائل عبر الأقمار الصناعية لتشمل طوارئ الهواتف الذكية الاستهلاكية العادية",
+        "who": "المسافرون ومحبو التخييم والأشخاص في المناطق النائية",
+        "evidence": "تحديثات أنظمة تشغيل أندرويد وآي أو إس لتفعيل الاتصال الفضائي التلقائي"
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي (Solar Maximum) مما يسبب اضطرابات مؤقتة في اتصالات الأقمار الصناعية ونظام تحديد الموقع (GPS)",
+        "who": "الملاحة البحرية والجوية والمستخدمون المعتمدون على الخرائط الدقيقة في المناطق النائية",
+        "evidence": "تقارير وكالة الفضاء الأمريكية ناسا والإدارة الوطنية للمحيطات والغلاف الجوي عن ذورة الدورة الشمسية الـ 25"
+      }
+    ],
+    "links": [
+      "العودة الإجبارية للعمل من المكاتب (المال والعمل) أدت إلى زيادة الشعور بالإرهاق وضغط الوقت، مما دفع الناس نحو الهوايات التناظرية الهادئة مثل الحرف اليدوية (التعلم والهوايات).",
+      "تزايد الاحتيال الصوتي المبالغ فيه بالذكاء الاصطناعي (الأمان والمنزل) فرض على المستخدمين حذرًا أكبر وقواعد جديدة في التعامل مع المكالمات، مما يغير من طبيعة التواصل اليومي عبر الهواتف (الجسد والحياة اليومية).",
+      "ارتفاع أسعار المعيشة وتكاليف التأمين (المال والعمل والأمان) دفع المستهلكين نحو الاعتماد المتزايد على أسواق السلع المستعملة ومنصات إعادة البيع لتوفير النفقات.",
+      "توسع انتشار ميزات الذكاء الاصطناعي المحلي في الهواتف (التكنولوجيا) سهل على الأفراد تعلم مهارات جديدة وإدارة جداولهم اليومية عبر التطبيقات (التعلم والحياة اليومية)."
+    ]
+  },
+  "ideas": [
+    {
+      "name": "LocalVoiceGuard AI",
+      "signal": "تصاعد هجمات التصيد الاحتيالي الصوتي المقلد بالذكاء الاصطناعي (الأمان والمنزل)",
+      "pitch": "مساعد صوتي محلي يفحص نبرة وطبقة المتصلين الواردين ويقارنها ببصمة صوتية مشفرة محلياً لتحذير العائلات من المكالمات المقلدة.",
+      "problem": "العائلات وكبار السن يتعرضون لخداع غير مسبوق باتصالات وهمية تستنسخ أصوات أفراد العائلة بدقة عالية.",
+      "audience": "العائلات والأشخاص المعرضون لخداع اتصالات الاحتيال الصوتي في الدول الغربية.",
+      "whyNow": "تحذيرات وكالات الأمن السيبراني المكثفة في أواخر 2025 وبداية 2026 جعلت حماية المكالمات ضرورة ملحة.",
+      "novelty": "تحليل البصمة الصوتية ونبرة الصوت محلياً على الجهاز بالكامل دون رفع المكالمات للسحابة للحفاظ على الخصوصية.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Truecaller",
+        "Hiya"
+      ],
+      "edge": "التركيز الحصري على التزييف الصوتي (Deepfake) والعمل محلياً بالكامل بخلاف التطبيقات السحابية التقليدية.",
+      "monetization": "اشتراك سنوي رمزي لميزات الحماية المتقدمة والعائلية.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 9,
+      "firstStep": "برمجة مكون استقبال المكالمات وتحليل طبقة الصوت الترددية محلياً في أندرويد."
+    },
+    {
+      "name": "AnalogCraft Log",
+      "signal": "عودة الإقبال على الهوايات اليدوية التناظرية للتخلص من سمية الشاشات (التعلم والهوايات)",
+      "pitch": "تطبيق محلي يستخدم الذكاء الاصطناعي على الهاتف لتسجيل خطوات مشاريع الحرف اليدوية والفخار عبر التقاط صور صامتة دون الحاجة لمسح الشاشة.",
+      "problem": "هواة الحرف اليدوية يضطرون لمسك الهاتف بأيدٍ مبللة أو متسخة لتسجيل ملاحظاتهم أو تتبع مراحل عملهم.",
+      "audience": "الهواة والبالغون في أمريكا وأوروبا الباحثون عن تقليل التوتر الرقمي وتوثيق هواياتهم اليدوية.",
+      "whyNow": "مع ارتفاع الإقبال على الحرف التناظرية في 2026، يحتاج المستخدمون لأداة تحترم ابتعادهم عن الشاشات.",
+      "novelty": "الالتقاط الصامت للصور وتوثيق المراحل تلقائياً بالذكاء الاصطناعي دون تفاعل يدوي مع الشاشة أثناء العمل.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Notion",
+        "Trello"
+      ],
+      "edge": "تصميم مخصص خصيصاً للحرف اليدوية التي تمنع لمس الهاتف مع ذكاء اصطناعي محلي لتنظيم الخطوات.",
+      "monetization": "شراء لمرة واحدة للميزات الاحترافية وتصدير يوميات الحرف.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8.5,
+      "firstStep": "إعداد واجهة الكاميرا مع التقاط الصور بأوامر حساسة أو توقيتات محددة."
+    },
+    {
+      "name": "ThriftScribe",
+      "signal": "نمو حاد في سوق إعادة بيع الأجهزة والملابس المستعملة لمواجهة التضخم (المال والعمل)",
+      "pitch": "تطبيق محلي يلتقط تفاصيل القطع المستعملة المراد بيعها ويولد بالذكاء الاصطناعي على الجهاز وصفاً دقيقاً وتسعيرًا استرشاديًا.",
+      "problem": "البائعون الأفراد على منصات السلع المستعملة يستغرقون وقتاً طويلاً في كتابة الوصف وتصنيف قطع الملابس والأجهزة بدقة.",
+      "audience": "المستهلكون في الأسواق الغربية الباحثون عن بدائل اقتصادية ومستدامة للتسوق وإعادة البيع.",
+      "whyNow": "النمو الهائل لأسواق Recommerce في 2026 يدفع الأفراد لبيع مقتنياتهم بسرعة لتوفير النفقات.",
+      "novelty": "توليد الوصف التجاري والتسعير الاسترشادي بالكامل على الجهاز محلياً دون رفع البيانات للخارج.",
+      "competition": "متوسطة",
+      "competitors": [
+        "eBay App",
+        "Google Lens"
+      ],
+      "edge": "السرعة العالية والعمل المحلي دون الحاجة للربط بمنصة واحدة محددة للبيع.",
+      "monetization": "نموذج مجاني مع حزم إضافية لتوليد الأوصاف المتقدمة بكميات كبيرة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 12,
+      "score": 8,
+      "firstStep": "ربط نموذج ذكاء اصطناعي خفيف لتحليل الصور واستخراج النصوص والوصف."
+    },
+    {
+      "name": "SatAlert Companion",
+      "signal": "توسيع نطاق الرسائل عبر الأقمار الصناعية لطوارئ الهواتف الذكية + زيادة النشاط الشمسي (التكنولوجيا والفضاء)",
+      "pitch": "تطبيق ذكي يراقب مؤشرات استقرار الاتصال الفضائي ويعطي تنبيهات استباقية للمسافرين عند توقع اضطرابات الملاحة أو GPS.",
+      "problem": "المسافرون ومحبو التخييم يعتمدون على الاتصال الفضائي للطوارئ دون إدراك لتأثير النشاط الشمسي على جودة الإشارة.",
+      "audience": "المسافرون، محبو التخييم، والمغامرون في المناطق النائية عالمياً.",
+      "whyNow": "ذروة الدورة الشمسية الـ 25 واضطرابات GPS المؤكدة في 2026 تجعل مراقبة جودة الاتصال الفضائي ضرورة للأمان.",
+      "novelty": "ربط مؤشرات الطقس الفضائي بحالة الاتصال الفضائي الاستهلاكي على الهاتف لتوفير تحذيرات مبكرة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "SpaceWeatherLive",
+        "GPS Test"
+      ],
+      "edge": "تركيز تنبيهات الطقس الفضائي خصيصاً على مستخدمي الطوارئ عبر الأقمار الصناعية بالهواتف العادية.",
+      "monetization": "اشتراك شهري موسمي لموسم التخييم والسفر.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 7.5,
+      "firstStep": "جلب بيانات النشاط الشمسي وربطها بإحداثيات موقع المستخدم."
+    },
+    {
+      "name": "CommuteCraft Timer",
+      "signal": "تشديد الشركات لسياسات العودة إلى المكاتب وإلغاء العمل عن بُعد (المال والعمل) + انتشار الهوايات اليدوية",
+      "pitch": "تطبيق يحسب أوقات الانتقال الإضافية الناتجة عن العودة للمكاتب ويقترح تلقائياً 'جرعات إبداع تناظرية' مصغرة تناسب وسائل النقل.",
+      "problem": "الموظفون العائدون للمكاتب يشعرون بالإرهاق وفقدان السيطرة على وقتهم وهواياتهم الشخصية بسبب ضغط التنقل.",
+      "audience": "الموظفون في الشركات الكبرى بأمريكا وأوروبا الذين فقدوا مرونة العمل عن بعد.",
+      "whyNow": "قرارات العودة الإجبارية للمكاتب في 2026 خلقت أزمة وقت حادة تستدعي إدارة ذكية لجيوب الوقت الضائعة.",
+      "novelty": "الدمج المبتكر بين تتبع وقت التنقل اليومي واقتراح أنشطة إبداعية وتناظرية قصيرة لملء الفراغ.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Maps",
+        "Headspace"
+      ],
+      "edge": "تخصيص الأنشطة خصيصاً للفترات الزمنية الضيقة أثناء التنقل في المواصلات العامة.",
+      "monetization": "اشتراك شهري اختياري لخطط الهوايات المتقدمة وتتبع الإنتاجية.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 7,
+      "firstStep": "تصميم خوارزمية تقسيم وقت السفر واختيار الأنشطة المناسبة."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "CableSwap Guide",
+      "reason": "الفكرة مرتبطة بقوانين الاتحاد الأوروبي بشكل تقني صرف ولا تقدم ميزة استخدام يومية مستمرة تجذب المستخدم لتحميل التطبيق."
+    },
+    {
+      "name": "ConsentClick Shield",
+      "reason": "المجال تنافسي للغاية وفيه أدوات متصفح وأمان قوية تغطي هذا الجانب بالكامل."
+    },
+    {
+      "name": "MealPlan Localizer",
+      "reason": "تطبيقات تخطيط الوجبات متخمة جداً في المتاجر وتواجه منافسة شرسة من منصات ضخمة."
+    },
+    {
+      "name": "OnDevice MicroSkill",
+      "reason": "يتقاطع بشكل كبير مع منصات التعلم المصغر الحالية ولا يقدم تميزاً كافياً لتبرير الاستخدام."
+    },
+    {
+      "name": "OfflineCafe Match",
+      "reason": "فكرة مرتبطة بظاهرة مكانية محدودة (المقاهي الخالية من الهواتف) وسوقها المستهدف ضيق جداً."
+    }
+  ],
+  "en": {
+    "summary": "The ideas were carefully evaluated and global apps suitable for an independent developer working on mobile with artificial intelligence were selected, with a focus on Western markets and avoiding regional or saturated apps.",
+    "trends": [
+      "The escalation of AI-powered vishing (voice phishing) attacks, necessitating immediate protection solutions.",
+      "Companies tightening return-to-office policies, which has created a gap in time management and hobbies.",
+      "The spread of recommerce markets to counter inflation and increase the need for smart selling tools.",
+      "The expansion of mobile AI processors to run entirely local tools."
+    ],
+    "ideas": [
+      {
+        "name": "LocalVoiceGuard AI",
+        "signal": "The escalation of AI-simulated voice phishing attacks (Security and Home)",
+        "pitch": "A local voice assistant that checks the tone and pitch of incoming callers and compares them with a locally encrypted voiceprint to warn families of spoofed calls.",
+        "problem": "Families and the elderly are exposed to unprecedented deception through fake calls that accurately clone the voices of family members.",
+        "audience": "Families and individuals vulnerable to voice phishing scams in Western countries.",
+        "whyNow": "Intensive cybersecurity agency warnings in late 2025 and early 2026 have made call protection an urgent necessity.",
+        "novelty": "Analyzing the voiceprint and pitch entirely locally on the device without uploading calls to the cloud to preserve privacy.",
+        "competition": "Low",
+        "competitors": [
+          "Truecaller",
+          "Hiya"
+        ],
+        "edge": "Exclusive focus on deepfakes and operating entirely locally unlike traditional cloud-based apps.",
+        "monetization": "A nominal annual subscription for advanced and family protection features.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 9,
+        "firstStep": "Programming the call receiving component and locally analyzing the frequency pitch of the voice in Android."
+      },
+      {
+        "name": "AnalogCraft Log",
+        "signal": "The resurgence of interest in analog manual hobbies to eliminate screen toxicity (Learning and Hobbies)",
+        "pitch": "A local app that uses on-device AI to record the steps of handicraft and pottery projects by capturing silent photos without needing to touch the screen.",
+        "problem": "Handicraft hobbyists are forced to touch their phones with wet or dirty hands to record their notes or track their work stages.",
+        "audience": "Hobbyists and adults in America and Europe looking to reduce digital stress and document their manual hobbies.",
+        "whyNow": "With the rise in popularity of analog crafts in 2026, users need a tool that respects their time away from screens.",
+        "novelty": "Silent photo capture and automatic documentation of stages using AI without manual interaction with the screen while working.",
+        "competition": "Low",
+        "competitors": [
+          "Notion",
+          "Trello"
+        ],
+        "edge": "Specifically tailored for handicrafts that prevent touching the phone, featuring local AI to organize steps.",
+        "monetization": "One-time purchase for pro features and exporting craft journals.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 8.5,
+        "firstStep": "Setting up the camera interface with image capture using sensitive commands or specific timings."
+      },
+      {
+        "name": "ThriftScribe",
+        "signal": "Sharp growth in the used device and clothing resale market to combat inflation (Money and Work)",
+        "pitch": "A local app that captures details of used items intended for sale and uses on-device AI to generate an accurate description and guide pricing.",
+        "problem": "Individual sellers on second-hand goods platforms spend a long time writing descriptions and accurately classifying clothing items and devices.",
+        "audience": "Consumers in Western markets looking for economic and sustainable alternatives for shopping and resale.",
+        "whyNow": "The massive growth of recommerce markets in 2026 is driving individuals to sell their belongings quickly to save expenses.",
+        "novelty": "Generating commercial descriptions and guide pricing entirely locally on the device without uploading data externally.",
+        "competition": "Medium",
+        "competitors": [
+          "eBay App",
+          "Google Lens"
+        ],
+        "edge": "High speed and local operation without needing to link to a single specific selling platform.",
+        "monetization": "Freemium model with add-on packs for bulk advanced description generation.",
+        "buildDifficulty": "Easy",
+        "buildDays": 12,
+        "score": 8,
+        "firstStep": "Integrating a lightweight AI model for image analysis, text extraction, and description."
+      },
+      {
+        "name": "SatAlert Companion",
+        "signal": "Expanding satellite messaging for smartphone emergencies + increasing solar activity (Technology and Space)",
+        "pitch": "A smart app that monitors satellite connection stability indicators and provides proactive alerts to travelers when navigation or GPS disruptions are expected.",
+        "problem": "Travelers and camping enthusiasts rely on satellite communication for emergencies without realizing the impact of solar activity on signal quality.",
+        "audience": "Travelers, camping enthusiasts, and adventurers in remote areas globally.",
+        "whyNow": "The peak of Solar Cycle 25 and confirmed GPS disruptions in 2026 make monitoring satellite connection quality a safety necessity.",
+        "novelty": "Connecting space weather indicators to consumer satellite connection status on the phone to provide early warnings.",
+        "competition": "Low",
+        "competitors": [
+          "SpaceWeatherLive",
+          "GPS Test"
+        ],
+        "edge": "Focusing space weather alerts specifically on emergency satellite users via regular phones.",
+        "monetization": "Seasonal monthly subscription for the camping and travel season.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 7.5,
+        "firstStep": "Fetching solar activity data and linking it to the user's location coordinates."
+      },
+      {
+        "name": "CommuteCraft Timer",
+        "signal": "Companies tightening return-to-office policies and canceling remote work (Money and Work) + the spread of manual hobbies",
+        "pitch": " an app that calculates additional commute times resulting from returning to offices and automatically suggests bite-sized 'analog creativity doses' suited for transit.",
+        "problem": "Employees returning to offices feel exhausted and lose control over their time and personal hobbies due to commuting pressure.",
+        "audience": "Employees in major corporations in America and Europe who have lost remote work flexibility.",
+        "whyNow": "Mandatory return-to-office mandates in 2026 have created an acute time crisis requiring smart management of wasted pockets of time.",
+        "novelty": "The innovative integration of daily commute time tracking with suggestions for short, creative, and analog activities to fill the void.",
+        "competition": "Low",
+        "competitors": [
+          "Google Maps",
+          "Headspace"
+        ],
+        "edge": "Customizing activities specifically for tight time periods during public transit commutes.",
+        "monetization": "Optional monthly subscription for advanced hobby plans and productivity tracking.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 7,
+        "firstStep": "Designing an algorithm to divide travel time and select appropriate activities."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "CableSwap Guide",
+        "reason": "The idea is tied to European Union regulations in a purely technical way and does not offer a continuous daily use feature that attracts the user to download the app."
+      },
+      {
+        "name": "ConsentClick Shield",
+        "reason": "The field is extremely competitive with strong browser and security tools that fully cover this aspect."
+      },
+      {
+        "name": "MealPlan Localizer",
+        "reason": "Meal planning apps are heavily saturated in stores and face fierce competition from huge platforms."
+      },
+      {
+        "name": "OnDevice MicroSkill",
+        "reason": "It heavily intersects with current micro-learning platforms and does not offer enough differentiation to justify usage."
+      },
+      {
+        "name": "OfflineCafe Match",
+        "reason": "An idea tied to a limited spatial phenomenon (phone-free cafes) with a very narrow target market."
+      }
+    ]
+  },
+  "agent": {
+    "version": 4,
+    "candidates": 10,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "100 past ideas, 9 liked, 30 disliked"
+      },
+      {
+        "step": "world",
+        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسد والحياة اليومية, المال والعمل, التكنولوجيا, الفضاء والشمس"
+      },
+      {
+        "step": "scout",
+        "msg": "10 candidates via gemini-2.5-flash: AnalogCraft Log, CommuteCraft Timer, ConsentClick Shield, ThriftScribe, LocalVoiceGuard AI, MealPlan Localizer, OnDevice MicroSkill, CableSwap Guide, OfflineCafe Match, SatAlert Companion"
+      },
+      {
+        "step": "compete",
+        "msg": "checked 10 candidates via gemini-2.5-flash"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+      },
+      {
+        "step": "translate",
+        "msg": "English version ready"
+      }
+    ]
+  },
+  "sources": []
+}
