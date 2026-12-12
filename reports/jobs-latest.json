@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T10:27:47.991Z",
+  "generatedAt": "2026-12-12T12:29:43.199Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 6 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -161,6 +161,30 @@
   ],
   "rejected": [
     {
+      "title": "السادة الكرام Google Play Developer acc",
+      "url": "https://khamsat.com/community/requests/802195-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%85-google-play-developer-acc",
+      "reason": {
+        "ar": "طلب لشراء أو توفير حساب مطور جوجل بلاي وليس مشروع بناء تطبيق أو ميزة.",
+        "en": "Request for a Google Play developer account rather than building an app or feature."
+      }
+    },
+    {
+      "title": "Android Software Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4484957260/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لمهندس أندرويد في شركة (Toast) بلندن/دبلن وليست عملاً حرًا أو مشروعًا عن بُعد لـ Moe.",
+        "en": "Full-time Android software engineering job at a company, not a freelance project."
+      }
+    },
+    {
+      "title": "Software Engineer III- Android- JPM Personal Investing",
+      "url": "https://www.linkedin.com/jobs/view/4492868980/",
+      "reason": {
+        "ar": "وظيفة برمجية بمستوى متقدم (Software Engineer III) في شركة كبرى، وهي لا تتناسب مع نمط عمله كصانع تطبيقات مستقل.",
+        "en": "Senior-level corporate job (Software Engineer III), not suitable for Moe as an independent app maker."
+      }
+    },
+    {
       "title": "Android Developer (Kotlin / Jetpack Compose)",
       "url": "https://www.linkedin.com/jobs/view/4501528052/",
       "reason": {
@@ -284,7 +308,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -296,7 +320,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (320 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 58 skipped: not app/AI work, 19 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (322 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 64 skipped: not app/AI work, 32 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -312,27 +336,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 163243ch 26 links; HTTP 200 162216ch 28 links; HTTP 200 165811ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 163714ch 26 links; HTTP 200 162216ch 28 links; HTTP 200 165869ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 19, start 19, worker 2), longest gap 9 min, last less than an hour ago (start, v2.1.0)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 11:26*start 11:34*pushz 11:36*startz 11:37*workerz 11:44*pushz 11:45*startz 11:54*pushz 11:56*startz 12:03*pushz 12:05*startz 12:14*pushz 12:15*startz 12:24*pushz 12:26*startz 12:34*pushz 12:35*startz 12:44*pushz 12:46*startz 12:53*pushz 12:55*startz 13:04*pushz 13:05*startz 13:14*push 13:15*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85117ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 84778ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -340,7 +360,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -352,55 +372,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "661 jobs from Gmail alerts (last 5 days)"
+        "msg": "666 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer I"
+        "msg": "post 4484957260: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer I"
+        "msg": "post 4492868980: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4467963598: HTTP 429"
+        "msg": "post 4455402083: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (office days / must live nearby): Software Engineer - Full Stack"
+        "msg": "post 4500545992: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Full Stack JavaScript Developer"
+        "msg": "skipped (4+ years required): Forward Deployed Software Engineer - KSA"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer - Project Software Engineer III"
+        "msg": "skipped (3+ years required): Engineer II (AI Enablement)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (FR Consultancy)): React- Front-End Developer (Open to Visa sponsor)"
+        "msg": "post 4460115226: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): React Native Mobile Developer"
+        "msg": "post 4501371300: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501528052: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4483541592: HTTP 429"
+        "msg": "skipped (needs US work authorization): Full Stack Agent Platform Developer"
       },
       {
         "step": "verify",
-        "msg": "7 of 14 new LinkedIn jobs added"
+        "msg": "10 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -408,43 +424,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Web Developer & UI/UX Designer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Salesforce Specialists and Developers - We're recruiting! (Brisbane or Sydney)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): CRM Developer"
+        "msg": "skipped (not an app or AI agent project): Junior AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (messaging/social/email bot (not an app)): CRM Developer"
+        "msg": "skipped (not in English or Arabic): Full Stack Python/AI Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Software Engineer"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (web-only (not Android)): تطوير تطبيق ويب للتركيز والمهام والتقارير ومزرعة بكسل تفاعلية"
+        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI / ML Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Computer Vision Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (sales/project-management/operations (not development)): Japanese Business Development Specialist (EN/JP) | IT Outsourcing & Partnerships"
+      },
+      {
+        "step": "filter",
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
