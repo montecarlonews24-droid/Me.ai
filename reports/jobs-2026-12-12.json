@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T04:28:24.874Z",
+  "generatedAt": "2026-12-12T06:26:10.427Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 6 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -161,6 +161,14 @@
   ],
   "rejected": [
     {
+      "title": "Android Closed Test and Web QA",
+      "url": "https://www.freelancer.com/projects/usability-testing/Android-Closed-Test-Web",
+      "reason": {
+        "ar": "الطلب يتعلق باختبار مغلق واختبار جودة ويب (Testing / QA) وليس بتطوير تطبيق جديد أو نشره أو ميزاته، وهو خارج الخدمات التي يقدمها Moe.",
+        "en": "The request is for closed testing and web QA testing rather than developing or publishing a new app or its features, which is outside Moe's service scope."
+      }
+    },
+    {
       "title": "Sea Creatures RNG on Roblox",
       "url": "https://www.freelancer.com/projects/roblox/Sea-Creatures-RNG-Roblox",
       "reason": {
@@ -244,7 +252,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -256,7 +264,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (239 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 55 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (254 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -272,11 +280,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 69 projects on the lists, 0 sent (HTTP 200 162061ch 28 links; HTTP 200 162222ch 28 links; HTTP 200 165805ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 69 projects on the lists, 0 sent (HTTP 200 161911ch 28 links; HTTP 200 162218ch 28 links; HTTP 200 165806ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "27 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "25 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -284,19 +292,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 17, push 16, alarm 3, worker 4), longest gap 41 min, last less than an hour ago (start, v2.1.0)"
+        "msg": "phone checks in last 12h: 40 (worker 3, push 19, start 18), longest gap 8 min, last less than an hour ago (start, v2.1.0)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 05:34*startz 05:42*pushz 05:44*startz 05:52*pushz 05:54*startz 06:02*pushz 06:04*startz 06:12*pushz 06:14*startz 06:22*pushz 06:24*startz 06:32*pushz 06:33*worker 06:42*push 06:43*start 06:51*push 06:53*start 07:01*push 07:02*push 07:03*start 07:11*push 07:13*start 07:21*push 07:23*start"
+        "msg": "times (Amman): 07:34*worker 07:41*push 07:43*start 07:51*push 07:53*start 08:01*push 08:02*start 08:11*push 08:12*start 08:21*pushz 08:22*startz 08:31*pushz 08:32*startz 08:35*worker 08:40*pushz 08:42*startz 08:50*pushz 08:52*startz 09:00*push 09:02*start 09:10*push 09:11*start 09:20*push 09:22*start"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84176ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85274ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 5 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -308,31 +316,27 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Kafiil projects added"
+        "msg": "0 new Kafiil projects added"
       },
       {
         "step": "linkedin",
-        "msg": "648 jobs from Gmail alerts (last 5 days)"
+        "msg": "650 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): AI Engineer"
+        "msg": "skipped (4+ years required): Forward Deployed Software Engineer - KSA"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Fulltime Junior AI Engineer"
+        "msg": "skipped (10+ years required): AI Engineer - Conversational"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): AI/ML Engineer (sign-on bonus eligible)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Agent Developer & Integration Specialist"
+        "msg": "skipped (10+ years required): AI Platform Engineer"
       },
       {
         "step": "linkedin",
@@ -340,35 +344,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "post 4499512638: HTTP 429"
-      },
-      {
-        "step": "linkedin",
         "msg": "skipped (on-site/hybrid): Software Developer, Android (Growth)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500527880: HTTP 429"
+        "msg": "post 4501577652: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Android Developer"
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer - Android Infotainment/Automotive"
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer- San Francisco, CA"
+        "msg": "skipped (title): AI Lead Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer, Bank Rails"
+        "msg": "skipped (title): AI/ML Senior Lead Software Engineer - Agentic Pricing"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Applied AI Engineer | LLMs | RAG | Claude Code | Hybrid | London, UK"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "13 of 23 new LinkedIn jobs added"
+        "msg": "3 of 14 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -376,67 +384,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Game Developer – Mobile Football"
+        "msg": "skipped (not an app or AI agent project): Enterprise AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer - Project Creation"
+        "msg": "skipped (AI engineering (not an app)): Data Scientist"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer | Remote"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Innovation AI Developer"
+        "msg": "skipped (not in English or Arabic): Oscilar.com | VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scienti"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Vice President, AI/ML Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Copilot & AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): KI Utvikler"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (Core Harness)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Innovation AI Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE ("
-      },
-      {
-        "step": "filter",
-        "msg": "12 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 5 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
