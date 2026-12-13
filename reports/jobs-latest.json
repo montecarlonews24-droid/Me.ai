@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T05:25:33.580Z",
-  "model": "",
+  "generatedAt": "2026-12-13T07:28:43.050Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 8 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 8 open leads from the last 3 days."
@@ -211,6 +211,14 @@
   ],
   "rejected": [
     {
+      "title": "Embedded Linux/Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4492853510/",
+      "reason": {
+        "ar": "الوظيفة لمهندس أنظمة مدمجة (Embedded Linux) وليست لتطوير تطبيقات الأندرويد أو الذكاء الاصطناعي التي يقدمها موه.",
+        "en": "The role is for an Embedded Linux/Android Engineer, which does not match Moe's scope of building Android apps, AI features, or AI agents."
+      }
+    },
+    {
       "title": "Agentic AI Engineer /Mandatory LCAE Certification",
       "url": "https://www.linkedin.com/jobs/view/4501719880/",
       "reason": {
@@ -222,7 +230,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -234,7 +242,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (377 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 50 skipped: not app/AI work, 31 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (374 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 47 skipped: not app/AI work, 31 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -250,7 +258,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 162002ch 26 links; HTTP 200 158564ch 27 links; HTTP 200 164332ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 162216ch 26 links; HTTP 200 158568ch 27 links; HTTP 200 165154ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -262,11 +270,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 17 (start 10, push 6, alarm 1), longest gap 148 min, last less than an hour ago (start, v2.1.0)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 22:25*startz 22:32*pushz 22:34*startz 22:42*pushz 22:44*startz 22:52*pushz 22:54*start 23:31*pushz! 01:59*startz 04:15*pushz 05:53z! 06:33*start 07:03*start 07:53*startz 08:25*start 09:24*pushz 10:13*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 23:31 💼 1 فرص شغل جديدة || 05:53 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84307ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84292ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -286,43 +302,55 @@
       },
       {
         "step": "linkedin",
-        "msg": "646 jobs from Gmail alerts (last 5 days)"
+        "msg": "645 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4484865766: HTTP 429"
+        "msg": "post 4492589978: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Software Engineer"
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Open Source Contributor (GitHub) (Remote)"
+        "msg": "post 4492853510: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer ($150–175/hr)"
+        "msg": "skipped (8+ years required): Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer ($150–175/hr)"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer 2 - Mobile Development"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (IOS)"
+        "msg": "post 4477419341: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Development Engineer, Mobile"
+        "msg": "skipped (US-based full-time (needs US residence)): Python/AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Full Stack Agent Platform Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4492997310: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Innovation Software Engineer 1"
       },
       {
         "step": "verify",
-        "msg": "4 of 10 new LinkedIn jobs added"
+        "msg": "8 of 14 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -330,27 +358,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Engineer II - iOS"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (AI Training)"
+        "msg": "skipped (not an app or AI agent project): Junior AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Python/AI Developer"
+        "msg": "skipped (not an app or AI agent project): AI Full stack Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Python + AI Engineer"
+        "msg": "skipped (not in English or Arabic): Fullstack DevOps Engineer Java Cyber Security (m/w/d)"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer - Consumer Social Platform"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full-stack Software Engineer - Canada"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
