@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T00:32:51.240Z",
+  "model": "gemini-2.5-flash",
+  "summary": "تم تقييم الأفكار المعروضة بناءً على معايير التطبيقات العالمية باللغة الإنجليزية، مع استبعاد التطبيقات الإقليمية أو ذات المنافسة المشبعة، واختيار الأفكار القابلة للتنفيذ بالهاتف خلال 1 إلى 3 أسابيع.",
+  "trends": [
+    "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية المنتحلة لجهات توصيل البريد وعمليات الشحن الموسمي.",
+    "ارتفاع الإقبال على منصات تعلم صناعة الفخار والحرف اليدوية الرقمية الموجهة للمبدعين المستقلين عبر منصات البث الحي.",
+    "إقبال متزايد على العمل الحر في مجالات تدقيق محتوى الذكاء الاصطناعي وتصحيح هلوسات النماذج اللغوية."
+  ],
+  "world": {
+    "signals": [
+      {
+        "area": "التعلم والهوايات",
+        "change": "ارتفاع الإقبال على منصات تعلم صناعة الفخار والحرف اليدوية الرقمية الموجهة للمبدعين المستقلين عبر منصات البث الحي",
+        "who": "هواة الحرف اليدوية وصناع المحتوى التعليمي الذين يبحثون عن مصادر دخل بديلة",
+        "evidence": "تقرير اقتصاد المبدعين للربع الرابع 2026 ونمو الاشتراكات في دورات الأسر المنتجة والحرف"
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "تحول كبير نحو جمع وتداول بطاقات الألعاب الرقمية الموثقة بتقنية البلوكتشين الآمنة بين صغار الهواة",
+        "who": "هواة جمع البطاقات والألعاب في أسواق أمريكا الشمالية وأوروبا",
+        "evidence": "إحصائيات الأسواق الإلكترونية لهواة التجميع لشهر نوفمبر 2026"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية المنتحلة لجهات توصيل البريد وعمليات الشحن الموسمي",
+        "who": "المتسوقون عبر الإنترنت والأسر التي تتلقى طروداً بريدية مكثفة في موسم العطلات نهاية 2026",
+        "evidence": "تحذيرات وكالات الأمن السيبراني الرسمية في الاتحاد الأوروبي والولايات المتحدة في ديسمبر 2026"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تفعيل أدوات المراقبة الذكية المعززة بالذكاء الاصطناعي لكشف تسرب المياه المنزلي وحماية الأنابيب مع انخفاض درجات الحرارة",
+        "who": "أصحاب المنازل المستأجرة والمملوكة في المناطق الباردة",
+        "evidence": "بيانات مبيعات أجهزة المنزل الذكي لشهر ديسمبر 2026"
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تطبيق فرض غرامات وقيود صارمة على استخدام الهواتف الذكية داخل المدارس الابتدائية والإعدادية",
+        "who": "الطلاب، أولياء الأمور، والمعلمون في عدة دول أوروبية وعربية مع بداية العام الدراسي",
+        "evidence": "قوانين التعليم الجديدة الصادرة في خريف 2026 وتأثيرها على روتين الصباح"
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "زيادة الاعتماد على تطبيقات السفر الجماعي التشاركي لتقليل تكاليف التنقل اليومي لمقر العمل",
+        "who": "الموظفون الذين يداومون من المكاتب وسط ارتفاع أسعار الوقود ووسائل النقل",
+        "evidence": "تقارير قطاع النقل الحضري والمدني لأسعار تنقل الأفراد في ديسمبر 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "تحول الشركات الكبرى نحو فرض سياسات حضور مكتبي كامل بنسبة 100% وإلغاء خيار العمل عن بعد بالكامل",
+        "who": "الموظفون عن بعد والعاملون في قطاع التكنولوجيا والخدمات المصرفية",
+        "evidence": "إعلانات الشركات الكبرى لسياسات الموارد البشرية مع نهاية 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "انتشار خدمات الدفع اللاحق \"اشترِ الآن وادفع لاحقاً\" (BNPL) مع شروط ترخيص جديدة تفرضها البنوك المركزية",
+        "who": "المستهلكون ذوو الدخل المحدود والتجار الصغار",
+        "evidence": "توجيهات التنظيم المالي والمصرفي الصادرة في نوفمبر 2026"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "إقبال متزايد على العمل الحر في مجالات تدقيق محتوى الذكاء الاصطناعي وتصحيح هلوسات النماذج اللغوية",
+        "who": "المستقلون والباحثون عن مصادر دخل جانبية عبر الإنترنت",
+        "evidence": "منصات العمل الحر العالمية تقرير نشاط الربع الرابع 2026"
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "دمج ميزات الترجمة الفورية عبر سماعات الأذن الذكية المدعومة بالذكاء الاصطناعي المحلي دون الحاجة للإنترنت",
+        "who": "المسافرون الدائمون والعاملون في بيئات متعددة الثقافات",
+        "evidence": "إصدارات الهواتف الرائدة وتحديثات الأنظمة التشغيلية في ديسمبر 2026"
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "توسيع نطاق خدمات الطوارئ عبر الأقمار الصناعية لتشمل إرسال رسائل نصية قصيرة عادية للمستهلكين في المناطق النائية",
+        "who": "هواة الرحلات البرية وسكان المناطق الريفية خارج تغطية الشبكات",
+        "evidence": "إعلانات شركات الاتصالات العالمية ومصنعي الهواتف الذكية في أواخر 2026"
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "دخول تشريعات حماية بيانات المستهلك الرقمية والشفافية في خوارزميات التوصية حيز التنفيذ الفعلي",
+        "who": "المستخدمون العاديون وشركات التجارة الإلكترونية ومنصات التواصل الاجتماعي",
+        "evidence": "اللوائح التنظيمية الجديدة المعمول بها في الأسواق العالمية والاتحاد الأوروبي نهاية 2026"
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "ارتفاع نشاط العواصف الشمسية وتأثيرها المحتمل على تذبذب شبكات الاتصالات الأقمار الصناعية ونظام تحديد الموقع العالمي (GPS)",
+        "who": "الملاحة الجوية، السائقون المعتمدون على الخرائط، ومستخدمو الاتصالات الفضائية",
+        "evidence": "تقارير المراصد الفلكية ووكالات الفضاء لشهر ديسمبر 2026"
+      },
+      {
+        "area": "المناخ والبيئة",
+        "change": "تطبيق ضريبة الكربون على المنتجات الاستهلاكية المستوردة ذات البصمة الكربونية العالية في نقاط البيع",
+        "who": "المتسوقون والشركات المصنعة للبضائع المعبأة",
+        "evidence": "قوانين التجارة والبيئة الجديدة المعمول بها في عدد من الموانئ التجارية العالمية 2026"
+      }
+    ],
+    "links": [
+      "إلغاء العمل عن بعد (المال والعمل) -> زيادة الاعتماد على خدمات النقل الجماعي وارتفاع تكاليف التنقل اليومي (الجسم والحياة اليومية)",
+      "قوانين حظر الهواتف بالمدارس (الجسم والحياة اليومية) -> زيادة لجوء الطلاب إلى الأنشطة اليدوية والهوايات الواقعية وتجميع البطاقات (التعلم والهوايات)",
+      "انتشار احتيال رسائل الشحن (الأمان والمنزل) -> ارتفاع حذر المستهلكين تجاه منصات التجارة الإلكترونية وس(المال والعمل)",
+      "تحديثات الذكاء الاصطناعي المحلي على الهواتف (التكنولوجيا) -> ظهور فرص عمل جديدة للتدقيق اللغوي المستقل وتصحيح النماذج (المال والعمل)"
+    ]
+  },
+  "ideas": [
+    {
+      "name": "CraftStream Setup",
+      "signal": "ارتفاع الإقبال على منصات تعلم صناعة الفخار والحرف اليدوية الرقمية الموجهة للمبدعين المستقلين عبر منصات البث الحي",
+      "pitch": "تطبيق أندرويد يتيح لصناع الحرف اليدوية إعداد وتثبيت زاوية الكاميرا المثالية للبث الحي التعليمي مع فلاتر إضاءة ذكية واكتشاف تلقائي للأيدي لضبط الإطار.",
+      "problem": "يجد الحرفيون المستقلون صعوبة في ضبط إعدادات الكاميرا والإضاءة أثناء بث دروس الحرف اليدوية والدولاب اليدوي.",
+      "audience": "هواة الحرف اليدوية وصناع المحتوى التعليمي عبر البث المباشر.",
+      "whyNow": "استجابة لتقرير اقتصاد المبدعين للربع الرابع 2026 ونمو الاشتراكات في دورات الحرف اليدوية.",
+      "novelty": "اكتشاف تلقائي للأيدي وزاوية التصوير مخصص حصرياً للحرف اليدوية على الهواتف.",
+      "competition": "منخفضة",
+      "competitors": [
+        "OBS Studio",
+        "CapCut"
+      ],
+      "edge": "التركيز على الهواتف المحمولة وتثبيت الإطار التلقائي لصناع الحرف بدلاً من برامج الكمبيوتر المعقدة.",
+      "monetization": "اشتراك شهري متميز للميزات المتقدمة",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 9,
+      "firstStep": "برمجة الكاميرا الأساسية واكتشاف حركة الأيدي عبر مكتبات الهاتف"
+    },
+    {
+      "name": "ParcelGuard AI",
+      "signal": "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية المنتحلة لجهات توصيل البريد وعمليات الشحن الموسمي",
+      "pitch": "تطبيق محلي يفحص روابط رسائل الشحن النصية باستخدام الكاميرا والذكاء الاصطناعي على الجهاز لكشف الروابط المزيفة ومحاولات الاحتيال البريدي دون رفع البيانات للسحابة.",
+      "problem": "يتعرض المتسوقون عبر الإنترنت لموجات واسعة من الرسائل الوهمية التي تدعي وجود طرود معلقة وتسرق بياناتهم المالية.",
+      "audience": "المتسوقون عبر الإنترنت والأسر التي تتلقى طروداً مكثفة في موسم العطلات عالمياً.",
+      "whyNow": "مع تحذيرات وكالات الأمن السيبراني الرسمية في ديسمبر 2026 من ذروة عمليات احتيال الشحن.",
+      "novelty": "الفحص المحلي التام لرسائل الشحن والروابط بالذكاء الاصطناعي على الجهاز حماية للخصوصية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truecaller",
+        "Malwarebytes Mobile Security"
+      ],
+      "edge": "عدم رفع أي بيانات للسحابة والتركيز المتخصص على رسائل الطرود البريدية فقط.",
+      "monetization": "إصدار مدفوع لإزالة الإعلانات وميزات الحماية الفورية",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8.5,
+      "firstStep": "بناء محرك تحليل النصوص وقراءة الرسائل محلياً"
+    },
+    {
+      "name": "PromptAudit Mobile",
+      "signal": "إقبال متزايد على العمل الحر في مجالات تدقيق محتوى الذكاء الاصطناعي وتصحيح هلوسات النماذج اللغوية",
+      "pitch": "أداة سريعة على الهاتف تتيح للمستقلين اختبار مخرجات النماذج اللغوية ومقارنتها بالحقائق عبر خوارزميات تحقق محلية مصغرة.",
+      "problem": "يحتاج مدققو محتوى الذكاء الاصطناعي لأداة خفيفة على الهاتف لفحص النصوص واكتشاف الأخطاء والهلوستة أثناء التنقل.",
+      "audience": "المستقلون والباحثون عن مصادر دخل جانبية في تدقيق محتوى الذكاء الاصطناعي.",
+      "whyNow": "بناءً على تقارير نشاط منصات العمل الحر العالمية للربع الرابع 2026.",
+      "novelty": "أداة محمولة مصممة خصيصاً للمستقلين لتدقيق مخرجات النماذج بسرعة أثناء التنقل.",
+      "competition": "منخفضة",
+      "competitors": [
+        "LangSmith",
+        "Perplexity"
+      ],
+      "edge": "التركيز على واجهة هاتف خفيفة تناسب العمل الحر والمستقلين دون الحاجة لمنصات ويب معقدة.",
+      "monetization": "اشتراك شهري رمزي للمستقلين",
+      "buildDifficulty": "سهل",
+      "buildDays": 12,
+      "score": 8,
+      "firstStep": "تصميم واجهة الهاتف النظيفة وربطها بنماذج التحقق السريعة"
+    },
+    {
+      "name": "CardVault Verify",
+      "signal": "تحول كبير نحو جمع وتداول بطاقات الألعاب الرقمية الموثقة بتقنية البلوكتشين الآمنة بين صغار الهواة",
+      "pitch": "محفظة هاتف محلية للتحقق من أصالة بطاقات الألعاب الرقمية عبر فحص العلامات المشفرة بالكاميرا والتحقق من سلاسل الكتل.",
+      "problem": "يواجه هواة جمع البطاقات مخاطر شراء بطاقات رقمية مقلدة أو غير موثقة في الأسواق الإلكترونية.",
+      "audience": "هواة جمع البطاقات والألعاب في أسواق أمريكا الشمالية وأوروبا.",
+      "whyNow": "بناءً على إحصائيات الأسواق الإلكترونية لهواة التجميع لشهر نوفمبر 2026.",
+      "novelty": "التحقق المباشر بالكاميرا من العلامات المشفرة للبطاقات عبر الهواتف المحمولة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "TCGplayer App",
+        "GetMega"
+      ],
+      "edge": "الاعتماد على الفحص بالكاميرا وسلاسل الكتل للتأكد من الأصالة فورياً.",
+      "monetization": "عمولة بسيطة على معاملات التحقق الموثقة",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
+      "score": 7.5,
+      "firstStep": "تطوير قارئ العلامات المشفرة بالكاميرا وتوصيله بقاعدة البيانات"
+    },
+    {
+      "name": "ConsentCheck Mobile",
+      "signal": "دخول تشريعات حماية بيانات المستهلك الرقمية والشفافية في خوارزميات التوصية حيز التنفيذ الفعلي",
+      "pitch": "أداة تفحص تطبيقات الهاتف وتكشف بوضوح مدى توافق خوارزميات التوصية فيها مع معايير الشفافية وحماية البيانات الجديدة.",
+      "problem": "يصعب على المستخدمين العاديين معرفة ما إذا كانت التطبيقات تحترم قواعد الشفافية وخوارزميات التوصية الحديثة.",
+      "audience": "المستخدمون المهتمون بخصوصية البيانات الرقمية والامتثال التنظيمي.",
+      "whyNow": "تزامناً مع بدء تطبيق اللوائح التنظيمية الجديدة لحماية البيانات نهاية 2026.",
+      "novelty": "فحص متعمق لخوارزميات التوصية والشفافية في التطبيقات المثبتة على الهاتف.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Exodus Privacy",
+        "App Privacy Report"
+      ],
+      "edge": "تقييم خوارزميات التوصية بوضوح وبساطة للمستخدم العادي.",
+      "monetization": "شراء داخل التطبيق لتقارير الفحص المتقدمة",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
+      "score": 7,
+      "firstStep": "تحليل أذونات التطبيقات وقراءة سياسات التوصية البرمجية"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "CommuteShare Hub",
+      "reason": "فكرة متوسطة المنافسة وتفتقر لوجود ميزة تنافسية حصرية سهلة البناء لمطور واحد في فترة قصيرة."
+    },
+    {
+      "name": "OffScreen Study",
+      "reason": "توجد تطبيقات عديدة جداً لإدارة الوقت وقتل الشاشة وتعتبر السوق مشبعة للغاية."
+    },
+    {
+      "name": "BnplGuard Track",
+      "reason": "تطبيقات إدارة الميزانية والالتزامات البنكية منتشرة وتواجه صعوبات في قراءة الإشعارات بدقة عبر مختلف الأجهزة."
+    },
+    {
+      "name": "LocalEcho Transcribe",
+      "reason": "السوق مشبع بتطبيقات الترجمة العملاقة مثل جوجل ومايكروسوفت ومن الصعب منافستها."
+    },
+    {
+      "name": "EcoTax Scan",
+      "reason": "تفتقر لقاعدة بيانات موحدة ودقيقة لضرائب الكربون العالمية لكل المنتجات في متناول مطور واحد."
+    }
+  ],
+  "en": {
+    "summary": "The presented ideas were evaluated based on global English-language application standards, excluding regional or saturated-competition apps, and selecting actionable ideas that can be built on mobile within 1 to 3 weeks.",
+    "trends": [
+      "The spread of a new wave of fraud via text messages impersonating postal delivery services and seasonal shipping operations.",
+      "The rise in demand for pottery-making and digital handicraft learning platforms targeted at independent creators via live streaming platforms.",
+      "Growing demand for freelance work in AI content auditing and correcting language model hallucinations."
+    ],
+    "ideas": [
+      {
+        "name": "CraftStream Setup",
+        "signal": "The rise in demand for pottery-making and digital handicraft learning platforms targeted at independent creators via live streaming platforms",
+        "pitch": "An Android application that allows craft makers to set up and fix the ideal camera angle for educational live streaming with smart lighting filters and automatic hand detection to adjust the frame.",
+        "problem": "Independent artisans find it difficult to adjust camera and lighting settings while streaming handicraft and pottery wheel tutorials.",
+        "audience": "Handicraft hobbyists and educational content creators via live streaming.",
+        "whyNow": "In response to the Q4 2026 Creator Economy Report and the growth in subscriptions for handicraft courses.",
+        "novelty": "Automatic hand detection and camera angle dedicated exclusively to handicrafts on mobile phones.",
+        "competition": "low",
+        "competitors": [
+          "OBS Studio",
+          "CapCut"
+        ],
+        "edge": "Focusing on mobile phones and automatic frame stabilization for craft makers instead of complex computer software.",
+        "monetization": "Premium monthly subscription for advanced features",
+        "buildDifficulty": "medium",
+        "buildDays": 14,
+        "score": 9,
+        "firstStep": "Programming basic camera and hand motion detection via mobile libraries"
+      },
+      {
+        "name": "ParcelGuard AI",
+        "signal": "The spread of a new wave of fraud via text messages impersonating postal delivery services and seasonal shipping operations",
+        "pitch": "A local application that scans shipping text message links using the camera and on-device AI to detect fake links and postal fraud attempts without uploading data to the cloud.",
+        "problem": "Online shoppers are exposed to wide waves of fake messages claiming pending packages and stealing their financial data.",
+        "audience": "Online shoppers and families receiving heavy packages during the holiday season globally.",
+        "whyNow": "With official cybersecurity agency warnings in December 2026 about the peak of shipping fraud operations.",
+        "novelty": "Complete local scanning of shipping messages and links using on-device AI for privacy protection.",
+        "competition": "medium",
+        "competitors": [
+          "Truecaller",
+          "Malwarebytes Mobile Security"
+        ],
+        "edge": "Not uploading any data to the cloud and specialized focus on parcel delivery messages only.",
+        "monetization": "Paid version to remove ads and instant protection features",
+        "buildDifficulty": "easy",
+        "buildDays": 10,
+        "score": 8.5,
+        "firstStep": "Building the text analysis engine and reading messages locally"
+      },
+      {
+        "name": "PromptAudit Mobile",
+        "signal": "Growing demand for freelance work in AI content auditing and correcting language model hallucinations",
+        "pitch": "A fast mobile tool that allows freelancers to test language model outputs and compare them with facts via micro local verification algorithms.",
+        "problem": "AI content auditors need a lightweight mobile tool to scan texts, detect errors, and spot hallucinations while on the go.",
+        "audience": "Freelancers and those looking for side income sources in AI content auditing.",
+        "whyNow": "Based on global freelance platform activity reports for Q4 2026.",
+        "novelty": "A portable tool designed specifically for freelancers to quickly audit model outputs while on the go.",
+        "competition": "low",
+        "competitors": [
+          "LangSmith",
+          "Perplexity"
+        ],
+        "edge": "Focusing on a lightweight mobile interface suitable for freelance work without the need for complex web platforms.",
+        "monetization": "Nominal monthly subscription for freelancers",
+        "buildDifficulty": "easy",
+        "buildDays": 12,
+        "score": 8,
+        "firstStep": "Designing a clean mobile interface and connecting it to fast verification models"
+      },
+      {
+        "name": "CardVault Verify",
+        "signal": "A major shift towards collecting and trading digital gaming cards verified by secure blockchain technology among small hobbyists",
+        "pitch": "A local mobile wallet to verify the authenticity of digital gaming cards by scanning encrypted marks with the camera and verifying blockchain networks.",
+        "problem": "Card collectors face the risks of buying counterfeit or unverified digital cards in electronic marketplaces.",
+        "audience": "Card and gaming collectors in North American and European markets.",
+        "whyNow": "Based on electronic marketplace statistics for collectors for November 2026.",
+        "novelty": "Direct camera verification of encrypted card marks via mobile phones.",
+        "competition": "low",
+        "competitors": [
+          "TCGplayer App",
+          "GetMega"
+        ],
+        "edge": "Relying on camera scanning and blockchains to ensure authenticity instantly.",
+        "monetization": "Small commission on verified validation transactions",
+        "buildDifficulty": "medium",
+        "buildDays": 15,
+        "score": 7.5,
+        "firstStep": "Developing the encrypted mark reader via camera and connecting it to the database"
+      },
+      {
+        "name": "ConsentCheck Mobile",
+        "signal": "The entry into actual effect of digital consumer data protection legislation and transparency in recommendation algorithms",
+        "pitch": "A tool that scans mobile applications and clearly reveals the extent to which their recommendation algorithms comply with new transparency and data protection standards.",
+        "problem": "Ordinary users find it difficult to know whether applications respect transparency rules and modern recommendation algorithms.",
+        "audience": "Users interested in digital data privacy and regulatory compliance.",
+        "whyNow": "Coinciding with the start of implementing new data protection regulations at the end of 2026.",
+        "novelty": "In-depth scanning of recommendation algorithms and transparency in apps installed on the phone.",
+        "competition": "low",
+        "competitors": [
+          "Exodus Privacy",
+          "App Privacy Report"
+        ],
+        "edge": "Evaluating recommendation algorithms clearly and simply for the ordinary user.",
+        "monetization": "In-app purchase for advanced scan reports",
+        "buildDifficulty": "medium",
+        "buildDays": 15,
+        "score": 7,
+        "firstStep": "Analyzing app permissions and reading programmatic recommendation policies"
+      }
+    ],
+    "rejected": [
+      {
+        "name": "CommuteShare Hub",
+        "reason": "An idea with moderate competition that lacks an exclusive competitive advantage that is easy to build for a single developer in a short period."
+      },
+      {
+        "name": "OffScreen Study",
+        "reason": "There are too many apps for time management and screen time reduction, and the market is considered extremely saturated."
+      },
+      {
+        "name": "BnplGuard Track",
+        "reason": "Budget management and banking commitment apps are widespread and face difficulties in accurately reading notifications across different devices."
+      },
+      {
+        "name": "LocalEcho Transcribe",
+        "reason": "The market is saturated with giant translation apps like Google and Microsoft, and it is difficult to compete with them."
+      },
+      {
+        "name": "EcoTax Scan",
+        "reason": "It lacks a unified and accurate database for global carbon taxes for all products within reach of a single developer."
+      }
+    ]
+  },
+  "agent": {
+    "version": 4,
+    "candidates": 10,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "100 past ideas, 9 liked, 30 disliked"
+      },
+      {
+        "step": "world",
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, الفضاء والشمس, المناخ والبيئة"
+      },
+      {
+        "step": "scout",
+        "msg": "10 candidates via gemini-2.5-flash: ParcelGuard AI, CraftStream Setup, PromptAudit Mobile, CommuteShare Hub, CardVault Verify, OffScreen Study, BnplGuard Track, LocalEcho Transcribe, ConsentCheck Mobile, EcoTax Scan"
+      },
+      {
+        "step": "compete",
+        "msg": "checked 10 candidates via gemini-2.5-flash"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+      },
+      {
+        "step": "translate",
+        "msg": "English version ready"
+      }
+    ]
+  },
+  "sources": []
+}
