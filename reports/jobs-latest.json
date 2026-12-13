@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:31:45.194Z",
+  "generatedAt": "2026-12-13T10:42:08.580Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 7 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -186,6 +186,14 @@
   ],
   "rejected": [
     {
+      "title": "مطلوب مسوقات عبر الجوال للعمل من المنزل في السعودي",
+      "url": "https://khamsat.com/community/requests/802245-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B3%D9%88%D9%82%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+      "reason": {
+        "ar": "الطلب عبارة عن مسوقات عبر الجوال وليس تطوير تطبيقات أندرويد أو ذكاء اصطناعي.",
+        "en": "The request is for mobile marketers, not Android app or AI development."
+      }
+    },
+    {
       "title": "AgentHub | Customer Support Specialist | REMOTE (US only) | Contract, hourly $27-34/hr, 20-25 h/week — AgentHub is a Windows desktop app that puts 160+ AI agent",
       "url": "https://news.ycombinator.com/item?id=50868109",
       "reason": {
@@ -221,7 +229,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -233,7 +241,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (363 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 60 skipped: not app/AI work, 39 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (334 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -245,43 +253,35 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162440ch 25 links; HTTP 200 162368ch 28 links; HTTP 200 164492ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 1 sent (HTTP 200 160834ch 27 links; HTTP 200 162372ch 28 links; HTTP 200 162917ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "26 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 12 (start 9, push 2, alarm 1), longest gap 136 min, last less than an hour ago (start, v2.1.0)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 01:59*startz 04:15*pushz 05:53z! 06:33*start 07:03*start 07:53*startz 08:25*start 09:24*pushz 10:13*startz 10:53*start 11:33*start 12:22*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 05:53 💼 1 فرص شغل جديدة"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 83939ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84617ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 8 skipped: not app/AI work)"
+        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 8 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -293,95 +293,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "641 jobs from Gmail alerts (last 5 days)"
+        "msg": "657 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Canada: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501738358: HTTP 429"
+        "msg": "post 4501728272: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer (Android)-Digital Products"
+        "msg": "skipped (on-site/hybrid): Software Engineer II- Full-stack Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Android"
+        "msg": "skipped (on-site/hybrid): Software Engineer II- Full-stack Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (TalentHop)): Software Engineer II - Supply Chain (REMOTE)"
+        "msg": "post 4499545710: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer (iOS/Android Native)"
+        "msg": "skipped (title): Senior Backend Engineer ($150–175/hr)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Developer (Kotlin/Java, Spring, Kafka)"
+        "msg": "skipped (title): Senior Platform Engineer ($150–175/hr)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Kotlin Engineer"
+        "msg": "skipped (title): Senior Machine Learning Engineer ($150–175/hr)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4491935558: HTTP 429"
+        "msg": "skipped (title): Technical Lead – Capital Markets / Trading Systems"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Kafka/Java Engineer - Connected Products (f/m/d)"
+        "msg": "skipped (5+ years required): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Kotlin Engineer (AWS/MySQL/Kubernetes)"
+        "msg": "post 4501767454: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Backend (Identity International)"
+        "msg": "post 4501771068: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Kubernetes AI Foundations Open Source"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Backend Engineering Team Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Data Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4499555288: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4499584883: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500567431: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (4+ years required): Salesforce Developer"
       },
       {
         "step": "verify",
-        "msg": "8 of 23 new LinkedIn jobs added"
+        "msg": "7 of 15 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -389,51 +357,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Finacle Developer"
+        "msg": "skipped (training/consulting (not a delivered app)): SAP Development Consultant"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Uzun Dönem Yazılım Stajyeri"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Junior / Mid-level Software Engineer (Flutter / Rust)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Full Stack Geliştirme Stajyeri"
+        "msg": "skipped (not an app or AI agent project): Backend Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Appian Platform Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Junior Fullstack Developer (Python/React)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Programista Java (K,M,X)"
+        "msg": "skipped (not in English or Arabic): GenAI Engineer (F/H) - Niort"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android - F/H"
+        "msg": "skipped (not in English or Arabic): GenAI Engineer (F/H) - Rennes"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Software Engineer (Java/ Kotlin)"
+        "msg": "skipped (not an app or AI agent project): Python Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): بناء تطبيق مراسلة فورية خاص باسم \"نواف السلام\""
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق مواعيد الصلاة ومصحف"
       },
       {
         "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تحويل موقع لتطبيق"
+      },
+      {
+        "step": "filter",
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
