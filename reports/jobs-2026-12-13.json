@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T18:27:46.870Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-13T20:24:28.763Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 7 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 7 open leads from the last 3 days."
@@ -293,7 +293,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -305,7 +305,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (334 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 100 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (309 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 29 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -313,7 +313,7 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 222 replies, 115 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 223 replies, 116 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
@@ -321,15 +321,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161871ch 27 links; HTTP 200 158568ch 27 links; HTTP 200 162848ch 29 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 162032ch 27 links; HTTP 200 158568ch 27 links; HTTP 200 163011ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "27 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -337,7 +337,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 83964ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84976ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -353,99 +353,19 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Kafiil projects added"
+        "msg": "0 new Kafiil projects added"
       },
       {
         "step": "linkedin",
-        "msg": "635 jobs from Gmail alerts (last 5 days)"
+        "msg": "626 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (18+ years required): Digital & Technology Solutions Degree Apprenticeship"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Graduate Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500935062: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (IOS)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer - iOS Developer (Consumer & Community Banking - Mobile Payments)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): React Native Developer (Senior)."
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - React Native - Consumer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Developer - Prime Brokerage Web & Mobile Applications."
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Salesforce Developer, Valeo Service"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Microsoft Power Platform Developer / Specialist"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Software Lead Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer - iOS"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): DÉVELOPPEUR / ANALYSTE-PROGRAMMEUR SHAREPOINT SENIOR"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "6 of 25 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -453,35 +373,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Salesforce Platform Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Software Engineer, Lyft Urban Solutions"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Mobile App Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
