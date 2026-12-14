@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:27:38.863Z",
-  "model": "",
+  "generatedAt": "2026-12-14T10:26:14.657Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 5 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 4 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -107,34 +107,25 @@
       "prime": false,
       "foundAt": "2026-12-11T20:27:15.004Z",
       "fresh": false
-    },
-    {
-      "title": "تطوير تطبيق جوال للتنظيم وحفظ المعلومات",
-      "url": "https://mostaql.com/project/1298343",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع \"مطلوب برمجة تطبيق جوال لتخزين وإدارة المعلومات، يتيح للمستخدمين حفظ النصوص والملفات بتنظيم عالٍ، مع خاصية البحث السريع والمزامنة السحابية. المطلوب تصميم واجهة سهلة الاستخدام وأداء مستقر نظام التشغيل تطوير",
-      "fit": 8,
-      "why": {
-        "ar": "المشروع يتطلب تطبيق أندرويد وآيفون لتنظيم وحفظ المعلومات والبحث السريع، وهو نطاق مناسب تماماً لبناء تطبيق محلي مع شريك الآيفون وبميزانية مناسبة جداً.",
-        "en": "The project requires an Android and iOS app for organizing information and quick search, which fits Moe's cross-platform delivery with his iOS partner and matches the budget."
-      },
-      "watch": {
-        "ar": "تأكد من تسليم الكود المصدري وملفات APK و TestFlight كما طلب العميل، وانتبه لعدم وضع أي روابط في مقترحات مستقل.",
-        "en": "Make sure to deliver the source code, APK, and TestFlight as requested, and remember never to include links in Mostaql proposals."
-      },
-      "proposal": "تخزين وإدارة النصوص والملفات بتنظيم عالٍ مع بحث سريع ومزامنة سحابية هي ميزات أساسية يمكن بناؤها بكفاءة عالية. أنا مطور مستقل من الأردن، أعمل بمساعدة أدوات الذكاء الاصطناعي لبناء تطبيقات أندرويد، وبالنسبة لنسخة الآيفون أقوم بتسليمها عبر شريكي الموثوق لنحصل على التطبيقين معاً من نقطة تواصل واحدة. لتطوير هذا التطبيق بنظام Android و iOS مع تسليم الكود المصدري كاملاً، يمكننا اعتماده بسعر 400 دولار. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. ما هي أهم ميزة تريد أن يبدأ بها التطبيق في النسخة الأولى؟",
-      "prime": false,
-      "foundAt": "2026-12-11T09:29:43.535Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "اعلان لتطبيقي على بلاي ستور وتحسينه ليتصدر البحث",
+      "url": "https://khamsat.com/community/requests/802296-%D8%A7%D8%B9%D9%84%D8%A7%D9%86-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%A7%D9%8A-%D8%B3%D8%AA%D9%88%D8%B1-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86%D9%87-%D9%84%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB",
+      "reason": {
+        "ar": "هذا الطلب مخصص لإعلان وتسيير حملات تسويقية وتواجد في محركات البحث (ASO/Marketing) وليس لتطوير أو بناء تطبيق جديد.",
+        "en": "This request is for app advertising, marketing campaigns, and ASO (App Store Optimization), not for building or developing a new app."
+      }
+    },
+    {
+      "title": "عندي تطبيق احتاج محترف خبير فالدكاء الاصطناعي",
+      "url": "https://khamsat.com/community/requests/802298-%D8%B9%D9%86%D8%AF%D9%8A-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%AD%D8%AA%D8%B1%D9%81-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D8%A7%D9%84%D8%AF%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+      "reason": {
+        "ar": "الطلب عام وغير واضح النطاق التقني ولا يحدد هل هو بناء تطبيق جديد بالذكاء الاصطناعي أم تعديل تطبيق حالي، كما أنه لا يقع ضمن الميزات الأربع المحددة بدقة.",
+        "en": "The request is too vague and lacks a clear technical scope, and does not fall precisely within Moe's four accepted categories."
+      }
+    },
     {
       "title": "Full-Stack Software Engineer (Agents)",
       "url": "https://www.linkedin.com/jobs/view/4500916934/",
@@ -187,7 +178,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -199,7 +190,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (258 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 40 skipped: not app/AI work, 45 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (268 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 41 skipped: not app/AI work, 43 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -215,7 +206,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160446ch 29 links; HTTP 200 162206ch 28 links; HTTP 200 162003ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160758ch 28 links; HTTP 200 162203ch 28 links; HTTP 200 161990ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -223,23 +214,27 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 14 (start 10, push 4), longest gap 115 min, last less than an hour ago (push, v2.1.0)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 03:23*startz 05:18*push 05:51*startz 06:31*start 07:20*push 07:33*start 08:34*start 09:24*startz 10:03*startz 10:43*pushz 11:03*start 11:36*start 12:35*startz 13:24*pushz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84434ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84434ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 9 skipped: not app/AI work)"
+        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 9 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "2 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -251,27 +246,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "651 jobs from Gmail alerts (last 5 days)"
+        "msg": "639 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4490263749: HTTP 429"
+        "msg": "skipped (recruitment agency (SustainRecruit)): Graduate/Junior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Cipher Recruitment)): Backend Software Engineer (Product/Java/Spring Boot/Kotlin)"
+        "msg": "skipped (on-site/hybrid): Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
+        "msg": "post 4501919936: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501939112: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Choice Talents LTD)): Mobile Developers"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (20+ years required): React Native Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 5 new LinkedIn jobs added"
+        "msg": "4 of 8 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -279,35 +286,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Front-end Software Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Mobile), Digital Banking Engineering"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
+        "msg": "skipped (not an app or AI agent project): Geographic Information System Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): نشر تطبيق فلتر على app store"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): إنشاء تطبيق أندرويد للنقل مواد البناء والبضائع والاحتياجات الأخرى في نطاق جغرافي"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): $80 - 10-Minute AI Training Video - English Speaker (iPhone, White Background)"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
