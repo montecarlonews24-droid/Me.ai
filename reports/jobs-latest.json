@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T02:15:34.414Z",
+  "generatedAt": "2026-12-14T04:31:30.117Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,38 @@
   ],
   "rejected": [
     {
+      "title": "AI Engineer, LLMs and Autonomous Agents (R&D) - Canada",
+      "url": "https://www.linkedin.com/jobs/view/4438738893/",
+      "reason": {
+        "ar": "وظيفة دوام كامل برتبة متقدمة في شركة خاصة، وليست مشروعاً أو عملاً حراً يناسب Moe.",
+        "en": "Full-time senior engineering job at a private company, not a freelance project or contract suitable for Moe."
+      }
+    },
+    {
+      "title": "AI Engineer – Agentic AI & MCP",
+      "url": "https://www.linkedin.com/jobs/view/4500923315/",
+      "reason": {
+        "ar": "تفاصيل الوظيفة غير متاحة ومخفية خلف تسجيل الدخول، كما أنها وظيفة دوام كامل وليست مشروعاً حرّاً.",
+        "en": "Job details are behind a login wall, and it is a full-time job rather than a freelance project."
+      }
+    },
+    {
+      "title": "Agentic Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4500914606/",
+      "reason": {
+        "ar": "وظيفة دوام كامل وليست مشروعاً حرّاً مناسباً لعمل مستقل من المنزل.",
+        "en": "Full-time job, not a freelance project suitable for independent remote work."
+      }
+    },
+    {
+      "title": "Full Stack Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4501921034/",
+      "reason": {
+        "ar": "دور تدريب وتقييم نماذج ذكاء اصطناعي لشركة بحوث، وليس بناء تطبيقات أو وكلاء ذكاء اصطناعي مستقلين.",
+        "en": "AI model evaluation and training role for a research lab, not building mobile apps or AI agents."
+      }
+    },
+    {
       "title": "Agency Partners: Add Recurring Revenue Reselling an AI Front Desk to Your Local-Business Clients",
       "url": "https://www.freelancer.com/projects/ai-chatbot/Agency-Partners-Add-Recurring-Revenue",
       "reason": {
@@ -147,7 +179,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -159,7 +191,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (213 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 19 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (226 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 69 skipped: not app/AI work, 29 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -175,7 +207,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160989ch 28 links; HTTP 200 158565ch 27 links; HTTP 200 162982ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160988ch 28 links; HTTP 200 158565ch 27 links; HTTP 200 162982ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -191,7 +223,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 1 sent (HTTP 200 84092ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84106ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -203,7 +235,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "1 open app projects (last 3 days; 0 skipped: not app/AI, 6 skipped: over 15 offers, 14 skipped: older)"
+        "msg": "1 open app projects (last 3 days; 0 skipped: not app/AI, 6 skipped: over 15 offers, 13 skipped: older)"
       },
       {
         "step": "verify",
@@ -211,19 +243,99 @@
       },
       {
         "step": "linkedin",
-        "msg": "627 jobs from Gmail alerts (last 5 days)"
+        "msg": "644 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): R&D Partner (Mobile Development)"
+        "msg": "post 4478007087: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Solutions Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Machine Learning Engineer, Safety and Customer Care AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Forward Deployed Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501909013: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4500923315: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4500914606: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Agent Systems"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4469536419: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer 3 (AI Foundations)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AI Solutions Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate Engineer- AI and Agentics"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): GoLang Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499927011: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Full-Stack Application Developer (Kotlin-Java/React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Digital Mobile Tech Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Linux/Android Internals-2655"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501771921: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Hybrid Mobile Architecture & Engineering Lead - Ionic-Angular/WebKit/WebView"
       },
       {
         "step": "verify",
-        "msg": "0 of 1 new LinkedIn jobs added"
+        "msg": "11 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -231,19 +343,47 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Salesforce and AI Automation Developer - העסקה באמצעות אירגון מסע"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer – Real Estate"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer – Real Estate"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer 3 (AI Foundations)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Ingeniero/a Soluciones IA_Madrid"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Product Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Java Backend Engineer – AI"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
