@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T10:26:14.657Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-14T12:26:08.553Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 4 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 4 open leads from the last 3 days."
@@ -178,7 +178,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -190,7 +190,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (268 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 41 skipped: not app/AI work, 43 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (276 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 61 skipped: not app/AI work, 37 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -206,11 +206,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160758ch 28 links; HTTP 200 162203ch 28 links; HTTP 200 161990ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 161801ch 28 links; HTTP 200 162206ch 28 links; HTTP 200 162184ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -218,23 +218,23 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (start 10, push 4), longest gap 115 min, last less than an hour ago (push, v2.1.0)"
+        "msg": "phone checks in last 12h: 16 (push 5, start 11), longest gap 60 min, last less than an hour ago (start, v2.1.0)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 03:23*startz 05:18*push 05:51*startz 06:31*start 07:20*push 07:33*start 08:34*start 09:24*startz 10:03*startz 10:43*pushz 11:03*start 11:36*start 12:35*startz 13:24*pushz"
+        "msg": "times (Amman): 05:18*push 05:51*startz 06:31*start 07:20*push 07:33*start 08:34*start 09:24*startz 10:03*startz 10:43*pushz 11:03*start 11:36*start 12:35*startz 13:24*pushz 13:53*startz 14:43*pushz 15:24*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84434ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84949ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 9 skipped: not app/AI work)"
+        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 8 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "2 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -246,39 +246,23 @@
       },
       {
         "step": "linkedin",
-        "msg": "639 jobs from Gmail alerts (last 5 days)"
+        "msg": "643 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (SustainRecruit)): Graduate/Junior Software Engineer"
+        "msg": "post 4499953534: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4501919936: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4501939112: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Choice Talents LTD)): Mobile Developers"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (20+ years required): React Native Developer"
+        "msg": "post 4485199768: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "4 of 8 new LinkedIn jobs added"
+        "msg": "2 of 2 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -286,35 +270,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Mobile), Digital Banking Engineering"
+        "msg": "skipped (not an app or AI agent project): Infotainment Application Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Geographic Information System Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
