@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T04:31:30.117Z",
+  "generatedAt": "2026-12-14T06:26:06.676Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 5 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -136,6 +136,14 @@
   ],
   "rejected": [
     {
+      "title": "Full-Stack Software Engineer (Agents)",
+      "url": "https://www.linkedin.com/jobs/view/4500916934/",
+      "reason": {
+        "ar": "الوظيفة تتطلب العمل الوجاهي (On-site) في سيدني وليست عن بعد.",
+        "en": "The role requires on-site work in Sydney and is not remote."
+      }
+    },
+    {
       "title": "AI Engineer, LLMs and Autonomous Agents (R&D) - Canada",
       "url": "https://www.linkedin.com/jobs/view/4438738893/",
       "reason": {
@@ -179,7 +187,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -191,7 +199,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (226 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 69 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (235 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 55 skipped: not app/AI work, 29 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -199,7 +207,7 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 223 replies, 116 want a freelancer, 35 app/AI"
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 223 replies, 115 want a freelancer, 34 app/AI"
       },
       {
         "step": "verify",
@@ -207,7 +215,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160988ch 28 links; HTTP 200 158565ch 27 links; HTTP 200 162982ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160988ch 28 links; HTTP 200 158565ch 27 links; HTTP 200 162871ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -219,11 +227,15 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 12 (start 8, push 4), longest gap 229 min, last less than an hour ago (start, v2.1.0)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 21:29*startz 22:13*pushz 22:53*startz 23:34*pushz 03:23*startz 05:18*push 05:51*startz 06:31*start 07:20*push 07:33*start 08:34*start 09:24*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84106ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84262ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -243,99 +255,31 @@
       },
       {
         "step": "linkedin",
-        "msg": "644 jobs from Gmail alerts (last 5 days)"
+        "msg": "650 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Canada: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4478007087: HTTP 429"
+        "msg": "post 4410328240: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Solutions Engineer"
+        "msg": "skipped (on-site/hybrid): Software Engineer 3"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Machine Learning Engineer, Safety and Customer Care AI"
+        "msg": "skipped (on-site/hybrid): Agent Deployment Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Forward Deployed Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4501909013: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500923315: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500914606: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Agent Systems"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4469536419: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer 3 (AI Foundations)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Solutions Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Associate Engineer- AI and Agentics"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): GoLang Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4499927011: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full-Stack Application Developer (Kotlin-Java/React)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Digital Mobile Tech Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Linux/Android Internals-2655"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4501771921: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Hybrid Mobile Architecture & Engineering Lead - Ionic-Angular/WebKit/WebView"
+        "msg": "skipped (recruitment agency (FR Consultancy)): AI Engineer – Agentic"
       },
       {
         "step": "verify",
-        "msg": "11 of 25 new LinkedIn jobs added"
+        "msg": "4 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -343,47 +287,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Salesforce and AI Automation Developer - העסקה באמצעות אירגון מסע"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer – Real Estate"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Client Technology - Engineering - Architecture"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer – Real Estate"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Detection (TOR)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer 3 (AI Foundations)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingeniero/a Soluciones IA_Madrid"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Product Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Backend Engineer – AI"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 4 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
