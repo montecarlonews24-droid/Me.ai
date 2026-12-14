@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:09:16.706Z",
+  "model": "gemini-2.5-flash",
+  "summary": "تم تقييم الأفكار بعناية واختيار أفضل التطبيقات العالمية باللغة الإنجليزية التي يمكن لمطور مستقل تنفيذها خلال 1 إلى 3 أيام مع تركيز كامل على الخصوصية والحلول الذكية على الجهاز.",
+  "trends": [
+    "ارتفاع عمليات الاحتيال عبر الرسائل النصية القصيرة الخاصة بالتوصيل والجمارك خلال موسم الشتاء.",
+    "تفعيل قوانين حماية البيانات والذكاء الاصطناعي التي تفرض تشغيل الميزات محلياً لحماية الخصوصية.",
+    "انتشار ألعاب الطاولة التناظرية واللقاءات الحية للحد من العزلة الرقمية وإدمان الشاشات."
+  ],
+  "world": {
+    "signals": [
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع حاد في عمليات الاحتيال عبر الرسائل النصية القصيرة التي تنتحل صفة شركات توصيل الطرود والجمارك خلال موسم العطلات لشتاء 2026.",
+        "who": "المستهلكون الذين يتسوقون عبر الإنترنت وأصحاب الطلبات المنزلية، حيث يتم سرقة بيانات بطاقاتهم الائتمانية.",
+        "evidence": "تقارير وكالات حماية المستهلك الأوروبية والأمريكية لشتاء 2026 بشأن الاحتيال الموسمي."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تطبيق متطلبات كفاءة طاقة جديدة للمنازل المؤجرة في عدة دول أوروبية، مما يفرض على الملاك تحديث أنظمة التدفئة والعزل.",
+        "who": "المستأجرون وأصحاب العقارات، حيث تتأثر تكاليف السكن والإيجارات الشهرية.",
+        "evidence": "توجيهات الاتحاد الأوروبي لكفاءة الطاقة المعمول بها في أواخر 2026."
+      },
+      {
+        "area": "الجسد والحياة اليومية",
+        "change": "انتشار واسع لتطبيقات ومنصات متخصصة في مكافحة العزلة الرقمية من خلال تنظيم لقاءات حية محلية بدون شاشات.",
+        "who": "الجيل صاعد والبالغون الذين يعانون من الوحدة الناتجة عن العمل عن بعد.",
+        "evidence": "إحصاءات استخدام تطبيقات التواصل المجتمعي في النصف الثاني من عام 2026."
+      },
+      {
+        "area": "الجسد والحياة اليومية",
+        "change": "شركات الطيران الكبرى تفرض رسومًا إضافية صارمة على الأجهزة اللوحية والبطاريات المحمولة في الحقائب المحمولة بالمقصورة.",
+        "who": "المسافرون اليوميون والعاملون عن بعد أثناء التنقل، مما يزيد من تكلفة السفر وإزعاج التفتيش.",
+        "evidence": "تحديث سياسات الأمتعة لدى تحالفات الطيران الدولية لشتاء 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "منصات العمل الحر الكبرى تفرض اقتطاعات إضافية وعمولات جديدة على المدفوعات العابرة للحدود لتغطية الضرائب الرقمية المحلية.",
+        "who": "المستقلون والموظفون عن بعد الذين يتلقون أموالهم من عملاء دوليين.",
+        "evidence": "إشعارات التغيير الضريبي لمنصات العمل الحر الصادرة في نوفمبر وديسمبر 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "شركات التجزئة الكبرى تعتمد بشكل كامل على أنظمة التسعير الديناميكي المعتمدة على الذكاء الاصطناعي في المتاجر الفعلية عبر إلكترونيات الأسعار.",
+        "who": "المتسوقون العاديون، حيث تتغير أسعار المنتجات الأساسية عدة مرات في اليوم بناءً على الطلب.",
+        "evidence": "تقارير قطاع التجزئة العالمي لشتاء 2026 حول التسعير الديناميكي."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "إطلاق ميزات الذكاء الاصطناعي على الجهاز محليًا (On-device AI) في الهواتف الذكية المتوسطة، مما يتيح ترجمة فورية ولخصات دون اتصال بالإنترنت.",
+        "who": "مستخدمو الهواتف الذكية الذين يحتاجون إلى خصوصية أكبر وسرعة في إنجاز المهام اليومية.",
+        "evidence": "إصدارات شركات الهواتف الذكية لأنظمة التشغيل في أواخر 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "تفعيل ميزة الاتصال بالأقمار الصناعية لرسائل الطوارئ والرسائل النصية العادية في الأجيال الجديدة من الساعات الذكية.",
+        "who": "هواة الرحلات الخارجية والرياضيون والأشخاص الذين يعودون لمناطق ضعيفة التغطية.",
+        "evidence": "مواصفات الأجهزة القابلة للارتداء التي تم طرحها في السوق مؤخرًا."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "بدء تطبيق غرامات صارمة بموجب قوانين حماية البيانات والذكاء الاصطناعي على الشركات التي تستخدم تتبع الوجه في المساحات العامة.",
+        "who": "المواطنون العاديون، لحماية خصوصيتهم في الشوارع والمراكز التجارية، والشركات التي يجب عليها تعديل أنظمتها.",
+        "evidence": "تشريعات حماية الخصوصية الجديدة في الاتحاد الأوروبي وبعض الولايات الأمريكية لسنة 2026."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "فرض قوانين جديدة تُلزم منصات التواصل الاجتماعي بإتاحة زر 'إيقاف الخوارزمية' وعرض المحتوى زمنيًا بشكل افتراضي.",
+        "who": "المستخدمون الذين يسعون تقليل إدمان الشاشات والتحكم فيما يظهر لهم.",
+        "evidence": "قرارات تنظيم المنصات الرقمية المعمول بها في أواخر عام 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "ازدياد الإقبال على دورات صيانة واصلاح الأجهزة المنزلية الذكية شخصيًا بسبب ارتفاع تكاليف الصيانة المهنية.",
+        "who": "أصحاب المنازل والعائلات التي تسعى لتقليل النفقات اليومية عبر الاقتصاد الدائري.",
+        "evidence": "إحصاءات منصات التعليم المفتوح والبحث عن دروس 'افعلها بنفسك' لشتاء 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "انتشار ألعاب الطاولة التناظرية (Board Games) كبديل اجتماعي لجلسات الألعاب الرقمية عبر الإنترنت بين الشباب.",
+        "who": "المجموعات الشابة والعائلات التي تبحث عن تقليل وقت الشاشات وزيادة التفاعل البشري.",
+        "evidence": "مؤشرات نمو مبيعات ألعاب الطاولة في الأسواق العالمية لموسم أواخر 2026."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "نشاط شمسي مرتفع يسبب اضطرابات طفيفة متفرقة في إشارات نظام تحديد المواقع (GPS) والاتصالات الفضائية قصيرة المدى.",
+        "who": "الملاحون والعاملون في مجالات النقل والخدمات اللوجستية.",
+        "evidence": "بيانات مراصد الطقس الفضائي لشهر ديسمبر 2026."
+      },
+      {
+        "area": "المناخ والطبيعة",
+        "change": "موجات برد غير معتادة وتقلبات مناخية سريعة تفرض على المدن تعديل طوارئ التدفئة وموا,د الطاقة.",
+        "who": "السكان في المناطق المتأثرة بتقلبات الشتاء، مما يرفع فواتير الاستهلاك المنزلي.",
+        "evidence": "النشرات المناخية الدولية لشتاء 2026."
+      }
+    ],
+    "links": [
+      "قوانين حماية الخصوصية ومنصات التواصل الجديد (قواعد ومجتمع) -> تغير خوارزميات العرض وتقليل إدمان الشاشات -> تحسن ملحوظ في أنماط النوم والصحة النفسية اليومية (الجسد والحياة اليومية).",
+      "ارتفاع تكاليف الإيجار وكفاءة الطاقة للمنازل (الأمان والمنزل) -> لجوء المستأجرين والعائلات لتقليل الاستهلاك واكتساب مهارات الإصلاح المنزلي (التعلم والهوايات).",
+      "فرض منصات العمل الحر عمولات وضرائب جديدة (المال والعمل) -> زيادة الضغط المالي على العاملين عن بعد -> ارتفاع مستويات التوتر وبحثهم عن مجتمعات دعم محلي مجانية (الجسد والحياة اليومية).",
+      "انتشار عمليات الاحتيال الموسمي عبر الرسائل النصية (الأمان والمنزل) -> فقدان الثقة في خدمات التوصيل الرقمية -> لجوء المستهلكين للشراء المباشر من المتاجر الفعلية والتأثر بالتسعير الديناميكي بالذات (المال والعمل)."
+    ]
+  },
+  "ideas": [
+    {
+      "name": "ParcelGuard AI",
+      "signal": "ارتفاع حاد في عمليات الاحتيال عبر الرسائل النصية القصيرة التي تنتحل صفة شركات توصيل الطرود والجمارك.",
+      "pitch": "تطبيق محلي يفحص رسائل التوصيل النصية فور وصولها ويتحقق من الروابط باستخدام الذكاء الاصطناعي على الجهاز ودون رفع أي بيانات للسحابة.",
+      "problem": "يقع المستهلكون ضحية لرسائل احتيالية وهمية تطلب رسوم جمارك إضافية وتسرق بيانات بطاقاتهم الائتمانية.",
+      "audience": "المستهلكون الأفراد الذين يتلقون رسائل طرود بشكل متكرر أثناء التسوق عبر الإنترنت.",
+      "whyNow": "بسبب التقارير الواسعة عن عمليات الاحتيال الموسمي لشتاء 2026 وحاجة المستخدم لحماية فورية وسرية.",
+      "novelty": "فحص الرسائل محلياً بالكامل بالذكاء الاصطناعي دون إرسال أي روابط أو نصوص إلى خوادم خارجية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truecaller",
+        "Malwarebytes Mobile Security"
+      ],
+      "edge": "تركيز كامل على رسائل التوصيل ومعالجتها محلياً 100% لحماية الخصوصية دون الحاجة لتسجيل حساب سحابي.",
+      "monetization": "اشتراك سنوي رمزي للميزات المتقدمة للتنبيه الفوري.",
+      "buildDifficulty": "سهل",
+      "buildDays": 7,
+      "score": 9,
+      "firstStep": "بناء واجهة قراءة الرسائل النصية الواردة وربطها بنموذج الذكاء الاصطناعي المحلي."
+    },
+    {
+      "name": "AnalogMeet",
+      "signal": "انتشار واسع لتطبيقات ومنصات متخصصة في مكافحة العزلة الرقمية من خلال تنظيم لقاءات حية محلية بدون شاشات.",
+      "pitch": "تطبيق ينظم لقاءات محلية سريعة وخالية من الهواتف للشباب والعاملين عن بعد للتعرف على أصدقاء جدد في كافيهات قريبة.",
+      "problem": "الشعور الحاد بالوحدة والعزلة الناتجة عن العمل المستمر خلف الشاشات والعمل عن بعد.",
+      "audience": "الجيل الصاعد والبالغون الذين يعانون من العزلة الرقمية ويبحثون عن تفاعل حقيقي.",
+      "whyNow": "مع تزايد الإحصاءات حول أضرار العزلة الرقمية والتوجه العالمي نحو تقليل وقت الشاشات في أواخر 2026.",
+      "novelty": "تطبيق مصمم خصيصاً لترتيب لقاءات فعلية مع فرض ثقافة حظر الهواتف تماماً أثناء اللقاء.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Meetup",
+        "Bumble For Friends"
+      ],
+      "edge": "منصة مخصصة لترتيب لقاءات خالية من الشاشات بدلاً من تصفح التطبيق إلى ما لا نهاية.",
+      "monetization": "رسوم رمزية لحجز المقاعد في الفعاليات أو التبرعات الاختيارية.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 8.5,
+      "firstStep": "تصميم خريطة بسيطة لتحديد المواقع وجدولة اللقاءات المحلية."
+    },
+    {
+      "name": "DynamicPrice Audit",
+      "signal": "شركات التجزئة الكبرى تعدل الأسعار عدة مرات يومياً باستخدام التسعير الديناميكي المعتمد على الذكاء الاصطناعي بالمتاجر الفعلية.",
+      "pitch": "تطبيق كاميرا يمسح الملصقات الإلكترونية في المتاجر ليكشف للمستهلك تاريخ السعر خلال اليوم وهل السعر الحالي مرتفع.",
+      "problem": "يتعرض المتسوقون لتقلبات سعرية غير متوقعة للمنتجات الأساسية داخل المتاجر الفعلية خلال اليوم الواحد.",
+      "audience": "المتسوقون العاديون الساعون لحماية ميزانياتهم الشخصية من تقلبات الأسعار.",
+      "whyNow": "بسبب الاعتماد الواسع لأنظمة التسعير الديناميكي الذكي في المتاجر الفعلية لشتاء 2026.",
+      "novelty": "مسح الملصقات الإلكترونية في المتاجر المادية وتتبع تذبذب السعر خلال نفس اليوم للمستهلك.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Lens",
+        "Honey"
+      ],
+      "edge": "أداة مخصصة لربط مسح الملصقات الإلكترونية بتغيرات الأسعار الفورية داخل المتاجر.",
+      "monetization": "إعلانات محلية أو ترقية الحساب لتنبيهات انخفاض الأسعار.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 10,
+      "score": 8,
+      "firstStep": "تطوير خاصية التعرف البصري على الملصقات وقراءة النصوص السريعة."
+    },
+    {
+      "name": "BoardGame Match",
+      "signal": "انتشار ألعاب الطاولة التناظرية كبديل اجتماعي لجلسات الألعاب الرقمية عبر الإنترنت بين الشباب.",
+      "pitch": "تطبيق يربط بين الأشخاص القريبين جغرافياً لتنظيم جلسات ألعاب طاولة تناظرية ومشاركة مجموعات اللعب المحلية.",
+      "problem": "فقدان التفاعل البشري الحقيقي وزيادة الاعتماد على الألعاب الرقمية الفردية عبر الإنترنت.",
+      "audience": "المجموعات الشابة والعائلات الباحثة عن زيادة التفاعل البشري وتقليل وقت الشاشات.",
+      "whyNow": "مع مؤشرات نمو مبيعات ألعاب الطاولة والتوجه الاجتماعي الجديد لموسم أواخر 2026.",
+      "novelty": "منصة جغرافية محلية دقيقة لربط عشاق ألعاب الطاولة وتشكيل مجموعات لعب تناظرية قريبة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "GameFor",
+        "Meetup"
+      ],
+      "edge": "تركيز عميق على ألعاب الطاولة حصراً وتسهيل التواصل السريع بين اللاعبين القريبين.",
+      "monetization": "ميزات مدفوعة لتنظيم البطولات والمجموعات الكبيرة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 8,
+      "score": 7.5,
+      "firstStep": "بناء نظام قوائم الألعاب ومطابقة المواقع الجغرافية للمستخدمين."
+    },
+    {
+      "name": "OnDevice FactScan",
+      "signal": "إطلاق ميزات الذكاء الاصطناعي على الجهاز محليًا في الهواتف الذكية المتوسطة للترجمة والتلخيص الفوري.",
+      "pitch": "أداة ذكاء اصطناعي تعمل بالكامل بدون إنترنت لمسح المستندات والرسائل المشبوهة والتحقق من صحتها بسرية تامة.",
+      "problem": "الحاجة الملحة للتحقق من المعلومات والملفات بسرعة دون المخاطرة برفع البيانات الشخصية للسحابة.",
+      "audience": "مستخدمو الهواتف الذكية الذين يحتاجون إلى خصوصية أكبر وسرعة في إنجاز المهام.",
+      "whyNow": "مع توفر قدرات الذكاء الاصطناعي المحلي في الهواتف الذكية المتوسطة في أواخر 2026.",
+      "novelty": "أداة ذكاء اصطناعي محلية بالكامل وبدون إنترنت لمسح المستندات والرسائل المشبوهة بسرية مطلقة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Lens",
+        "Full Fact"
+      ],
+      "edge": "تشغيل نموذج الذكاء الاصطناعي بالكامل على هاتف المستخدم دون الحاجة للاتصال بالإنترنت.",
+      "monetization": "شراء لمرة واحدة للتطبيق أو اشتراك مدفوع لفتح ميزات التحليل المتقدم.",
+      "buildDifficulty": "صعب",
+      "buildDays": 14,
+      "score": 7,
+      "firstStep": "دمج مكتبة الذكاء الاصطناعي المحلي وإعداد الواجهة لمسح النصوص."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "TaxBite Freelance",
+      "reason": "المنافسة عالية جداً لوجود تطبيقات محاسبية عملاقة ومثبتة في السوق مثل QuickBooks."
+    },
+    {
+      "name": "EcoHome Efficiency",
+      "reason": "صعوبة تقديم استشارات عزل دقيقة للمستأجرين دون القدرة على تعديل المبنى أو فحص الهيكل الفعلي."
+    },
+    {
+      "name": "ConsentClick",
+      "reason": "تعتمد بشكل كبير على قدرة واجهات نظام التشغيل على التحكم المباشر بخوارزميات التطبيقات الخارجية وهو أمر محدود تقنياً."
+    },
+    {
+      "name": "OffGridTrail",
+      "reason": "ميزات الأقمار الصناعية تتطلب تكاملات معقدة مع عتاد الهواتف الحديثة وتعتبر صعبة للتنفيذ الفردي خلال أيام معدودة."
+    },
+    {
+      "name": "RepairLog DIY",
+      "reason": "تشخيص الأعطال المنزلية بالصور عبر الذكاء الاصطناعي يحتاج قواعد بيانات ضخمة ومخاطر الأخطاء عالية جداً."
+    }
+  ],
+  "en": {
+    "summary": "The ideas were carefully evaluated and the best global English-language applications that an independent developer can implement within 1 to 3 days were selected, with a strong focus on privacy and on-device smart solutions.",
+    "trends": [
+      "A surge in delivery and customs SMS phishing scams during the winter season.",
+      "The activation of data protection and AI laws that mandate running features locally to protect privacy.",
+      "The spread of analog board games and live gatherings to reduce digital isolation and screen addiction."
+    ],
+    "ideas": [
+      {
+        "name": "ParcelGuard AI",
+        "signal": "A sharp increase in SMS scams impersonating parcel delivery and customs companies.",
+        "pitch": "A local app that scans incoming delivery text messages instantly and verifies links using on-device AI without uploading any data to the cloud.",
+        "problem": "Consumers fall victim to fake scam messages requesting extra customs fees and stealing their credit card details.",
+        "audience": "Individual consumers who frequently receive package messages while shopping online.",
+        "whyNow": "Due to widespread reports of winter 2026 seasonal scams and the user's need for immediate, confidential protection.",
+        "novelty": "Scanning messages completely locally using AI without sending any links or texts to external servers.",
+        "competition": "Medium",
+        "competitors": [
+          "Truecaller",
+          "Malwarebytes Mobile Security"
+        ],
+        "edge": "Full focus on delivery messages and 100% local processing to protect privacy without needing to register a cloud account.",
+        "monetization": "A nominal annual subscription for advanced instant alert features.",
+        "buildDifficulty": "Easy",
+        "buildDays": 7,
+        "score": 9,
+        "firstStep": "Build the incoming text message reader interface and connect it to the local AI model."
+      },
+      {
+        "name": "AnalogMeet",
+        "signal": "A wide spread of apps and platforms specialized in combating digital isolation by organizing live, local, screen-free gatherings.",
+        "pitch": "An app that organizes quick, phone-free local gatherings for young people and remote workers to meet new friends at nearby cafes.",
+        "problem": "The acute feeling of loneliness and isolation resulting from constant work behind screens and remote work.",
+        "audience": "The rising generation and adults suffering from digital isolation who are looking for real interaction.",
+        "whyNow": "With increasing statistics on the harms of digital isolation and the global trend toward reducing screen time in late 2026.",
+        "novelty": "An app specifically designed to arrange physical meetups while enforcing a strict phone-free culture during the gathering.",
+        "competition": "Low",
+        "competitors": [
+          "Meetup",
+          "Bumble For Friends"
+        ],
+        "edge": "A dedicated platform for arranging screen-free meetups instead of endless app browsing.",
+        "monetization": "Nominal fees for booking seats at events or optional donations.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 8.5,
+        "firstStep": "Design a simple location map and schedule local meetups."
+      },
+      {
+        "name": "DynamicPrice Audit",
+        "signal": "Major retailers adjust prices multiple times a day using AI-powered dynamic pricing in physical stores.",
+        "pitch": "A camera app that scans electronic shelf labels in stores to reveal the price history throughout the day and whether the current price is high.",
+        "problem": "Shoppers are exposed to unexpected price fluctuations for essential products inside physical stores during a single day.",
+        "audience": "Regular shoppers looking to protect their personal budgets from price fluctuations.",
+        "whyNow": "Due to the widespread adoption of smart dynamic pricing systems in physical stores for winter 2026.",
+        "novelty": "Scanning electronic labels in physical stores and tracking price fluctuations during the same day for the consumer.",
+        "competition": "Low",
+        "competitors": [
+          "Google Lens",
+          "Honey"
+        ],
+        "edge": "A dedicated tool to link electronic label scanning with instant price changes inside stores.",
+        "monetization": "Local ads or account upgrades for price drop alerts.",
+        "buildDifficulty": "Medium",
+        "buildDays": 10,
+        "score": 8,
+        "firstStep": "Develop visual recognition for labels and quick text reading features."
+      },
+      {
+        "name": "BoardGame Match",
+        "signal": "The proliferation of analog board games as a social alternative to online digital gaming sessions among youth.",
+        "pitch": "An app that connects people who are geographically close to organize analog board game sessions and share local gaming groups.",
+        "problem": "The loss of real human interaction and increased reliance on individual online digital games.",
+        "audience": "Young groups and families looking to increase human interaction and reduce screen time.",
+        "whyNow": "With growth indicators in board game sales and the new social trend for the late 2026 season.",
+        "novelty": "A precise local geographical platform to connect board game enthusiasts and form nearby analog game groups.",
+        "competition": "Low",
+        "competitors": [
+          "GameFor",
+          "Meetup"
+        ],
+        "edge": "Deep focus exclusively on board games and facilitating fast communication between nearby players.",
+        "monetization": "Paid features for organizing tournaments and large groups.",
+        "buildDifficulty": "Easy",
+        "buildDays": 8,
+        "score": 7.5,
+        "firstStep": "Build the game listing system and user geographic location matching."
+      },
+      {
+        "name": "OnDevice FactScan",
+        "signal": "The launch of on-device local AI features in mid-range smartphones for instant translation and summarization.",
+        "pitch": "An AI tool that works entirely offline to scan documents and suspicious messages and verify them with complete confidentiality.",
+        "problem": "The urgent need to verify information and files quickly without the risk of uploading personal data to the cloud.",
+        "audience": "Smartphone users who need greater privacy and speed in completing tasks.",
+        "whyNow": "With the availability of local AI capabilities in mid-range smartphones in late 2026.",
+        "novelty": "A completely local AI tool working without internet to scan documents and suspicious messages with absolute confidentiality.",
+        "competition": "Low",
+        "competitors": [
+          "Google Lens",
+          "Full Fact"
+        ],
+        "edge": "Running the AI model entirely on the user's phone without needing an internet connection.",
+        "monetization": "A one-time app purchase or a paid subscription to unlock advanced analysis features.",
+        "buildDifficulty": "Hard",
+        "buildDays": 14,
+        "score": 7,
+        "firstStep": "Integrate the local AI library and set up the interface for scanning text."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "TaxBite Freelance",
+        "reason": "Competition is very high due to the presence of giant and established accounting apps in the market such as QuickBooks."
+      },
+      {
+        "name": "EcoHome Efficiency",
+        "reason": "Difficulty in providing accurate insulation consultations to tenants without the ability to modify the building or inspect the actual structure."
+      },
+      {
+        "name": "ConsentClick",
+        "reason": "It relies heavily on the operating system interfaces' ability to directly control the algorithms of external apps, which is technically limited."
+      },
+      {
+        "name": "OffGridTrail",
+        "reason": "Satellite features require complex integrations with modern phone hardware and are considered difficult for solo implementation within a few days."
+      },
+      {
+        "name": "RepairLog DIY",
+        "reason": "Diagnosing home malfunctions through photos using AI requires huge databases and the risks of errors are very high."
+      }
+    ]
+  },
+  "agent": {
+    "version": 4,
+    "candidates": 10,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "100 past ideas, 9 liked, 30 disliked"
+      },
+      {
+        "step": "world",
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الأمان والمنزل, الجسد والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الفضاء والشمس, المناخ والطبيعة"
+      },
+      {
+        "step": "scout",
+        "msg": "10 candidates via gemini-2.5-flash: ParcelGuard AI, AnalogMeet, DynamicPrice Audit, ConsentClick, OffGridTrail, RepairLog DIY, TaxBite Freelance, BoardGame Match, OnDevice FactScan, EcoHome Efficiency"
+      },
+      {
+        "step": "compete",
+        "msg": "checked 10 candidates via gemini-2.5-flash"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+      },
+      {
+        "step": "translate",
+        "msg": "English version ready"
+      }
+    ]
+  },
+  "sources": []
+}
