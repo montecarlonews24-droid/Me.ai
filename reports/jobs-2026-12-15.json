@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T17:26:00.351Z",
+  "generatedAt": "2026-12-15T19:26:44.504Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -245,7 +245,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (251 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 87 skipped: not app/AI work, 42 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (237 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 40 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -253,7 +253,7 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 230 replies, 119 want a freelancer, 35 app/AI"
+        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 231 replies, 119 want a freelancer, 35 app/AI"
       },
       {
         "step": "verify",
@@ -261,7 +261,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 161264ch 30 links; HTTP 200 158636ch 27 links; HTTP 200 162778ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 67 projects on the lists, 0 sent (HTTP 200 160261ch 31 links; HTTP 200 154898ch 26 links; HTTP 200 163384ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -269,23 +269,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 28 (push 8, start 13, open 5, worker 2), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 10:27*start 10:53*pushz 11:53*startz 12:25*startz! 13:24*startz! 14:05*startz 14:40*startz 15:29*startz 15:59*startz 16:06*open 16:06*push 16:10*push 16:48*workerz 17:25*open 17:25*push 17:48*push 18:29*start 18:57*pushz 19:12*startz 19:15*open 19:15*worker 19:15*open 19:34*push 20:24*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 09:33 🟢 مشروع جديد على Freelancer || 12:25 🟡 طلب جديد على خمسات | 💼 1 فرص شغل جديدة || 13:24 🟡 طلب جديد على خمسات"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85734ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 86333ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -305,31 +297,47 @@
       },
       {
         "step": "linkedin",
-        "msg": "603 jobs from Gmail alerts (last 5 days)"
+        "msg": "595 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4494202538: HTTP 429"
+        "msg": "skipped (on-site): Mobile Software Developer - Android / iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
+        "msg": "skipped (closed): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501969073: HTTP 429"
+        "msg": "post 4450782978: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): React Native Mobile Developer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Amoha Recruitment Services LLC)): Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI/ML Engineer - Generative AI & LLM Applications"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4478371946: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "2 of 4 new LinkedIn jobs added"
+        "msg": "3 of 9 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -337,15 +345,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Engineer (Remote)"
+        "msg": "skipped (not an app or AI agent project): AI Scientific Software Engineer - Marie"
       },
       {
         "step": "filter",
-        "msg": "skipped (design only (not development)): Full Stack Software Designer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, iOS"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): مطور iOS لديه جهاز MacBook للتعديل على أكواد تطبيقات ونشرها"
+        "msg": "skipped (not an app or AI agent project): Mobile Product Engineer"
       },
       {
         "step": "filter",
