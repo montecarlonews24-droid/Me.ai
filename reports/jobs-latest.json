@@ -1,12 +1,12 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T09:25:33.968Z",
+  "generatedAt": "2026-12-15T11:25:38.414Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص Leads اليوم، ورفض معظمها بسبب عدم مطابقتها لشروط العمل عن بعد أو كونها مهام بيانات وإعلانات، مع قبول طلب رفع تطبيق على خمسات.",
-    "en": "Reviewed today's leads, rejecting most due to data entry, marketing, or location mismatch, while keeping a Google Play publishing request."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "رفع تطبيق على Google play",
@@ -31,7 +31,7 @@
       "proposal": "السلام عليكم، اطلعت على طلبك لرفع التطبيق على متجر Google Play وأنا مستعد لمساعدتك في إتمام هذه الخطوة ونشر التطبيق بنجاح. لقد قمت بنشر عدة تطبيقات بنفسي على المتجر، منها تطبيق Islam Rising وتطبيق Peace & Conflict 24. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل الحساب التجندسي لجوجل بلاي جاهز ومفعل حالياً؟",
       "prime": false,
       "foundAt": "2026-12-15T09:25:33.967Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "تغليف رابط منصة ويب جاهزة إلى تطبيق أندرويد (TWA) ورفعه على Google Play",
@@ -85,6 +85,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Looking for a female chat agent for my new dating app. Must be comfortable handling multiple profiles and having fun conversations",
+      "url": "https://www.freelancer.com/projects/chat-operation/Looking-for-female-chat-agent",
+      "reason": {
+        "ar": "الطلب عبارة عن وظيفة مشرفة دردشة لتطبيق مواعدة وليس مشروع تطوير تطبيق أندرويد أو ذكاء اصطناعي.",
+        "en": "The request is for a chat agent role for a dating app, not an Android app development or AI project."
+      }
+    },
+    {
+      "title": "رفع التطبيق علي متجر ابل",
+      "url": "https://khamsat.com/community/requests/802346-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B9%D9%84%D9%8A-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A7%D8%A8%D9%84",
+      "reason": {
+        "ar": "الطلب عبارة عن مساعدة في رفع تطبيق على متجر آبل فقط بدون أندرويد، ومو لا يقدم خدمات آبل المنفصلة.",
+        "en": "The request is only for publishing an app on the App Store without Android, and Moe does not offer standalone iOS services."
+      }
+    },
+    {
+      "title": "Agentic AI Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4502637455/",
+      "reason": {
+        "ar": "الليد يتطلب خبرة ومعرفة بأدوات مثل LangGraph و Deep Agents و LangSmith وشهادات محددة، وهي خارج نطاق عمل مو.",
+        "en": "The lead requires expertise in tools like LangGraph, Deep Agents, LangSmith, and specific certifications, which is outside Moe's scope."
+      }
+    },
     {
       "title": "Promote Reward Game App Worldwide",
       "url": "https://www.freelancer.com/projects/digital-marketing/Promote-Reward-Game-App-Worldwide",
@@ -161,7 +185,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -173,7 +197,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (278 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -189,15 +213,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 160900ch 31 links; HTTP 200 162208ch 28 links; HTTP 200 161836ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 70 projects on the lists, 0 sent (HTTP 200 161000ch 31 links; HTTP 200 162208ch 28 links; HTTP 200 162080ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "25 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -205,11 +229,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 84571ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 86508ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 7 skipped: not app/AI work)"
+        "msg": "11 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 7 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -225,51 +249,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "617 jobs from Gmail alerts (last 5 days)"
+        "msg": "622 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Unity Game Developer"
+        "msg": "post 4500300176: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Mobile Application Developer"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal Engineer - Frontend"
+        "msg": "skipped (on-site/hybrid): Resident AI Solutions Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Software Engineer | Remote"
+        "msg": "skipped (needs US work authorization): Mobile Application Developer Contractor"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500357864: HTTP 429"
+        "msg": "skipped (3+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer II, Social"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer / Kotlin / Jetpack Compose"
+        "msg": "skipped (title): Mobile Developer (Intermediate/Senior)"
       },
       {
         "step": "verify",
-        "msg": "2 of 10 new LinkedIn jobs added"
+        "msg": "4 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -277,27 +293,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Front End Developer"
+        "msg": "skipped (not in English or Arabic): Mid Full Stack Python/AI"
       },
       {
         "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): 5 Native-Speaker App Testers (EN/ES/TR/FR/AR) - 2h QA, $10/hr"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Machine Learning Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): iOS Developer | Freelance | Full Remote"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 4 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
