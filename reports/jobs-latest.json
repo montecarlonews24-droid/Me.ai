@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:26:49.589Z",
+  "generatedAt": "2026-12-16T12:31:56.095Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,38 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4503050264/",
+      "reason": {
+        "ar": "وظيفة بدوام كامل بمستوى متقدم (Senior) تتطلب خبرة تجارية واسعة وتنقل، وهي غير مناسبة.",
+        "en": "Full-time senior role requiring extensive commercial experience and not suitable for an independent maker."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4501130344/",
+      "reason": {
+        "ar": "وظيفة بدوام كامل بمستوى متقدم (Senior) في مجال أمن التطبيقات.",
+        "en": "Full-time senior Android engineer role focused on mobile security."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4432412027/",
+      "reason": {
+        "ar": "تنبيه وظيفة خلف تسجيل دخول بدون تفاصيل كافية عن العميل أو المشروع.",
+        "en": "Job alert behind a login without sufficient project details."
+      }
+    },
+    {
+      "title": "Software Developer Android",
+      "url": "https://www.linkedin.com/jobs/view/4501805062/",
+      "reason": {
+        "ar": "تنبيه وظيفة خلف تسجيل دخول بدون تفاصيل واضحة عن المشروع.",
+        "en": "Job alert behind a login without clear project details."
+      }
+    },
     {
       "title": "Mobile Application Developer",
       "url": "https://www.linkedin.com/jobs/view/4500790100/",
@@ -79,7 +111,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -91,7 +123,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (313 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work, 48 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (280 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +139,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 160436ch 31 links; HTTP 200 143704ch 23 links; HTTP 200 163531ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 161312ch 29 links; HTTP 200 143704ch 23 links; HTTP 200 163758ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -123,11 +155,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84836ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 86598ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 5 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 5 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -143,43 +175,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "564 jobs from Gmail alerts (last 5 days)"
+        "msg": "581 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Tech Lead Mobile iOS"
+        "msg": "skipped (5+ years required): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Darwin Recruitment)): React Native Engineer (DRWN)"
+        "msg": "post 4500777777: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Darwin Recruitment)): React Native Engineer (DRWN)"
+        "msg": "skipped (title): Front End Lead"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Junior Developer (AI/SI)"
+        "msg": "skipped (title): Frontend Lead Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Android Developer-Onshore"
+        "msg": "skipped (7+ years required): Front End Engineer – React Native & React.js"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500790100: HTTP 429"
+        "msg": "skipped (title): Principal Frontend Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501491393: HTTP 429"
+        "msg": "post 4491567318: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer II"
+        "msg": "skipped (on-site/hybrid): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (10+ years required): Kafka Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4432412027: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4502781982: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501805062: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
       },
       {
         "step": "linkedin",
@@ -187,7 +239,7 @@
       },
       {
         "step": "verify",
-        "msg": "2 of 9 new LinkedIn jobs added"
+        "msg": "16 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -195,19 +247,67 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Backend developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Product Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Analyst Programmer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Analyst Programmer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): IT Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer - Creative App"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer - Creative App"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Frontend Developer/angular and TypeScript"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Engineer - Full Stack"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer (Android & iOS)"
+      },
+      {
+        "step": "filter",
+        "msg": "12 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
