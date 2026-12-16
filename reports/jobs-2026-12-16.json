@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:27:22.049Z",
+  "generatedAt": "2026-12-16T05:28:46.647Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -67,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (198 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 105 skipped: not app/AI work, 56 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (216 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 92 skipped: not app/AI work, 51 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,7 +83,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 0 sent (HTTP 200 159837ch 31 links; HTTP 200 143702ch 23 links; HTTP 200 162935ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 159836ch 31 links; HTTP 200 143702ch 23 links; HTTP 200 162934ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -95,11 +95,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 14 (start 9, worker 1, open 3, push 1), longest gap 187 min, last less than an hour ago (open, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 21:24*startz! 21:24*worker 21:24*open 21:53*startz 22:26*startz 23:14*start 02:21*startz 04:33*startz 06:27*startz! 06:53*push 07:53*start 08:18*open 08:18*start 08:20*open"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 21:24 🟢 مشروع جديد على Freelancer || 06:27 🟡 طلب جديد على خمسات"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 1 sent (HTTP 200 84748ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85177ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -107,7 +115,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -119,43 +127,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "568 jobs from Gmail alerts (last 5 days)"
+        "msg": "563 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Australia: busy (429), stopping search this run"
+        "msg": "AI App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer, Kotlin Mobile Applications (Remote)"
+        "msg": "post 4501833201: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): iOS Mobile Developer"
+        "msg": "skipped (6+ years required): Product Builder, Learning & Operations"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
+        "msg": "skipped (6+ years required): Software Engineer, Android, Level 5"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Front-End Engineer"
+        "msg": "skipped (title): AI Engineer I, II, III, Senior"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): DÉVELOPPEUR / ANALYSTE-PROGRAMMEUR SHAREPOINT SENIOR"
+        "msg": "skipped (20+ years required): Gen AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior UI / UX Engineer"
+        "msg": "post 4501839572: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500770975: HTTP 429"
+        "msg": "post 4500740623: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4400798133: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full Stack Developer, AI-Native Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Artificial Intelligence Engineer - UAE National"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Engineer - Full Stack Development, AI-Native Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Artificial Intelligence Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Software Developer - SDS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer, Agentic Systems"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer (Mid Level)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal Forward Deployed Engineer"
       },
       {
         "step": "verify",
-        "msg": "5 of 11 new LinkedIn jobs added"
+        "msg": "6 of 18 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -163,31 +207,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Salesforce Developer (Integration Specialist)"
+        "msg": "skipped (not an app or AI agent project): AI-Utvecklare"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingénieur Full Stack/Ingénieure Full Stack"
+        "msg": "skipped (not in English or Arabic): (Junior) Software Developer (m/w/d)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android Confirmé (H/F)"
+        "msg": "skipped (not an app or AI agent project): (Junior) Software Developer (m/w/d)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer I - Mobile Apps"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Development Engineer I (Mobile)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4"
       },
       {
         "step": "filter",
-        "msg": "skipped (iOS-only): مطلوب رفع تطبيق على ابل ستور"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Seeking Co-Founders for App Platform"
+        "msg": "skipped (not an app or AI agent project): Product Engineer"
       },
       {
         "step": "filter",
@@ -195,11 +235,11 @@
       },
       {
         "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
