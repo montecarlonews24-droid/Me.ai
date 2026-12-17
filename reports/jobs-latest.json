@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T12:29:20.553Z",
+  "generatedAt": "2026-12-17T14:26:36.866Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "مطلوب 12 مختبرًا لتطبيق Google Play لمدة 14 يومًا",
+      "url": "https://khamsat.com/community/requests/802443-%D9%85%D8%B7%D9%84%D9%88%D8%A8-12-%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%D8%A7-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-google-play-%D9%84%D9%85%D8%AF%D8%A9-14-%D9%8A%D9%88%D9%85%D8%A7",
+      "reason": {
+        "ar": "هذا الطلب عبارة عن بحث عن مختبرين لتطبيق وليس طلب بناء تطبيق أو مشروع حقيقي.",
+        "en": "This request is for finding app testers, not a real app development project."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4502417534/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة في شيكاغو وليست مشروعاً مستقلاً أو عقداً عن بُعد بالأسلوب المطلوب.",
+        "en": "A full-time job for a company in Chicago, not a remote freelance or contract project."
+      }
+    },
     {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4501189026/",
@@ -175,7 +191,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -187,7 +203,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (295 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 103 skipped: not app/AI work, 24 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (328 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 66 skipped: not app/AI work, 31 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -199,11 +215,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "4 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 159758ch 29 links; HTTP 200 147826ch 25 links; HTTP 200 164521ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 159871ch 29 links; HTTP 200 147826ch 25 links; HTTP 200 164484ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -211,7 +227,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -219,15 +235,15 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84996ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85471ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -239,63 +255,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "583 jobs from Gmail alerts (last 5 days)"
+        "msg": "581 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502166509: HTTP 429"
+        "msg": "skipped (5+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502157052: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer - Full Stack"
+        "msg": "skipped (on-site/hybrid): Software Engineer - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Mobile Engineer III - React Native"
+        "msg": "skipped (on-site/hybrid): Software Engineer - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android & Flutter Developer"
+        "msg": "post 4502417534: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Front-End Developer – React / React Native"
+        "msg": "skipped (closed): iOS Developer (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502364529: HTTP 429"
+        "msg": "post 4494981722: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503429811: HTTP 429"
+        "msg": "skipped (recruitment agency (Elite HR Consultancy)): Generative AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Mobile Application Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Associate Agentic Systems Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer II, Generative AI"
+        "msg": "skipped (3+ years required): Artificial Intelligence Engineer"
       },
       {
         "step": "verify",
-        "msg": "10 of 18 new LinkedIn jobs added"
+        "msg": "3 of 10 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -303,31 +307,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Developer"
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (FDE) Specialist"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Technical Leader Mobile Android (F/H)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تهيئة تطبيق جاهز مطور عبر Replit ونشره على Apple App Store وGoogle Play"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Mobile Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AW"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AEM Developer"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid |"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Developer"
+        "msg": "skipped (not an app or AI agent project): Hand | Founding Systems Engineers | SYDNEY, AU (In-Person), potentially remote f"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Promote a Telegram card game - pay per active player"
+        "msg": "skipped (AI engineering (not an app)): Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-tim"
       },
       {
         "step": "filter",
@@ -335,15 +339,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 4 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
