@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T07:27:02.569Z",
-  "model": "",
+  "generatedAt": "2026-12-17T09:28:42.673Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -36,6 +36,14 @@
   ],
   "rejected": [
     {
+      "title": "Agentic AI Software Backend & Platform Developer",
+      "url": "https://www.linkedin.com/jobs/view/4502322986/",
+      "reason": {
+        "ar": "الوظيفة لشركة كبرى (Siemens) وتتطلب دواماً وليس مشروعاً مستقلاً أو عقداً حرّاً مناسباً.",
+        "en": "The role is a full-time position at a large corporation (Siemens) rather than a freelance or contract project."
+      }
+    },
+    {
       "title": "Mobile Engineer 4 - Android Applications",
       "url": "https://www.linkedin.com/jobs/view/4494646920/",
       "reason": {
@@ -63,7 +71,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -75,7 +83,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (226 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 38 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (246 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -87,27 +95,31 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 1 sent (HTTP 200 160347ch 29 links; HTTP 200 147825ch 25 links; HTTP 200 164850ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 160340ch 29 links; HTTP 200 147826ch 25 links; HTTP 200 164820ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "17 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "16 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 11 (start 9, worker 1, push 1), longest gap 192 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 02:04*start 05:16*startz 06:41*workerz 07:00*push 07:53*startz 08:33*startz 09:23*startz 09:53*startz 10:32*startz 11:21*startz 12:21*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85221ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85558ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -127,43 +139,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "574 jobs from Gmail alerts (last 5 days)"
+        "msg": "586 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "AI App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Junior Fullstack Developer"
+        "msg": "post 4502322986: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Native App Developer – AI Integration"
+        "msg": "post 4503420762: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501651202: HTTP 429"
+        "msg": "skipped (title): Senior iOS Developer (AI-Driven Development)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "skipped (title): Senior Mobile Developer, Part-Time Mobile Coding Tasks - Remote (United States)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (100% Remote - 6 months fixed contract)"
+        "msg": "skipped (recruitment agency (Talent)): GIS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "skipped (recruitment agency (Motion Recruitment)): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Rips (Mobile)"
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, AI Enablement - .NET, Angular"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Applied AI Engineer, Product (London)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501183949: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI (Senior) Developer (m/w/d)"
       },
       {
         "step": "verify",
-        "msg": "5 of 11 new LinkedIn jobs added"
+        "msg": "12 of 20 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -171,35 +199,71 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Engineer II"
+        "msg": "skipped (not an app or AI agent project): AI Native SW Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+        "msg": "skipped (not in English or Arabic): Ingénieur Développement Logiciel & IA H/F"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer (Full-Stack focussed)"
+        "msg": "skipped (not an app or AI agent project): Frontend Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): مطور تطبيقات الجوال Flutter Developer"
+        "msg": "skipped (not an app or AI agent project): Software Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Flutter Developer (m/w/d)"
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): انشاء تطبيق على ios وقوقل بلاي"
+        "msg": "skipped (not an app or AI agent project): AI Application Developer"
       },
       {
         "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Junior AI Platform Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): AI Specialist"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Forward Deployment Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Full Stack Developer – Agentic AI"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU — My team is loo"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (marketing/sales/content (not development)): Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $400"
+      },
+      {
+        "step": "filter",
+        "msg": "13 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 12: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
