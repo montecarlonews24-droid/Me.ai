@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T10:47:18.028Z",
+  "generatedAt": "2026-12-17T12:29:20.553Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,38 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4501189026/",
+      "reason": {
+        "ar": "هذه وظيفة عقد طويلة الأجل في الولايات المتحدة تتطلب مستوى Senior وتفرض شروط عمل محددة (W2) وليست مشروع مستقل.",
+        "en": "This is a senior-level US contract job requiring W2 terms, not an independent client project."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503429811/",
+      "reason": {
+        "ar": "مجرد تنبيه وظيفة بدون تفاصيل كافية لمشروع مستقل.",
+        "en": "Job alert listing without enough details for an independent project."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4502353794/",
+      "reason": {
+        "ar": "هذه وظيفة Senior Android Developer تتطلب دواما جزئيا حضوريا (يومين في الأسبوع) في البرتغال وليست عملا عن بعد بالكامل.",
+        "en": "This is a senior role requiring 2 days per week on-site in Portugal, not fully remote."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4502355960/",
+      "reason": {
+        "ar": "هذه وظيفة عقد داخل المملكة المتحدة تتطلب مستوى متقدما ومواصفات لا تتطابق مع عمل المستقلين.",
+        "en": "This is a UK-based contract job requiring senior-level modular architecture work, not an independent project."
+      }
+    },
     {
       "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
       "url": "https://news.ycombinator.com/item?id=50717119",
@@ -143,7 +175,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 9,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -155,7 +187,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (266 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 83 skipped: not app/AI work, 30 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (295 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 103 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -167,11 +199,11 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 160345ch 29 links; HTTP 200 147826ch 25 links; HTTP 200 164985ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 159758ch 29 links; HTTP 200 147826ch 25 links; HTTP 200 164521ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -187,7 +219,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85220ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84996ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -207,35 +239,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "584 jobs from Gmail alerts (last 5 days)"
+        "msg": "583 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (Jobgether)): Software Engineer III Java/Kotlin"
+        "msg": "post 4502166509: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503213911: HTTP 429"
+        "msg": "post 4502157052: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502310170: HTTP 429"
+        "msg": "skipped (5+ years required): Software Engineer - Full Stack"
       },
       {
         "step": "linkedin",
-        "msg": "post 4476474664: HTTP 429"
+        "msg": "skipped (3+ years required): Software Mobile Engineer III - React Native"
       },
       {
         "step": "linkedin",
-        "msg": "post 4476476640: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Android & Flutter Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (6+ years required): Front-End Developer – React / React Native"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4502364529: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4503429811: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Mobile Application Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Associate Agentic Systems Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer II, Generative AI"
       },
       {
         "step": "verify",
-        "msg": "6 of 7 new LinkedIn jobs added"
+        "msg": "10 of 18 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -243,19 +303,47 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Technical Leader Mobile Android (F/H)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AEM Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Promote a Telegram card game - pay per active player"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 9 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 9 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
