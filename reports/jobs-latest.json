@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T19:25:18.291Z",
+  "generatedAt": "2026-12-17T21:05:51.207Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Mobile Apps Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503718907/",
+      "reason": {
+        "ar": "الرابط عبارة عن صفحة بحث أو قائمة وظائف في موقع توظيف وليست طلب مشروع فردي حقيقي.",
+        "en": "The link is a job board or search result page, not a real direct project request."
+      }
+    },
     {
       "title": "احتاج محترف في استخدام تطبيق سكتش اب للمعماريين",
       "url": "https://khamsat.com/community/requests/802460-%D8%A7%D8%AD%D8%AA%D8%A7%D8%AC-%D9%85%D8%AD%D8%AA%D8%B1%D9%81-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B3%D9%83%D8%AA%D8%B4-%D8%A7%D8%A8-%D9%84%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D9%8A%D9%86",
@@ -227,7 +235,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 104 skipped: not app/AI work, 26 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (290 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 95 skipped: not app/AI work, 25 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -243,15 +251,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160518ch 29 links; HTTP 200 147822ch 25 links; HTTP 200 164145ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 1 sent (HTTP 200 160142ch 29 links; HTTP 200 144491ch 23 links; HTTP 200 164297ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -259,7 +267,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 84801ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85272ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -267,7 +275,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -279,27 +287,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "563 jobs from Gmail alerts (last 5 days)"
+        "msg": "581 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): SAP Developer (Full Stack)"
+        "msg": "post 4503775016: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer - Live Streaming Player (C++)"
+        "msg": "skipped (closed): iOS Engineer (Swift and Objective-C) (Remote)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503044711: HTTP 429"
+        "msg": "skipped (recruitment agency (TALENTMATE)): Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4502439445: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4501678634: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4503486227: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): SAP AI Engineer III"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (office days / must live nearby): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate AI Applications Engineer II"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (office days / must live nearby): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer (Mobile)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4503718907: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Software Development Engineer, FlyDelta Mobile"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur Mobile Senior (H/F)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Frontend Developer & Mobile Developers - Dorset"
       },
       {
         "step": "verify",
-        "msg": "2 of 4 new LinkedIn jobs added"
+        "msg": "11 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -307,15 +379,51 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (design only (not development)): UX Engineer"
+        "msg": "skipped (not an app or AI agent project): Junior AI Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Developer - Enterprise Software"
+        "msg": "skipped (not in English or Arabic): AI Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer ( H/F)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Full Stack AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): GenAI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Native Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (automation (not an app)): AI Automation Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Engineer, Product"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق جوال للتغذية الصحية للنساء (iOS و Android)"
+      },
+      {
+        "step": "filter",
+        "msg": "11 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -323,7 +431,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 22: active market americas, 0 prime leads"
+        "msg": "Amman hour 23: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
