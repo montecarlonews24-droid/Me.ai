@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:27:02.395Z",
+  "generatedAt": "2026-12-17T03:46:49.992Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -67,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (163 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 127 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (157 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 127 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -79,7 +79,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "4 new Hacker News posts added"
       },
       {
         "step": "mostaql",
@@ -95,7 +95,11 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (start 16, open 5, push 17, worker 2), longest gap 192 min, last less than an hour ago (worker, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 22:22*push 22:24*start 22:31*push 22:32*push 22:33*start 22:42*push 22:42*push 22:44*start 22:52*push 22:54*start 23:02*push 23:03*start 23:12*push 23:13*start 23:15*worker 23:21*push 23:23*start 23:31*push 23:33*start 23:35*open 00:20*pushz 02:04*start 05:16*startz 06:41*workerz"
       },
       {
         "step": "khamsat",
@@ -119,95 +123,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "588 jobs from Gmail alerts (last 5 days)"
+        "msg": "590 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Australia: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Motion Recruitment)): AI Engineer (Expression of Interest - 2027)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Change Recruitment)): Forward Deployed Engineer – Agentic AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (7+ years required): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer, Kotlin Mobile Applications (Remote)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Software Engineer, Software & Frameworks (Android Applications)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Android TV UI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer (Kotlin)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Androidutvecklare inom inlogging & säkerhet"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff/Senior Android Developer (all genders) – Digital Identity Wallet"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (TalenTown İnsan Kaynakları - İşe Alım Ajansı)): Mobil Uygulama Geliştirici"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior React Native Engineer (Mobile Engineer)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Charging Software Tech Sr. Specialist"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Analyste Développeur Senior Consultant | Développement mobile"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Analyst Developer"
+        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "5 of 25 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -215,27 +139,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobil Yazılım Geliştirme Müdürü / Ankara"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Coveo | Multiple roles | Canada, US | Full-time | Hybrid/Remote — At Coveo, we b"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Developer"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: re"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer – Android & Embedded Linux (C / Kotlin / Java)"
+        "msg": "skipped (sales/project-management/operations (not development)): *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Agentic Software Engineer (AI-native Product Builder)"
+        "msg": "skipped (automation (not an app)): Director Of Coders [doc.] - REMOTE (US/EU) - senior dev squad for web apps, MVPs"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Artificial Intelligence Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
