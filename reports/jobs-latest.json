@@ -1,14 +1,38 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:26:29.678Z",
+  "generatedAt": "2026-12-18T11:47:47.992Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الرابط المتاح وتبين أنه لفرصة عمل تتطلب تأشيرة إقامة وعمل تقليدي بدوام كامل في أبوظبي، وهذا يتعارض مع نموذج عمل مستقل، وتم رفضها.",
-    "en": "The available lead was reviewed and found to be a traditional full-time job requiring a visa sponsorship and on-site work in Abu Dhabi, which conflicts with Moe's remote freelance setup, so it was rejected."
+    "ar": "تم فحص Leads اليوم، وتبين أنها إما إعلانات فيديو لا تعلق بتطوير التطبيقات أو وظائف شركات كبرى تتطلب سنوات خبرة، لذلك تم رفضها جميعا.",
+    "en": "Today's leads were checked and found to be either video creation ads or enterprise job posts requiring years of experience, so all were rejected."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Premium App Explainer Video",
+      "url": "https://www.freelancer.com/projects/motion-graphics/Premium-App-Explainer-Video",
+      "reason": {
+        "ar": "هذا طلب لفيديو إعلاني (Explainer Video) وليس لبناء تطبيق أو برمجة.",
+        "en": "This is a request for an explainer video, not for building or coding an app."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503944347/",
+      "reason": {
+        "ar": "رابط توظيف لشركة إعلامية كبرى (ABC) ولا يدعم تفاصيل مشروع مستقل.",
+        "en": "Job listing for a major broadcaster (ABC), not a freelance or direct client project."
+      }
+    },
+    {
+      "title": "Applications Developer",
+      "url": "https://www.linkedin.com/jobs/view/4503787098/",
+      "reason": {
+        "ar": "وظيفة دوام كامل (Applications Developer) تتطلب خبرة مؤسسية وتكديس تقني (Java/Spring Boot/SQL Server) لا يناسب عملاً مستقلاً فردياً.",
+        "en": "Full-time employment role requiring enterprise stack experience and teamwork, not suitable for an independent maker."
+      }
+    },
     {
       "title": "Mobile Application Developer (Open to Visa sponsor)",
       "url": "https://www.linkedin.com/jobs/view/4503938643/",
@@ -101,7 +125,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -113,7 +137,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 92 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 93 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -121,7 +145,7 @@
       },
       {
         "step": "hn",
-        "msg": "36 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 234 replies, 119 want a freelancer, 36 app/AI"
+        "msg": "36 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 233 replies, 119 want a freelancer, 36 app/AI"
       },
       {
         "step": "verify",
@@ -141,7 +165,11 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 17 (start 9, push 7, open 1), longest gap 52 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 05:57*start 06:22*pushz 06:53*start 07:24*start 07:53*startz 07:56*open 07:56*start 08:44*pushz 09:34*pushz 10:03*pushz 10:34*startz 11:13*startz 11:43*pushz 12:28*startz 13:03*pushz 13:34*startz 14:26*pushz"
       },
       {
         "step": "khamsat",
@@ -165,27 +193,87 @@
       },
       {
         "step": "linkedin",
-        "msg": "570 jobs from Gmail alerts (last 5 days)"
+        "msg": "574 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Back End Developer"
+        "msg": "skipped (on-site): Java Developer - IT Enterprise Apps"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503938643: HTTP 429"
+        "msg": "post 4503944347: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Backend Software Engineer (Finance/Trading background preferred)"
+        "msg": "skipped (on-site/hybrid): Full stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): ForgeRock IAM & Java Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur Mobile Android Senior - Full Remote (F/H)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Native Mobile Developer - iOS or Android | Retail"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4502089671: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer (iOS / Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Flutter Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur Android Senior Kotlin / Jetpack Compose – Nantes"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer, Mobile SDK"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile SDK Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Qt/QML Software Engineer (C++) – IFE"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Operations – Core Java & iOS focus"
       },
       {
         "step": "verify",
-        "msg": "3 of 5 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -193,23 +281,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Application Developer"
+        "msg": "skipped (not an app or AI agent project): Software Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Device Configuration Persistence | Black hat Hackers only"
+        "msg": "skipped (not an app or AI agent project): Fullstack Software Engineer (Finance/Trading background preferred)"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur mobile H/F"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Frontend Developer & Mobile Developers - Dorset"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
@@ -217,7 +321,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
