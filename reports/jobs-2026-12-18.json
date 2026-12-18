@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T13:25:36.400Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-18T15:25:18.284Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الرابط المتاح وتبين أنه طلب لرفع كتب على جوجل بلاي وليس لبرمجة تطبيق أو تطوير مشروع.",
-    "en": "The reviewed lead is a request to upload books to Google Play rather than building an app or project."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -133,7 +133,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -145,7 +145,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (312 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (313 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 20 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -161,11 +161,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 160820ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165116ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 160452ch 29 links; HTTP 200 148379ch 24 links; HTTP 200 164761ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "11 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -177,7 +177,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84972ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85708ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -185,7 +185,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -197,47 +197,31 @@
       },
       {
         "step": "linkedin",
-        "msg": "570 jobs from Gmail alerts (last 5 days)"
+        "msg": "567 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Data Services Consultant (Machine Learning and AI Engineering)"
+        "msg": "post 4503787303: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Conversational AI developer | Bulgaria"
+        "msg": "skipped (closed): Software Engineer - Contract"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Forward Deployed AI Engineer"
+        "msg": "skipped (title): Senior Software Engineer - Contract"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4502095776: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Gen AI & Agentic LLM Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Flutter Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Flutter Developer (Part Time Remote)"
+        "msg": "skipped (title): Senior Software Engineer - Digital Products Development (Contractual Role)"
       },
       {
         "step": "verify",
-        "msg": "2 of 9 new LinkedIn jobs added"
+        "msg": "2 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -245,11 +229,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): GenAI Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Collaborator"
       },
       {
         "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Artificial Intelligence Consultant"
+        "msg": "skipped (not an app or AI agent project): Mobile Engineer 4"
       },
       {
         "step": "filter",
@@ -257,15 +241,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 16: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
