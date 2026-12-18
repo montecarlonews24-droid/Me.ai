@@ -1,40 +1,22 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T07:24:34.926Z",
+  "generatedAt": "2026-12-18T09:28:01.201Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 1 open leads from the last 3 days."
+    "ar": "تم فحص الرواسب المتاحة وتبين أن الوظيفة المعروضة تتطلب خبرة واسعة غير محددة أو غير مناسبة لملف موه.",
+    "en": "The available lead was reviewed and found to require extensive or unspecified experience not matching Moe's profile."
   },
   "fresh": 0,
-  "leads": [
-    {
-      "title": "رفع تطبيق على Google play",
-      "url": "https://khamsat.com/community/requests/802341-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B9%D9%84%D9%89-google-play",
-      "platform": "Khamsat",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "",
-      "fit": 8,
-      "why": {
-        "ar": "المشروع يطلب رفع تطبيق على متجر Google Play، وهو ما ضمن خدمات موه المباشرة.",
-        "en": "The project asks to publish an app on Google Play, which matches Moe's direct service."
-      },
-      "watch": {
-        "ar": "تأكد من جاهزية ملفات التطبيق (AAB/APK) وسياسات جوجل بلاي قبل البدء.",
-        "en": "Make sure app files (AAB/APK) and Google Play policies are ready before starting."
-      },
-      "proposal": "السلام عليكم، اطلعت على طلبك لرفع التطبيق على متجر Google Play وأنا مستعد لمساعدتك في إتمام هذه الخطوة ونشر التطبيق بنجاح. لقد قمت بنشر عدة تطبيقات بنفسي على المتجر، منها تطبيق Islam Rising وتطبيق Peace & Conflict 24. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل الحساب التجندسي لجوجل بلاي جاهز ومفعل حالياً؟",
-      "prime": false,
-      "foundAt": "2026-12-15T09:25:33.967Z",
-      "fresh": false
-    }
-  ],
+  "leads": [],
   "rejected": [
+    {
+      "title": "Android Engineer - 100% Remote",
+      "url": "https://www.linkedin.com/jobs/view/4503958207/",
+      "reason": {
+        "ar": "الوظيفة خلف تسجيل الدخول لـ LinkedIn ولا توجد تفاصيل كافية حول المتطلبات المحددة للمشروع لتقييمه بشكل صحيح.",
+        "en": "The job is behind a LinkedIn login and lacks sufficient specific project requirements to evaluate properly."
+      }
+    },
     {
       "title": "Tapelark | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tapelark.com — Tapelark is a desktop recorder for the Mac, Wi",
       "url": "https://news.ycombinator.com/item?id=50728576",
@@ -123,7 +105,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 81 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (331 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 22 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -135,15 +117,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 161131ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 164810ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 160773ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165587ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "12 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -155,11 +137,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84724ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85655ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "9 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -175,35 +157,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "583 jobs from Gmail alerts (last 5 days)"
+        "msg": "588 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Mobile/Kotlin"
+        "msg": "post 4503958207: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Mobile/Kotlin REMOTE"
+        "msg": "post 4498299162: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Software Engineer - Infrastructure"
+        "msg": "post 4502917319: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Software Engineer, Software & Frameworks (Android Applications)"
+        "msg": "post 4503744811: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Engineer, Software (Android)"
+        "msg": "skipped (on-site/hybrid): Freelance Android Engineer (f/m/d)"
       },
       {
         "step": "verify",
-        "msg": "0 of 5 new LinkedIn jobs added"
+        "msg": "5 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -211,7 +193,23 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer – AI Platform"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI and Python Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Native Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (automation (not an app)): Automation and AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -219,7 +217,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 12: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
