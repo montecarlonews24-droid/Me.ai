@@ -1,360 +1,326 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T15:36:45.112Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T21:36:59.460Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم أفكار اليوم بناءً على التغيرات العالمية مثل قوانين الإصلاح وحماية الأطفال واشتراكات الخدمات، مع التركيز على تطبيقات عالمية باللغة الإنجليزية تلبي معايير المطور المنفرد.",
+  "summary": "اليوم تم التركيز على استغلال التغيرات العالمية المتعلقة بقوانين حماية القاصرين، تضخم الاشتراكات المنزلية، وانتشار دورات التفكير النقدي، مع استبعاد التطبيقات الإقليمية أو ذات المنافسة المشبعة.",
   "trends": [
-    "تشديد القوانين العالمية لتقييد وصول الأطفال لمنصات التواصل الاجتماعي وتوفير آليات التحقق من الهوية.",
-    "تفعيل تشريعات الحق في الإصلاح وتوافر أدلة الصيانة وقطع الغيار للمستھلكين.",
-    "ارتفاع معدلات إلغاء الاشتراكات الرقمية والبحث عن بدائل اقتصادية ومجانية."
+    "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي لتقليص المحتوى الإدماني للقاصرين.",
+    "انتشار نموذج الاشتراكات المجمعة للخدمات لمواجهة التضخم الاقتصادي.",
+    "الإقبال المتزايد على دورات مهارات التفكير النقدي للتعامل مع محتوى الذكاء الاصطناعي."
   ],
   "world": {
     "signals": [
       {
-        "area": "القوانين والمجتمع",
-        "change": "بدء تطبيق قوانين جديدة تحظر أو تقيد استخدام الأطفال دون سن 16 عاماً لمنصات التواصل الاجتماعي.",
-        "who": "المراهقون والعائلات الذين يتوجب عليهم تقديم إثباتات هوية وتغيير طريقة تواصلهم الرقمي.",
-        "evidence": "دخول التشريع الأسترالي لحظر شبكات التواصل للأطفال حيز التنفيذ واستعداد دول أوروبية لإصدار قوانين مشابهة خلال 2025-2026."
+        "area": "القواعد والمجتمع",
+        "change": "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي بفرض قيود صارمة على خوارزميات إظهار المحتوى الإدماني للقاصرين.",
+        "who": "الأهالي والمراهقون ومنصات التواصل الاجتماعي، حيث تلتزم الشركات بتعطيل التمرير اللانهائي وتشغيل الحماية الافتراضية.",
+        "evidence": "توجيهات المفوضية الأوروبية لتنفيذ قانون الخدمات الرقمية ودخلت حيز التنفيذ الكامل مع نهاية 2026."
       },
       {
-        "area": "القوانين والمجتمع",
-        "change": "إلزام شركات التكنولوجيا بتوفير قطع الغيار ودلائل الصيانة بموجب تشريعات الحق في الإصلاح (Right to Repair).",
-        "who": "المستهلكون وأصحاب ورش الصيانة المستقلة الذين يستطيعون إصلاح هواتفهم وأجهزتهم بتكلفة أقل بدلاً من إجبارهم على الشراء.",
-        "evidence": "دخول اللائحة الأوروبية للإصلاح حيز التطبيق الفعلي في 2026 وإقرار قوانين مماثلة في عدة ولايات أمريكية."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تزايد ظاهرة إجهاد الاشتراكات (Subscription Fatigue) وقيام المستهلكين بإلغاء الخدمات الرقمية المتعددة.",
-        "who": "الأسر والأفراد الذين يعيدون تقييم ميزانياتهم الشهيرة ويتجهون إلى البدائل المجانية أو المدعومة بالإعلانات.",
-        "evidence": "تقارير 2025-2026 التي تظهر ارتفاع نسبة إلغاء اشتراكات البث والخدمات السحابية بنسبة تتجاوز 20% عالمياً."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تشديد سياسات العودة الإلزامية للمكاتب (Return-to-Office) لخمسة أيام أسبوعياً في الشركات الكبرى.",
-        "who": "الموظفون عن بُعد الذين يواجهون خيارات الانتقال للسكن قرب مقرات العمل أو البحث عن وظائف جديدة.",
-        "evidence": "قرارات شركات تكنولوجيا كبرى مثل أمازون وشركات مالية بتنفيذ سياسة العمل المكتبي الكامل بين 2025 و2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "انتشار خدمات الاتصال المباشر عبر الأقمار الصناعية (Direct-to-Cell) في الهواتف العادية بدون معدات إضافية.",
-        "who": "المسافرون وسكان المناطق النائية الذين يستطيعون إرسال رسائل وطوارئ حتى عند انقطاع شبكات المحمول.",
-        "evidence": "إطلاق شركات اتصالات عالمية بالتعاون مع Starlink وAST SpaceMobile لخدمات النصوص عبر الأقمار الصناعية في 2025-2026."
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "دمج معالجة الذكاء الاصطناعي المباشرة على الأجهزة (On-device AI) دون الحاجة لاتصال بالإنترنت.",
-        "who": "مستخدمو الهواتف الذكية الذين يحصلون على خصائص تحرير الصور والترجمة الفورية وحماية الخصوصية دون إرسال بياناتهم للسحابة.",
-        "evidence": "توسع نطاق Apple Intelligence وGemini Nano ليشمل الأجهزة الاقتصادية والمتوسطة في تحديثات 2025-2026."
-      },
-      {
-        "area": "السلامة والمنزل",
-        "change": "ارتفاع معدلات الاحتيال المالي باستخدام استنساخ الصوت بالذكاء الاصطناعي (AI Voice Cloning).",
-        "who": "كبار السن والأسر الذين يتلقون مكالمات وهمية تطلب أموالاً عاجلة بأصوات أقاربهم وتدفعهم لاستخدام 'كلمات سر عائلية'.",
-        "evidence": "تحذيرات هيئة الاتصالات الفيدرالية (FCC) وتقارير الأمن السيبراني التي سجلت ارتفاعاً بنسبة 300% في بلاغات الاحتيال الصوتي."
-      },
-      {
-        "area": "السلامة والمنزل",
-        "change": "ارتفاع أسعار تأمين المنازل أو الامتناع عن تغطية العقارات في المناطق المعرضة للمخاطر المناخية.",
-        "who": "أصحاب المنازل والمشترون الجدد الذين يواجهون ارتفاعاً كبيراً في تكاليف السكن الشاملة وصعوبة الحصول على قروض عقارية.",
-        "evidence": "انسحاب شركات تأمين كبرى في كاليفورنيا وفلوريدا وأجزاء من جنوب أوروبا خلال 2025-2026."
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "نمو اتجاه 'السياحة الهادئة' (Quiet Travel) والابتعاد التام عن الشاشات أثناء الإجازات.",
-        "who": "المسافرون الذين يبحثون عن التعافي من الإرهاق الرقمي بتفضيل الوجهات الطبيعية الخالية من التغطية والتكنولوجيا.",
-        "evidence": "ارتفاع حجوزات الفنادق والمنتجعات التي تحظر الشاشات بنسبة 35% في مؤشرات السفر لعام 2025-2026."
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "اعتماد الخواتم والأجهزة الذكية القابلة للارتداء للتحليل المستمر للنوم ومستويات الإجهاد البدني.",
-        "who": "الأفراد المهتمون بالصحة الوقائية وتعديل نمط حياتهم اليومي بناءً على بيانات المؤشرات الحيوية.",
-        "evidence": "تجاوز مبيعات الخواتم الذكية (مثل Oura وGalaxy Ring) حاجز 10 ملايين جهاز بحلول 2026."
+        "area": "القواعد والمجتمع",
+        "change": "فرض ولايات قضائية أمريكية عديدة قوانين جديدة للتحقق من العمر لمتصفحي الإنترنت ومنصات المحتوى الحساس.",
+        "who": "المستخدمون العاديون وأولياء الأمور، الذين باتوا مطالبين بإثبات الهوية الرقمية للوصول لبعض الخدمات.",
+        "evidence": "تشريعات حماية الأطفال على الإنترنت التي أقرتها ولايات أمريكية متعددة مؤخراً."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "تحول إعادة تدوير وتعديل الملابس (Upcycling) إلى هواية شعبية ومصدر دخل جانبي للشباب.",
-        "who": "جيل Z وصناع المحتوى الذين يتعلمون الخياطة والتصميم لتقليل الاستهلاك وتوفير مالي شخصي.",
-        "evidence": "نمو مستخدمي منصات إعادة بيع وتعديل الأزياء مثل Vinted وDepop وتضاعف محتوى التعديل اليدوي على شبكات الفيديو."
+        "change": "انتشار واسع لدورات مهارات التفكير النقدي في عصر الذكاء الاصطناعي بدلاً من البرمجة التقليدية.",
+        "who": "الطلاب وصناع المحتوى والمهنيون الساعون لتطوير مهارات التحقق من الحقائق.",
+        "evidence": "تقارير المنصة التعليمية كورسيرا وتزايد الإقبال بنسبة كبيرة على مساقات التحليل النقدي وكشف التزييف العميق."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "التوسع السريع لرياضات المضرب المجتمعية (البادل والبيكل بول) كنشاط تواصل اجتماعي رياضي.",
-        "who": "الأفراد من مختلف الأعمار الباحثون عن رياضة خفيفة ومكان للتعارف البديل عن اللقاءات التقليدية.",
-        "evidence": "افتتاح آلاف الملاعب الجديدة عالمياً وزيادة مبيعات أدوات البيكل بول والبادل بنسبة 40% في 2025-2026."
+        "change": "صعود منصات الألعاب التعاونية المحلية (Local Co-op) كوسيلة جديدة لتقليل العزلة الاجتماعية بين الأصدقاء.",
+        "who": "هواة الألعاب والعائلات التي تبحث عن تفاعل ترفيهي بعيداً عن الشاشات الفردية.",
+        "evidence": "إحصائيات المتاجر الرقمية مثل ستيم (Steam) لنمو نمط الألعاب الجماعية المنزلية."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع وتيرة عمليات الاحتيال الصوتي باستخدام الذكاء الاصطناعي وانتحال شخصيات الأقارب لطلب أموال طارئة.",
+        "who": "كبار السن والعائلات، الذين اضطروا لاستحداث كلمات مرور سرية عائلية للتحقق من الهوية.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية (مثل إف بي آي ويوروبول) من احتيال الاستنساخ الصوتي."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تزايد اعتماد أنظمة الطاقة الشمسية المنزلية والبطاريات الذكية بسبب تقلبات أسعار الطاقة العالمية.",
+        "who": "أصحاب المنازل الباحثون عن تقليل فواتير الكهرباء الشهرية وضمان استمرارية الإمدادات.",
+        "evidence": "تقارير أسواق الطاقة المنزلية وزيادة مبيعات وحدات التخزين المنزلي في شتاء 2026."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تطبيق سياسات 'التحرر من الهواتف' في المدارس وبعض الأماكن العامة للحد من تشتت الانتباه واضطرابات النوم.",
+        "who": "الطلاب وأولياء الأمور والموظفون في بيئات العمل التي تمنع الهواتف في اجتماعات الطاولة المستديرة.",
+        "evidence": "قرارات وزارات تعليم متعددة بحظر الهواتف نهائياً داخل أسوار المدارس."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تغير عادات اقتناء الحيوانات الأليفة مع انتشار شقق السكن الصغير، وزيادة الطلب على أنواع تتطلب رعاية أقل.",
+        "who": "سكان المدن والعائلات الصغيرة التي تعاني من ضيق الوقت والمساحة.",
+        "evidence": "إحصائيات جمعيات الرفق بالحيوان ومتاجر مستلزمات الحيوانات الأليفة."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "إلغاء أو تقليص الشركات الكبرى لسياسات العمل عن بُعد بشكل كامل، وفرض العودة للمكاتب 4-5 أيام أسبوعياً.",
+        "who": "الموظفون الذين انتقلوا للعيش في أرياف ومدن رخيصة وأصبحوا مضطرين لتغيير مساكنهم أو إعادة التفاوض.",
+        "evidence": "إعلانات شركات التكنولوجيا الكبرى (مثل أمازون وغيرها) عن إلغاء العمل المرن تماماً."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "انتشار نموذج الاشتراكات المجمعة (Bundle Subscriptions) للخدمات المنزلية والترفيهية لمواجهة التضخم.",
+        "who": "المستهلكون الذين يبحثون عن تقليص النفقات الشهرية المتفرقة عبر دمج الخدمات.",
+        "evidence": "تقارير قطاع التجارة الإلكترونية وشركات الاتصالات التي تقدم باقات شاملة."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "تفعيل ميزات المراسلة عبر الأقمار الصناعية المدمجة افتراضياً في الهواتف الذكية الجديدة لمناطق انقطاع الشبكة.",
+        "who": "المسافرون وعشاق الرحلات البرية وسكان المناطق النائية دون الحاجة لأجهزة إضافية.",
+        "evidence": "إطلاق جيل الهواتف الذكية الحديثة المدعومة بشريحة الاتصال الفضائي المباشر."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "اعتماد المساعدين الذكيين المحليين (On-device AI) لمعالجة البيانات الشخصية دون رفعها للسحابة لحماية الخصوصية.",
+        "who": "المستخدمون الحريصون على سرية بياناتهم الصحية والمصرفية على الهواتف.",
+        "evidence": "تحديثات أنظمة تشغيل الهواتف المحمولة وتوجه شركات التقنية لمعالجة الذكاء محلياً."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "وصول الدورة الشمسية 25 إلى ذروة نشاطها مما يؤدي لظهور الشفق القطبي في مناطق جنوبية غير معتادة.",
-        "who": "هواة تصوير الفلك وركاب الرحلات الجوية الشديدة الشمال، مع تأثيرات طفيفة ومؤقتة على نظم GPS.",
-        "evidence": "بيانات وكالة ناسا وNOAA المسجلة لمرور ذروة النشاط الشمسي (Solar Maximum) في 2025-2026."
+        "change": "رصد عواصف شمسية قوية تؤدي أحياناً لاضطرابات طفيفة في إشارات نظام تحديد الموقع العالمي (GPS) والاتصالات.",
+        "who": "السائقون ومستخدمو تطبيقات التوجيه والملاحون البحريون والجويون.",
+        "evidence": "تقارير مراكز الطقس الفضائي الوطنية عن الدورة الشمسية الحالية."
       },
       {
-        "area": "الأرض والمناخ",
-        "change": "التوسع في البث الإجباري لتنبيهات الطوارئ المناخية الفورية على جميع الهواتف المحمولة بدون تطبيقات.",
-        "who": "السكان في المناطق المعرضة للعواصف أو الفيضانات الذين يتلقون إنذارات صوتية ملزمة بالإخلاء قبل الحدث بساعات.",
-        "evidence": "تنفيذ المرحلة الأخيرة من مبادرة الأمم المتحدة 'الإنذار المبكر للجميع' المعتمدة في دول متعددة خلال 2025-2026."
+        "area": "المناخ والبيئة",
+        "change": "فرض مدن كبرى رسوماً مالية إضافية على مركبات الاحتراق الداخلي لدخول مراكز المدن (Zones à Faibles Émissions).",
+        "who": "أصحاب السيارات القديمة الذين يواجهون تكاليف إضافية أو يضطرون لتغيير وسائل التنقل.",
+        "evidence": "توسيع نطاق المناطق منخفضة الانبعاثات في العواصم الأوروبية."
       }
     ],
     "links": [
-      "العودة الإلزامية للمكاتب (المال والعمل) أدت إلى ارتفاع مستويات التوتر، مما دفع الناس نحو اتجاهات 'السياحة الهادئة' والاستثمار في خواتم تتبع النوم (الجسد والحياة اليومية).",
-      "تزايد احتيال الصوت الاصطناعي (السلامة والمنزل) ساهم في تسريع القوانين التي تفرض التحقق من الهوية وحظر الحسابات الوهمية على الأطفال (القوانين والمجتمع).",
-      "ارتفاع تكاليف المعيشة وإلغاء الاشتراكات الرقمية (المال والعمل) شجع على انتشار هوايات اقتصادية مثل تعديل الملابس وإعادة بيعها (التعلم والهوايات).",
-      "قوانين 'الحق في الإصلاح' (القوانين والمجتمع) تزامنت مع إدماج الذكاء الاصطناعي على الأجهزة محلياً (التكنولوجيا)، مما جعل إعادة استخدام الهواتف القديمة وتحديثها أمراً ممكناً وعملياً للمستخدمين."
+      "التحول نحو العمل المكتبي الإلزامي (المال والعمل) أدى إلى عودة الاختناقات المرورية وزيادة الاعتماد على تطبيقات التوجيه التي تتأثر أحياناً بالعواصف الشمسية (الفضاء والشمس).",
+      "قوانين تقييد الهواتف والقاصرين (القواعد والمجتمع) دفعت الأهالي والمراهقين للبحث عن هوايات وألعاب تعاونية منزلية جديدة (التعلم والهوايات).",
+      "انتشار عمليات الاحتيال الصوتي عبر الذكاء الاصطناعي (الأمان والمنزل) فرض على العائلات ابتكار كلمات سرية وطرق اتصال بديلة تحسباً لفقدان شبكات الاتصال التقليدية (التكنولوجيا).",
+      "ارتفاع تكاليف المعيشة وفواتير الطاقة (المال والعمل) دفع الكثيرين لتبني حلول الطاقة الشمسية المنزلية (الأمان والمنزل)."
     ]
   },
   "ideas": [
     {
-      "name": "OffGridLog",
-      "signal": "نمو اتجاه 'السياحة الهادئة' والابتعاد التام عن الشاشات أثناء الإجازات (الجسد والحياة اليومية).",
-      "pitch": "تطبيق يغلق تلقائياً التطبيقات المشتتة وينشئ 'دفتر يوميات تناظري' يعتمد على الكاميرا والنص فقط بدون إشعارات أو اتصال إنترنت أثناء السفر.",
-      "problem": "المسافرون الباحثون عن التعافي من الإرهاق الرقمي يفشلون غالباً في الاستمتاع بالإجازات بسبب إغراءات هواتفهم.",
-      "audience": "المحترفون المجهدون والمسافرون في أوروبا وأمريكا وأستراليا.",
-      "whyNow": "ارتفاع حجوزات المنتجعات التي تحظر الشاشات يبرز حاجة ماسة لأدوات تدعم الانفصال الرقمي الفعلي.",
-      "novelty": "دمج حظر المشتتات مع يوميات تناظرية محلية بالكامل تعتمد على الكاميرا والنص فقط.",
+      "name": "CritiqueQuest",
+      "signal": "انتشار واسع لدورات مهارات التفكير النقدي في عصر الذكاء الاصطناعي بدلاً من البرمجة التقليدية",
+      "pitch": "لعبة تفاعلية تعليمية على الهاتف تقدم سيناريوهات يومية لاختبار القدرة على كشف الأخبار المزيفة والتلاعب بالحقائق.",
+      "problem": "ملل المستخدمين من الطرق التقليدية لتعلم مهارات التحقق الرقمي والتفكير النقدي.",
+      "audience": "الشباب والطلاب الراغبون في تطوير وعيهم الرقمي بطريقة تفاعلية ومسلية.",
+      "whyNow": "لتزايد الاعتماد على المنصات التعليمية لتعلم مهارات كشف التزييف العميق.",
+      "novelty": "تقدم تحديات تفاعلية يومية ومستمرة على شكل لعبة مخصصة بالكامل لتطوير مهارات التفكير النقدي.",
       "competition": "منخفضة",
       "competitors": [
-        "Forest",
-        "Day One"
+        "Bad News Game",
+        "Harmony Square"
       ],
-      "edge": "العمل بدون إنترنت بالكامل مع حظر شامل للمشتتات وتوليد دفتر يوميات تناظري بصري.",
-      "monetization": "شراء لمرة واحدة لفتح قوالب اليوميات التناظرية المتقدمة.",
+      "edge": "لعبة تفاعلية تعليمية مستمرة تقدم سيناريوهات يومية متجددة كلياً على الهواتف المحمولة بدلاً من الويب.",
+      "monetization": "اشتراك شهري رمزى لفتح مستويات متقدمة وسيناريوهات مخصصة.",
       "buildDifficulty": "سهل",
-      "buildDays": 10,
+      "buildDays": 12,
       "score": 9,
-      "firstStep": "برمجة ميزة حظر الإشعارات والتطبيقات محلياً على أندرويد."
+      "firstStep": "تصميم محرك عرض السيناريوهات اليومية وقاعدة بيانات الأسئلة."
     },
     {
-      "name": "VoicePass Key",
-      "signal": "ارتفاع معدلات الاحتيال المالي باستخدام استنساخ الصوت بالذكاء الاصطناعي (السلامة والمنزل).",
-      "pitch": "تطبيق ينشئ 'كلمة سر صوتية' مشفرة ومحلية بالكامل، تتيح للعائلات التحقق من هويات بعضهم في المكالمات المفاجئة دون رفع بيانات للسحابة.",
-      "problem": "كبار السن والأسر مستهدفون بمكالمات وهمية تستنسخ أصوات أقاربهم لطلب أموال عاجلة.",
-      "audience": "العائلات وكبار السن وأقاربهم في الدول المتقدمة.",
-      "whyNow": "الارتفاع الهائل في بلاغات الاحتيال الصوتي (بنسبة 300%) يتطلب حماية فورية على مستوى الأجهزة.",
-      "novelty": "استخدام نبرات الصوت ومطابقتها محلياً دون إرسال أي صوت للسحابة.",
-      "competition": "منخفضة",
+      "name": "AuditBundle",
+      "signal": "انتشار نموذج الاشتراكات المجمعة (Bundle Subscriptions) للخدمات المنزلية والترفيهية لمواجهة التضخم",
+      "pitch": "أداة ذكية تقرأ إشعارات الحساب البنكي محلياً لتكشف الاشتراكات المضمنة غير المستخدمة ضمن باقات الخدمات المنزلية.",
+      "problem": "فقدان السيطرة على عدد كبير من الخدمات المدمجة التي يتم دفع ثمرتها دون الاستفادة الفعلية منها.",
+      "audience": "المستهلكون الساعون لتقليص النفقات الشهرية المتفرقة ودمج الفواتير.",
+      "whyNow": "لأن التضخم دفع الشركات لطرح باقات معقدة يصعب تتبع قيمتها الحقيقية للمستهلك.",
+      "novelty": "تعتمد كلياً على القراءة المحلية لإشعارات الحساب البنكي لكشف الخدمات المضمنة دون رفع أي بيانات للخارج.",
+      "competition": "متوسطة",
       "competitors": [
-        "1Password",
-        "Voiceit"
+        "Truebill (Rocket Money)",
+        "SubsCrab"
       ],
-      "edge": "مقارنة الصوت محلياً باستخدام الذكاء الاصطناعي على الجهاز دون أي تخزين سحابي.",
-      "monetization": "اشتراك سنوي عائلي رمزي.",
+      "edge": "قراءة إشعارات الحساب البنكي محلياً حصراً وكشف الخدمات المضمنة غير المستخدمة في باقات المنزل مع خصوصية تامة.",
+      "monetization": "نسخة مدفوعة لمرة واحدة أو اشتراك سنوي لمميزات التنبيه التلقائي.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
       "score": 8.5,
-      "firstStep": "اختبار نماذج معالجة الصوت المحلية (On-device AI) على أندرويد."
+      "firstStep": "تطوير نظام استقبال قراءة إشعارات التطبيقات البنكية محلياً على أندرويد."
     },
     {
-      "name": "TeenID Vault",
-      "signal": "بدء تطبيق قوانين جديدة تحظر أو تقيد استخدام الأطفال دون سن 16 عاماً لمنصات التواصل (القوانين والمجتمع).",
-      "pitch": "تطبيق محلي على الهاتف يخزن إثباتات العمر والوصول المشفر بأمان تام دون مشاركة البيانات الشخصية مع شبكات التواصل.",
-      "problem": "العائلات والمراهقون يواجهون متطلبات معقدة لتقديم إثباتات الهوية عند محاولة استخدام المنصات الرقمية المرخصة.",
-      "audience": "العائلات والمراهقون في أستراليا وأوروبا.",
-      "whyNow": "التشريعات الأسترالية والأوروبية الجديدة تفرض قيوداً وإثباتات عمر صارمة تدفع نحو حلول خصوصية محلية.",
-      "novelty": "تشفير محلي لإثبات العمر يعتمد على الصفر-معرفة (Zero-Knowledge) دون كشف الهوية الكاملة.",
+      "name": "CoopOffline",
+      "signal": "صعود منصات الألعاب التعاونية المحلية (Local Co-op) كوسيلة جديدة لتقليل العزلة الاجتماعية بين الأصدقاء",
+      "pitch": "تطبيق رفيق للجلسات المنزلية يقترح أنشطة وألعاب تعاونية خالية من الشاشات الفردية لإحياء التفاعل الاجتماعي.",
+      "problem": "سيطرة الأجهزة الذكية والألعاب الفردية على تجمعات الأصدقاء وتنامي الشعور بالعزلة.",
+      "audience": "مجموعات الأصدقاء والعائلات الباحثة عن تواصل ترفيهي واقعي وآمن.",
+      "whyNow": "استجابةً للنمو الملحوظ في رغبة الجمهور بالعودة للتفاعل البشري المباشر والمنزلي.",
+      "novelty": "يركز على إلغاء استخدام الشاشات الفردية أثناء التجمعات عبر توجيه ألعاب تعاونية واقعية.",
       "competition": "منخفضة",
       "competitors": [
-        "Apple Wallet",
-        "Persona"
+        "Heads Up!",
+        "Pinterest"
       ],
-      "edge": "تطبيق خاص مستقل يعمل على أندرويد لتقديم تأكيد العمر المشفر دون مشاركة تفاصيل الهوية.",
-      "monetization": "نسخة مدفوعة بميزات أمان إضافية للعائلات.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
+      "edge": "تطبيق رفيق يقترح ويدير أنشطة وألعاب تعاونية خالية تماماً من الشاشات الفردية لإحياء التفاعل الاجتماعي.",
+      "monetization": "شراء حزم ألعاب وجلسات إضافية داخل التطبيق.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
       "score": 8,
-      "firstStep": "بناء آلية التشفير المحلي للبيانات الشخصية."
+      "firstStep": "بناء واجهة مستخدم بسيطة لاقتراح الأنشطة وتصنيفها حسب عدد الأفراد."
     },
     {
-      "name": "UpcycleTag",
-      "signal": "تطور هواية إعادة تدوير وتعديل الملابس (Upcycling) كمصدر دخل واهتمام جيل Z (التعلم والهوايات).",
-      "pitch": "تطبيق يصور قطعة الملابس القديمة ويستخدم الذكاء الاصطناعي على الجهاز لاقتراح تصاميم وتوليد خطوات خياطة وتعديل واضحة مع تقدير سعر إعادة البيع.",
-      "problem": "الشباب المهتمون بإعادة تدوير الملابس يفتقرون لدليل مرئي تفصيلي وسريع لتحويل القطع القديمة إلى تصاميم عصرية قابلة للبيع.",
-      "audience": "جيل Z وهواة الأزياء المستدامة في أمريكا وأوروبا.",
-      "whyNow": "مع نمو أسواق إعادة بيع الملابس وارتفاع تكاليف المعيشة، يبحث الشباب عن مهارات يدوية اقتصادية.",
-      "novelty": "توليد خطوات خياطة مخصصة بالكامل بناءً على صورة القطعة القديمة وتقدير سعر السوق المستعمل.",
-      "competition": "متوسطة",
+      "name": "FactPrompt AI",
+      "signal": "انتشار واسع لدورات مهارات التفكير النقدي في عصر الذكاء الاصطناعي بدلاً من البرمجة التقليدية",
+      "pitch": "مساعد ذكاء اصطناعي على الجهاز يولد تحديات ومطالبات تحليلية يومية لتدريب المستخدمين على رصد التحيز الإعلامي.",
+      "problem": "افتقار المستخدمين العاديين للمهارات اللازمة لطرح الأسئلة الصحيحة عند التعامل مع مخرجات الذكاء الاصطناعي.",
+      "audience": "المهنيون والطلاب الساعون لتطوير مهارات التحقق من الحقائق والتحليل.",
+      "whyNow": "مع تصاعد التقارير التعليمية التي تؤكد الحاجة الملحة لمهارات التحليل البشري في مواجهة التزييف.",
+      "novelty": "يعمل بالكامل على الجهاز لتوليد تحديات تفكير نقدي مخصصة لمخرجات الذكاء الاصطناعي.",
+      "competition": "منخفضة",
       "competitors": [
-        "Pinterest",
-        "Seamwork"
+        "AllSides"
       ],
-      "edge": "استخدام الذكاء الاصطناعي المحلي لتحليل صورة الثوب وتقديم خطوات خياطة فورية مع تقييم السعر.",
-      "monetization": "مشتريات داخل التطبيق لفتح قوالب تصميم احترافية.",
+      "edge": "توليد تحديات يومية على الجهاز محلياً لتدريب المستخدم على رصد التحيز الإعلامي بشكل تفاعلي آمن.",
+      "monetization": "اشتراك شهري للميزات المتقدمة وتصدير تقارير التحليل.",
       "buildDifficulty": "متوسط",
       "buildDays": 15,
       "score": 7.5,
-      "firstStep": "تصميم واجهة التقاط صور الملابس وربطها بنموذج الذكاء الاصطناعي."
-    },
-    {
-      "name": "RepairGuide Local",
-      "signal": "إلزام شركات التكنولوجيا بتوفير قطع الغيار ودلائل الصيانة بموجب تشريعات الحق في الإصلاح (القوانين والمجتمع).",
-      "pitch": "تطبيق يقرأ الباركود أو صور الأجهزة المنزلية والإلكترونية ويجلب أدلة الإصلاح وقطع الغيار المعتمدة محلياً للمستخدمين.",
-      "problem": "المستهلكون لا يعرفون كيفية الاستفادة من قوانين الحق في الإصلاح الجديدة للحصول على قطع الغيار ودلائل الصيانة الصحيحة.",
-      "audience": "أصحاب الأجهزة المستهلكون وورش الإصلاح المستقلة في أوروبا وأمريكا.",
-      "whyNow": "دخول اللائحة الأوروبية للإصلاح والقوانين الأمريكية حيز التطبيق الفعلي يمنح المستهلكين حقوقاً جديدة تحتاج أدوات تفعيل.",
-      "novelty": "ربط فوري بين صورة الجهاز أو الباركود وبين دلائل الإصلاح الرسمية وقطع الغيار المتاحة قانونياً.",
-      "competition": "متوسطة",
-      "competitors": [
-        "iFixit",
-        "Google Lens"
-      ],
-      "edge": "مَسح سريع بالباركود يظهر خطوات الصيانة المعتمدة وقطع الغيار المتوفرة محلياً بموجب قوانين الإصلاح.",
-      "monetization": "عمولة إحالة من متاجر بيع قطع الغيار المعتمدة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
-      "score": 7,
-      "firstStep": "دمج مكتبة التعرف على الباركود وربطها بقواعد بيانات الصيانة."
+      "firstStep": "دمج نموذج ذكاء اصطناعي خفيف يعمل محلياً لتوليد الأسئلة."
     }
   ],
   "rejected": [
     {
-      "name": "SubDrop Pass",
-      "reason": "المنافسة قوية جداً في مجال إدارة الاشتراكات (مثل Rocket Money) وصعوبة جلب بيانات الاشتراكات بدقة بدون ربط بنكي معقد."
+      "name": "CritiqueLens",
+      "reason": "تشابه كبير مع فكرة CritiqueQuest التي تقدم نفس الهدف بطريقة تفاعلية أفضل."
     },
     {
-      "name": "CommuteWind",
-      "reason": "الفكرة مرتبطة ببيئات العمل والتوتر وتتطلب دمجاً معقداعات صحية متعددة ومستشعرات قد لا تكون دقيقة عبر الهاتف وحده."
+      "name": "BundleSplit",
+      "reason": "منافسة شديدة جداً من تطبيقات تقسيم المصاريف الشهيرة مثل Splitwise."
     },
     {
-      "name": "PickleSocial",
-      "reason": "توجد تطبيقات ضخمة جداً لتنظيم الأنشطة الرياضية والمحلية مثل Meetup وPlaytomic، مما يصعب التفوق الفردي."
+      "name": "FocusBrake",
+      "reason": "السوق مشبع بتطبيقات إدارة وقت الشاشة مثل Opal وForest."
     },
     {
-      "name": "RingStress Sync",
-      "reason": "تعتمد كلياً على تكامل مع برمجيات أجهزة خارجية محددة (مثل Oura وWhoop) وتطبيقاتها الرسمية تغطي هذه الوظيفة."
+      "name": "LocalCoop Hub",
+      "reason": "فكرة عامة ومكانه الطبيعي منصات الويب وليس تطبيق هاتف مخصص للمطور الفرد."
     },
     {
-      "name": "SolarAurora Watch",
-      "reason": "سوقها محدود جداً (هواة الفلك في مناطق معددة) وموسمي للغاية مرتبط بذروة الشمس فقط."
+      "name": "SafeScroll Kids",
+      "reason": "يتطلب صلاحيات معقدة للرقابة الأبوية يصعب تطويرها وصيانتها بمفردك في 3 أسابيع."
+    },
+    {
+      "name": "BundleShare AI",
+      "reason": "تقارب شديد مع فكرة AuditBundle التي تقدم حلاً أفضل لتتبع الاشتراكات المجمعة."
     }
   ],
   "en": {
-    "summary": "Today's ideas were evaluated based on global changes such as right-to-repair laws, child protection, and service subscriptions, focusing on global English-language apps that meet solo developer criteria.",
+    "summary": "Today, the focus was on exploiting global changes related to minor protection laws, household subscription inflation, and the spread of critical thinking courses, while excluding regional or heavily saturated competition applications.",
     "trends": [
-      "Tightening global regulations to restrict children's access to social media platforms and provide identity verification mechanisms.",
-      "Enactment of right-to-repair legislation and availability of maintenance guides and spare parts for consumers.",
-      "Rising rates of digital subscription cancellations and the search for economical and free alternatives."
+      "Implementation of the Digital Services Act (DSA) in the European Union to reduce addictive content for minors.",
+      "Spread of the bundled subscription model for services to counter economic inflation.",
+      "Increasing demand for critical thinking skills courses to deal with artificial intelligence content."
     ],
     "ideas": [
       {
-        "name": "OffGridLog",
-        "signal": "Growing trend of 'quiet travel' and completely staying away from screens during vacations (body and daily life).",
-        "pitch": "An app that automatically blocks distracting apps and creates an 'analog journal' relying only on camera and text without notifications or internet connection while traveling.",
-        "problem": "Travelers seeking recovery from digital burnout often fail to enjoy vacations due to phone temptations.",
-        "audience": "Stressed professionals and travelers in Europe, America, and Australia.",
-        "whyNow": "The surge in bookings for screen-free resorts highlights an urgent need for tools supporting actual digital detachment.",
-        "novelty": "Combining distraction blocking with a fully local analog journal relying solely on camera and text.",
+        "name": "CritiqueQuest",
+        "signal": "Widespread spread of critical thinking skills courses in the era of artificial intelligence instead of traditional programming",
+        "pitch": "An interactive educational mobile game featuring daily scenarios to test the ability to detect fake news and fact manipulation.",
+        "problem": "Users' boredom with traditional methods of learning digital verification and critical thinking skills.",
+        "audience": "Youth and students looking to develop their digital awareness in an interactive and entertaining way.",
+        "whyNow": "Due to the increasing reliance on educational platforms to learn deepfake detection skills.",
+        "novelty": "Offers ongoing daily interactive challenges in the form of a game entirely dedicated to developing critical thinking skills.",
         "competition": "Low",
         "competitors": [
-          "Forest",
-          "Day One"
+          "Bad News Game",
+          "Harmony Square"
         ],
-        "edge": "Working fully offline with comprehensive distraction blocking and generating a visual analog journal.",
-        "monetization": "One-time purchase to unlock advanced analog journal templates.",
+        "edge": "An ongoing interactive educational game offering completely renewed daily scenarios on mobile phones instead of the web.",
+        "monetization": "A nominal monthly subscription to unlock advanced levels and customized scenarios.",
         "buildDifficulty": "Easy",
-        "buildDays": 10,
+        "buildDays": 12,
         "score": 9,
-        "firstStep": "Programming local app and notification blocking features on Android."
+        "firstStep": "Design the daily scenario rendering engine and the question database."
       },
       {
-        "name": "VoicePass Key",
-        "signal": "Rise in financial fraud rates using AI voice cloning (safety and home).",
-        "pitch": "An app that creates an encrypted, fully local 'voice password', allowing families to verify each other's identities during unexpected calls without uploading data to the cloud.",
-        "problem": "The elderly and families are targeted by scam calls cloning relatives' voices to request urgent money.",
-        "audience": "Families, seniors, and their relatives in developed countries.",
-        "whyNow": "The massive surge in voice scam reports (by 300%) requires immediate device-level protection.",
-        "novelty": "Using voice tones and matching them locally without sending any audio to the cloud.",
-        "competition": "Low",
+        "name": "AuditBundle",
+        "signal": "The spread of the bundle subscriptions model for home and entertainment services to counter inflation",
+        "pitch": "A smart tool that locally reads bank account notifications to reveal unused embedded subscriptions within home service packages.",
+        "problem": "Loss of control over a large number of bundled services that are paid for without actual utilization.",
+        "audience": "Consumers looking to reduce scattered monthly expenses and consolidate bills.",
+        "whyNow": "Because inflation has pushed companies to introduce complex bundles whose real value is difficult for consumers to track.",
+        "novelty": "Relies entirely on local reading of bank account notifications to uncover bundled services without uploading any data externally.",
+        "competition": "Medium",
         "competitors": [
-          "1Password",
-          "Voiceit"
+          "Truebill (Rocket Money)",
+          "SubsCrab"
         ],
-        "edge": "Comparing voice locally using on-device AI without any cloud storage.",
-        "monetization": "Nominal annual family subscription.",
+        "edge": "Locally reading bank account notifications exclusively and uncovering unused bundled services in home packages with complete privacy.",
+        "monetization": "One-time paid version or annual subscription for automatic alert features.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
         "score": 8.5,
-        "firstStep": "Testing local voice processing models (On-device AI) on Android."
+        "firstStep": "Develop a reception system for reading banking app notifications locally on Android."
       },
       {
-        "name": "TeenID Vault",
-        "signal": "Implementation of new laws banning or restricting social media use for children under 16 (laws and society).",
-        "pitch": "A local mobile app that securely stores age verification and encrypted access without sharing personal data with social networks.",
-        "problem": "Families and teens face complex ID submission requirements when attempting to use licensed digital platforms.",
-        "audience": "Families and teenagers in Australia and Europe.",
-        "whyNow": "New Australian and European legislation enforces strict age verification restrictions, driving the demand for local privacy solutions.",
-        "novelty": "Local encryption for age verification based on Zero-Knowledge without revealing full identity.",
+        "name": "CoopOffline",
+        "signal": "The rise of local co-op gaming platforms as a new way to reduce social isolation among friends",
+        "pitch": "A home session companion app that suggests activities and cooperative games free of individual screens to revive social interaction.",
+        "problem": "The dominance of smart devices and solo games over friends' gatherings and the growing sense of isolation.",
+        "audience": "Groups of friends and families looking for realistic and safe entertainment communication.",
+        "whyNow": "In response to the noticeable growth in the public's desire to return to direct, in-home human interaction.",
+        "novelty": "Focuses on eliminating the use of individual screens during gatherings by directing realistic cooperative games.",
         "competition": "Low",
         "competitors": [
-          "Apple Wallet",
-          "Persona"
+          "Heads Up!",
+          "Pinterest"
         ],
-        "edge": "An independent private app for Android providing encrypted age confirmation without sharing identity details.",
-        "monetization": "Paid version with additional security features for families.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
+        "edge": "A companion app that suggests and manages activities and cooperative games completely free of individual screens to revive social interaction.",
+        "monetization": "In-app purchases of game packs and extra sessions.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
         "score": 8,
-        "firstStep": "Building the local encryption mechanism for personal data."
+        "firstStep": "Build a simple user interface to suggest activities and categorize them by the number of individuals."
       },
       {
-        "name": "UpcycleTag",
-        "signal": "Growth of clothing upcycling and tailoring as an income source and interest for Gen Z (learning and hobbies).",
-        "pitch": "An app that captures photos of old clothing and uses on-device AI to suggest designs, generate clear tailoring steps, and estimate resale prices.",
-        "problem": "Young people interested in clothing upcycling lack a fast, detailed visual guide to convert old items into trendy, sellable designs.",
-        "audience": "Gen Z and sustainable fashion enthusiasts in America and Europe.",
-        "whyNow": "With growing clothing resale markets and rising living costs, young people are seeking economical crafting skills.",
-        "novelty": "Generating fully customized sewing steps based on photos of old items and estimating secondhand market prices.",
-        "competition": "Medium",
+        "name": "FactPrompt AI",
+        "signal": "Widespread spread of critical thinking skills courses in the era of artificial intelligence instead of traditional programming",
+        "pitch": "An on-device artificial intelligence assistant that generates daily challenges and analytical prompts to train users to spot media bias.",
+        "problem": "Ordinary users lack the skills needed to ask the right questions when dealing with artificial intelligence outputs.",
+        "audience": "Professionals and students seeking to develop fact-checking and analysis skills.",
+        "whyNow": "With rising educational reports emphasizing the urgent need for human analysis skills in the face of falsification.",
+        "novelty": "Runs entirely on-device to generate critical thinking challenges tailored to artificial intelligence outputs.",
+        "competition": "Low",
         "competitors": [
-          "Pinterest",
-          "Seamwork"
+          "AllSides"
         ],
-        "edge": "Using local AI to analyze garment photos, provide instant sewing steps, and evaluate prices.",
-        "monetization": "In-app purchases to unlock professional design templates.",
+        "edge": "Generating daily challenges locally on-device to train the user to spot media bias in a safe, interactive way.",
+        "monetization": "Monthly subscription for advanced features and exporting analysis reports.",
         "buildDifficulty": "Medium",
         "buildDays": 15,
         "score": 7.5,
-        "firstStep": "Designing the clothing photo capture interface and connecting it to the AI model."
-      },
-      {
-        "name": "RepairGuide Local",
-        "signal": "Mandating tech companies to provide spare parts and repair guides under right-to-repair legislation (laws and society).",
-        "pitch": "An app that scans barcodes or photos of home appliances and electronics, retrieving repair manuals and locally authorized spare parts for users.",
-        "problem": "Consumers do not know how to leverage new right-to-repair laws to obtain correct spare parts and repair guides.",
-        "audience": "Appliance owners and independent repair shops in Europe and America.",
-        "whyNow": "The entry into force of European repair regulations and US laws grants consumers new rights that need activation tools.",
-        "novelty": "Instant linking between device photos/barcodes and official repair manuals along with legally available spare parts.",
-        "competition": "Medium",
-        "competitors": [
-          "iFixit",
-          "Google Lens"
-        ],
-        "edge": "Quick barcode scan displaying authorized maintenance steps and locally available spare parts under repair laws.",
-        "monetization": "Referral commissions from certified spare parts stores.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
-        "score": 7,
-        "firstStep": "Integrating a barcode recognition library and connecting it to maintenance databases."
+        "firstStep": "Integrate a lightweight AI model running locally to generate questions."
       }
     ],
     "rejected": [
       {
-        "name": "SubDrop Pass",
-        "reason": "Competition is very strong in subscription management (such as Rocket Money), and it is difficult to accurately fetch subscription data without complex bank integration."
+        "name": "CritiqueLens",
+        "reason": "High similarity to the CritiqueQuest idea which offers the same goal in a better interactive way."
       },
       {
-        "name": "CommuteWind",
-        "reason": "The idea is tied to work environments and stress, requiring complex integration with multiple health metrics and sensors that might not be accurate via phone alone."
+        "name": "BundleSplit",
+        "reason": "Very intense competition from popular monthly expense-splitting apps like Splitwise."
       },
       {
-        "name": "PickleSocial",
-        "reason": "Very large apps exist for organizing sports and local activities like Meetup and Playtomic, making individual success difficult."
+        "name": "FocusBrake",
+        "reason": "The market is saturated with screen time management apps like Opal and Forest."
       },
       {
-        "name": "RingStress Sync",
-        "reason": "Relies entirely on integration with specific external hardware software (such as Oura and Whoop), and their official apps already cover this functionality."
+        "name": "LocalCoop Hub",
+        "reason": "General idea and its natural place is web platforms rather than a dedicated mobile app for a solo developer."
       },
       {
-        "name": "SolarAurora Watch",
-        "reason": "Its market is very niche (astronomy enthusiasts in specific regions) and highly seasonal, tied only to solar peaks."
+        "name": "SafeScroll Kids",
+        "reason": "Requires complex parental control permissions that are difficult to develop and maintain alone in 3 weeks."
+      },
+      {
+        "name": "BundleShare AI",
+        "reason": "Very close to the AuditBundle idea which offers a better solution for tracking bundled subscriptions."
       }
     ]
   },
@@ -368,11 +334,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-3.5-flash: القوانين والمجتمع, المال والعمل, التكنولوجيا, السلامة والمنزل, الجسد والحياة اليومية, التعلم والهوايات, الفضاء والشمس, الأرض والمناخ"
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: القواعد والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, الفضاء والشمس, المناخ والبيئة"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: UpcycleTag, OffGridLog, SubDrop Pass, CommuteWind, VoicePass Key, PickleSocial, RepairGuide Local, TeenID Vault, RingStress Sync, SolarAurora Watch"
+        "msg": "10 candidates via gemini-2.5-flash: CritiqueLens, BundleSplit, FocusBrake, LocalCoop Hub, AuditBundle, FactPrompt AI, SafeScroll Kids, BundleShare AI, CritiqueQuest, CoopOffline"
       },
       {
         "step": "compete",
@@ -380,7 +346,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
       },
       {
         "step": "translate",
