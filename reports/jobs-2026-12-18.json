@@ -1,14 +1,22 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T09:28:01.201Z",
+  "generatedAt": "2026-12-18T11:26:29.678Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الرواسب المتاحة وتبين أن الوظيفة المعروضة تتطلب خبرة واسعة غير محددة أو غير مناسبة لملف موه.",
-    "en": "The available lead was reviewed and found to require extensive or unspecified experience not matching Moe's profile."
+    "ar": "تم فحص الرابط المتاح وتبين أنه لفرصة عمل تتطلب تأشيرة إقامة وعمل تقليدي بدوام كامل في أبوظبي، وهذا يتعارض مع نموذج عمل مستقل، وتم رفضها.",
+    "en": "The available lead was reviewed and found to be a traditional full-time job requiring a visa sponsorship and on-site work in Abu Dhabi, which conflicts with Moe's remote freelance setup, so it was rejected."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Mobile Application Developer (Open to Visa sponsor)",
+      "url": "https://www.linkedin.com/jobs/view/4503938643/",
+      "reason": {
+        "ar": "الفرصة تتطلب إقامة وتوظيف تقليدي بدوام كامل في أبوظبي وليس مشروعاً عن بعد.",
+        "en": "The lead requires visa sponsorship and a traditional full-time on-site/local job in Abu Dhabi, not a remote project."
+      }
+    },
     {
       "title": "Android Engineer - 100% Remote",
       "url": "https://www.linkedin.com/jobs/view/4503958207/",
@@ -105,7 +113,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (331 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 92 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -113,7 +121,7 @@
       },
       {
         "step": "hn",
-        "msg": "36 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 234 replies, 120 want a freelancer, 36 app/AI"
+        "msg": "36 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 234 replies, 119 want a freelancer, 36 app/AI"
       },
       {
         "step": "verify",
@@ -121,7 +129,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 160773ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165587ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 62 projects on the lists, 0 sent (HTTP 200 160773ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165288ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -137,11 +145,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85655ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85073ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -157,35 +165,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "588 jobs from Gmail alerts (last 5 days)"
+        "msg": "570 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503958207: HTTP 429"
+        "msg": "skipped (on-site): Back End Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4498299162: HTTP 429"
+        "msg": "post 4503938643: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502917319: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4503744811: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Freelance Android Engineer (f/m/d)"
+        "msg": "skipped (6+ years required): Backend Software Engineer (Finance/Trading background preferred)"
       },
       {
         "step": "verify",
-        "msg": "5 of 6 new LinkedIn jobs added"
+        "msg": "3 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -193,31 +193,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer – AI Platform"
+        "msg": "skipped (not an app or AI agent project): Java Application Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI and Python Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Native Software Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Device Configuration Persistence | Black hat Hackers only"
       },
       {
         "step": "filter",
-        "msg": "skipped (automation (not an app)): Automation and AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
