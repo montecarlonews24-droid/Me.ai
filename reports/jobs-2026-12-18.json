@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T23:27:26.406Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-18T00:12:26.825Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -79,7 +79,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -91,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (249 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 100 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (244 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 107 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +107,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161149ch 29 links; HTTP 200 144492ch 23 links; HTTP 200 164298ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 161154ch 29 links; HTTP 200 144492ch 23 links; HTTP 200 164299ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -119,27 +119,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 21, push 13, worker 2, open 4), longest gap 59 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 17:54*startz 18:00*worker 18:02*push 18:04*start 18:12*push 18:14*start 18:22*pushz 18:24*startz 18:31*open 18:32*open 19:01*push 19:27*worker 20:10*startz 20:53*start 21:12*open 21:13*start 21:13*push 21:15*open 21:48*startz 22:25*startz 23:17*startz 00:17*startz 00:56*startz 01:55*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 16:53 🟡 طلب جديد على خمسات"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85919ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85919ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
+        "msg": "9 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -151,83 +143,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "594 jobs from Gmail alerts (last 5 days)"
+        "msg": "591 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (mamgo | Talente 🔗 Jobs)): Software Engineer (m/w/d) Java Backend & Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4502434137: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4503757894: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Java Data Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Gen/Agentic AI Security Automation Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (closed): Backend Developer (Remote)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (closed): AI Engineer (Remote)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Back-End Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (closed): iOS AI Builder"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - AI Experiences"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior GenAI Application Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "6 of 21 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -235,11 +159,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Expression of Interest - Software Engineers/Developers - TSPV"
+        "msg": "skipped (iOS-only): مطلوب شخص يقدم خدمة رفع تقييم تطبيق على ابل ستور"
       },
       {
         "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Virtusan | Senior AI Engineer | REMOTE (EU) | Full-time — Virtusan is a device-a"
+        "msg": "skipped (not in English or Arabic): Sustaind | LegalTech | Bielefeld | Remote — AI agents with performance guarantee"
       },
       {
         "step": "filter",
@@ -247,15 +171,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 5 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 2: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
