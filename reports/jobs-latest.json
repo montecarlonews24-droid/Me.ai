@@ -1,14 +1,22 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:47:47.992Z",
+  "generatedAt": "2026-12-18T13:25:36.400Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص Leads اليوم، وتبين أنها إما إعلانات فيديو لا تعلق بتطوير التطبيقات أو وظائف شركات كبرى تتطلب سنوات خبرة، لذلك تم رفضها جميعا.",
-    "en": "Today's leads were checked and found to be either video creation ads or enterprise job posts requiring years of experience, so all were rejected."
+    "ar": "تم فحص الرابط المتاح وتبين أنه طلب لرفع كتب على جوجل بلاي وليس لبرمجة تطبيق أو تطوير مشروع.",
+    "en": "The reviewed lead is a request to upload books to Google Play rather than building an app or project."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "مطلوب خبير يرفع لي كتب على متجر جوجل بلاي",
+      "url": "https://khamsat.com/community/requests/802493-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B1%D9%81%D8%B9-%D9%84%D9%8A-%D9%83%D8%AA%D8%A8-%D8%B9%D9%84%D9%89-%D9%85%D8%AA%D8%AC%D8%B1-%D8%AC%D9%88%D8%AC%D9%84-%D8%A8%D9%84%D8%A7%D9%8A",
+      "reason": {
+        "ar": "الطلب يتعلق برفع كتب على متجر جوجل بلاي وليس برمجة تطبيق أو تطوير مشروع برمجي.",
+        "en": "The request is about uploading books to Google Play rather than building an app or software project."
+      }
+    },
     {
       "title": "Premium App Explainer Video",
       "url": "https://www.freelancer.com/projects/motion-graphics/Premium-App-Explainer-Video",
@@ -125,7 +133,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -137,7 +145,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 93 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (312 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 22 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -153,11 +161,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 62 projects on the lists, 0 sent (HTTP 200 160773ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165288ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 160820ch 29 links; HTTP 200 144493ch 23 links; HTTP 200 165116ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "12 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "11 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -165,27 +173,23 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 17 (start 9, push 7, open 1), longest gap 52 min, last less than an hour ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 05:57*start 06:22*pushz 06:53*start 07:24*start 07:53*startz 07:56*open 07:56*start 08:44*pushz 09:34*pushz 10:03*pushz 10:34*startz 11:13*startz 11:43*pushz 12:28*startz 13:03*pushz 13:34*startz 14:26*pushz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85073ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84972ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "8 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 1 skipped: over 15 offers, 14 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 2 skipped: over 15 offers, 14 skipped: older)"
       },
       {
         "step": "verify",
@@ -193,87 +197,47 @@
       },
       {
         "step": "linkedin",
-        "msg": "574 jobs from Gmail alerts (last 5 days)"
+        "msg": "570 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Java Developer - IT Enterprise Apps"
+        "msg": "skipped (3+ years required): Data Services Consultant (Machine Learning and AI Engineering)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503944347: HTTP 429"
+        "msg": "skipped (3+ years required): Conversational AI developer | Bulgaria"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full stack Engineer"
+        "msg": "skipped (5+ years required): Forward Deployed AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): ForgeRock IAM & Java Engineer"
+        "msg": "skipped (5+ years required): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
+        "msg": "post 4502095776: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Développeur Mobile Android Senior - Full Remote (F/H)"
+        "msg": "skipped (3+ years required): Gen AI & Agentic LLM Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Native Mobile Developer - iOS or Android | Retail"
+        "msg": "skipped (title): Senior Flutter Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4502089671: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (iOS / Android)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Flutter Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur Android Senior Kotlin / Jetpack Compose – Nantes"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer, Mobile SDK"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile SDK Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Qt/QML Software Engineer (C++) – IFE"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Operations – Core Java & iOS focus"
+        "msg": "skipped (5+ years required): Flutter Developer (Part Time Remote)"
       },
       {
         "step": "verify",
-        "msg": "9 of 25 new LinkedIn jobs added"
+        "msg": "2 of 9 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -281,47 +245,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer"
+        "msg": "skipped (not an app or AI agent project): GenAI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
+        "msg": "skipped (training/consulting (not a delivered app)): Artificial Intelligence Consultant"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Fullstack Software Engineer (Finance/Trading background preferred)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur mobile H/F"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Developer & Mobile Developers - Dorset"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 3 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
+        "msg": "Amman hour 16: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
