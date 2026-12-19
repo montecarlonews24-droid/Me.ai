@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:13:50.827Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-19T13:26:10.751Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص Leads اليوم، وتبين أن أحدها يتعلق بمنصة سلة وزد (إدخال بيانات وليس برمجة تطبيق)، والآخر مراجعة كود React وTypeScript، وكلاهما لا يتوافق مع ما يقدمه Moe.",
-    "en": "Today's leads were checked; one is for Salla and Zid data entry rather than app building, and the other is a React and TypeScript code review, neither of which match Moe's services."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -117,7 +117,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -129,7 +129,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (403 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 60 skipped: not app/AI work, 32 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (407 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 63 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -141,19 +141,19 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 162984ch 28 links; HTTP 200 147915ch 24 links; HTTP 200 164235ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 0 sent (HTTP 200 162727ch 28 links; HTTP 200 147915ch 24 links; HTTP 200 163806ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "3 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -161,7 +161,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84658ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85760ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -181,67 +181,71 @@
       },
       {
         "step": "linkedin",
-        "msg": "608 jobs from Gmail alerts (last 5 days)"
+        "msg": "605 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "44 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer"
+        "msg": "skipped (10+ years required): LLM Engineer — Post-Training (Remote - Turkey)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Feature Lead - Lead Android Engineer"
+        "msg": "skipped (recruitment agency (Hays)): AI Engineer (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
+        "msg": "skipped (title): Senior Engineer Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Android Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Application Developer / QA Automation Engineer / Software Tester"
+        "msg": "skipped (title): Sr Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Infotainment"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Android Framework/Core OS Software Engineer, Senior"
+        "msg": "skipped (title): Senior Mobile Product Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Product Engineer - Brand"
+        "msg": "skipped (title): Senior Software Development Engineer - Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
+        "msg": "skipped (title): Senior Software Engineer - iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Design Lead - Online Banking"
+        "msg": "skipped (title): AI-Driven 4G PHY SW Tech Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Software Engineer, Shared Frameworks - Creator Studio"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Product Manager, Mobile App"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, iOS, Google Photos"
       },
       {
         "step": "linkedin",
         "msg": "skipped (title): Senior Software Engineer"
       },
       {
-        "step": "linkedin",
-        "msg": "skipped (title): Technical Director"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
         "step": "verify",
-        "msg": "6 of 19 new LinkedIn jobs added"
+        "msg": "9 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -249,47 +253,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Product Specialist"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Mid-level Android Applikationsutvecklare"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Utvecklare inom mobila lösningar"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Develope"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Service Delivery Center- AI Analyst"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer, Spend"
+        "msg": "skipped (not in English or Arabic): AI Agents Expert (k/m)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Oracle Developer"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Oracle Application Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق مشغّل IPTV لأجهزة Android TV مع لوحة تحكم لإدارة السيرفرات والهوستات"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Developer - LLM Applications"
       },
       {
         "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق موبايل \"مع الله - Ma3Allah\" - بديل إسلامي لتطبيق TikTok"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (marketing/sales/content (not development)): Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling S"
+      },
+      {
+        "step": "filter",
+        "msg": "11 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
