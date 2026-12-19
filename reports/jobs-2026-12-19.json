@@ -1,14 +1,46 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T15:59:41.488Z",
-  "model": "",
+  "generatedAt": "2026-12-19T18:25:43.623Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص Leads اليوم، ووجدنا أن معظمها لا يناسب مهارات مو (فهي اختبارات، أو وظائف كبيرة تتطلب سنوات خبرة، أو تتضمن تقنيات لا يستخدمها).",
+    "en": "Reviewed today's leads and found they are mostly unsuitable (testing tasks, senior roles requiring years of experience, or using tech stacks outside Moe's scope)."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Test Quickmart Q SOKO Delivery",
+      "url": "https://www.freelancer.com/projects/mobile-app-testing/Test-Quickmart-SOKO-Delivery",
+      "reason": {
+        "ar": "مهمة اختبار تطبيق تتطلب شخصاً مقيماً في كينيا وإنشاء حساب، وليس بناء تطبيق.",
+        "en": "App testing task requiring someone based in Kenya and account creation, not building an app."
+      }
+    },
+    {
+      "title": "مهندس برمجيات ai",
+      "url": "https://mostaql.com/project/1299863",
+      "reason": {
+        "ar": "تعديلات على وكلاء ذكاء اصطناعي وربطهم بمنصات سلة وميتا وأتمتة، وهذا خارج نطاق تطبيقات الأندرويد والوكلاء بأسلوب Me.ai الخاص بمو.",
+        "en": "AI agent adjustments and integration with Salla and Meta, which is outside Moe's app and agent scope."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4504354732/",
+      "reason": {
+        "ar": "وظيفة دوام كامل (Full-time) بمستوى مرتبطة بشركة كبرى وبراتب سنوي أمريكي وبمستوى خبرة مشارك في بيئة هندسية واسعة.",
+        "en": "Full-time US role at Sephora requiring professional Kotlin engineering experience in a large corporate setup."
+      }
+    },
+    {
+      "title": "Junior Kotlin / Java Software Engineer - Clearing & Settlement (m/f/x)",
+      "url": "https://www.linkedin.com/jobs/view/4486703608/",
+      "reason": {
+        "ar": "وظيفة دوام كامل بمستوى Mid-Senior في ميونخ بألمانيا، تتطلب Java و Spring Boot وتطوير خدمات بنكية وخلفية سحابية على AWS، وهي وظيفة شركة وليست مشروعاً مستقلاً.",
+        "en": "Mid-senior full-time role in Munich requiring Java, Spring Boot, and AWS cloud infrastructure for banking services."
+      }
+    },
     {
       "title": "بناء MVP لتطبيق ويب",
       "url": "https://mostaql.com/project/1299844",
@@ -133,7 +165,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -145,7 +177,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (405 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 57 skipped: not app/AI work, 41 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (387 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 69 skipped: not app/AI work, 33 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -161,7 +193,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 1 sent (HTTP 200 162118ch 28 links; HTTP 200 151635ch 25 links; HTTP 200 165155ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 162269ch 28 links; HTTP 200 154606ch 27 links; HTTP 200 165768ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -169,19 +201,15 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 17 (start 14, push 3), longest gap 60 min, last less than an hour ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 07:18*start 08:17*start 08:47*start 09:27*start 10:07*start 10:46*push 11:46*startz 12:35*startz 13:24*startz 14:13*startz 15:03*startz 15:33*startz 16:24*startz 16:42*push 17:12*start 17:51*start 18:28*pushz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84692ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84381ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -201,35 +229,47 @@
       },
       {
         "step": "linkedin",
-        "msg": "585 jobs from Gmail alerts (last 5 days)"
+        "msg": "581 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (closed): IOS Developer - Tech"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer (Founding)"
+        "msg": "skipped (title): Senior Frontend Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Dotnet Developer"
+        "msg": "skipped (title): Staff Android Software Engineer, Consumer Monetization"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer (AI)"
+        "msg": "skipped (title): Senior Android Engineer, Point-of-Sale"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer - AI / Conversational Systems"
+        "msg": "skipped (title): Senior JAVA Software Engineer, Ads"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Developer – Capital Markets"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java/Kotlin Developer (Subscriptions)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Java/Kotlin Developer (Subscriptions)"
       },
       {
         "step": "verify",
-        "msg": "2 of 7 new LinkedIn jobs added"
+        "msg": "7 of 15 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -237,19 +277,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer"
+        "msg": "skipped (not an app or AI agent project): Java Software Engineer III"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur.euse Salesforce sénior"
+        "msg": "skipped (not an app or AI agent project): Associate Forward Deployed Engineer - London"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer II - Associate - Applied AI/ML, Python, Cloud"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Associate Forward Deployed Engineer - Geneva"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Developer – AI Reporting & Insights"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
