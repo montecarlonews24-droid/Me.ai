@@ -1,14 +1,30 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T13:26:10.751Z",
-  "model": "",
+  "generatedAt": "2026-12-19T15:25:56.947Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص Leads اليوم، وتم رفض إعلان لينكد إن لأنه يطلب دوراً هندسياً متقدماً بخبرة واسعة ومكدس تقني لا يناسب عمل موه الفردي، وتم رفض مشروع مستقل لأنه يطلب تسجيل برق الهاتف وخادم لإدارة ختم القرآن وتوزيع الأرباع وهو يتجاوز نطاق التطبيقات البسيطة المسموح بها.",
+    "en": "Today's leads were checked; the LinkedIn job was rejected for requiring senior-level experience and an advanced tech stack, and the Mostaql project was rejected because its backend and phone authentication requirements exceed Moe's simple app scope."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "بناء MVP لتطبيق ويب",
+      "url": "https://mostaql.com/project/1299844",
+      "reason": {
+        "ar": "المشروع يتطلب نظام خلفية (Backend) معقد لإدارة وتوزيع الأرباع عبر خادم والتحقق برقم الهاتف، وهو يتجاوز نطاق بناء تطبيقات أندرويد بسيطة أو واجهات معتمدة على فايبربيس.",
+        "en": "The project requires a complex backend for quarter distribution and server management with phone authentication, which exceeds simple Android app development."
+      }
+    },
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4504133594/",
+      "reason": {
+        "ar": "الوظيفة تتطلب مستوى خبرة متقدماً (Mid-Senior) ومكدس تقني معقد لا يتوافق مع أسلوب العمل الفردي لموه.",
+        "en": "The job requires a mid-senior level with an advanced tech stack that does not match Moe's solo workflow."
+      }
+    },
     {
       "title": "مساعد إداري في منصة شركاء سلة وشركاء زد لتعبئة بيانات تطبيقات وعمل اجتماعات ومتابعة قبولها",
       "url": "https://mostaql.com/project/1289524",
@@ -117,7 +133,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -129,7 +145,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (407 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 63 skipped: not app/AI work, 24 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (411 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -141,15 +157,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 0 sent (HTTP 200 162727ch 28 links; HTTP 200 147915ch 24 links; HTTP 200 163806ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 1 sent (HTTP 200 162118ch 28 links; HTTP 200 151635ch 25 links; HTTP 200 165155ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "15 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -161,11 +177,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85760ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84692ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -181,31 +197,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "605 jobs from Gmail alerts (last 5 days)"
+        "msg": "595 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "44 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): LLM Engineer — Post-Training (Remote - Turkey)"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer (Mobile Applications)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Hays)): AI Engineer (m/f/d)"
+        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Engineer Mobile"
+        "msg": "skipped (title): Senior Software Engineer, Mobile (React Native)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Application Developer - Dot NET MAUI - iOS - Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer with React Native - Tieto Tech Consulting (m/f/d)"
       },
       {
         "step": "linkedin",
@@ -213,39 +237,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Product Engineer"
+        "msg": "skipped (5+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Development Engineer - Mobile"
+        "msg": "skipped (title): Senior Full-Stack Software Engineer, (Forward deployed), GPS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - iOS"
+        "msg": "skipped (on-site/hybrid): Application Developer-SAP ABAP HANA"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): AI-Driven 4G PHY SW Tech Lead"
+        "msg": "skipped (title): Tech Lead (Hands-on) - Full Stack"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer, Shared Frameworks - Creator Studio"
+        "msg": "skipped (title): MS DYNAMICS 365 CRM - Technical Lead"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Product Manager, Mobile App"
+        "msg": "skipped (title): Senior Full Stack Software Engineer (.NET & React/Next.js)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, iOS, Google Photos"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (title): Senior MERN Cloud Full Stack Developer - Openshift"
       },
       {
         "step": "verify",
-        "msg": "9 of 23 new LinkedIn jobs added"
+        "msg": "3 of 18 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -253,55 +273,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Product Specialist"
+        "msg": "skipped (not in English or Arabic): Nativeutvikler"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Utvecklare inom mobila lösningar"
+        "msg": "skipped (not an app or AI agent project): IT Graduate Programme - Emiratisation"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Service Delivery Center- AI Analyst"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Agents Expert (k/m)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Developer - LLM Applications"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق موبايل \"مع الله - Ma3Allah\" - بديل إسلامي لتطبيق TikTok"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling S"
-      },
-      {
-        "step": "filter",
-        "msg": "11 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 18: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
