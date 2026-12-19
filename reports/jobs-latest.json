@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T07:24:30.837Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-19T09:26:58.765Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص Lead واحد وتبين أنه يتطلب ربط منصة تجارة إلكترونية بشركات توصيل عبر API، وهو خارج نطاق عمل موء الذي يركز على بناء التطبيقات والميزات الذكية وليس خدمات الربط البرمجية المعتمدة على الـ APIs الخارجية فقط.",
-    "en": "One lead was checked and found to require e-commerce delivery API integrations, which is outside Moe's scope of building apps and AI features."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -101,7 +101,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -113,7 +113,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 94 skipped: not app/AI work, 38 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (352 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 34 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -125,35 +125,35 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 1 sent (HTTP 200 162454ch 29 links; HTTP 200 147915ch 24 links; HTTP 200 165456ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162432ch 29 links; HTTP 200 147916ch 24 links; HTTP 200 164893ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "11 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 12 (start 11, worker 1), longest gap 137 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 12 (start 10, worker 1, push 1), longest gap 137 min, last 1 hours ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 22:53*start 00:08*start 00:52*startz 03:09*startz 04:20*workerz 05:59*startz 06:48*startz 07:18*start 08:17*start 08:47*start 09:27*start 10:07*start"
+        "msg": "times (Amman): 00:52*startz 03:09*startz 04:20*workerz 05:59*startz 06:48*startz 07:18*start 08:17*start 08:47*start 09:27*start 10:07*start 10:46*push 11:46*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85319ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85114ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -169,19 +169,71 @@
       },
       {
         "step": "linkedin",
-        "msg": "615 jobs from Gmail alerts (last 5 days)"
+        "msg": "606 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
+        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
+        "msg": "skipped (5+ years required): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Android Tactical Assault Kit Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Android Tactical Assault Kit Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Android Engineer (Founding)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Android Full-stack AI Engineer - Remote (Europe)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (mamgo | Talente 🔗 Jobs)): Software Engineer (m/w/d) Java Backend & Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Computer Vision Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Software Engineer – Java (Contract)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Java Integration/API Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Java Full Stack Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Developer, Google Chat Client-Side Encryption"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Salesforce CRM Solutions Designer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Multiple Senior Full-stack .NET and C# AI Engineers"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Web Developer AEM"
       },
       {
         "step": "verify",
-        "msg": "1 of 2 new LinkedIn jobs added"
+        "msg": "5 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -189,27 +241,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Web Developer"
+        "msg": "skipped (not in English or Arabic): Yazılım Geliştirici"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): App Nativa iOS y Android"
+        "msg": "skipped (design only (not development)): Freelance Denim Technical Designer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Android Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack E"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
