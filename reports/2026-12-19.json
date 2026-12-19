@@ -1,348 +1,354 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T14:39:44.471Z",
+  "generatedAt": "2026-12-19T20:53:22.527Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار المعروضة بناءً على معايير المطور الفرد (موع)، وتم اختيار الأفكار العالمية باللغة الإنجليزية التي تتوافق مع التغيرات التقنية الحديثة لعام 2026 وتجنب الأسواق المشبعة أو المحلية.",
+  "summary": "تم تقييم أفكار اليوم بدقة بناءً على رغبات موه العالمية (لغة إنجليزية، عالمية، أندرويد فقط، قابلة للبناء خلال 1-3 أسابيع)، مع استبعاد التطبيقات الإقليمية أو المشبعة بشكل كبير، والتركيز على الفجوات الحقيقية المستوحاة من التغيرات العالمية لعام 2026.",
   "trends": [
-    "نمو استخدام معالجات الهواتف المزودة بوحدات عصبية لتشغيل الذكاء الاصطناعي محلياً وبشكل آمن تماماً.",
-    "انتشار احصائيات التصيد الاحتيالي المعتمد على استنساخ الأصوات بالذكاء الاصطناعي لاستهداف العائلات.",
-    "توسع تشريعات حماية المستهلك عالمياً لتسهيل إلغاء الاشتراكات الرقمية وتدقيق الخصوصية."
+    "انتشار موجات الاحتيال عبر الصوت المزيف (Deepfake Voice) مما يستدعي أدوات تحقق عائلية محلية وآمنة.",
+    "نمو مذهل في أدوات توليد الألعاب المستقلة المدعومة بالذكاء الاصطناعي على الهواتف الذكية للأفراد.",
+    "تفعيل تقنيات الذكاء الاصطناعي محلياً على الأجهزة (On-device AI) لحماية البيانات الشخصية تماماً."
   ],
   "world": {
     "signals": [
       {
         "area": "التعلم والهوايات",
-        "change": "ارتفاع الإقبال على منصات صناعة المحتوى التعليمي التفاعلي المصغر عبر منصات الفيديو القصيرة",
-        "who": "صناع المحتوى والهواة الذين يتعلمون مهارات سريعة مثل الطهي والبرمجة والتصميم",
-        "evidence": "تقرير صناعة المحتوى الرقمي أواخر 2026 يظهر تحول 40% من المستخدمين نحو التعلم الميكرويي"
+        "change": "ارتفاع الإقبال على أدوات الذكاء الاصطناعي التوليدي لإنشاء الألعاب المستقلة (Indie Games) من قبل الهواة وصنّاع المحتوى دون الحاجة لخبرة برمجية عميقة.",
+        "who": "هواة تطوير الألعاب وصنّاع المحتوى الرقمي، حيث يمكنهم تحويل أفكارهم إلى ألعاب مصغرة بسرعة وتجربتها عبر منصات البث.",
+        "evidence": "تقارير منصات تطوير الألعاب المستقلة في أواخر 2026 حول نمو أدوات المساعدة البرمجية."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "نمو كبير في المجتمعات الرقمية المحلية لتبادل نباتات الزينة والزراعة المنزلية المستدامة",
-        "who": "هواة البستنة المنزلية وسكان المدن الباحثون عن الاكتفاء الذاتي الجزئي",
-        "evidence": "إحصائيات منصات التواصل الاجتماعي تشهد نمواً بنسبة 35% في مجموعات الزراعة الحضرية"
+        "change": "تحول منصات الدورات التدريبية القصيرة نحو نمط التعلم التفاعلي المباشر المدعوم بمساعدين ذكيين بدلاً من الفيديوهات المسجلة.",
+        "who": "الطلاب والمهنيون الساعون لتطوير مهاراتهم بسرعة أثناء العمل.",
+        "evidence": "إحصاءات منصات التعليم الإلكتروني الرائدة لعام 2026."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "انتشار موجة جديدة من احصائيات التصيد الاحتيالي المعتمد على الصوت المقلد بالذكاء الاصطناعي لاستهداف العائلات",
-        "who": "أفراد العائلة وخاصة كبار السن المعرضون لخداع مكالمات الطوارئ المزيفة",
-        "evidence": "تحذيرات وكالات الأمن السيبراني الدولية الصادرة في ديسمبر 2026"
+        "change": "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية والاتصالات الصوتية المزيفة (Deepfake Voice Scams) التي تنتحل صفة أفراد العائلة لطلب تحويلات مالية عاجلة.",
+        "who": "العائلات وكبار السن بشكل خاص، مما يجبرهم على وضع كلمات مرور سرية أو إشارات عائلية خاصة للتحقق.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني الدولية والمحلية في أواخر 2026."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "تزايد اعتماد أدوات التنظيم العائلي المدعومة بالذكاء الاصطناعي لإدارة جداول الأطفال والمصاريف المنزلية",
-        "who": "الأسر العاملة والآباء الذين يحاولون التوفيق بين العمل والمنزل",
-        "evidence": "ارتفاع تحميل تطبيقات إدارة الأسرة بنسبة 50% خلال النصف الثاني من 2026"
+        "change": "تزايد اعتماد أنظمة الأمان المنزلية الذكية التي تعتمد على المعالجة المحلية (On-device processing) لحماية الخصوصية ضد اختراق كاميرات المراقبة.",
+        "who": "أصحاب المنازل المهتمون بحماية خصوصيتهم وأمان أطفالهم وممتلكاتهم.",
+        "evidence": "نمو مبيعات الأجهزة المنزلية الذكية المجهزة بمعالجات ذكاء اصطناعي محلي في الأسواق العالمية."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تطبيق سياسات صارمة لحظر الهواتف الذكية بالكامل في المدارس ببعض الدول للحد من وقت الشاشات",
-        "who": "الطلاب وأولياء الأمور والمعلمون في المدارس الإعدادية والثانوية",
-        "evidence": "تشريعات جديدة دخلت حيز التنفيذ في نهاية عام 2026 في عدة مناطق عالمية"
+        "change": "اعتماد متزايد لروتين 'التخلص من السموم الرقمية' (Digital Detox) مساءً عبر تطبيقات تغلق الهواتف تلقائياً لتحسين جودة النوم.",
+        "who": "الموظفون والطلاب الذين يعانون من إرهاق الشاشات واضطرابات النوم.",
+        "evidence": "ارتفاع تحميل تطبيقات إدارة وقت الشاشة وإعدادات وضع النوم في الهواتف الذكية."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تغير عادات النوم لدى الجيل الناشئ بسبب تفعيل وضعيات حجب الضوء الأزرق التلقائية في الهواتف",
-        "who": "الشباب والمراهقون الذين يعانون من اضطرابات النوم المرتبطة بالشاشات",
-        "evidence": "دراسات النوم الحديثة لشتاء 2026 تشير لتحسن تدريجي في جودة النوم بفضل التحديثات التقنية"
+        "change": "تغير عادات التسوق الغذائي نحو شراء المنتجات المحلية ذات الأثر البيئي المنخفض نتيجة ارتفاع أسعار الأغذية المستوردة.",
+        "who": "العائلات والأفراد الباحثون عن توفير ميزانية الطعام اليومية.",
+        "evidence": "تقارير قطاع تجارة التجزئة والمستهلكين في خريف 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "زيادة الضرائب والرسوم على الاشتراكات الرقمية المتعددة (البث، التطبيقات، الخدمات السحابية)",
-        "who": "المستهلكون العاديون الذين يعتمدون على الخدمات الرقمية في حياتهم اليومية",
-        "evidence": "تعديلات الموازنات العامة في عدة دول ودخول قوانين ضريبية جديدة حيز التنفيذ في أواخر 2026"
+        "change": "إلغاء أو إعادة هيكلة واسعة النطاق للاشتراكات الرقمية الشهرية (الترفيهية والخدمية) من قبل المستهلكين لمواجهة التضخم وارتفاع تكاليف المعيشة.",
+        "who": "المستهلكون والأسر التي تراجع ميزانياتها الشهرية بدقة.",
+        "evidence": "دراسات سوق الاشتراكات الرقمية والخدمات السحابية في أواخر 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "نمو سوق إعادة بيع الأجهزة الذكية المستعملة والمجددة بسبب ارتفاع أسعار الأجهزة الجديدة",
-        "who": "المتسوقون الباحثون عن توفير التكاليف والمتاجر الإلكترونية المتخصصة",
-        "evidence": "تقارير قطاع تجارة التجزئة لشتاء 2026 توضح نمواً قياسياً في مبيعات الهواتف المجددة"
+        "change": "انتشار نموذج العمل الحر القائم على المهام القصيرة المدعومة بالذكاء الاصطناعي (AI-augmented freelancing) وزيادة المنافسة العالمية.",
+        "who": "المستقلون والمصممون والمترجمون الذين اضطروا لتغيير أسعار خدماتهم وطبيعتها.",
+        "evidence": "تقارير منصات العمل الحر العالمية لعام 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "نمو سلوك 'إعادة بيع السلع المستعملة' عبر تطبيقات مخصصة كخيار أول لشراء الإلكترونيات والملابس بدلاً من المنتجات الجديدة.",
+        "who": "الجيل الناشئ والعائلات ذات الدخل المتوسط.",
+        "evidence": "النمو المتسارع لمنصات التجارة الاجتماعية وإعادة البيع (Re-commerce)."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إتاحة ميزات الذكاء الاصطناعي التوليدي مباشرة على الأجهزة المحلية دون الحاجة لاتصال دائم بالإنترنت",
-        "who": "مستخدمو الهواتف الذكية الحديثة الذين يبحثون عن سرعة أكبر وخصوصية أعلى",
-        "evidence": "إطلاق أجيال جديدة من معالجات الهواتف المزودة بوحدات معالجة عصبية متطورة بنهاية 2026"
+        "change": "تفعيل ميزات المراسلة عبر الأقمار الصناعية بشكل قياسي في الهواتف الذكية المتوسطة وليس فقط الفئات العليا.",
+        "who": "المسافرون، هواة التخييم، والأشخاص الذين يعيشون في مناطق ضعيفة التغطية الخلوية.",
+        "evidence": "إطلاقات الهواتف الذكية الجديدة في النصف الثاني من عام 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "توسع خدمات الرسائل عبر الأقمار الصناعية لتشمل الطوارئ اليومية والرسائل النصية الخفيفة للمسافرين",
-        "who": "المسافرون ومحبو الرحلات البرية والنائية",
-        "evidence": "تحديثات أنظمة التشغيل الكبرى في أواخر 2026 لدعم الاتصال الفضائي المباشر"
+        "change": "انتشار المساعدين الذكيين العاملين على الجهاز نفسه (On-device AI) لمعالجة النصوص والصور دون إرسال البيانات للسحابة.",
+        "who": "مستخدمو الهواتف الذكية الحريصون على سرية بياناتهم الشخصية وسرعة الاستجابة.",
+        "evidence": "تحديثات أنظمة التشغيل الرئيسية (مثل أندرويد وآي أو إس) في أواخر 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "فرض قوانين جديدة لحماية خصوصية البيانات الشخصية تمنع التطبيقات من تتبع المواقع جغرافياً دون إذن دائم",
-        "who": "مستخدمو الهواتف والشركات التقنية التي تعتمد على الإعلانات الموجهة",
-        "evidence": "قوانين الخصوصية الرقمية الجديدة التي تضطلع بها الهيئات التنظيمية في أوروبا وأمريكا شتاء 2026"
-      },
-      {
-        "area": "القواعد والمجتمع",
-        "change": "إلزام المنصات الرقمية بتوفير أدوات واضحة وسهلة لإلغاء الاشتراكات بضغطة زر واحدة (قوانين إلغاء الاشتراك السهل)",
-        "who": "المستهلكون الذين عانوا سابقاً من صعوبة إيقاف الخدمات المدفوعة مقدماً",
-        "evidence": "تشريعات حماية المستهلك الجديدة الصادرة في نهاية 2026"
+        "change": "تطبيق قوانين رقمية جديدة في الاتحاد الأوروبي وبعض الولايات الأمريكية تلزم الشركات بتسهيل 'إلغاء الاشتراكات' بنقرة واحدة تماماً مثل سهولة الاشتراك.",
+        "who": "المستهلكون الذين عانوا سابقاً من تعقيدات إلغاء الخدمات، والشركات الرقمية التي اضطرست لتعديل واجهاتها.",
+        "evidence": "تشريعات حماية المستهلك الرقمي التي دخلت حيز التنفيذ مؤخراً."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي مما يؤدي أحياناً إلى تشويوش طفيف في إشارات الاتصالات اللاسلكية والأقمار الصناعية",
-        "who": "مشغلو الاتصالات والمهتمون برصد الأضواء القطبية",
-        "evidence": "تقارير وكالات الفضاء عن الذروة الشمسية المستمرة في شتاء 2026"
+        "change": "زيادة النشاط الشمسي (Solar Cycle Peak) مما يتسبب أحياناً في تذبذبات طفيفة بشبكات الاتصالات والإنترنت الفضائي في المناطق القطبية.",
+        "who": "شركات الاتصالات الفضائية والملاحة الجوية وسانحو الرحلات الجوية القطبية.",
+        "evidence": "تقارير مراكز الطقس الفضائي ووكالات الفضاء لعام 2026."
       }
     ],
     "links": [
-      "فرض قوانين جديدة لحماية الخصوصية وتتبع الموقع الجغرافي أجبر الشركات التقنية على تعديل ميزات هواتفها، مما أثر بدوره على طرق التسويق الرقمي وتكلفة الإعلانات للشركات الصغيرة.",
-      "ارتفاع أسعار الاشتراكات الرقمية والضرائب عليها دفع المستهلكين نحو تقليص خدماتهم وزاد الإقبال على منصات إعادة بيع الأجهزة المستعملة لتوفير النفقات.",
-      "تطبيق سياسات حظر الهواتف في المدارس دفع أولياء الأمور للبحث عن أدوات تنظيم عائلي وتقنيات بديلة لإبقاء التواصل مع أطفالهم آمناً.",
-      "انتشار احصائيات التصيد الصوتي بالذكاء الاصطناعي أدى إلى رفع مستوى الحذر لدى العائلات وزاد الاعتماد على تطبيقات التحقق الأسري والأمان الشخصي."
+      "ارتفاع التضخم وأسعار المعيشة (المال والعمل) -> دفع الأسر لإلغاء الاشتراكات الرقمية وتغيير عاداتهم الاستهلاكية (الحياة اليومية).",
+      "انتشار احتيال الصوت المزيف بالذكاء الاصطناعي (الأمان) -> أدى إلى لجوء العائلات لتطبيقات التحقق وكلمات السر العائلية الخاصة (الحياة اليومية).",
+      "صدور قوانين رقمية جديدة لتسهيل إلغاء الاشتراكات (القواعد والمجتمع) -> أجبر الشركات على تعديل منصاتها وتغيير هيكل الفوترة الشهرية للمستخدمين (المال والعمل).",
+      "تطور ميزات الذكاء الاصطناعي على الأجهزة المحمولة (التكنولوجيا) -> ساعد هواة تطوير الألعاب وصنّاع المحتوى على ابتكار ألعاب وتطبيقات جديدة بسرعة (التعلم والهوايات)."
     ]
   },
   "ideas": [
     {
-      "name": "VoiceSafe Family",
-      "signal": "انتشار موجة جديدة من احصائيات التصيد الاحتيالي المعتمد على الصوت المقلد بالذكاء الاصطناعي لاستهداف العائلات",
-      "pitch": "تطبيق أندرويد يفحص نبرات الأصوات في المكالمات الواردة محلياً ويطابقها مع كلمات سر عائلية مشفرة لتأكيد هوية المتصلين في حالات الطوارئ المزيفة.",
-      "problem": "يتعرض أفراد العائلة وخاصة كبار السن لخداع مكالمات الطوارئ المزيفة التي تستخدم أصواتاً مقلدة بالذكاء الاصطناعي.",
-      "audience": "أفراد العائلة وخاصة كبار السن والأبناء المعرضون لخداع مكالمات الطوارئ المزيفة عالمياً.",
-      "whyNow": "تحذيرات وكالات الأمن السيبراني الدولية الصادرة في ديسمبر 2026 حول تنامي التصيد الصوتي.",
-      "novelty": "التحقق من الصوت محلياً على الهاتف ومطابقته مع كلمة سر عائلية دون رفع أي بيانات صوتية للسحابة.",
+      "name": "KinSafe Phrase",
+      "signal": "انتشار موجة الاحتيال عبر الاتصالات الصوتية المزيفة (Deepfake Voice Scams) التي تنتحل صفة أفراد العائلة.",
+      "pitch": "تطبيق محلي يولد ويدير إشارات صوتية وكلمات سر عائلية مشفرة للتحقق الفوري من هوية المتصلين العائليين.",
+      "problem": "عجز الأفراد وخاصة كبار السن عن تمييز الأصوات الحقيقية عن المكالمات المزيفة المولدة بالذكاء الاصطناعي.",
+      "audience": "العائلات والأفراد القلقون بشأن أمان اتصالاتهم الأسرية عالمياً.",
+      "whyNow": "مع تزايد هجمات الهندسة الاجتماعية الصوتية، أصبحت الحاجة ملحة لأدوات تحقق محلية وسريعة على الهاتف.",
+      "novelty": "توليد وإدارة كلمات سر عائلية مشفرة محلياً للمكالمات دون رفع بيانات للسحابة.",
       "competition": "منخفضة",
       "competitors": [
-        "Truecaller"
+        "Google Family Link",
+        "Life360"
       ],
-      "edge": "التركيز الكامل على الحماية الأسرية عبر كلمات السر والتحقق الصوتي المحلي دون الحاجة لقواعد بيانات عامة.",
-      "monetization": "اشتراك سنوي عائلي رمزي.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 14,
-      "score": 9,
-      "firstStep": "بناء وحدة التقاط المكالمات المحلية وتحليل النبرات باستخدام مكتبات Kotlin الصوتية."
+      "edge": "لا توجد تطبيقات تركز على توليد كلمات سر صوتية محلية ومشفرة للتحقق الفوري من هوية أفراد العائلة ضد التزييف العميق.",
+      "monetization": "اشتراك سنوي رمزى للعائلات أو ميزات مجانية مع فتح النسخة الكاملة للشفرات المتقدمة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 12,
+      "score": 9.2,
+      "firstStep": "تصميم واجهة توليد الشفرات العائلية المحلية وتجربة تخزينها المشفرة على أندرويد."
     },
     {
-      "name": "OnDevice FactGuard",
-      "signal": "إتاحة ميزات الذكاء الاصطناعي التوليدي مباشرة على الأجهزة المحلية دون الحاجة لاتصال دائم بالإنترنت",
-      "pitch": "مساعد ذكاء اصطناعي يعمل بالكامل على معالج الهاتف المحلي لتدقيق النصوص والرسائل الواردة فوراً دون إرسال أي بيانات للخارج.",
-      "problem": "يقلق المستخدمون من سرية بياناتهم عند استخدام أدوات الذكاء الاصطناعي السحابية للتحقق من المعلومات الحساسة.",
-      "audience": "مستخدمو الهواتف الذكية الحديثة الذين يبحثون عن سرعة أكبر وخصوصية أعلى.",
-      "whyNow": "إطلاق أجيال جديدة من معالجات الهواتف المزودة بوحدات عصبية متطورة بنهاية 2026.",
-      "novelty": "التدقيق الفوري للحقائق عبر نموذج لغوي محلي مصغر يعمل بدون إنترنت.",
-      "competition": "منخفضة",
+      "name": "OnDevice Clean",
+      "signal": "انتشار المساعدين الذكيين العاملين على الجهاز نفسه (On-device AI) لمعالجة النصوص والصور دون سحاب.",
+      "pitch": "مساعد محلي يقوم بتنظيف وتلخيص الرسائل والملفات الشخصية على الهاتف بالكامل دون رفع بايت واحد للخارج.",
+      "problem": "قلق المستخدمين المستمر من تسريب بياناتهم الشخصية وحساسية المحتوى عند استخدام تطبيقات الذكاء الاصطناعي السحابية.",
+      "audience": "مستخدمو الهواتف الحريصون على الخصوصية والسرعة المطلقة.",
+      "whyNow": "دعم معالجات الهواتف الحديثة للذكاء الاصطناعي المحلي يتيح تشغيل هذه الأدوات بكفاءة عالية.",
+      "novelty": "معالجة وتلخيص البيانات بالكامل على الشريحة بدون أي اتصال بالإنترنت أو خوادم خارجية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Files by Google",
+        "CCleaner"
+      ],
+      "edge": "التركيز المطلق على التلخيص والتنظيف الذكي بالذكاء الاصطناعي المحلي (On-device) مع ضمان عدم مغادرة البيانات للهاتف أبداً.",
+      "monetization": "نسخة بريميوم تتيح قواعد تنظيف متقدمة ومخصصات ذكاء اصطناعي أعمق.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
+      "score": 8.8,
+      "firstStep": "ربط نماذج الذكاء الاصطناعي المحلية الصغيرة (Small Language Models) المتاحة لأندرويد بواجهة قراءة الملفات."
+    },
+    {
+      "name": "IndieDev Prompt",
+      "signal": "ارتفاع الإقبال على أدوات الذكاء الاصطناعي التوليدي لإنشاء الألعاب المستقلة (Indie Games) من قبل الهواة.",
+      "pitch": "تطبيق هاتف يترجم الأفكار البسيطة إلى نصوص برمجية وأصول جاهزة لتطوير ألعاب مصغرة في دقائق.",
+      "problem": "صعوبة البداية للمهتمين بتطوير الألعاب لعدم امتلاكهم خلفية برمجية متقدمة أو أجهزة حاسوب قوية.",
+      "audience": "هواة الألعاب وصنّاع المحتوى الرقمي المبتدئون عالمياً.",
+      "whyNow": "ازدهار أدوات المساعدة البرمجية على الهواتف يتيح للمطور الفرد بناء ألعاب كاملة بسرعة.",
+      "novelty": "بناء ألعاب مصغرة متكاملة وتصديرها من الشاشة مباشرة باستخدام واجهة هاتف بسيطة.",
+      "competition": "متوسطة",
       "competitors": [
         "ChatGPT",
-        "Perplexity AI"
+        "Pocket Code"
       ],
-      "edge": "الخصوصية المطلقة والعمل بدون إنترنت بالكامل عبر العتاد المحلي للهاتف.",
-      "monetization": "نسخة مدفوعة بميزات تدقيق متقدمة وفتح نماذج أوسع.",
+      "edge": "تطبيق محمول بالكامل يدمج التوليد النصي والتصدير الفوري للعبة مصغرة بضغطة زر واحدة.",
+      "monetization": "عملات داخل التطبيق لعدد عمليات التصدير غير المحدودة أو اشتراك شهري.",
       "buildDifficulty": "متوسط",
-      "buildDays": 16,
+      "buildDays": 18,
       "score": 8.5,
-      "firstStep": "دمج نموذج ذكاء اصطناعي خفيف ومصغر (Lite LLM) للتشغيل المحلي على أندرويد."
+      "firstStep": "بناء محرك تكييف النصوص البرمجية البسيطة (مثل HTML5/JS templates) لتصديرها على شكل لعبة مصغرة."
     },
     {
-      "name": "SatAlert Companion",
-      "signal": "توسع خدمات الرسائل عبر الأقمار الصناعية لتشمل الطوارئ اليومية والرسائل النصية الخفيفة للمسافرين",
-      "pitch": "تطبيق يربط المسافرين بأنظمة الرسائل الفضائية المباشرة لإرسال تقارير سلامة دورية خفيفة عند انقطاع التغطية في المناطق النائية.",
-      "problem": "يفقد المسافرون والرحالة القدرة على إرسال إشعارات الاطمئنان عند دخولهم مناطق خالية من أبراج الاتصالات.",
-      "audience": "المسافرون ومحبو الرحلات البرية والنائية عالمياً.",
-      "whyNow": "تحديثات أنظمة التشغيل الكبرى في أواخر 2026 لدعم الاتصال الفضائي المباشر للطوارئ.",
-      "novelty": "تخصيص رسائل الاطمئنان الخفيفة لتتطابق مع بروتوكولات الاتصال الفضائي الجديدة.",
+      "name": "LocalBite Swap",
+      "signal": "تغير عادات التسوق الغذائي نحو شراء المنتجات المحلية ذات الأثر البيئي المنخفض لمواجهة ارتفاع الأسعار.",
+      "pitch": "دليل محلي يطابق المكونات الغذائية المستوردة ببدائل محلية رخيصة ومتاحة في المتجر القريب.",
+      "problem": "ارتفاع أسعار الأغذية المستوردة بشكل يثقل ميزانية الأسر اليومية دون معرفة بالبدائل المحلية المتاحة.",
+      "audience": "العائلات والأفراد الباحثون عن توفير ميزانية الطعام بمصادر محلية.",
+      "whyNow": "أزمة التضخم وغلاء أسعار التجزئة دفعت المستهلكين للبحث عن خيارات محلية اقتصادية.",
+      "novelty": "مطابقة ذكية وسريعة للمنتجات المستوردة ببدائل محلية دقيقة بناءً على الموقع والتصنيف.",
       "competition": "منخفضة",
       "competitors": [
-        "Garmin inReach Companion",
-        "Apple Satellite SOS"
+        "Yuka",
+        "Supermarket Apps"
       ],
-      "edge": "دعم الأجهزة المتعددة التي تتيح الاتصال المباشر بالأقمار الصناعية وليس آيفون فقط.",
-      "monetization": "اشتراك شهري موسمي للمسافرين.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
+      "edge": "التركيز الفوري على البدائل الاقتصادية المحلية للمنتجات المستوردة المرتفعة السعر.",
+      "monetization": "إعلانات محلية خفيفة للمتاجر القريبة أو شراكات بالعمولة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8.2,
+      "firstStep": "إنشاء قاعدة بيانات للمكونات الشائعة وبدائلها مع واجهة بحث سريعة."
+    },
+    {
+      "name": "MicroGig AI",
+      "signal": "انتشار نموذج العمل الحر القائم على المهام القصيرة المدعومة بالذكاء الاصطناعي وزيادة المنافسة العالمية.",
+      "pitch": "مساعد محمول يولد مقترحات وعروض سريعة ومخصصة للمستقلين للتقدم للوظائف المصغرة بثوانٍ.",
+      "problem": "استغراق المستقلين وقتاً طويلاً في كتابة العروض والرسائل التمهيدية للمهام القصيرة في ظل المنافسة الشرسة.",
+      "audience": "المستقلون والمصممون والمترجمون عالمياً.",
+      "whyNow": "طبيعة العمل الحر الحديثة تجعل السرعة والاحترافية الفورية شرطاً أساسياً للفوز بالمهام.",
+      "novelty": "توليد مقترحات فائقة التخصيص تناسب منصات المهام المصغرة خلال ثوانٍ من الهاتف.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Upwork App",
+        "Jobget"
+      ],
+      "edge": "قوالب ومطالبات (Prompts) مخصصة حصرياً لكتابة عروض الفوز بالمهام المصغرة بسرعة فائقة من الهاتف.",
+      "monetization": "شراء حزم توليد إضافية أو اشتراك شهري للمستقلين المحترفين.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
       "score": 8,
-      "firstStep": "ربط التطبيق بواجهات برمجيات النظام الجديدة لخدمات الأقمار الصناعية."
-    },
-    {
-      "name": "SubUnsubscribe",
-      "signal": "إلزام المنصات الرقمية بتوفير أدوات واضحة وسهلة لإلغاء الاشتراكات بضغطة زر واحدة (قوانين إلغاء الاشتراك السهل)",
-      "pitch": "تطبيق يجمع روابط الإلغاء المباشرة للاشتراكات النشطة ويوفر زراً موحداً لتنفيذ القوانين الجديدة بضغطة واحدة من إشعارات الهاتف.",
-      "problem": "عانى المستهلكون سابقاً من صعوبة إيقاف الخدمات المدفوعة مقدماً والبحث المعقد عن صفحات الإلغاء.",
-      "audience": "المستهلكون الذين عانوا من صعوبة إيقاف الخدمات المدفوعة مقدماً.",
-      "whyNow": "تشريعات حماية المستهلك الجديدة الصادرة في نهاية 2026 لإلغاء الاشتراكات بضغطة زر.",
-      "novelty": "الاستفادة من القوانين الجديدة لجمع روابط الإلغاء في مكان واحد واستخراجها من إشعارات الحسابات.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Trim"
-      ],
-      "edge": "عدم الحاجة لربط الحسابات المصرفية والاعتماد على قراءة الإشعارات المحلية لتوليد روابط الإلغاء المباشرة.",
-      "monetization": "نموذج مجاني مع ميزات إضافية مدفوعة.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 7.5,
-      "firstStep": "تصميم مستخرج الإشعارات المحلية لرصد رسائل وفواتير الاشتراكات الرقمية."
-    },
-    {
-      "name": "ThriftSwap Verify",
-      "signal": "نمو سوق إعادة بيع الأجهزة الذكية المستعملة والمجددة بسبب ارتفاع أسعار الأجهزة الجديدة",
-      "pitch": "تطبيق محلي يفحص سلامة مكونات الهاتف المعروض للبيع المستعمل عبر اختبار مستشعرات الجهاز والكاميرا والشاشة لضمان حقوق المشتري.",
-      "problem": "يخشى المشترون في سوق الأجهزة المستعملة والمجددة من شراء هواتف تالفة أو بها عيوب خفية.",
-      "audience": "المتسوقون الباحثون عن توفير التكاليف والمتاجر الإلكترونية المتخصصة في إعادة بيع الأجهزة.",
-      "whyNow": "تقارير قطاع تجارة التجزئة لشتاء 2026 توضح نمواً قياسياً في مبيعات الهواتف المجددة.",
-      "novelty": "إجراء فحص شامل وتوليد تقرير موثوق وموقع محلياً لضمان حالة الجهاز بين البائع والمشتري.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Phone Doctor Plus"
-      ],
-      "edge": "التركيز على توليد تقرير فحص قابل للمشاركة الفورية لتسهيل صفقات البيع والشراء الفردية.",
-      "monetization": "رسوم رمزية مقابل إصدار تقرير فحص معتمد موثق.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 7,
-      "firstStep": "برمجة اختبارات مستشعرات الهاتف والشاشة والكاميرا ضمن واجهة مستخدم بسيطة."
+      "firstStep": "تصميم شاشات إدخال تفاصيل الوظيفة وتوليد النص الاحترافي المخصص فوراً."
     }
   ],
   "rejected": [
     {
-      "name": "SubLeaner",
-      "reason": "السوق مزدحم للغاية بوجود تطبيقات قوية مثل Rocket Money وغيرها، والفكرة قريبة جداً من تطبيقات سابقة مرفوضة."
+      "name": "SubCancel Direct",
+      "reason": "مرفوض لأن سوق تتبع وإلغاء الاشتراكات مشبع للغاية بوجود تطبيقات كبرى مثل Rocket Money، ولأن بعض جوانبه تتطلب ربط حسابات مصرفية معقدة."
     },
     {
-      "name": "MicroSkill Snap",
-      "reason": "التحويل الفوري للصور إلى دورات تعليمية ميكروية يتطلب تكاليف معالجة سحابية عالية ومعقدة لفرد واحد خلال 3 أيام."
+      "name": "DetoxScreen Guard",
+      "reason": "مرفوض لأن تطبيقات إدارة وقت الشاشة ووضع النوم مشبعة جداً (مثل ميزات أندرويد الأصلية وتطبيقات مثل Forest)."
     },
     {
-      "name": "FamilySync AI",
-      "reason": "يوجد العديد من تطبيقات التنظيم العائلي المنافسة بقوة مثل Google Calendar وCozi دون ميزة تنافسية كافية."
+      "name": "ReCommerce Verify",
+      "reason": "مرفوض لأن تقدير ثمن وفحص السلع المستعملة عبر الكاميرا يتطلب خوارزميات رؤية حاسوبية معقدة جداً تصعب على مطور فرد في 3 أسابيع."
     },
     {
-      "name": "OfflineFocus School",
-      "reason": "التركيز على حظر الهواتف في المدارس صعب التنفيذ كتطبيق هاتف مستقل ودون تكامل مع أنظمة الإدارة المدرسية."
+      "name": "Satellite SOS Flow",
+      "reason": "مرفوض لأن ميزات الاتصال عبر الأقمار الصناعية مرتبطة ارتباطاً وثيقاً بنظم التشغيل الأساسية وتعتمد على واجهات برمجية محدودة جداً للأجهزة المدعومة."
     },
     {
-      "name": "ScreenFade Night",
-      "reason": "الارتباط بإعدادات الضوء الأزرق الافتراضية في النظام محدود التقنية ولا يقدم قيمة كافية للاشتراك أو الاستخدام المستمر."
+      "name": "QuickSkill Sync",
+      "reason": "مرفوض لأن تطبيقات التدريب المهني التفاعلي تتطلب محتوى ضخماً ومنصات خلفية (Backend) معقدة تفوق قدرة مطور يعمل بمفرده."
     }
   ],
   "en": {
-    "summary": "The presented ideas were evaluated based on the solo developer criteria, and global English-language ideas were selected that align with modern 2026 technical shifts while avoiding saturated or local markets.",
+    "summary": "Today's ideas were thoroughly evaluated based on Mawhoob's global criteria (English, global, Android-only, buildable within 1-3 weeks), excluding regional or heavily saturated apps, and focusing on real gaps inspired by global trends for 2026.",
     "trends": [
-      "Growth in the use of mobile processors equipped with neural units to run artificial intelligence locally and completely securely.",
-      "Spread of statistics on phishing attacks relying on AI voice cloning to target families.",
-      "Expansion of consumer protection legislation globally to facilitate the cancellation of digital subscriptions and privacy auditing."
+      "The spread of Deepfake Voice scam waves, which calls for local and secure family verification tools.",
+      "Stupendous growth in AI-powered indie game generation tools on smartphones for individuals.",
+      "Activating On-device AI technologies locally to completely protect personal data."
     ],
     "ideas": [
       {
-        "name": "VoiceSafe Family",
-        "signal": "Spread of a new wave of voice-cloning AI phishing statistics targeting families",
-        "pitch": "An Android application that locally scans voice tones in incoming calls and matches them with encrypted family passwords to verify caller identity during fake emergency situations.",
-        "problem": "Family members, especially the elderly, are exposed to scams of fake emergency calls using AI-cloned voices.",
-        "audience": "Family members, especially the elderly and children exposed to fake emergency call scams globally.",
-        "whyNow": "International cybersecurity agency warnings issued in December 2026 regarding the growth of voice phishing.",
-        "novelty": "Local voice verification on the phone and matching it with a family password without uploading any voice data to the cloud.",
+        "name": "KinSafe Phrase",
+        "signal": "The spread of Deepfake Voice scams imitating family members.",
+        "pitch": "A local app that generates and manages encrypted family voice signals and passwords for instant verification of family callers.",
+        "problem": "The inability of individuals, especially the elderly, to distinguish real voices from AI-generated fake calls.",
+        "audience": "Families and individuals concerned about the security of their family communications globally.",
+        "whyNow": "With the rise of voice social engineering attacks, the need for local and fast verification tools on the phone has become urgent.",
+        "novelty": "Generating and managing encrypted family passwords locally for calls without uploading data to the cloud.",
         "competition": "Low",
         "competitors": [
-          "Truecaller"
+          "Google Family Link",
+          "Life360"
         ],
-        "edge": "Full focus on family protection via passwords and local voice verification without the need for public databases.",
-        "monetization": "Nominal annual family subscription.",
-        "buildDifficulty": "Medium",
-        "buildDays": 14,
-        "score": 9,
-        "firstStep": "Build the local call capture module and analyze tones using Kotlin audio libraries."
+        "edge": "No other apps focus on generating local, encrypted voice passwords for instant verification of family members against deepfakes.",
+        "monetization": "A nominal annual subscription for families or free features with advanced code generation unlocked.",
+        "buildDifficulty": "Easy",
+        "buildDays": 12,
+        "score": 9.2,
+        "firstStep": "Design the local family code generation interface and its encrypted storage experience on Android."
       },
       {
-        "name": "OnDevice FactGuard",
-        "signal": "Making generative AI features available directly on local devices without the need for a permanent internet connection",
-        "pitch": "An AI assistant that runs entirely on the local phone processor to audit incoming texts and messages instantly without sending any data externally.",
-        "problem": "Users worry about the confidentiality of their data when using cloud AI tools to verify sensitive information.",
-        "audience": "Modern smartphone users looking for greater speed and higher privacy.",
-        "whyNow": "Launch of new generations of mobile processors equipped with advanced neural units by the end of 2026.",
-        "novelty": "Instant fact-checking via a mini local language model operating offline.",
-        "competition": "Low",
+        "name": "OnDevice Clean",
+        "signal": "The spread of On-device AI smart assistants for processing text and images without the cloud.",
+        "pitch": "A local assistant that completely cleans and summarizes personal messages and files on the phone without uploading a single byte outside.",
+        "problem": "Users' constant concern about leaks of their personal data and content sensitivity when using cloud AI apps.",
+        "audience": "Phone users who care about absolute privacy and speed.",
+        "whyNow": "Modern phone processor support for local AI allows running these tools with high efficiency.",
+        "novelty": "Processing and summarizing data entirely on the chip without any internet connection or external servers.",
+        "competition": "Medium",
+        "competitors": [
+          "Files by Google",
+          "CCleaner"
+        ],
+        "edge": "Absolute focus on smart summarization and cleaning using local AI while ensuring data never leaves the phone.",
+        "monetization": "A premium version offering advanced cleaning rules and deeper AI allocations.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
+        "score": 8.8,
+        "firstStep": "Connect available Small Language Models for Android to the file reading interface."
+      },
+      {
+        "name": "IndieDev Prompt",
+        "signal": "Rising demand for generative AI tools to create indie games by amateurs.",
+        "pitch": "A mobile app that translates simple ideas into scripts and ready assets to develop mini-games in minutes.",
+        "problem": "The difficulty of starting for those interested in game development due to lacking an advanced programming background or powerful computers.",
+        "audience": "Game hobbyists and beginner digital content creators globally.",
+        "whyNow": "The boom of mobile coding assistant tools allows individual developers to build complete games quickly.",
+        "novelty": "Building integrated mini-games and exporting them directly from the screen using a simple phone interface.",
+        "competition": "Medium",
         "competitors": [
           "ChatGPT",
-          "Perplexity AI"
+          "Pocket Code"
         ],
-        "edge": "Absolute privacy and fully offline operation via the phone's local hardware.",
-        "monetization": "Paid version with advanced auditing features and unlocking broader models.",
+        "edge": "A fully mobile app integrating text generation and instant export of a mini-game with a single button click.",
+        "monetization": "In-app currencies for unlimited exports or a monthly subscription.",
         "buildDifficulty": "Medium",
-        "buildDays": 16,
+        "buildDays": 18,
         "score": 8.5,
-        "firstStep": "Integrate a lightweight and miniature AI model (Lite LLM) for local execution on Android."
+        "firstStep": "Build a simple script adaptation engine (such as HTML5/JS templates) to export as a mini-game."
       },
       {
-        "name": "SatAlert Companion",
-        "signal": "Expansion of satellite messaging services to include daily emergencies and light text messaging for travelers",
-        "pitch": "An application connecting travelers to direct satellite messaging systems to send light periodic safety reports when coverage drops in remote areas.",
-        "problem": "Travelers and backpackers lose the ability to send check-in notifications when entering areas devoid of communication towers.",
-        "audience": "Travelers and outdoor and remote trip enthusiasts globally.",
-        "whyNow": "Major operating system updates in late 2026 to support direct emergency satellite connectivity.",
-        "novelty": "Customizing light check-in messages to match new satellite communication protocols.",
+        "name": "LocalBite Swap",
+        "signal": "Shifting food shopping habits toward buying local products with low environmental impact to counter rising prices.",
+        "pitch": "A local guide that matches imported food ingredients with cheap local alternatives available at the nearby store.",
+        "problem": "The high prices of imported foods straining daily family budgets without knowing available local alternatives.",
+        "audience": "Families and individuals looking to save on their food budget using local sources.",
+        "whyNow": "The crisis of inflation and high retail prices pushed consumers to look for economical local options.",
+        "novelty": "Smart and fast matching of imported products with accurate local alternatives based on location and category.",
         "competition": "Low",
         "competitors": [
-          "Garmin inReach Companion",
-          "Apple Satellite SOS"
+          "Yuka",
+          "Supermarket Apps"
         ],
-        "edge": "Support for multiple devices that allow direct satellite connection, not just iPhone.",
-        "monetization": "Seasonal monthly subscription for travelers.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
+        "edge": "Immediate focus on economical local alternatives for high-priced imported products.",
+        "monetization": "Light local ads for nearby stores or affiliate partnerships.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 8.2,
+        "firstStep": "Create a database of common ingredients and their alternatives with a quick search interface."
+      },
+      {
+        "name": "MicroGig AI",
+        "signal": "The spread of freelance work based on AI-backed short tasks and increasing global competition.",
+        "pitch": "A mobile assistant that generates fast, customized proposals and bids for freelancers to apply for micro-jobs in seconds.",
+        "problem": "Freelancers spending too much time writing proposals and cover messages for short tasks amid fierce competition.",
+        "audience": "Freelancers, designers, and translators globally.",
+        "whyNow": "The nature of modern freelance work makes speed and instant professionalism a basic requirement to win tasks.",
+        "novelty": "Generating hyper-customized proposals tailored for micro-job platforms within seconds from the phone.",
+        "competition": "Medium",
+        "competitors": [
+          "Upwork App",
+          "Jobget"
+        ],
+        "edge": "Custom templates and prompts exclusively dedicated to writing winning proposals for micro-jobs super fast from the phone.",
+        "monetization": "Purchasing additional generation packs or a monthly subscription for professional freelancers.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
         "score": 8,
-        "firstStep": "Connect the app to new system APIs for satellite services."
-      },
-      {
-        "name": "SubUnsubscribe",
-        "signal": "Mandating digital platforms to provide clear and easy tools to cancel subscriptions with a single click (easy cancellation laws)",
-        "pitch": "An application that aggregates direct cancellation links for active subscriptions and provides a unified button to implement new laws with a single click from phone notifications.",
-        "problem": "Consumers previously suffered from the difficulty of stopping prepaid services and complex searches for cancellation pages.",
-        "audience": "Consumers who suffered from the difficulty of stopping prepaid services.",
-        "whyNow": "New consumer protection legislation issued at the end of 2026 for one-click subscription cancellation.",
-        "novelty": "Leveraging new laws to aggregate cancellation links in one place and extract them from account notifications.",
-        "competition": "Medium",
-        "competitors": [
-          "Trim"
-        ],
-        "edge": "No need to link bank accounts and reliance on reading local notifications to generate direct cancellation links.",
-        "monetization": "Free model with additional paid features.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 7.5,
-        "firstStep": "Design the local notification extractor to monitor messages and invoices for digital subscriptions."
-      },
-      {
-        "name": "ThriftSwap Verify",
-        "signal": "Growth of the market for resale of used and refurbished smart devices due to rising prices of new devices",
-        "pitch": "A local application that checks the health of components of a used phone offered for sale by testing device sensors, camera, and screen to guarantee buyer rights.",
-        "problem": "Buyers in the used and refurbished device market fear purchasing damaged phones or ones with hidden defects.",
-        "audience": "Cost-conscious shoppers and e-commerce stores specializing in device resale.",
-        "whyNow": "Retail sector reports for winter 2026 show record growth in refurbished phone sales.",
-        "novelty": "Performing a comprehensive check and generating a reliable, locally signed report to guarantee device condition between buyer and seller.",
-        "competition": "Medium",
-        "competitors": [
-          "Phone Doctor Plus"
-        ],
-        "edge": "Focus on generating an instantly shareable inspection report to facilitate individual buying and selling deals.",
-        "monetization": "Nominal fee for issuing a certified and authenticated inspection report.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 7,
-        "firstStep": "Program phone sensor, screen, and camera tests within a simple user interface."
+        "firstStep": "Design job detail input screens and instantly generate custom professional text."
       }
     ],
     "rejected": [
       {
-        "name": "SubLeaner",
-        "reason": "The market is extremely crowded with powerful apps like Rocket Money and others, and the idea is too close to previously rejected apps."
+        "name": "SubCancel Direct",
+        "reason": "Rejected because the subscription tracking and cancellation market is heavily saturated with major apps like Rocket Money, and some aspects require complex bank account integration."
       },
       {
-        "name": "MicroSkill Snap",
-        "reason": "Instantly converting images into micro-learning courses requires high and complex cloud processing costs for a single individual within 3 days."
+        "name": "DetoxScreen Guard",
+        "reason": "Rejected because screen time management and sleep mode apps are very saturated (such as native Android features and apps like Forest)."
       },
       {
-        "name": "FamilySync AI",
-        "reason": "There are many strongly competing family organization apps like Google Calendar and Cozi without sufficient competitive advantage."
+        "name": "ReCommerce Verify",
+        "reason": "Rejected because app-based pricing and inspection of used goods via camera requires very complex computer vision algorithms that are difficult for an individual developer in 3 weeks."
       },
       {
-        "name": "OfflineFocus School",
-        "reason": "Focusing on banning phones in schools is difficult to implement as a standalone phone app without integration with school administration systems."
+        "name": "Satellite SOS Flow",
+        "reason": "Rejected because satellite communication features are closely tied to core operating systems and rely on very limited APIs for supported devices."
       },
       {
-        "name": "ScreenFade Night",
-        "reason": "Tying into default blue light settings in the system is technically limited and does not provide enough value for subscription or continuous use."
+        "name": "QuickSkill Sync",
+        "reason": "Rejected because interactive vocational training apps require massive content and complex backend platforms that exceed the capability of a solo developer."
       }
     ]
   },
@@ -360,7 +366,7 @@
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: MicroSkill Snap, VoiceSafe Family, FamilySync AI, OfflineFocus School, ScreenFade Night, SubLeaner, ThriftSwap Verify, OnDevice FactGuard, SatAlert Companion, SubUnsubscribe"
+        "msg": "10 candidates via gemini-2.5-flash: KinSafe Phrase, IndieDev Prompt, ReCommerce Verify, OnDevice Clean, SubCancel Direct, DetoxScreen Guard, MicroGig AI, LocalBite Swap, Satellite SOS Flow, QuickSkill Sync"
       },
       {
         "step": "compete",
