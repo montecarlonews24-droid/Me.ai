@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T21:25:42.960Z",
+  "model": "gemini-2.5-flash",
+  "summary": {
+    "ar": "تم فحص الروابط اليوم، وتبين أن الوظيفة المعروضة تتطلب حضوراً شخصياً وتعتبر منصباً رفيع المستوى (Senior) غير مناسب لمحمد، لذا تم رفضها.",
+    "en": "Today's leads were evaluated, and the lead was rejected because it requires on-site work and is a senior-level position."
+  },
+  "fresh": 0,
+  "leads": [],
+  "rejected": [
+    {
+      "title": "Agent Builder",
+      "url": "https://www.linkedin.com/jobs/view/4462778487/",
+      "reason": {
+        "ar": "الوظيفة تتطلب حضوراً شخصياً (4 أيام في الأسبوع في المكتب) وهي بمستوى متقدم (Senior AI Engineer)، وهو ما يخالف شروط محمد للعمل عن بُعد وللمستوى المهني.",
+        "en": "The job requires 4 days on-site per week and is a senior-level position, which violates Moe's remote-only and experience-level criteria."
+      }
+    }
+  ],
+  "agent": {
+    "version": 2,
+    "found": 0,
+    "verified": 1,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "1500 leads seen before"
+      },
+      {
+        "step": "verify",
+        "msg": "0 found, 0 real and new"
+      },
+      {
+        "step": "freelancer",
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (346 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+      },
+      {
+        "step": "reddit",
+        "msg": "0 [Hiring] posts from the phone relay (last 5 days)"
+      },
+      {
+        "step": "hn",
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 229 replies, 117 want a freelancer, 34 app/AI"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Hacker News posts added"
+      },
+      {
+        "step": "mostaql",
+        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 161907ch 28 links; HTTP 200 154608ch 27 links; HTTP 200 165774ch 25 links; )"
+      },
+      {
+        "step": "mostaql",
+        "msg": "15 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Mostaql projects added from the phone"
+      },
+      {
+        "step": "keeper",
+        "msg": "phone checks in last 12h: 17 (start 11, push 6), longest gap 89 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 12:35*startz 13:24*startz 14:13*startz 15:03*startz 15:33*startz 16:24*startz 16:42*push 17:12*start 17:51*start 18:28*pushz 19:23*pushz 20:02*startz 20:54*pushz 21:35*pushz 22:21*pushz 22:51*startz 00:20*start"
+      },
+      {
+        "step": "khamsat",
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84290ch 25 links; )"
+      },
+      {
+        "step": "khamsat",
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Khamsat requests added from the phone"
+      },
+      {
+        "step": "kafiil",
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 1 skipped: over 15 offers, 13 skipped: older)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Kafiil projects added"
+      },
+      {
+        "step": "linkedin",
+        "msg": "569 jobs from Gmail alerts (last 5 days)"
+      },
+      {
+        "step": "linkedin-search",
+        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI Engineer (Boise)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Frontier AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Software Engineer, Senior"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Applied AI Engineer II - PxE ServiceNow"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): LLM / GenAI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Machine Learning Engineer - Generative AI and Agent Platforms"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Applied AI Engineer II - PxE ServiceNow"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI/ML engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): מפתח/ת Senior Backend + AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI & GenAI Specialist (LLM / Agentic AI) - (Telecom)"
+      },
+      {
+        "step": "verify",
+        "msg": "4 of 22 new LinkedIn jobs added"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Reddit posts added"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - LLM (Large Language Models)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): AI Engineer (m/w/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 0: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+      }
+    ]
+  }
+}
