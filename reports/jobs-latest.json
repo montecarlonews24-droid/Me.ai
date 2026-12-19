@@ -1,14 +1,30 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T23:27:16.947Z",
+  "generatedAt": "2026-12-19T00:46:40.533Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الروابط، ولم يتم قبول أي مشروع نظراً لكون معظمها غير مناسب أو طلبات أتمتة وبوتات وليست تطبيقات.",
-    "en": "Reviewed the leads and rejected all of them as they are either not real app projects or involve unsupported automation and bots."
+    "ar": "تم فحص الروابط وتبين أنها عبارة عن قوائم وظائف واسعة (Job Board) وليست مشاريع أو طلبات مستقلين محددة، وتم رفضها.",
+    "en": "The leads were reviewed and found to be general job boards or lists of vacancies rather than specific freelance projects, and were rejected."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-t",
+      "url": "https://news.ycombinator.com/item?id=50841946",
+      "reason": {
+        "ar": "الرابط عبارة عن قائمة وظائف وشركة برمجيات توظف موظفين برواتب وعقود محلية وليست مشروع مستقل أو طلب بناء تطبيق محدد.",
+        "en": "The lead is a job board listing multiple vacancies and employment contracts, not a specific freelance project or app request."
+      }
+    },
+    {
+      "title": "Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional — Pump Up lets you agentic workflows that gr",
+      "url": "https://news.ycombinator.com/item?id=50739801",
+      "reason": {
+        "ar": "الرابط خاص بشركة تبحث عن منشئي محتوى ومبشري ذكاء اصطناعي (Content Creators / AI Evangelists) وليس مشروع بناء تطبيق أو وكيل ذكاء اصطناعي.",
+        "en": "The lead is looking for content creators and AI evangelists, not an app developer or agent builder."
+      }
+    },
     {
       "title": "Legit Daily Cash Game Uganda",
       "url": "https://www.freelancer.com/projects/game-development/Legit-Daily-Cash-Game-Uganda",
@@ -53,7 +69,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -65,7 +81,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 99 skipped: not app/AI work, 34 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (258 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 109 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -81,7 +97,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 60 projects on the lists, 0 sent (HTTP 200 160632ch 30 links; HTTP 200 147912ch 24 links; HTTP 200 164984ch 26 links; )"
+        "msg": "phone relay last read 2 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160632ch 30 links; HTTP 200 147912ch 24 links; HTTP 200 164984ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -89,15 +105,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 17 (start 11, open 2, push 4), longest gap 137 min, last 1 hours ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 16:03*startz 16:08*open! 16:08*start 16:34*pushz 17:13*startz 18:03*startz 18:33*startz 19:13*pushz 19:52*start 20:52*pushz 21:31*start 21:32*open 22:11*pushz 22:53*start 00:08*start 00:52*startz 03:09*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 16:08 🟡 طلب جديد على خمسات"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85958ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85958ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -117,83 +141,47 @@
       },
       {
         "step": "linkedin",
-        "msg": "603 jobs from Gmail alerts (last 5 days)"
+        "msg": "609 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / Australia: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Java Developer - IT Enterprise Apps"
+        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Artificial Intelligence Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Developer (Mobile Applications, myColorado) Remote From Anywhere In CO"
+        "msg": "skipped (3+ years required): Software Engineer – AI and Automation"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4"
+        "msg": "skipped (on-site/hybrid): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4"
+        "msg": "skipped (US-based full-time (needs US residence)): Flutter Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Software Engineer I"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer-Mobile"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior / Staff Product Engineer, Mobile"
+        "msg": "skipped (title): Senior Mobile App Developer (Kotlin)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): iOS Engineer, Flights Search"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): 📱 Senior Mobile Developer (iOS / Android) | A Coruña - Híbrido (40% teletrabajo)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile App Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Product Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Product Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer (iOS, with German)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Founding Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Game Developer (Game Feel, UI, Animations, VFX) - Paper.io2"
+        "msg": "skipped (title): Senior Mobile Application Engineer"
       },
       {
         "step": "verify",
-        "msg": "8 of 25 new LinkedIn jobs added"
+        "msg": "3 of 11 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -201,55 +189,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Architecte-développeur de solutions numériques"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Transformation Specialist"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer (Mobile Application)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Swift / SwiftUI Compulsory Internship)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): IOS / Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS / Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - Multiple Opportunities"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - Multiple Opportunities"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Cribl | Staff / Senior Staff Software Engineer, AI Systems | REMOTE (US) | Full-"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 3 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 2: active market americas, 0 prime leads"
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
