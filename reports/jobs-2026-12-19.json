@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:46:40.533Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-19T02:29:10.466Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الروابط وتبين أنها عبارة عن قوائم وظائف واسعة (Job Board) وليست مشاريع أو طلبات مستقلين محددة، وتم رفضها.",
-    "en": "The leads were reviewed and found to be general job boards or lists of vacancies rather than specific freelance projects, and were rejected."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -69,7 +69,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -81,7 +81,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (258 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 109 skipped: not app/AI work, 39 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (262 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 114 skipped: not app/AI work, 35 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -93,11 +93,11 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160632ch 30 links; HTTP 200 147912ch 24 links; HTTP 200 164984ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160636ch 30 links; HTTP 200 147916ch 24 links; HTTP 200 164990ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -109,19 +109,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 17 (start 11, open 2, push 4), longest gap 137 min, last 1 hours ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 16:03*startz 16:08*open! 16:08*start 16:34*pushz 17:13*startz 18:03*startz 18:33*startz 19:13*pushz 19:52*start 20:52*pushz 21:31*start 21:32*open 22:11*pushz 22:53*start 00:08*start 00:52*startz 03:09*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 16:08 🟡 طلب جديد على خمسات"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85958ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 86149ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -141,47 +133,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "609 jobs from Gmail alerts (last 5 days)"
+        "msg": "611 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
+        "msg": "48 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Artificial Intelligence Engineer"
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer – AI and Automation"
+        "msg": "skipped (office days / must live nearby): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer"
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Flutter Mobile Developer"
+        "msg": "post 4502573591: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (title): A/AI Machine Learning Engineering Sr - E3"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "post 4459507501: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile App Developer (Kotlin)"
+        "msg": "skipped (needs US work authorization): Technology, Software Developer - Artificial Intelligence"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Application Engineer"
+        "msg": "skipped (3+ years required): Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4502957089: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead - Artificial Intelligence Engineer (Arabic proficiency is a must)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Forward Deployed AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Industrial AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Manager - FWA AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur(se) IA principal(e)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Developer, Google Workspace, Web and Back-End Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 11 new LinkedIn jobs added"
+        "msg": "12 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -189,31 +213,67 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Transformation Specialist"
+        "msg": "skipped (not in English or Arabic): DÉVELOPPEUR DE LOGICIELS: STUDIO IA"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
+        "msg": "skipped (not in English or Arabic): Analyste-développeur.se - Intelligence artificielle et solutions Microsoft"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
+        "msg": "skipped (not in English or Arabic): Développeur(se) IA"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Développeur·euse IA appliquée"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Développeur IA / GenAI F/H"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): AI-Native Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack AI Developer (Python/React)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Associate Forward Deployed Engineer - Houston"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Jr.-Level Full-Stack AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer I"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): Part-Time Mobile QA Tester (Physical Device Smoke Testing — 6–7 Apps)"
+      },
+      {
+        "step": "filter",
+        "msg": "14 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
