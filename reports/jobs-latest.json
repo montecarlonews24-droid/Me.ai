@@ -1,14 +1,30 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:26:58.765Z",
-  "model": "",
+  "generatedAt": "2026-12-19T11:13:50.827Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص Leads اليوم، وتبين أن أحدها يتعلق بمنصة سلة وزد (إدخال بيانات وليس برمجة تطبيق)، والآخر مراجعة كود React وTypeScript، وكلاهما لا يتوافق مع ما يقدمه Moe.",
+    "en": "Today's leads were checked; one is for Salla and Zid data entry rather than app building, and the other is a React and TypeScript code review, neither of which match Moe's services."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "مساعد إداري في منصة شركاء سلة وشركاء زد لتعبئة بيانات تطبيقات وعمل اجتماعات ومتابعة قبولها",
+      "url": "https://mostaql.com/project/1289524",
+      "reason": {
+        "ar": "المشروع عبارة عن تجهيز بيانات وإدخال محتوى ومتابعة قبول تطبيقات في سلة وزد وليس برمجة أو بناء تطبيق جديد، وهو خارج ما يقدمه Moe.",
+        "en": "The project is about data entry, content setup, and following up on Salla and Zid app approvals rather than coding or building a new app, which is outside what Moe delivers."
+      }
+    },
+    {
+      "title": "مراجعة تطبيق React وTypeScript قائم",
+      "url": "https://mostaql.com/project/1299785",
+      "reason": {
+        "ar": "المشروع يتطلب مراجعة كود React وTypeScript وهو خارج نطاق العمل المعتمد لـ Moe الذي يركز على بناء وتطوير تطبيقات أندرويد ووكلاء الذكاء الاصطناعي.",
+        "en": "The project requires reviewing React and TypeScript code, which is outside Moe's scope of building Android apps and AI agents."
+      }
+    },
     {
       "title": "ربط تطبيق نيفو ماركت مع شركات التوصيل عبر API ونظام تتبع الطلبات",
       "url": "https://mostaql.com/project/1299757",
@@ -101,7 +117,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -113,7 +129,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (352 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 34 skipped: not English/Arabic)"
+        "msg": "0 open projects from the last 5 days worldwide with budget 100+ USD (403 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 60 skipped: not app/AI work, 32 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -121,39 +137,35 @@
       },
       {
         "step": "hn",
-        "msg": "35 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 230 replies, 118 want a freelancer, 35 app/AI"
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 229 replies, 117 want a freelancer, 34 app/AI"
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162432ch 29 links; HTTP 200 147916ch 24 links; HTTP 200 164893ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 162984ch 28 links; HTTP 200 147915ch 24 links; HTTP 200 164235ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "10 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "3 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 12 (start 10, worker 1, push 1), longest gap 137 min, last 1 hours ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 00:52*startz 03:09*startz 04:20*workerz 05:59*startz 06:48*startz 07:18*start 08:17*start 08:47*start 09:27*start 10:07*start 10:46*push 11:46*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85114ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84658ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -169,7 +181,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "606 jobs from Gmail alerts (last 5 days)"
+        "msg": "608 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
@@ -177,63 +189,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer"
+        "msg": "skipped (title): Staff Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Tactical Assault Kit Engineer"
+        "msg": "skipped (title): Feature Lead - Lead Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Tactical Assault Kit Engineer"
+        "msg": "skipped (title): Senior Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer (Founding)"
+        "msg": "skipped (title): Sr. Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Full-stack AI Engineer - Remote (Europe)"
+        "msg": "skipped (on-site): Application Developer / QA Automation Engineer / Software Tester"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (mamgo | Talente 🔗 Jobs)): Software Engineer (m/w/d) Java Backend & Android"
+        "msg": "skipped (title): Senior Android Engineer - Infotainment"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Computer Vision Engineer"
+        "msg": "skipped (title): Android Framework/Core OS Software Engineer, Senior"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer – Java (Contract)"
+        "msg": "skipped (title): Senior Product Engineer - Brand"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Java Integration/API Developer"
+        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Java Full Stack Developer"
+        "msg": "skipped (title): Design Lead - Online Banking"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Developer, Google Chat Client-Side Encryption"
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Salesforce CRM Solutions Designer"
+        "msg": "skipped (title): Technical Director"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Multiple Senior Full-stack .NET and C# AI Engineers"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Web Developer AEM"
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "5 of 19 new LinkedIn jobs added"
+        "msg": "6 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -241,35 +249,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yazılım Geliştirici"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
       },
       {
         "step": "filter",
-        "msg": "skipped (design only (not development)): Freelance Denim Technical Designer"
+        "msg": "skipped (not in English or Arabic): Mid-level Android Applikationsutvecklare"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer"
+        "msg": "skipped (not an app or AI agent project): Java Develope"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Spend"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Oracle Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack E"
+        "msg": "skipped (not an app or AI agent project): Oracle Application Developer"
       },
       {
         "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق مشغّل IPTV لأجهزة Android TV مع لوحة تحكم لإدارة السيرفرات والهوستات"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
