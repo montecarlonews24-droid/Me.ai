@@ -1,14 +1,22 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T15:25:53.994Z",
-  "model": "",
+  "generatedAt": "2026-12-20T17:24:42.360Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم رفض المشروع الوارد لعدم تناسب الميزانية والنطاق الضخم المطلوب مثل الصور ثلاثية الأبعاد مقارنة بما يمكن تنفيذه.",
+    "en": "The lead was rejected because the scope, including 3D avatars and multiple complex features, exceeds the feasible budget and delivery capacity."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "بناء تطبيق على ios و نظام اندرويد",
+      "url": "https://mostaql.com/project/1300002",
+      "reason": {
+        "ar": "النطاق واسع جداً ومكلف مقارنة بالميزانية المعتادة (يحتوي على شخصيات ثلاثية الأبعاد 3D Virtual Avatar ونظام اشتراكات معقد وتقنيات عرض متعددة)، وهو أكبر بكثير من القدرة المعتادة ضمن النطاق المقبول.",
+        "en": "The project scope is too massive and complex (including 3D virtual avatars, advanced AI clothing analysis, and multi-tier subscriptions), exceeding standard solo delivery limits."
+      }
+    },
     {
       "title": "AI Engineer (LLMs & Agents)",
       "url": "https://www.linkedin.com/jobs/view/4304871608/",
@@ -101,7 +109,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -113,7 +121,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (376 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 124 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (357 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 129 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -125,11 +133,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 162869ch 29 links; HTTP 200 155157ch 26 links; HTTP 200 164474ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162508ch 29 links; HTTP 200 159117ch 27 links; HTTP 200 164204ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -137,15 +145,19 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 18 (push 5, worker 1, start 12), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 08:32*push 09:11*workerz 10:03*startz 10:44*startz 11:25*startz 12:02*startz 12:52*pushz 13:25*pushz 13:51*startz 14:41*startz 15:20*startz 15:43*pushz 16:43*startz 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84837ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85577ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -165,87 +177,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "593 jobs from Gmail alerts (last 5 days)"
+        "msg": "592 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Australia: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Intermediate Software Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Game Developer - New Grad"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): iOS Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): Full Stack Liferay Application Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (7+ years required): Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Member of Technical Staff (Android Engineer, Computer Growth)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff / Principal Software Engineer, In-Vehicle AI Experiences"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Automotive Experience Platform – Senior Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Graduate Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior React Native Developer (iOS & Android)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Next Gen DLP"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Security Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Software Team Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Developer"
+        "msg": "skipped (5+ years required): C# / WPF Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "5 of 23 new LinkedIn jobs added"
+        "msg": "1 of 2 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -253,31 +197,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Toronto)"
+        "msg": "skipped (not an app or AI agent project): UI Programmer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Analyste-Programmeur Java sénior (F/H)"
+        "msg": "skipped (not in English or Arabic): Oscilar.com | VPE, Manager - AI Agents,Sr/Staff Software Engineers, Data Scienti"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingénieur en développement Android KMP (H/F/X)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): 2027 DXC Technology Graduate Program Australia"
-      },
-      {
-        "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 20: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
