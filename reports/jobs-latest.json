@@ -1,14 +1,30 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T01:15:48.071Z",
-  "model": "",
+  "generatedAt": "2026-12-20T03:27:22.588Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص العروض المتاحة، ووجدنا أنها لا تتناسب مع مهارات ومجالات عمل مو (سواء تطلب تقنيات غير مدعومة مثل لغة Lua أو كانت وظائف لا تناسب شروطه).",
+    "en": "Checked the available leads and found none that fit Moe's skills and delivery scope (due to unsupported technologies like Lua or unmatching job requirements)."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Incremental Game Development Specialist",
+      "url": "https://www.freelancer.com/projects/lua/Incremental-Game-Development-Specialist",
+      "reason": {
+        "ar": "المشروع يتطلب معرفة بلغة Lua وتطوير ألعاب تفاعلية (Incremental Game)، وهو أمر خارج نطاق خدمات مو.",
+        "en": "The project requires Lua and incremental game development, which is outside Moe's delivery scope."
+      }
+    },
+    {
+      "title": "Mobile Engineer (iOS / Android)",
+      "url": "https://www.linkedin.com/jobs/view/4503382373/",
+      "reason": {
+        "ar": "الوظيفة تتطلب العمل في Seattle, ولا تدعم العمل عن بُعد بشكل كامل أو تتطلب شروط توظيف لا تطابق عمل مو المستقل.",
+        "en": "The job requires on-site/local work in Seattle, WA, which violates Moe's remote-only freelance and contract criteria."
+      }
+    },
     {
       "title": "تطوير إضافة Chrome/Edge وتطبيق Capacitor لمنصة مدرستي (الكود الأساسي جاهز)",
       "url": "https://mostaql.com/project/1299897",
@@ -37,7 +53,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -49,7 +65,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (314 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 134 skipped: not app/AI work, 35 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (331 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 104 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -65,7 +81,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 3 hours ago: 59 projects on the lists, 0 sent (HTTP 200 161676ch 28 links; HTTP 200 154605ch 27 links; HTTP 200 165476ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 161679ch 28 links; HTTP 200 154605ch 27 links; HTTP 200 165479ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -77,11 +93,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (start 8, push 6), longest gap 165 min, last 1 hours ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 12 (push 5, start 7), longest gap 165 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 16:24*startz 16:42*push 17:12*start 17:51*start 18:28*pushz 19:23*pushz 20:02*startz 20:54*pushz 21:35*pushz 22:21*pushz 22:51*startz 00:20*start 00:40*startz! 03:25*startz"
+        "msg": "times (Amman): 18:28*pushz 19:23*pushz 20:02*startz 20:54*pushz 21:35*pushz 22:21*pushz 22:51*startz 00:20*start 00:40*startz! 03:25*startz 05:53*startz 06:23*startz"
       },
       {
         "step": "keeper",
@@ -89,11 +105,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 3 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84257ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 83115ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "4 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -101,7 +117,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 1 skipped: over 15 offers, 13 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 1 skipped: over 15 offers, 11 skipped: older)"
       },
       {
         "step": "verify",
@@ -113,11 +129,59 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / United States: busy (429), stopping search this run"
+        "msg": "36 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4503382373: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Software Engineer - iOS or Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Native Mobile (iOS/Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Development Engineer - Mobile"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Business Umbrella - Recruitment, Training, Consulting, Licensing Healthcare Education Real estate)): Mobile AR / Spatial Computing Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Technical Program Manager (Mobile)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Quality Engineer - Mobile"
       },
       {
         "step": "verify",
-        "msg": "1 of 1 new LinkedIn jobs added"
+        "msg": "5 of 16 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -125,15 +189,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Product Intern"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur mobile (iOS / Android / React Native)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Entwickler* #11263"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Android Entwickler* #11264"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
