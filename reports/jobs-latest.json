@@ -1,14 +1,22 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:28:30.291Z",
+  "generatedAt": "2026-12-20T06:45:27.361Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الروابط وتبين أنها إما تتطلب الإقامة في صربيا أو وظيفة دوام كامل بمستوى مبتدئ بشركة، بينما يركز Moe حصراً على العمل الحر والمشاريع عن بعد.",
-    "en": "Reviewed the leads and found they either require physical residence in Serbia or a full-time company role, whereas Moe focuses exclusively on remote freelance and contract projects."
+    "ar": "تم فحص الرابط المتاح وتبين أنه يطلب تقنيات (مثل RAG وقواعد بيانات متجهية وخبرة من 3 إلى 5 سنوات) لا تطابق خدمات مو.",
+    "en": "Checked the available lead and found it requires technologies (such as RAG, vector databases, and 3-5 years experience) that do not match Moe's services."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "مطور حلول الذكاء الاصطناعي AI Solutions Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503390685/",
+      "reason": {
+        "ar": "الوظيفة تتطلب تقنيات RAG وقواعد بيانات متجهية وخبرة من 3 إلى 5 سنوات، وهي غير مطابقة لخدمات مو.",
+        "en": "The role requires RAG, vector databases, and 3-5 years of experience, which does not match Moe's services."
+      }
+    },
     {
       "title": "Serbia-Based X Account Setup",
       "url": "https://www.freelancer.com/projects/technical-support/Serbia-Based-Account-Setup",
@@ -69,7 +77,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -81,7 +89,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (356 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (374 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 94 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -93,35 +101,27 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 161897ch 28 links; HTTP 200 154605ch 27 links; HTTP 200 165764ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 60 projects on the lists, 1 sent (HTTP 200 161887ch 29 links; HTTP 200 155161ch 26 links; HTTP 200 164448ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "16 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "17 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (push 4, start 9, open 1), longest gap 165 min, last less than an hour ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 20:54*pushz 21:35*pushz 22:21*pushz 22:51*startz 00:20*start 00:40*startz! 03:25*startz 05:53*startz 06:23*startz 06:42*start 07:22*start 08:00*open 08:00*start 08:06*push"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 00:40 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 83587ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84449ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -133,7 +133,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 1 skipped: over 15 offers, 11 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 1 skipped: over 15 offers, 10 skipped: older)"
       },
       {
         "step": "verify",
@@ -141,79 +141,31 @@
       },
       {
         "step": "linkedin",
-        "msg": "580 jobs from Gmail alerts (last 5 days)"
+        "msg": "586 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Engineer"
+        "msg": "skipped (on-site/hybrid): Automation & AI Specialist"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500808169: HTTP 429"
+        "msg": "post 4504389493: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): AI Application Software Engineer - TS/SCI Poly (Ft. Meade)"
+        "msg": "skipped (5+ years required): Software Engineer - All Levels"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III - AI/ML Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI and ML Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4504327063: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Gen AI - Python Engineer - Assistant Vice President"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Gen AI - Python Developer - Assistant Vice President"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Application Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Forward Deployed Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Salesforce Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead React Software Engineer - Online Banking"
+        "msg": "skipped (15+ years required): AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "8 of 22 new LinkedIn jobs added"
+        "msg": "3 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -221,51 +173,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full-Stack Engineer, AI & Media Platform"
+        "msg": "skipped (AI engineering (not an app)): Data Scientist"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Programmeur.euse IU"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI/ML Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Junior Frontend Developer, Custom Webshop Development"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطبيق ويب محلي لإدخال فواتير الجملة والمخازن وربطه مع دفترة"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Government and Infrastructure - Service Delivery Center - AI Solution Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI-udvikler i PET med flair for lyd og sprog"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Busi"
-      },
-      {
-        "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 8: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
