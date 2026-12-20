@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T22:27:59.689Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-20T00:24:47.880Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص العروض المتاحة، وتم رفض العرض الأول لوجود متطلبات تتجاوز نطاق عمل معين، والعرض الثاني لوجود شروط تخص الأنظمة المدمجة.",
-    "en": "Reviewed available leads, rejecting the browser/Capacitor extension project due to scope details and the embedded Android developer role due to system requirements."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -37,7 +37,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -49,7 +49,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (326 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 100 skipped: not app/AI work, 41 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (318 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 117 skipped: not app/AI work, 38 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -61,11 +61,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 161676ch 28 links; HTTP 200 154605ch 27 links; HTTP 200 165476ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 59 projects on the lists, 0 sent (HTTP 200 161676ch 28 links; HTTP 200 154605ch 27 links; HTTP 200 165476ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -73,7 +73,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -81,7 +81,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 84257ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84257ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -101,31 +101,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "574 jobs from Gmail alerts (last 5 days)"
+        "msg": "567 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Canada: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Android Engineer, Sr."
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (20+ years required): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "4 of 8 new LinkedIn jobs added"
+        "msg": "1 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -133,35 +117,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Product Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer (f/m/d) for End-of-Line Testing – 18‑month contract"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Fortech Engineering | Full-Stack Software Developer | Waterloo, ON | REMOTE (Can"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 1: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
