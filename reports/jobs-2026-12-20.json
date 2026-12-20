@@ -1,14 +1,30 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T17:34:46.919Z",
-  "model": "",
+  "generatedAt": "2026-12-20T19:27:04.962Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الروابط المتاحة؛ الأول عبارة عن دور مدير متجر تطبيقات ولا يناسب نطاق العمل، والثاني يخص تعديل كود بايثون للـ Backend وهو خارج اختصاصات بناء تطبيقات الأندرويد والذكاء الاصطناعي.",
+    "en": "Checked the available leads; the first is an app store manager role outside project scope, and the second is a Python backend update which falls outside Moe's Android and AI app development scope."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Mobile App Store Manager — Early-Stage Growth (iOS & Android)",
+      "url": "https://www.freelancer.com/projects/app-store-optimization/Mobile-App-Store-Manager-Early",
+      "reason": {
+        "ar": "المشروع عبارة عن إدارة متجر تطبيقات وتسويق (ASO وتكوين العملاء المحتملين) وليس بناء تطبيق جديد أو إضافة ميزات ذكاء اصطناعي.",
+        "en": "The project is about app store management and marketing (ASO and lead generation) rather than building a new app or adding AI features."
+      }
+    },
+    {
+      "title": "تحديثendpoint برمجة تطبيقات بايثون الحالية",
+      "url": "https://mostaql.com/project/1300012",
+      "reason": {
+        "ar": "المشروع يطلب تعديل كود Python Backend وهذا خارج نطاق عمل Moe الذي يركز على تطوير تطبيقات أندرويد وذكاء اصطناعي.",
+        "en": "The project requires Python backend code modification, which falls outside Moe's focus on Android apps and AI features."
+      }
+    },
     {
       "title": "بناء تطبيق على ios و نظام اندرويد",
       "url": "https://mostaql.com/project/1300002",
@@ -109,7 +125,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -121,7 +137,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (356 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 123 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (311 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 101 skipped: not app/AI work, 19 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -137,23 +153,31 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162505ch 29 links; HTTP 200 159112ch 27 links; HTTP 200 164193ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 2 sent (HTTP 200 162603ch 27 links; HTTP 200 159115ch 27 links; HTTP 200 163699ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "18 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "21 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "3 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 18 (start 13, push 5), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 10:44*startz 11:25*startz 12:02*startz 12:52*pushz 13:25*pushz 13:51*startz 14:41*startz 15:20*startz 15:43*pushz 16:43*startz 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start 20:34*startz 21:19*pushz 22:08*start!"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 22:08 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85399ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84479ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -173,15 +197,87 @@
       },
       {
         "step": "linkedin",
-        "msg": "581 jobs from Gmail alerts (last 5 days)"
+        "msg": "598 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer (Java)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (10+ years required): Full Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (office days / must live nearby): Ai Solution Engineer - (Technology Support)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer II"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): SKYWISE AI Automation Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Python Gen AI developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Analyst or Associate, AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Agents"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer II, Generative AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer (AI Focus)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI Product Engineer (CMH Health)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI Product Engineer (CMH Health)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Software Engineer - Android & iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer - Mobile, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Software Engineer - Swift / iOS"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "7 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -189,11 +285,55 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Application Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Palantir Associate Forward Deployed Engineer - GPS"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Ads (Backend)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer - Mining Safety"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): اختبار تطبيق المنهج ai"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): مطور Full Stack خبير لمراجعة وتطوير مشروع TAWSEELA وإصلاح نظام OTP – تطبيق توصيل"
+      },
+      {
+        "step": "filter",
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 22: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
