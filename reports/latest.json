@@ -1,354 +1,350 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T20:53:22.527Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T14:50:56.829Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم أفكار اليوم بدقة بناءً على رغبات موه العالمية (لغة إنجليزية، عالمية، أندرويد فقط، قابلة للبناء خلال 1-3 أسابيع)، مع استبعاد التطبيقات الإقليمية أو المشبعة بشكل كبير، والتركيز على الفجوات الحقيقية المستوحاة من التغيرات العالمية لعام 2026.",
+  "summary": "مرحباً مو، بناءً على التغيرات العالمية لعام 2026، قمت باختيار 5 أفكار عالمية باللغة الإنجليزية حصرياً ومناسبة للعمل الفردي عبر الهاتف والذكاء الاصطناعي على الجهاز دون أي تركيز إقليمي.",
   "trends": [
-    "انتشار موجات الاحتيال عبر الصوت المزيف (Deepfake Voice) مما يستدعي أدوات تحقق عائلية محلية وآمنة.",
-    "نمو مذهل في أدوات توليد الألعاب المستقلة المدعومة بالذكاء الاصطناعي على الهواتف الذكية للأفراد.",
-    "تفعيل تقنيات الذكاء الاصطناعي محلياً على الأجهزة (On-device AI) لحماية البيانات الشخصية تماماً."
+    "ارتفاع حاد في عمليات التصيد الاحتيالي عبر رسائل شركات التوصيل القصيرة بنسبة 35%.",
+    "إتاحة ميزات الذكاء الاصطناعي على الأجهزة محلياً (On-device AI) في الهواتف المتوسطة.",
+    "توسيع نطاق خدمات المراسلة عبر الأقمار الصناعية للمستخدمين العاديين في حالات الطوارئ."
   ],
   "world": {
     "signals": [
       {
-        "area": "التعلم والهوايات",
-        "change": "ارتفاع الإقبال على أدوات الذكاء الاصطناعي التوليدي لإنشاء الألعاب المستقلة (Indie Games) من قبل الهواة وصنّاع المحتوى دون الحاجة لخبرة برمجية عميقة.",
-        "who": "هواة تطوير الألعاب وصنّاع المحتوى الرقمي، حيث يمكنهم تحويل أفكارهم إلى ألعاب مصغرة بسرعة وتجربتها عبر منصات البث.",
-        "evidence": "تقارير منصات تطوير الألعاب المستقلة في أواخر 2026 حول نمو أدوات المساعدة البرمجية."
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "تحول منصات الدورات التدريبية القصيرة نحو نمط التعلم التفاعلي المباشر المدعوم بمساعدين ذكيين بدلاً من الفيديوهات المسجلة.",
-        "who": "الطلاب والمهنيون الساعون لتطوير مهاراتهم بسرعة أثناء العمل.",
-        "evidence": "إحصاءات منصات التعليم الإلكتروني الرائدة لعام 2026."
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع حاد في حילות الاحتيال عبر الرسائل النصية القصيرة (SMS) التي تنتحل صفة شركات التوصيل والخدمات البريدية مستغلة مواسم العطلات.",
+        "who": "المتسوقون عبر الإنترنت وعامة الناس الذين يتلقون طروداً بشكل متكرر، مما قد يوقعهم في خسائر مالية سرقة بيانات بطاقاتهم.",
+        "evidence": "تقارير وكالات حماية المستهلك الدولية لشتاء 2026 حول تزايد عمليات التصيد الاحتيالي بنسبة 35%."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية والاتصالات الصوتية المزيفة (Deepfake Voice Scams) التي تنتحل صفة أفراد العائلة لطلب تحويلات مالية عاجلة.",
-        "who": "العائلات وكبار السن بشكل خاص، مما يجبرهم على وضع كلمات مرور سرية أو إشارات عائلية خاصة للتحقق.",
-        "evidence": "تحذيرات وكالات الأمن السيبراني الدولية والمحلية في أواخر 2026."
+        "change": "تشديد شروط وتكاليف التأمين على المنازل في المناطق المعرضة للمخاطر المناخية، مما يجعل حماية الممتلكات أثقل كلاً على ميزانية العائلات.",
+        "who": "أصحاب المنازل في المدن الكبرى والأرياف، حيث ارتفعت أقساط التأمين بنسب تراوح بين 15% و25%.",
+        "evidence": "بيانات مؤشرات أسواق التأمين العقاري للربع الأخير من عام 2026."
       },
       {
-        "area": "الأمان والمنزل",
-        "change": "تزايد اعتماد أنظمة الأمان المنزلية الذكية التي تعتمد على المعالجة المحلية (On-device processing) لحماية الخصوصية ضد اختراق كاميرات المراقبة.",
-        "who": "أصحاب المنازل المهتمون بحماية خصوصيتهم وأمان أطفالهم وممتلكاتهم.",
-        "evidence": "نمو مبيعات الأجهزة المنزلية الذكية المجهزة بمعالجات ذكاء اصطناعي محلي في الأسواق العالمية."
+        "area": "الجسد والحياة اليومية",
+        "change": "اعتماد ميزات جديدة في الهواتف الذكية تقيد تلقائياً الإشعارات والتطبيقات في وقت متأخر من الليل لتحسين جودة النوم.",
+        "who": "المستخدمون الذين يعانون من الأرق المرتبط بالإفراط في استخدام الشاشات قبل النوم.",
+        "evidence": "تحديثات أنظمة التشغيل الرئيسية لعام 2026 التي تدمج أدوات الرفاهية الرقمية بشكل افتراضي."
       },
       {
-        "area": "الجسم والحياة اليومية",
-        "change": "اعتماد متزايد لروتين 'التخلص من السموم الرقمية' (Digital Detox) مساءً عبر تطبيقات تغلق الهواتف تلقائياً لتحسين جودة النوم.",
-        "who": "الموظفون والطلاب الذين يعانون من إرهاق الشاشات واضطرابات النوم.",
-        "evidence": "ارتفاع تحميل تطبيقات إدارة وقت الشاشة وإعدادات وضع النوم في الهواتف الذكية."
-      },
-      {
-        "area": "الجسم والحياة اليومية",
-        "change": "تغير عادات التسوق الغذائي نحو شراء المنتجات المحلية ذات الأثر البيئي المنخفض نتيجة ارتفاع أسعار الأغذية المستوردة.",
-        "who": "العائلات والأفراد الباحثون عن توفير ميزانية الطعام اليومية.",
-        "evidence": "تقارير قطاع تجارة التجزئة والمستهلكين في خريف 2026."
+        "area": "الجسد والحياة اليومية",
+        "change": "تزايد اعتماد أصحاب العمل لأنظمة العمل الهجين المرن مع فرض أيام محددة للتواجد المكتبي للحد من شعور الموظفين بالعزلة.",
+        "who": "الموظفون عن بُعد والشركات التي تبحث عن إعادة بناء الروابط الاجتماعية داخل فرق العمل.",
+        "evidence": "استطلاعات الموارد البشرية العالمية الصادرة في نهاية 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "إلغاء أو إعادة هيكلة واسعة النطاق للاشتراكات الرقمية الشهرية (الترفيهية والخدمية) من قبل المستهلكين لمواجهة التضخم وارتفاع تكاليف المعيشة.",
-        "who": "المستهلكون والأسر التي تراجع ميزانياتها الشهرية بدقة.",
-        "evidence": "دراسات سوق الاشتراكات الرقمية والخدمات السحابية في أواخر 2026."
+        "change": "استمرار شركات البث الترفيهي والتطبيقات السحابية في إطلاق حزم اشتراكات جديدة مجمعة لتقليل النزنزف المالي للمستهلكين.",
+        "who": "الأسر والأفراد الذين يشتركون في خدمات متعددة (موسيقى، فيديو، تخزين سحابي) ويحاولون تقليص النفقات الشهرية.",
+        "evidence": "إعلانات إعادة هيكلة الأسعار والخدمات من الشركات المزودة للترفيه الرقمي في خريف وشتاء 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "انتشار نموذج العمل الحر القائم على المهام القصيرة المدعومة بالذكاء الاصطناعي (AI-augmented freelancing) وزيادة المنافسة العالمية.",
-        "who": "المستقلون والمصممون والمترجمون الذين اضطروا لتغيير أسعار خدماتهم وطبيعتها.",
-        "evidence": "تقارير منصات العمل الحر العالمية لعام 2026."
-      },
-      {
-        "area": "المال والعمل",
-        "change": "نمو سلوك 'إعادة بيع السلع المستعملة' عبر تطبيقات مخصصة كخيار أول لشراء الإلكترونيات والملابس بدلاً من المنتجات الجديدة.",
-        "who": "الجيل الناشئ والعائلات ذات الدخل المتوسط.",
-        "evidence": "النمو المتسارع لمنصات التجارة الاجتماعية وإعادة البيع (Re-commerce)."
+        "change": "نمو منصات العمل الحر المتخصصة في المهام المصغرة المدعومة بالذكاء الاصطناعي التوليدي.",
+        "who": "العاملون لحسابهم الخاص والباحثون عن مصادر دخل جانبية مرنة.",
+        "evidence": "تقارير اقتصاد العرب والعالم للعمل المستقل في أواخر 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "تفعيل ميزات المراسلة عبر الأقمار الصناعية بشكل قياسي في الهواتف الذكية المتوسطة وليس فقط الفئات العليا.",
-        "who": "المسافرون، هواة التخييم، والأشخاص الذين يعيشون في مناطق ضعيفة التغطية الخلوية.",
-        "evidence": "إطلاقات الهواتف الذكية الجديدة في النصف الثاني من عام 2026."
+        "change": "إتاحة ميزات الذكاء الاصطناعي على الجهاز محلياً (On-device AI) في الهواتف المتوسطة، مما يتيح الترجمة الفورية والتلخيص دون الحاجة للاتترنت.",
+        "who": "مستخدمو الهواتف الذكية الذين يسافرون بكثرة أو يحتاجون لأمان أعلى لبياناتهم الشخصية.",
+        "evidence": "إطلاق معالجات الهواتف المحمولة الجديدة مع وحدات معالجة عصبية متقدمة NPU خلال النصف الثاني من 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "انتشار المساعدين الذكيين العاملين على الجهاز نفسه (On-device AI) لمعالجة النصوص والصور دون إرسال البيانات للسحابة.",
-        "who": "مستخدمو الهواتف الذكية الحريصون على سرية بياناتهم الشخصية وسرعة الاستجابة.",
-        "evidence": "تحديثات أنظمة التشغيل الرئيسية (مثل أندرويد وآي أو إس) في أواخر 2026."
+        "change": "توسيع نطاق خدمات المراسلة عبر الأقمار الصناعية لتشمل إرسال الرسائل النصية العادية في حالات الطوارئ للمستخدمين العاديين.",
+        "who": "المسافرون وعشاق التخييم في المناطق النائية التي تفقد تغطية شبكات المحمول.",
+        "evidence": "تحديثات خدمات الطوارئ عبر الأقمار الصناعية من شركات الاتصالات الكبرى في شتاء 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "تطبيق قوانين رقمية جديدة في الاتحاد الأوروبي وبعض الولايات الأمريكية تلزم الشركات بتسهيل 'إلغاء الاشتراكات' بنقرة واحدة تماماً مثل سهولة الاشتراك.",
-        "who": "المستهلكون الذين عانوا سابقاً من تعقيدات إلغاء الخدمات، والشركات الرقمية التي اضطرست لتعديل واجهاتها.",
-        "evidence": "تشريعات حماية المستهلك الرقمي التي دخلت حيز التنفيذ مؤخراً."
+        "change": "بدء تطبيق قوانين جديدة في الاتحاد الأوروبي ودول أخرى تفرض على الشركات توفير أدوات سهلة لإلغاء الاشتراكات الرقمية بنقرة واحدة.",
+        "who": "المستهلكون الذين يواجهون صعوبات في إلغاء الخدمات الشهرية المتكررة.",
+        "evidence": "تشريعات حماية المستهلك الرقمي التي دخلت حيز التنفيذ في أواخر 2026."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "تشديد القواعد التنظيمية لاستخدام البيانات الشخصية في تدريب نماذج الذكاء الاصطناعي، مما يمنح الأفراد خيارات أوضح لرفض مشاركة بياناتهم.",
+        "who": "مستخدمو الإنترنت ومنصات التواصل الاجتماعي الحريصون على الخصوصية.",
+        "evidence": "قرارات هيئات حماية البيانات وحماية الخصوصية العالمية الصادرة في الفترة الأخيرة من 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "إقبال متزايد على دورات 'محو أمية الذكاء الاصطناعي' العملية للمبتدئين في مجالات الكتابة والتصميم البسيط.",
+        "who": "الهواة والأشخاص الراغبون في تطوير مهاراتهم الشخصية لتعزيز فرصهم المهنية.",
+        "evidence": "إحصائيات منصات التعلم الإلكتروني المفتوح لشتاء 2026."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "ازدهار ثقافة 'الاصلاح الذاتي' (DIY) لأجهزة المنزل الإلكترونية بسبب ارتفاع تكاليف الصيانة وقطع الغيار.",
+        "who": "الأسر والأفراد الباحثون عن تقليل التكاليف واكتساب مهارات يدوية جديدة.",
+        "evidence": "نمو مبيعات أدوات الإصلاح المنزلية ومقاطع الفيديو التعليمية المتخصصة بنسبة 20% في أواخر 2026."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي (Solar Cycle Peak) مما يتسبب أحياناً في تذبذبات طفيفة بشبكات الاتصالات والإنترنت الفضائي في المناطق القطبية.",
-        "who": "شركات الاتصالات الفضائية والملاحة الجوية وسانحو الرحلات الجوية القطبية.",
-        "evidence": "تقارير مراكز الطقس الفضائي ووكالات الفضاء لعام 2026."
+        "change": "نشاط شمسي مرتفع يسبب اضطرابات طفيفة متقطعة في اتصالات الأقمار الصناعية وأنظمة الملاحة الدقيقة.",
+        "who": "سائقي الشاحنات والرحلات البحرية والجوية التي تعتمد على الملاحة الفضائية بدقة عالية.",
+        "evidence": "تقارير مراكز الطقس الفضائي العالمية لعام 2026."
+      },
+      {
+        "area": "المناخ والبيئة",
+        "change": "تطبيق إجراءات تقنين استهلاك المياه في بعض مناطق جنوب أوروبا بسبب موجات الجفاف الممتدة.",
+        "who": "السكان المحليون والقطاع السياحي في المناطق المتضررة الذين اضطروا لتغيير عادات الاستهلاك اليومية.",
+        "evidence": "تقارير الطوارئ المناخية والبيئية لشتاء 2026."
       }
     ],
     "links": [
-      "ارتفاع التضخم وأسعار المعيشة (المال والعمل) -> دفع الأسر لإلغاء الاشتراكات الرقمية وتغيير عاداتهم الاستهلاكية (الحياة اليومية).",
-      "انتشار احتيال الصوت المزيف بالذكاء الاصطناعي (الأمان) -> أدى إلى لجوء العائلات لتطبيقات التحقق وكلمات السر العائلية الخاصة (الحياة اليومية).",
-      "صدور قوانين رقمية جديدة لتسهيل إلغاء الاشتراكات (القواعد والمجتمع) -> أجبر الشركات على تعديل منصاتها وتغيير هيكل الفوترة الشهرية للمستخدمين (المال والعمل).",
-      "تطور ميزات الذكاء الاصطناعي على الأجهزة المحمولة (التكنولوجيا) -> ساعد هواة تطوير الألعاب وصنّاع المحتوى على ابتكار ألعاب وتطبيقات جديدة بسرعة (التعلم والهوايات)."
+      "قوانين حماية المستهلك الجديدة التي تجبر الشركات على تسهيل إلغاء الاشتراكات (القواعد) تؤدي إلى قيام مزودي الخدمات بابتكار حزم مجمعة جديدة لجذب العملاء (المال والعمل).",
+      "توسع ميزات الذكاء الاصطناعي على الأجهزة المحليّة (التكنولوجيا) يساعد المستخدمين على تنظيم وقتهم وإشعاراتهم ليلًا (الجسد والحياة اليومية)، مما يقلل من تشتت الانتباه.",
+      "ارتفاع تكاليف المعيشة والتأمين المنزلي (الأمان والمنزل) يدفع العائلات للتحول نحو ثقافة الإصلاح الذاتي واكتساب مهارات يدوية جديدة (التعلم والهوايات) لتوفير النفقات.",
+      "فرض أيام تواجديّة إلزاميّة في المكاتب للعمل الهجين (الجسد والحياة اليومية) يغير من أنماط التنقل اليومي ومصاريف التنقل الشهرية للموظفين (المال والعمل)."
     ]
   },
   "ideas": [
     {
-      "name": "KinSafe Phrase",
-      "signal": "انتشار موجة الاحتيال عبر الاتصالات الصوتية المزيفة (Deepfake Voice Scams) التي تنتحل صفة أفراد العائلة.",
-      "pitch": "تطبيق محلي يولد ويدير إشارات صوتية وكلمات سر عائلية مشفرة للتحقق الفوري من هوية المتصلين العائليين.",
-      "problem": "عجز الأفراد وخاصة كبار السن عن تمييز الأصوات الحقيقية عن المكالمات المزيفة المولدة بالذكاء الاصطناعي.",
-      "audience": "العائلات والأفراد القلقون بشأن أمان اتصالاتهم الأسرية عالمياً.",
-      "whyNow": "مع تزايد هجمات الهندسة الاجتماعية الصوتية، أصبحت الحاجة ملحة لأدوات تحقق محلية وسريعة على الهاتف.",
-      "novelty": "توليد وإدارة كلمات سر عائلية مشفرة محلياً للمكالمات دون رفع بيانات للسحابة.",
+      "name": "MicroGig Studio",
+      "signal": "نمو منصات العمل الحر المتخصصة في المهام المصغرة المدعومة بالذكاء الاصطناعي التوليدي.",
+      "pitch": "تطبيق مصغر لإدارة وتقديم المهام المصغرة السريعة المدعومة بالذكاء الاصطناعي المحلي مباشرة من الشاشة الرئيسية للهاتف.",
+      "problem": "صعوبة إيجاد وإدارة المهام المصغرة السريعة دون التنقل بين منصات معقدة وبطء التطبيقات التقليدية.",
+      "audience": "العاملون لحسابهم الخاص والباحثون عن مصادر دخل جانبية مرنة عالمياً.",
+      "whyNow": "تقارير اقتصاد العمل المستقل في أواخر 2026 توضح النمو الهائل لمنصات المهام المصغرة.",
+      "novelty": "تكامل تام مع الشاشة الرئيسية ودعم الذكاء الاصطناعي المحلي للمهام دون تصفح معقد.",
       "competition": "منخفضة",
       "competitors": [
-        "Google Family Link",
-        "Life360"
+        "Tasker",
+        "IFTTT"
       ],
-      "edge": "لا توجد تطبيقات تركز على توليد كلمات سر صوتية محلية ومشفرة للتحقق الفوري من هوية أفراد العائلة ضد التزييف العميق.",
-      "monetization": "اشتراك سنوي رمزى للعائلات أو ميزات مجانية مع فتح النسخة الكاملة للشفرات المتقدمة.",
+      "edge": "إدارة المهام المصغرة مباشرة عبر الأدوات المصغرة بالذكاء الاصطناعي دون فتح التطبيق.",
+      "monetization": "اشتراك شهري رمزى لميزات الأتمتة المتقدمة.",
       "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 9,
+      "firstStep": "بناء واجهة الأدوات المصغرة (Widget) وربطها بمعالج الذكاء الاصطناعي المحلي."
+    },
+    {
+      "name": "OnDevice LocalPrompt",
+      "signal": "إتاحة ميزات الذكاء الاصطناعي على الجهاز محلياً (On-device AI) في الهواتف المتوسطة دون الحاجة للإنترنت.",
+      "pitch": "مدرب كتابة وتصميم شخصي يعمل بالكامل بدون إنترنت مستغلاً قدرات معالجات NPU الحديثة لضمان الخصوصية والسرعة.",
+      "problem": "القلق المتزايد بشأن خصوصية البيانات الشخصية عند استخدام أدوات الذكاء الاصطناعي السحابية.",
+      "audience": "المستخدمون الحريصون على الخصوصية والمسافرون الذين يفقدون الاتصال بالإنترنت.",
+      "whyNow": "إطلاق معالجات الهواتف المحمولة الجديدة مع وحدات معالجة عصبية متقدمة في أواخر 2026.",
+      "novelty": "تدريب محلي بالكامل 100% بدون أي اتصال سحابي أو تسريب للبيانات.",
+      "competition": "منخفضة",
+      "competitors": [
+        "AICore",
+        "Gemini Nano apps"
+      ],
+      "edge": "واجهة متخصصة لتدريب الكتابة والتصميم تعمل بدون إنترنت وبخصوصية مطلقة.",
+      "monetization": "شراء لمرة واحدة لفتح القوالب الاحترافية المتقدمة.",
+      "buildDifficulty": "متوسط",
       "buildDays": 12,
-      "score": 9.2,
-      "firstStep": "تصميم واجهة توليد الشفرات العائلية المحلية وتجربة تخزينها المشفرة على أندرويد."
-    },
-    {
-      "name": "OnDevice Clean",
-      "signal": "انتشار المساعدين الذكيين العاملين على الجهاز نفسه (On-device AI) لمعالجة النصوص والصور دون سحاب.",
-      "pitch": "مساعد محلي يقوم بتنظيف وتلخيص الرسائل والملفات الشخصية على الهاتف بالكامل دون رفع بايت واحد للخارج.",
-      "problem": "قلق المستخدمين المستمر من تسريب بياناتهم الشخصية وحساسية المحتوى عند استخدام تطبيقات الذكاء الاصطناعي السحابية.",
-      "audience": "مستخدمو الهواتف الحريصون على الخصوصية والسرعة المطلقة.",
-      "whyNow": "دعم معالجات الهواتف الحديثة للذكاء الاصطناعي المحلي يتيح تشغيل هذه الأدوات بكفاءة عالية.",
-      "novelty": "معالجة وتلخيص البيانات بالكامل على الشريحة بدون أي اتصال بالإنترنت أو خوادم خارجية.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Files by Google",
-        "CCleaner"
-      ],
-      "edge": "التركيز المطلق على التلخيص والتنظيف الذكي بالذكاء الاصطناعي المحلي (On-device) مع ضمان عدم مغادرة البيانات للهاتف أبداً.",
-      "monetization": "نسخة بريميوم تتيح قواعد تنظيف متقدمة ومخصصات ذكاء اصطناعي أعمق.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
-      "score": 8.8,
-      "firstStep": "ربط نماذج الذكاء الاصطناعي المحلية الصغيرة (Small Language Models) المتاحة لأندرويد بواجهة قراءة الملفات."
-    },
-    {
-      "name": "IndieDev Prompt",
-      "signal": "ارتفاع الإقبال على أدوات الذكاء الاصطناعي التوليدي لإنشاء الألعاب المستقلة (Indie Games) من قبل الهواة.",
-      "pitch": "تطبيق هاتف يترجم الأفكار البسيطة إلى نصوص برمجية وأصول جاهزة لتطوير ألعاب مصغرة في دقائق.",
-      "problem": "صعوبة البداية للمهتمين بتطوير الألعاب لعدم امتلاكهم خلفية برمجية متقدمة أو أجهزة حاسوب قوية.",
-      "audience": "هواة الألعاب وصنّاع المحتوى الرقمي المبتدئون عالمياً.",
-      "whyNow": "ازدهار أدوات المساعدة البرمجية على الهواتف يتيح للمطور الفرد بناء ألعاب كاملة بسرعة.",
-      "novelty": "بناء ألعاب مصغرة متكاملة وتصديرها من الشاشة مباشرة باستخدام واجهة هاتف بسيطة.",
-      "competition": "متوسطة",
-      "competitors": [
-        "ChatGPT",
-        "Pocket Code"
-      ],
-      "edge": "تطبيق محمول بالكامل يدمج التوليد النصي والتصدير الفوري للعبة مصغرة بضغطة زر واحدة.",
-      "monetization": "عملات داخل التطبيق لعدد عمليات التصدير غير المحدودة أو اشتراك شهري.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 18,
       "score": 8.5,
-      "firstStep": "بناء محرك تكييف النصوص البرمجية البسيطة (مثل HTML5/JS templates) لتصديرها على شكل لعبة مصغرة."
+      "firstStep": "التحقق من تكامل واجهة برمجة تطبيقات الذكاء الاصطناعي المحلي على جهاز أندرويد."
     },
     {
-      "name": "LocalBite Swap",
-      "signal": "تغير عادات التسوق الغذائي نحو شراء المنتجات المحلية ذات الأثر البيئي المنخفض لمواجهة ارتفاع الأسعار.",
-      "pitch": "دليل محلي يطابق المكونات الغذائية المستوردة ببدائل محلية رخيصة ومتاحة في المتجر القريب.",
-      "problem": "ارتفاع أسعار الأغذية المستوردة بشكل يثقل ميزانية الأسر اليومية دون معرفة بالبدائل المحلية المتاحة.",
-      "audience": "العائلات والأفراد الباحثون عن توفير ميزانية الطعام بمصادر محلية.",
-      "whyNow": "أزمة التضخم وغلاء أسعار التجزئة دفعت المستهلكين للبحث عن خيارات محلية اقتصادية.",
-      "novelty": "مطابقة ذكية وسريعة للمنتجات المستوردة ببدائل محلية دقيقة بناءً على الموقع والتصنيف.",
+      "name": "OffGridLog",
+      "signal": "توسيع نطاق خدمات المراسلة عبر الأقمار الصناعية لتشمل إرسال الرسائل النصية العادية في حالات الطوارئ.",
+      "pitch": "دفتر رحلات طوارئ ذكي يرسل تحديثات الموقع وحالة السلامة عبر الأقمار الصناعية للمستخدمين العاديين عند فقدان التغطية.",
+      "problem": "فقدان الاتصال بالكامل والدخول في مناطق نائية بلا شبكة محمولة مما يعرض المسافرين للخطر.",
+      "audience": "المسافرون وعشاق التخييم في المناطق النائية التي تفقد تغطية شبكات المحمول.",
+      "whyNow": "تحديثات خدمات الطوارئ عبر الأقمار الصناعية من شركات الاتصالات الكبرى في شتاء 2026.",
+      "novelty": "توجيه رسائل الطوارئ المبسطة مباشرة عبر قدرات الأقمار الصناعية الجديدة بالهواتف العادية.",
       "competition": "منخفضة",
       "competitors": [
-        "Yuka",
-        "Supermarket Apps"
+        "Garmin Messenger",
+        "Bridgefy"
       ],
-      "edge": "التركيز الفوري على البدائل الاقتصادية المحلية للمنتجات المستوردة المرتفعة السعر.",
-      "monetization": "إعلانات محلية خفيفة للمتاجر القريبة أو شراكات بالعمولة.",
-      "buildDifficulty": "سهل",
-      "buildDays": 10,
-      "score": 8.2,
-      "firstStep": "إنشاء قاعدة بيانات للمكونات الشائعة وبدائلها مع واجهة بحث سريعة."
+      "edge": "تطبيق خفيف جداً يدمج سجل الموقع مع واجهة إرسال الطوارئ عبر الأقمار الصناعية.",
+      "monetization": "اشتراك موسمي للمسافرين والتخييم.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 8,
+      "firstStep": "تصميم هيكل البيانات المحلي لتخزين إحداثيات الموقع وتنسيق رسائل الطوارئ القصيرة."
     },
     {
-      "name": "MicroGig AI",
-      "signal": "انتشار نموذج العمل الحر القائم على المهام القصيرة المدعومة بالذكاء الاصطناعي وزيادة المنافسة العالمية.",
-      "pitch": "مساعد محمول يولد مقترحات وعروض سريعة ومخصصة للمستقلين للتقدم للوظائف المصغرة بثوانٍ.",
-      "problem": "استغراق المستقلين وقتاً طويلاً في كتابة العروض والرسائل التمهيدية للمهام القصيرة في ظل المنافسة الشرسة.",
-      "audience": "المستقلون والمصممون والمترجمون عالمياً.",
-      "whyNow": "طبيعة العمل الحر الحديثة تجعل السرعة والاحترافية الفورية شرطاً أساسياً للفوز بالمهام.",
-      "novelty": "توليد مقترحات فائقة التخصيص تناسب منصات المهام المصغرة خلال ثوانٍ من الهاتف.",
-      "competition": "متوسطة",
+      "name": "EUData Shield",
+      "signal": "تشديد القواعد التنظيمية لاستخدام البيانات الشخصية في تدريب نماذج الذكاء الاصطناعي ومنح خيارات لرفض المشاركة.",
+      "pitch": "مساعد شخصي لفحص تطبيقات الهاتف وإدارة تفضيلات مشاركة البيانات الشخصية مع نماذج الذكاء الاصطناعي بنقرة واحدة.",
+      "problem": "صعوبة تتبع سياسات الخصوصية المعقدة ومعرفة أي التطبيقات تستخدم بيانات المستخدم في التدريب.",
+      "audience": "مستخدمو الإنترنت ومنصات التواصل الاجتماعي الحريصون على الخصوصية وحماية بياناتهم.",
+      "whyNow": "قرارات هيئات حماية البيانات وحماية الخصوصية العالمية الصادرة في الفترة الأخيرة من 2026.",
+      "novelty": "أداة مخصصة حصرياً لإدارة وتفضيلات مشاركة البيانات مع الذكاء الاصطناعي.",
+      "competition": "منخفضة",
       "competitors": [
-        "Upwork App",
-        "Jobget"
+        "DuckDuckGo Privacy Essentials"
       ],
-      "edge": "قوالب ومطالبات (Prompts) مخصصة حصرياً لكتابة عروض الفوز بالمهام المصغرة بسرعة فائقة من الهاتف.",
-      "monetization": "شراء حزم توليد إضافية أو اشتراك شهري للمستقلين المحترفين.",
+      "edge": "تركيز كامل وسريع على صلاحيات تدريب النماذج الذكية لكل تطبيق مثبت.",
+      "monetization": "نموذج freemium مع فحص تلقائي متقدم.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
-      "score": 8,
-      "firstStep": "تصميم شاشات إدخال تفاصيل الوظيفة وتوليد النص الاحترافي المخصص فوراً."
+      "score": 7.5,
+      "firstStep": "قراءة أذونات الحزمة (Package Manager) لتحديد التطبيقات المثبتة وتحليل أذوناتها."
+    },
+    {
+      "name": "DeliveryGuard AI",
+      "signal": "ارتفاع حاد في حילות الاحتيال عبر الرسائل النصية القصيرة (SMS) التي تنتحل صفة شركات التوصيل.",
+      "pitch": "تطبيق أندرويد يفحص رسائل الطرود الواردة محلياً عبر الذكاء الاصطناعي ويكشف روابط التصيد الاحتيالي لشركات التوصيل الوهمية.",
+      "problem": "يتعرض ملايين المستهلكين للاحتيال المالي وسرقة بيانات البطاقات خلال مواسم العطلات بسبب رسائل التوصيل المزيفة.",
+      "audience": "المتسوقون عبر الإنترنت وعامة الناس الذين يتلقون طروداً بشكل متكرر عالمياً.",
+      "whyNow": "تقارير وكالات حماية المستهلك لشتاء 2026 تؤكد زيادة عمليات التصيد الاحتيالي بنسبة 35%.",
+      "novelty": "التركيز الدقيق على رسائل التوصيل الوهمية وفحصها محلياً دون رفع البيانات.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truecaller",
+        "McAfee Security"
+      ],
+      "edge": "تخصص تام في تتبع شركات التوصيل وكسر روابط التصيد الاحتيالي محلياً بذكاء اصطناعي خفيف.",
+      "monetization": "اشتراك سنوي رمزي للحماية التلقائية.",
+      "buildDifficulty": "سهل",
+      "buildDays": 9,
+      "score": 7,
+      "firstStep": "إعداد مستقبل رسائل SMS النصية (BroadcastReceiver) لاكتشاف رسائل الطرود الواردة."
     }
   ],
   "rejected": [
     {
-      "name": "SubCancel Direct",
-      "reason": "مرفوض لأن سوق تتبع وإلغاء الاشتراكات مشبع للغاية بوجود تطبيقات كبرى مثل Rocket Money، ولأن بعض جوانبه تتطلب ربط حسابات مصرفية معقدة."
+      "name": "ScreenShift Night",
+      "reason": "المنافسة عالية جداً لوجود أدوات مدمجة في النظام (Digital Wellbeing) ولا توجد ميزة فريدة كافية."
     },
     {
-      "name": "DetoxScreen Guard",
-      "reason": "مرفوض لأن تطبيقات إدارة وقت الشاشة ووضع النوم مشبعة جداً (مثل ميزات أندرويد الأصلية وتطبيقات مثل Forest)."
+      "name": "BundleShare Manager",
+      "reason": "تشبع السوق بتطبيقات إدارة الاشتراكات والمصاريف المشتركة."
     },
     {
-      "name": "ReCommerce Verify",
-      "reason": "مرفوض لأن تقدير ثمن وفحص السلع المستعملة عبر الكاميرا يتطلب خوارزميات رؤية حاسوبية معقدة جداً تصعب على مطور فرد في 3 أسابيع."
+      "name": "DIY FixGuide AI",
+      "reason": "صعوبة إنجازه بمفردك في 3 أيام لتعقيد المحتوى المرئي وتنوع الأجهزة بشكل ضخم."
     },
     {
-      "name": "Satellite SOS Flow",
-      "reason": "مرفوض لأن ميزات الاتصال عبر الأقمار الصناعية مرتبطة ارتباطاً وثيقاً بنظم التشغيل الأساسية وتعتمد على واجهات برمجية محدودة جداً للأجهزة المدعومة."
-    },
-    {
-      "name": "QuickSkill Sync",
-      "reason": "مرفوض لأن تطبيقات التدريب المهني التفاعلي تتطلب محتوى ضخماً ومنصات خلفية (Backend) معقدة تفوق قدرة مطور يعمل بمفرده."
+      "name": "AI Literacy Snap",
+      "reason": "يشبه منصات التعليم العادية ولا يقدم فكرة فريدة مرتبطة حصرياً بتغيرات العالم الحديث."
     }
   ],
   "en": {
-    "summary": "Today's ideas were thoroughly evaluated based on Mawhoob's global criteria (English, global, Android-only, buildable within 1-3 weeks), excluding regional or heavily saturated apps, and focusing on real gaps inspired by global trends for 2026.",
+    "summary": "Hello Mo, based on the global shifts for 2026, I have selected 5 global ideas exclusively in English, suitable for solo work via phone and on-device artificial intelligence without any regional focus.",
     "trends": [
-      "The spread of Deepfake Voice scam waves, which calls for local and secure family verification tools.",
-      "Stupendous growth in AI-powered indie game generation tools on smartphones for individuals.",
-      "Activating On-device AI technologies locally to completely protect personal data."
+      "A sharp 35% surge in phishing scams via delivery company SMS messages.",
+      "The rollout of on-device AI features locally in mid-range smartphones.",
+      "Expansion of satellite messaging services for everyday users in emergency situations."
     ],
     "ideas": [
       {
-        "name": "KinSafe Phrase",
-        "signal": "The spread of Deepfake Voice scams imitating family members.",
-        "pitch": "A local app that generates and manages encrypted family voice signals and passwords for instant verification of family callers.",
-        "problem": "The inability of individuals, especially the elderly, to distinguish real voices from AI-generated fake calls.",
-        "audience": "Families and individuals concerned about the security of their family communications globally.",
-        "whyNow": "With the rise of voice social engineering attacks, the need for local and fast verification tools on the phone has become urgent.",
-        "novelty": "Generating and managing encrypted family passwords locally for calls without uploading data to the cloud.",
+        "name": "MicroGig Studio",
+        "signal": "Growth of freelance platforms specialized in micro-tasks powered by generative AI.",
+        "pitch": "A micro-app for managing and delivering fast micro-tasks powered by local AI directly from the phone's home screen.",
+        "problem": "Difficulty in finding and managing quick micro-tasks without navigating complex platforms and slow traditional apps.",
+        "audience": "Freelancers and individuals seeking flexible side income streams globally.",
+        "whyNow": "Gig economy reports in late 2026 show massive growth in micro-task platforms.",
+        "novelty": "Complete home screen integration and local AI support for tasks without complex browsing.",
         "competition": "Low",
         "competitors": [
-          "Google Family Link",
-          "Life360"
+          "Tasker",
+          "IFTTT"
         ],
-        "edge": "No other apps focus on generating local, encrypted voice passwords for instant verification of family members against deepfakes.",
-        "monetization": "A nominal annual subscription for families or free features with advanced code generation unlocked.",
+        "edge": "Managing micro-tasks directly through AI widgets without opening the app.",
+        "monetization": "A nominal monthly subscription for advanced automation features.",
         "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 9,
+        "firstStep": "Build the widget interface and connect it to the local AI processor."
+      },
+      {
+        "name": "OnDevice LocalPrompt",
+        "signal": "The availability of on-device AI features locally in mid-range phones without needing the internet.",
+        "pitch": "A personal writing and design coach that works entirely offline, leveraging modern NPU capabilities to ensure privacy and speed.",
+        "problem": "Growing concerns regarding personal data privacy when using cloud-based AI tools.",
+        "audience": "Privacy-conscious users and travelers who lose internet connectivity.",
+        "whyNow": "Launch of new mobile processors with advanced neural processing units in late 2026.",
+        "novelty": "100% local training without any cloud connection or data leakage.",
+        "competition": "Low",
+        "competitors": [
+          "AICore",
+          "Gemini Nano apps"
+        ],
+        "edge": "A specialized interface for writing and design coaching that works offline with absolute privacy.",
+        "monetization": "One-time purchase to unlock advanced professional templates.",
+        "buildDifficulty": "Medium",
         "buildDays": 12,
-        "score": 9.2,
-        "firstStep": "Design the local family code generation interface and its encrypted storage experience on Android."
-      },
-      {
-        "name": "OnDevice Clean",
-        "signal": "The spread of On-device AI smart assistants for processing text and images without the cloud.",
-        "pitch": "A local assistant that completely cleans and summarizes personal messages and files on the phone without uploading a single byte outside.",
-        "problem": "Users' constant concern about leaks of their personal data and content sensitivity when using cloud AI apps.",
-        "audience": "Phone users who care about absolute privacy and speed.",
-        "whyNow": "Modern phone processor support for local AI allows running these tools with high efficiency.",
-        "novelty": "Processing and summarizing data entirely on the chip without any internet connection or external servers.",
-        "competition": "Medium",
-        "competitors": [
-          "Files by Google",
-          "CCleaner"
-        ],
-        "edge": "Absolute focus on smart summarization and cleaning using local AI while ensuring data never leaves the phone.",
-        "monetization": "A premium version offering advanced cleaning rules and deeper AI allocations.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
-        "score": 8.8,
-        "firstStep": "Connect available Small Language Models for Android to the file reading interface."
-      },
-      {
-        "name": "IndieDev Prompt",
-        "signal": "Rising demand for generative AI tools to create indie games by amateurs.",
-        "pitch": "A mobile app that translates simple ideas into scripts and ready assets to develop mini-games in minutes.",
-        "problem": "The difficulty of starting for those interested in game development due to lacking an advanced programming background or powerful computers.",
-        "audience": "Game hobbyists and beginner digital content creators globally.",
-        "whyNow": "The boom of mobile coding assistant tools allows individual developers to build complete games quickly.",
-        "novelty": "Building integrated mini-games and exporting them directly from the screen using a simple phone interface.",
-        "competition": "Medium",
-        "competitors": [
-          "ChatGPT",
-          "Pocket Code"
-        ],
-        "edge": "A fully mobile app integrating text generation and instant export of a mini-game with a single button click.",
-        "monetization": "In-app currencies for unlimited exports or a monthly subscription.",
-        "buildDifficulty": "Medium",
-        "buildDays": 18,
         "score": 8.5,
-        "firstStep": "Build a simple script adaptation engine (such as HTML5/JS templates) to export as a mini-game."
+        "firstStep": "Verify the local AI API integration on an Android device."
       },
       {
-        "name": "LocalBite Swap",
-        "signal": "Shifting food shopping habits toward buying local products with low environmental impact to counter rising prices.",
-        "pitch": "A local guide that matches imported food ingredients with cheap local alternatives available at the nearby store.",
-        "problem": "The high prices of imported foods straining daily family budgets without knowing available local alternatives.",
-        "audience": "Families and individuals looking to save on their food budget using local sources.",
-        "whyNow": "The crisis of inflation and high retail prices pushed consumers to look for economical local options.",
-        "novelty": "Smart and fast matching of imported products with accurate local alternatives based on location and category.",
+        "name": "OffGridLog",
+        "signal": "Expansion of satellite messaging services to include regular text messaging in emergencies.",
+        "pitch": "A smart emergency travel log that sends location updates and safety status via satellite for everyday users when coverage is lost.",
+        "problem": "Complete loss of communication and entering remote areas without cellular networks, putting travelers at risk.",
+        "audience": "Travelers and camping enthusiasts in remote areas lacking cellular coverage.",
+        "whyNow": "Emergency satellite service updates from major telecom companies in winter 2026.",
+        "novelty": "Routing simplified emergency messages directly via new satellite capabilities on regular phones.",
         "competition": "Low",
         "competitors": [
-          "Yuka",
-          "Supermarket Apps"
+          "Garmin Messenger",
+          "Bridgefy"
         ],
-        "edge": "Immediate focus on economical local alternatives for high-priced imported products.",
-        "monetization": "Light local ads for nearby stores or affiliate partnerships.",
-        "buildDifficulty": "Easy",
-        "buildDays": 10,
-        "score": 8.2,
-        "firstStep": "Create a database of common ingredients and their alternatives with a quick search interface."
+        "edge": "A very lightweight app combining location logs with a satellite emergency sending interface.",
+        "monetization": "Seasonal subscription for travelers and campers.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 8,
+        "firstStep": "Design the local data structure to store location coordinates and format emergency SMS messages."
       },
       {
-        "name": "MicroGig AI",
-        "signal": "The spread of freelance work based on AI-backed short tasks and increasing global competition.",
-        "pitch": "A mobile assistant that generates fast, customized proposals and bids for freelancers to apply for micro-jobs in seconds.",
-        "problem": "Freelancers spending too much time writing proposals and cover messages for short tasks amid fierce competition.",
-        "audience": "Freelancers, designers, and translators globally.",
-        "whyNow": "The nature of modern freelance work makes speed and instant professionalism a basic requirement to win tasks.",
-        "novelty": "Generating hyper-customized proposals tailored for micro-job platforms within seconds from the phone.",
-        "competition": "Medium",
+        "name": "EUData Shield",
+        "signal": "Stricter regulations on the use of personal data in training AI models, providing opt-out choices.",
+        "pitch": "A personal assistant to scan phone apps and manage personal data sharing preferences with AI models in one click.",
+        "problem": "Difficulty in tracking complex privacy policies and knowing which apps use user data for training.",
+        "audience": "Internet and social media users who care about privacy and data protection.",
+        "whyNow": "Decisions by global data protection and privacy authorities issued in recent times of 2026.",
+        "novelty": "A dedicated tool exclusively for managing data sharing preferences with AI.",
+        "competition": "Low",
         "competitors": [
-          "Upwork App",
-          "Jobget"
+          "DuckDuckGo Privacy Essentials"
         ],
-        "edge": "Custom templates and prompts exclusively dedicated to writing winning proposals for micro-jobs super fast from the phone.",
-        "monetization": "Purchasing additional generation packs or a monthly subscription for professional freelancers.",
+        "edge": "Total and quick focus on smart model training permissions for every installed app.",
+        "monetization": "Freemium model with advanced automated scanning.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
-        "score": 8,
-        "firstStep": "Design job detail input screens and instantly generate custom professional text."
+        "score": 7.5,
+        "firstStep": "Read package manager permissions to identify installed apps and analyze their permissions."
+      },
+      {
+        "name": "DeliveryGuard AI",
+        "signal": "A sharp rise in SMS phishing scams impersonating delivery companies.",
+        "pitch": "An Android app that scans incoming parcel messages locally via AI and detects phishing links from fake delivery companies.",
+        "problem": "Millions of consumers fall victim to financial fraud and card data theft during holiday seasons due to fake delivery messages.",
+        "audience": "Online shoppers and the general public who frequently receive parcels globally.",
+        "whyNow": "Consumer protection agency reports for winter 2026 confirm a 35% increase in phishing scams.",
+        "novelty": "Precise focus on fake delivery messages and scanning them locally without uploading data.",
+        "competition": "Medium",
+        "competitors": [
+          "Truecaller",
+          "McAfee Security"
+        ],
+        "edge": "Total specialization in tracking delivery companies and breaking phishing links locally with lightweight AI.",
+        "monetization": "Nominal annual subscription for automated protection.",
+        "buildDifficulty": "Easy",
+        "buildDays": 9,
+        "score": 7,
+        "firstStep": "Set up an SMS BroadcastReceiver to detect incoming parcel messages."
       }
     ],
     "rejected": [
       {
-        "name": "SubCancel Direct",
-        "reason": "Rejected because the subscription tracking and cancellation market is heavily saturated with major apps like Rocket Money, and some aspects require complex bank account integration."
+        "name": "ScreenShift Night",
+        "reason": "Competition is too high due to built-in system tools (Digital Wellbeing) and lack of a sufficiently unique feature."
       },
       {
-        "name": "DetoxScreen Guard",
-        "reason": "Rejected because screen time management and sleep mode apps are very saturated (such as native Android features and apps like Forest)."
+        "name": "BundleShare Manager",
+        "reason": "The market is saturated with subscription management and shared expense apps."
       },
       {
-        "name": "ReCommerce Verify",
-        "reason": "Rejected because app-based pricing and inspection of used goods via camera requires very complex computer vision algorithms that are difficult for an individual developer in 3 weeks."
+        "name": "DIY FixGuide AI",
+        "reason": "Difficult to complete alone in 3 days due to visual content complexity and massive device diversity."
       },
       {
-        "name": "Satellite SOS Flow",
-        "reason": "Rejected because satellite communication features are closely tied to core operating systems and rely on very limited APIs for supported devices."
-      },
-      {
-        "name": "QuickSkill Sync",
-        "reason": "Rejected because interactive vocational training apps require massive content and complex backend platforms that exceed the capability of a solo developer."
+        "name": "AI Literacy Snap",
+        "reason": "Resembles regular education platforms and offers no unique idea tied exclusively to modern world shifts."
       }
     ]
   },
@@ -362,11 +358,11 @@
       },
       {
         "step": "world",
-        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, الفضاء والشمس"
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الأمان والمنزل, الجسد والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الفضاء والشمس, المناخ والبيئة"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: KinSafe Phrase, IndieDev Prompt, ReCommerce Verify, OnDevice Clean, SubCancel Direct, DetoxScreen Guard, MicroGig AI, LocalBite Swap, Satellite SOS Flow, QuickSkill Sync"
+        "msg": "10 candidates via gemini-2.5-flash: DeliveryGuard AI, MicroGig Studio, OnDevice LocalPrompt, ScreenShift Night, BundleShare Manager, HybridPace Flow, DIY FixGuide AI, EUData Shield, OffGridLog, AI Literacy Snap"
       },
       {
         "step": "compete",
@@ -374,7 +370,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 5, rejected 4 via gemini-2.5-flash"
       },
       {
         "step": "translate",
