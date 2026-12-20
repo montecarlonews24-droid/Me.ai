@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T12:26:41.237Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-20T12:57:04.139Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص جميع العروض وتبيّن أنها وظائف دوام كامل أو أدوار هندسية متقدمة لشركات كبرى ولا تتناسب مع طبيعة العمل الحر المستقل لمحمد.",
-    "en": "All checked leads are full-time corporate jobs or senior roles which do not match Moe's independent freelance setup."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -101,7 +101,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -113,7 +113,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (384 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 129 skipped: not app/AI work, 29 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (365 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 135 skipped: not app/AI work, 38 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -129,7 +129,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 162798ch 29 links; HTTP 200 155159ch 26 links; HTTP 200 164589ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 0 sent (HTTP 200 162798ch 29 links; HTTP 200 155159ch 26 links; HTTP 200 164589ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -137,15 +137,19 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 19 (start 12, open 1, push 5, worker 1), longest gap 52 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 05:53*startz 06:23*startz 06:42*start 07:22*start 08:00*open 08:00*start 08:06*push 08:32*push 09:11*workerz 10:03*startz 10:44*startz 11:25*startz 12:02*startz 12:52*pushz 13:25*pushz 13:51*startz 14:41*startz 15:20*startz 15:43*pushz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 83635ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 83635ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -165,63 +169,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "599 jobs from Gmail alerts (last 5 days)"
+        "msg": "601 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Australia: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Gen AI Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer - 100% Remote"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Associate Engineering Manager"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Kotlin Multiplatform (KMP) Mobile Software Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer (Fintech background)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Applikationsutvecklare"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer II - Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Mobile EDR Platform"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (8+ years required): Mobile and Web Developer (React Native and React.js) for our Banking client in Dubai"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Java Developer-CURAM CRM"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Full Stack (Card Acquisition)"
+        "msg": "skipped (US-based full-time (needs US residence)): #Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "10 of 22 new LinkedIn jobs added"
+        "msg": "0 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -229,51 +189,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Carrière en Technologies de l'information"
+        "msg": "skipped (design only (not development)): Engaging Website/App Design Needed - 20/12/2026 07:44 EST"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): 💻 Développeur - Freelance"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Utvecklare till B3 Mobile"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): إدارة اختبار ورفع التطبيقات الى متاجر التطبيقات"
-      },
-      {
-        "step": "filter",
-        "msg": "8 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 3 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
