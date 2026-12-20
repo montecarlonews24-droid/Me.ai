@@ -1,139 +1,18 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T20:55:44.234Z",
-  "model": "gemini-2.5-flash",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T23:25:49.491Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الرءوس الموجودة وتبين أنها لا تتناسب مع مهارات مو (مثل إدخال المنتجات الذي يعد إدخال بيانات خارج نطاق عمله).",
-    "en": "The reviewed lead was checked and found unsuitable for Moe (such as product data entry, which is outside his delivery scope)."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
-  "rejected": [
-    {
-      "title": "مطلوب شخص متفرغ لإدخال المنتجات في تطبيق توصيل",
-      "url": "https://khamsat.com/community/requests/802594-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%B4%D8%AE%D8%B5-%D9%85%D8%AA%D9%81%D8%B1%D8%BA-%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AA%D9%88%D8%B5%D9%8A%D9%84",
-      "reason": {
-        "ar": "هذا الطلب مخصص لإدخال المنتجات (Data Entry)، وهو خارج نطاق عمل مو الذي يقتصر على بناء التطبيقات وتطويرها.",
-        "en": "This request is for product data entry, which is outside Moe's delivery scope of building and developing apps."
-      }
-    },
-    {
-      "title": "Mobile App Store Manager — Early-Stage Growth (iOS & Android)",
-      "url": "https://www.freelancer.com/projects/app-store-optimization/Mobile-App-Store-Manager-Early",
-      "reason": {
-        "ar": "المشروع عبارة عن إدارة متجر تطبيقات وتسويق (ASO وتكوين العملاء المحتملين) وليس بناء تطبيق جديد أو إضافة ميزات ذكاء اصطناعي.",
-        "en": "The project is about app store management and marketing (ASO and lead generation) rather than building a new app or adding AI features."
-      }
-    },
-    {
-      "title": "تحديثendpoint برمجة تطبيقات بايثون الحالية",
-      "url": "https://mostaql.com/project/1300012",
-      "reason": {
-        "ar": "المشروع يطلب تعديل كود Python Backend وهذا خارج نطاق عمل Moe الذي يركز على تطوير تطبيقات أندرويد وذكاء اصطناعي.",
-        "en": "The project requires Python backend code modification, which falls outside Moe's focus on Android apps and AI features."
-      }
-    },
-    {
-      "title": "بناء تطبيق على ios و نظام اندرويد",
-      "url": "https://mostaql.com/project/1300002",
-      "reason": {
-        "ar": "النطاق واسع جداً ومكلف مقارنة بالميزانية المعتادة (يحتوي على شخصيات ثلاثية الأبعاد 3D Virtual Avatar ونظام اشتراكات معقد وتقنيات عرض متعددة)، وهو أكبر بكثير من القدرة المعتادة ضمن النطاق المقبول.",
-        "en": "The project scope is too massive and complex (including 3D virtual avatars, advanced AI clothing analysis, and multi-tier subscriptions), exceeding standard solo delivery limits."
-      }
-    },
-    {
-      "title": "AI Engineer (LLMs & Agents)",
-      "url": "https://www.linkedin.com/jobs/view/4304871608/",
-      "reason": {
-        "ar": "هذه وظيفة دوام كامل بمستوى متقدم (Mid-Senior) وليست مشروع عمل حر، كما تتطلب إطار عمل LangChain غير المدعوم.",
-        "en": "This is a full-time mid-senior job rather than a freelance project, and it requires LangChain which Moe does not use."
-      }
-    },
-    {
-      "title": "Santander AI Lab - Frontier Agentic AI Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4470995367/",
-      "reason": {
-        "ar": "وظيفة دوام كامل في شركة بنكية وليست مشروعاً مستقلاً.",
-        "en": "A full-time corporate banking job rather than an independent project."
-      }
-    },
-    {
-      "title": "Android Engineer, Point-of-Sale",
-      "url": "https://www.linkedin.com/jobs/view/4453335270/",
-      "reason": {
-        "ar": "وظيفة دوام كامل (Android Engineer) لشركة دفع ولا تناسب عمله الحر المستقل.",
-        "en": "A full-time Android Engineer job at a payment company, not suitable for independent freelance work."
-      }
-    },
-    {
-      "title": "مطور حلول الذكاء الاصطناعي AI Solutions Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4503390685/",
-      "reason": {
-        "ar": "الوظيفة تتطلب تقنيات RAG وقواعد بيانات متجهية وخبرة من 3 إلى 5 سنوات، وهي غير مطابقة لخدمات مو.",
-        "en": "The role requires RAG, vector databases, and 3-5 years of experience, which does not match Moe's services."
-      }
-    },
-    {
-      "title": "Serbia-Based X Account Setup",
-      "url": "https://www.freelancer.com/projects/technical-support/Serbia-Based-Account-Setup",
-      "reason": {
-        "ar": "المشروع يتطلب الإقامة في صربيا ولديه وصول إلى المتجر الصربي، وهو ما لا ينطبق على موقع Moe في الأردن.",
-        "en": "The project requires residing in Serbia and accessing the Serbian app store, which does not match Moe's location in Jordan."
-      }
-    },
-    {
-      "title": "Android Developer",
-      "url": "https://www.linkedin.com/jobs/view/4504395253/",
-      "reason": {
-        "ar": "وظيفة دوام كامل (Full-time) بشركة، وليست مشروعاً مستقلاً أو عقداً عن بعد يناسب نموذج عمل Moe.",
-        "en": "A full-time company job, not a freelance project or remote contract matching Moe's workflow."
-      }
-    },
-    {
-      "title": "Incremental Game Development Specialist",
-      "url": "https://www.freelancer.com/projects/lua/Incremental-Game-Development-Specialist",
-      "reason": {
-        "ar": "المشروع يتطلب معرفة بلغة Lua وتطوير ألعاب تفاعلية (Incremental Game)، وهو أمر خارج نطاق خدمات مو.",
-        "en": "The project requires Lua and incremental game development, which is outside Moe's delivery scope."
-      }
-    },
-    {
-      "title": "Mobile Engineer (iOS / Android)",
-      "url": "https://www.linkedin.com/jobs/view/4503382373/",
-      "reason": {
-        "ar": "الوظيفة تتطلب العمل في Seattle, ولا تدعم العمل عن بُعد بشكل كامل أو تتطلب شروط توظيف لا تطابق عمل مو المستقل.",
-        "en": "The job requires on-site/local work in Seattle, WA, which violates Moe's remote-only freelance and contract criteria."
-      }
-    },
-    {
-      "title": "تطوير إضافة Chrome/Edge وتطبيق Capacitor لمنصة مدرستي (الكود الأساسي جاهز)",
-      "url": "https://mostaql.com/project/1299897",
-      "reason": {
-        "ar": "المشروع يتطلب تعديل إضافة متصفح وتركيب هيكل Capacitor لعدة منصات مع أدوات سكربتات خاصة وليست تطبيقات أندرويد خالصة أو ميزة AI agent مباشرة.",
-        "en": "The project requires browser extension work and Capacitor multi-platform configuration which falls outside Moe's primary focus on standalone Android apps, web-to-app, and AI agents."
-      }
-    },
-    {
-      "title": "Embedded Android Software Developer",
-      "url": "https://www.linkedin.com/jobs/view/4495330231/",
-      "reason": {
-        "ar": "الوظيفة تخص أنظمة أندرويد المدمجة وتطوير نظام السيارة (Android Automotive) والتعامل مع عتاد الأجهزة (HAL)، وهي خارج نطاق تطبيقات الهواتف المحمولة التي ينفذها.",
-        "en": "The role is for embedded Android and Android Automotive development involving hardware peripherals (HAL), which is outside Moe's mobile app and AI agent scope."
-      }
-    },
-    {
-      "title": "Agent Builder",
-      "url": "https://www.linkedin.com/jobs/view/4462778487/",
-      "reason": {
-        "ar": "الوظيفة تتطلب حضوراً شخصياً (4 أيام في الأسبوع في المكتب) وهي بمستوى متقدم (Senior AI Engineer)، وهو ما يخالف شروط محمد للعمل عن بُعد وللمستوى المهني.",
-        "en": "The job requires 4 days on-site per week and is a senior-level position, which violates Moe's remote-only and experience-level criteria."
-      }
-    }
-  ],
+  "rejected": [],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -145,7 +24,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 115 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (290 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 122 skipped: not app/AI work, 22 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -161,7 +40,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 63 projects on the lists, 0 sent (HTTP 200 162900ch 27 links; HTTP 200 159115ch 27 links; HTTP 200 163508ch 27 links; )"
+        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 0 sent (HTTP 200 163552ch 26 links; HTTP 200 159115ch 27 links; HTTP 200 165003ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -173,11 +52,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 15 (start 11, push 4), longest gap 69 min, last 2 hours ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 14:41*startz 15:20*startz 15:43*pushz 16:43*startz 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start 20:34*startz 21:19*pushz 22:08*start! 22:48*startz 23:57*start 00:27*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 22:08 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 1 sent (HTTP 200 84296ch 25 links; )"
+        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84965ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -185,7 +72,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -197,95 +84,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "573 jobs from Gmail alerts (last 5 days)"
+        "msg": "564 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Full Stack Liferay Application Developer"
+        "msg": "skipped (needs US work authorization): ICLA Digital Transformation Coordinator"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Java Software Engineer"
+        "msg": "skipped (title): Member of Technical Staff (Android Engineer, Computer Growth)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Palantir Associate Forward Deployed Engineer - GPS"
+        "msg": "skipped (title): Senior Backend Software Engineer - Commercial Software"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Engineer, AI Platforms"
+        "msg": "skipped (title): Senior Lead Software Engineer - Java / Message Bus"
       },
       {
         "step": "linkedin",
-        "msg": "post 4479128810: HTTP 429"
+        "msg": "skipped (title): Senior SW Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead AI Developer"
+        "msg": "skipped (title): Staff Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Engineer"
+        "msg": "skipped (title): Charging Software Tech Sr. Specialist"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Machine Learning Engineer"
+        "msg": "skipped (title): Senior Software Engineer, Data-In"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Gen AI Engineer"
+        "msg": "skipped (title): Staff Software Engineer, Integration Network (OIN)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer - Professional Services - KSA"
+        "msg": "skipped (title): Senior II Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Software Engineer"
+        "msg": "skipped (title): Lead Java Developer - Vice President"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (12+ years required): Forward Deployed Engineer"
+        "msg": "skipped (5+ years required): Software Engineer II, Backend"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer"
+        "msg": "skipped (5+ years required): Software Engineer II, Backend"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Développeur principal ingénierie IA"
+        "msg": "skipped (title): Senior Java Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineering Developer"
+        "msg": "skipped (title): Senior Software Engineer, Backend (Consumer - Risk)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Applications Development Sr Programmer Analyst - Assistant Vice President"
+        "msg": "skipped (title): Senior/Principal Forward Deployed Engineer - Public Sector, Nonprofit & Education"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): AI & Power Platform Technical Lead"
+        "msg": "skipped (title): Senior/Principal Forward Deployed Engineer - Public Sector, Nonprofit & Education"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Principal Engineer - Product Engineering"
+        "msg": "skipped (title): Sr Principal / Architect Engineer, Software - Backend, AI Observability/Evaluations (Chronosphere)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Engineer"
+        "msg": "skipped (title): Senior Full Stack Developer"
       },
       {
         "step": "verify",
-        "msg": "6 of 25 new LinkedIn jobs added"
+        "msg": "0 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -293,43 +176,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingénieur.e IA I | AI Engineer I"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - QuantumBlack, AI by McKinsey"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Junior AI Builder"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Native Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): GenAI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 23: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
