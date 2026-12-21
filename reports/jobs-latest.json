@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T16:26:38.362Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-21T18:26:36.079Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -87,7 +87,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -99,7 +99,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 61 skipped: not app/AI work, 26 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (326 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 28 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +107,7 @@
       },
       {
         "step": "hn",
-        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 229 replies, 117 want a freelancer, 34 app/AI"
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 228 replies, 116 want a freelancer, 34 app/AI"
       },
       {
         "step": "verify",
@@ -115,7 +115,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162022ch 30 links; HTTP 200 158990ch 27 links; HTTP 200 165582ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161851ch 30 links; HTTP 200 158992ch 27 links; HTTP 200 165925ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -127,23 +127,23 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 19, start 19, worker 2), longest gap 9 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 18, push 18, worker 2, open 2), longest gap 50 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 17:26*startz 17:28*pushz 17:30*startz 17:34*pushz 17:36*startz 17:44*push 17:46*start 17:54*pushz 17:55*startz 18:04*pushz 18:05*startz 18:13*pushz 18:15*startz 18:24*pushz 18:25*startz 18:34*pushz 18:35*startz 18:39*workerz 18:43*pushz 18:45*startz 18:53*pushz 18:55*startz 19:03*pushz 19:05*startz"
+        "msg": "times (Amman): 18:25*startz 18:34*pushz 18:35*startz 18:39*workerz 18:43*pushz 18:45*startz 18:53*pushz 18:55*startz 19:03*pushz 19:05*startz 19:24*pushz 19:26*startz 19:27*pushz 19:28*startz 19:34*pushz 19:36*startz 19:40*workerz 19:44*pushz 19:46*startz 19:53*open 19:55*open 19:56*push 20:34*pushz 21:24*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 99475ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 100544ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "1 new Khamsat requests added from the phone"
+        "msg": "0 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -155,63 +155,103 @@
       },
       {
         "step": "linkedin",
-        "msg": "555 jobs from Gmail alerts (last 5 days)"
+        "msg": "546 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Developer, Agents"
+        "msg": "skipped (on-site/hybrid): Associate Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Developer, Agents"
+        "msg": "skipped (title): Lead Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full Stack AI Developer @ Thessaloniki | Tax Technology Consulting"
+        "msg": "skipped (title): Lead Software Engineer - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Junior Full Stack AI Developer @Thessaloniki | Tax Technology Consulting"
+        "msg": "skipped (title): Lead Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Product"
+        "msg": "skipped (title): Senior Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): AI Developer"
+        "msg": "skipped (title): Sr. Software Engineer Infotainment Software"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Palantir Associate Forward Deployed Engineer - GPS"
+        "msg": "skipped (on-site): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4443910194: HTTP 429"
+        "msg": "skipped (title): Staff Product Mobile Engineer, Consumer Money"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Junior LLM Application Engineer / Entry-Level Generative AI Engineer"
+        "msg": "skipped (title): Senior Android Developer M/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Front-End Engineer"
+        "msg": "skipped (title): Senior Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Frontend Developer & Mobile Developers - Dorset"
+        "msg": "skipped (title): Senior Android Developer M/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): iOS Engineer"
+        "msg": "skipped (title): Senior Android Product Engineer - Data Team"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android and Flutter Developer (38465)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Product Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full-Stack Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Staff Android Engineer Infotainment Software"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Android Senior Developer - OTT Team (French Services) (Telework/Hybrid)"
       },
       {
         "step": "verify",
-        "msg": "6 of 17 new LinkedIn jobs added"
+        "msg": "3 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -219,43 +259,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Mobile Developer (Flutter)"
+        "msg": "skipped (not in English or Arabic): Yazılım Stajyeri"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, New Grad (Remote)"
+        "msg": "skipped (not in English or Arabic): Développeur android H/F"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Analyste-programmeur PowerPlatform"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ZAIN2596 - Associate Fullstack Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Part-Time Mobile App Developer (Flutter)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Palantir Associate Forward Deployed Engineer - GPS"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer Associate, Deals"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 19: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
