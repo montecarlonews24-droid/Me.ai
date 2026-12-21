@@ -1,14 +1,48 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:27:34.824Z",
+  "generatedAt": "2026-12-21T12:13:13.035Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الروابط المقدمة. تم رفض مشروع منصة التدريب التعاوني لكونه منصة ويب وتطبيق كبيرة خارج نطاق العمل المباشر، وتم رفض إعلان شركة AfterQuery لكونه يتطلب تقييم ونقش نموذج ذكاء اصطناعي وليس بناء تطبيق أو أداة عملية.",
-    "en": "Checked the provided leads. The training platform request was rejected because it involves a large web and app system beyond scope, and the AfterQuery role was rejected as it is an AI evaluation and training gig rather than app development."
+    "ar": "تم فحص العروض المتاحة، ووجدنا عرضاً مناسباً لرفع تطبيق على جوجل بلاي بينما تم رفض عرض آخر لأنه يتطلب عملاً هجيناً (مكتبياً).",
+    "en": "Reviewed available leads and found one matching Google Play publishing, while rejecting another due to hybrid office requirements."
   },
-  "fresh": 0,
-  "leads": [],
+  "fresh": 1,
+  "leads": [
+    {
+      "title": "رفع تطبيق على حساب جوجل قديم",
+      "url": "https://khamsat.com/community/requests/802624-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%AC%D9%88%D8%AC%D9%84-%D9%82%D8%AF%D9%8A%D9%85",
+      "platform": "Khamsat",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "",
+      "fit": 8,
+      "why": {
+        "ar": "الطلب يتعلق بررفع تطبيق على حساب جوجل قديم، ومحمد يقدم خدمات نشر التطبيقات على Google Play وحل مشاكل الرفض.",
+        "en": "The request is about uploading an app to an old Google account, and Moe provides Google Play publishing and rejection fix services."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل التطبيق وسياسات جوجل المطلوبة قبل البدء.",
+        "en": "Make sure to check the app details and required Google policies before starting."
+      },
+      "proposal": "السلام عليكم. جاهز لمساعدتك في رفع تطبيقك على حساب جوجل بلاي الخاص بك بشكل صحيح وبدون مشاكل سياسات. أنا أعتمد على أدوات الذكاء الاصطناعي في تطوير وتجهيز التطبيقات للنشر. أمتع تطبيقات منشورة على المتجر مثل تطبيق تتبع العبادات 'Islam Rising' المستخدم في دول عديدة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل التطبيق جاهز بصيغة AAB وملفات المتجر المطلوبة؟",
+      "prime": false,
+      "foundAt": "2026-12-21T12:13:13.035Z",
+      "fresh": true
+    }
+  ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4495573860/",
+      "reason": {
+        "ar": "الوظيفة تتطلب العمل الهجين (مكتبي 3 أيام في الأسبوع في لندن)، ومحمد يعمل عن بعد فقط من منزله.",
+        "en": "The role requires hybrid work (3 days a week in the London office), and Moe only works remotely from home."
+      }
+    },
     {
       "title": "مطلوب مبرمج لمنصة تدريب تعاوني (ويب وتطبيق)",
       "url": "https://khamsat.com/community/requests/802612-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-%D9%88%D9%8A%D8%A8-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
@@ -57,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (253 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 121 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (280 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -73,7 +107,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162799ch 28 links; HTTP 200 162874ch 28 links; HTTP 200 165112ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162431ch 29 links; HTTP 200 162874ch 28 links; HTTP 200 165107ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -81,27 +115,27 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 30 (start 18, push 11, worker 1), longest gap 159 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 19, push 17, worker 3, alarm 1), longest gap 40 min, last less than an hour ago (alarm, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 09:37*startz 10:06*startz 10:45*startz 11:25*pushz 11:55*startz 11:57*startz 12:05*pushz 12:06*startz 12:15*pushz 12:17*startz 12:23*worker! 12:25*pushz 12:25*pushz 12:27*startz 12:35*push 12:37*start 12:45*push 12:47*startz 12:55*pushz 12:57*startz 13:05*pushz 13:06*startz 13:14*pushz 13:16*startz"
+        "msg": "times (Amman): 12:47*startz 12:55*pushz 12:57*startz 13:05*pushz 13:06*startz 13:14*pushz 13:16*startz 13:24*pushz 13:25*workerz 13:26*startz 13:28*pushz 13:29*startz 13:34*pushz 13:36*startz 13:44*pushz 13:46*startz 13:54*pushz 13:56*startz 14:03*pushz 14:05*startz 14:14*pushz 14:15*startz 14:29*workerz! 14:54z"
       },
       {
         "step": "keeper",
-        "msg": "alerts posted: 12:23 🟢 مشروع جديد على Freelancer"
+        "msg": "alerts posted: 12:23 🟢 مشروع جديد على Freelancer || 14:29 🟡 طلب جديد على خمسات"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 101246ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 99644ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -117,75 +151,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "576 jobs from Gmail alerts (last 5 days)"
+        "msg": "561 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / Canada: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): LLM Engineer (AI)"
+        "msg": "skipped (3+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): AI Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Agentic AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (8+ years required): Pega"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer - Remote"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Associate Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer – Applied AI- (FDE)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Mid-Level AI-Native Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Engineer - AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): Software Engineer (Applied AI)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4504577645: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – AI & Cloud Applications (GCP)"
+        "msg": "skipped (5+ years required): Software Engineer II (Kotlin) - Core Experience"
       },
       {
         "step": "verify",
-        "msg": "7 of 21 new LinkedIn jobs added"
+        "msg": "3 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -197,31 +183,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingenieur IA et compétences en entraînement de LLM"
+        "msg": "skipped (training/consulting (not a delivered app)): Consultant | Cloud, Data & AI"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer, Internal Business Processes"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): خبير تقني لفحص التطبيقات والتصاميم ومراجعة جودة التنفيذ"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -229,11 +195,11 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
