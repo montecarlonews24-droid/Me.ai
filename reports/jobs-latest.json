@@ -1,18 +1,27 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T23:25:49.491Z",
-  "model": "",
+  "generatedAt": "2026-12-21T00:02:31.772Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الروابط المتاحة وتبين أنها غير مناسبة لعدم توفر متطلبات العمل عن بعد بشكل فردي أو لوجود شروط تتجاوز نطاق عمل مو.",
+    "en": "Checked the available lead and rejected it because it requires on-site work and seniority level beyond Moe's independent profile."
   },
   "fresh": 0,
   "leads": [],
-  "rejected": [],
+  "rejected": [
+    {
+      "title": "Agent Builder",
+      "url": "https://www.linkedin.com/jobs/view/4462767572/",
+      "reason": {
+        "ar": "الوظيفة تتطلب حضوراً شخصياً 4 أيام في الأسبوع في باريس أو بوردو وهي غير عن بعد بالكامل، وتتطلب مستوىsenior.",
+        "en": "The job requires 4 days on-site per week in Paris or Bordeaux and a senior level, so it is not fully remote for an independent maker."
+      }
+    }
+  ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -24,7 +33,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (290 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 122 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (288 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 127 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -40,7 +49,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 65 projects on the lists, 0 sent (HTTP 200 163552ch 26 links; HTTP 200 159115ch 27 links; HTTP 200 165003ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 163002ch 26 links; HTTP 200 159117ch 27 links; HTTP 200 165054ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -52,19 +61,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 15 (start 11, push 4), longest gap 69 min, last 2 hours ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 14:41*startz 15:20*startz 15:43*pushz 16:43*startz 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start 20:34*startz 21:19*pushz 22:08*start! 22:48*startz 23:57*start 00:27*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 22:08 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 25 projects on the lists, 0 sent (HTTP 200 84965ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85286ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -84,91 +85,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "564 jobs from Gmail alerts (last 5 days)"
+        "msg": "560 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI Agent Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): ICLA Digital Transformation Coordinator"
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Member of Technical Staff (Android Engineer, Computer Growth)"
+        "msg": "skipped (title): Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Software Engineer - Commercial Software"
+        "msg": "skipped (on-site/hybrid): Fulltime Junior AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Lead Software Engineer - Java / Message Bus"
+        "msg": "skipped (title): Senior Software Engineer II, Agentic AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior SW Engineer"
+        "msg": "skipped (title): Sr. AI Engineer, Enterprise Applied AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Charging Software Tech Sr. Specialist"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Data-In"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Integration Network (OIN)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior II Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Java Developer - Vice President"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Backend"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Backend"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Java Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Backend (Consumer - Risk)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior/Principal Forward Deployed Engineer - Public Sector, Nonprofit & Education"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior/Principal Forward Deployed Engineer - Public Sector, Nonprofit & Education"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr Principal / Architect Engineer, Software - Backend, AI Observability/Evaluations (Chronosphere)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Developer"
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "verify",
-        "msg": "0 of 19 new LinkedIn jobs added"
+        "msg": "4 of 11 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -176,11 +129,31 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Agentic AI Developer - aiFactory (m/w/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
