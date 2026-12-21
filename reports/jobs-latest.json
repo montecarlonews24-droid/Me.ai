@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:02:31.772Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-21T02:24:25.033Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الروابط المتاحة وتبين أنها غير مناسبة لعدم توفر متطلبات العمل عن بعد بشكل فردي أو لوجود شروط تتجاوز نطاق عمل مو.",
-    "en": "Checked the available lead and rejected it because it requires on-site work and seniority level beyond Moe's independent profile."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -21,7 +21,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -33,7 +33,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (288 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 127 skipped: not app/AI work, 26 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (249 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -49,7 +49,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 163002ch 26 links; HTTP 200 159117ch 27 links; HTTP 200 165054ch 26 links; )"
+        "msg": "phone relay last read 3 hours ago: 65 projects on the lists, 0 sent (HTTP 200 163002ch 26 links; HTTP 200 159117ch 27 links; HTTP 200 165054ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -61,11 +61,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 12 (start 9, push 3), longest gap 199 min, last 2 hours ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start 20:34*startz 21:19*pushz 22:08*start! 22:48*startz 23:57*start 00:27*pushz 03:45*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 22:08 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 85286ch 25 links; )"
+        "msg": "phone relay last read 3 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85286ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -85,43 +93,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "560 jobs from Gmail alerts (last 5 days)"
+        "msg": "561 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / Middle East: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Fulltime Junior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer II, Agentic AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. AI Engineer, Enterprise Applied AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "4 of 11 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -129,31 +109,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (web-only (not Android)): UK solicitor (SRA regulated): fixed-fee review of terms, privacy notice and DPIA"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Agentic AI Developer - aiFactory (m/w/d)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
