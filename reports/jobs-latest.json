@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T18:26:36.079Z",
-  "model": "",
+  "generatedAt": "2026-12-21T20:25:38.242Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Software Engineer III- Back End- Java- Mid Level- JPM Personal Investing- Madrid",
+      "url": "https://www.linkedin.com/jobs/view/4441908934/",
+      "reason": {
+        "ar": "هذه وظيفة برمجية بدوام كامل (Software Engineer III) في شركة كبرى تعتمد على Java و Spring Boot وخلفيات سحابية، وليست مشروع تطبيق جوال مستقل.",
+        "en": "This is a full-time corporate software engineering job requiring Java, Spring Boot, and cloud backend experience, not an independent mobile app project."
+      }
+    },
     {
       "title": "طلب برمجة حاوية تطبيقات خفيفة",
       "url": "https://khamsat.com/community/requests/802635-%D8%B7%D9%84%D8%A8-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%AD%D8%A7%D9%88%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%AE%D9%81%D9%8A%D9%81%D8%A9",
@@ -87,7 +95,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -99,7 +107,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (326 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 28 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (313 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work, 28 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -115,31 +123,27 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 161851ch 30 links; HTTP 200 158992ch 27 links; HTTP 200 165925ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 49 projects on the lists, 1 sent (err timeout; HTTP 200 158992ch 27 links; HTTP 200 165415ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "19 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "20 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 18, push 18, worker 2, open 2), longest gap 50 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 18:25*startz 18:34*pushz 18:35*startz 18:39*workerz 18:43*pushz 18:45*startz 18:53*pushz 18:55*startz 19:03*pushz 19:05*startz 19:24*pushz 19:26*startz 19:27*pushz 19:28*startz 19:34*pushz 19:36*startz 19:40*workerz 19:44*pushz 19:46*startz 19:53*open 19:55*open 19:56*push 20:34*pushz 21:24*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 100544ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 99867ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "7 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -155,103 +159,75 @@
       },
       {
         "step": "linkedin",
-        "msg": "546 jobs from Gmail alerts (last 5 days)"
+        "msg": "527 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Associate Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer - Android"
+        "msg": "skipped (needs US work authorization): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer"
+        "msg": "skipped (recruitment agency (UltraTalent)): Product Focussed Backend Software Engineer | HealthTech AI | Sydney"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Engineer, Android"
+        "msg": "skipped (on-site/hybrid): Software Engineer, Backend - GPTZero (Toronto)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer Infotainment Software"
+        "msg": "skipped (8+ years required): Back End Developer (Kotlin) - Promotions"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Mobile Engineer"
+        "msg": "skipped (on-site/hybrid): Java Services Developer, IT Applications Engineer IV - Greensboro, NC"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Product Mobile Engineer, Consumer Money"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer M/F"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer M/F"
+        "msg": "skipped (title): Senior iOS Developer (f/m/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Product Engineer - Data Team"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "skipped (title): Senior Mobile Product Engineer: Kotlin, Swift and KMP (f/m/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android and Flutter Developer (38465)"
+        "msg": "skipped (title): Senior iOS Developer, AdTech (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Product Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full-Stack Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Staff Android Engineer Infotainment Software"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Android Senior Developer - OTT Team (French Services) (Telework/Hybrid)"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 25 new LinkedIn jobs added"
+        "msg": "4 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -259,23 +235,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yazılım Stajyeri"
+        "msg": "skipped (not in English or Arabic): iOS Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur android H/F"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Ads (Backend)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ZAIN2596 - Associate Fullstack Software Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Integration Engineer"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق حجز فندقي (iOS وأندرويد) مع لوحة تحكم وربط بوابة دفع سعودية"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): Android testers needed for a parenting app – 14-day closed test (real devices on"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 23: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
