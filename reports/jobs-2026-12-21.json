@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T04:24:53.719Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-21T04:30:15.013Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الروابط المتاحة وتبين أنها لا تتطابق مع الشروط المطلوبة.",
-    "en": "Checked the available leads and found none matching the criteria."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -29,7 +29,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -41,7 +41,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 75 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (238 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 76 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -97,31 +97,15 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+        "msg": "Android Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Specialist – IT Apps Dev"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Android Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer\nBarcelona"
+        "msg": "skipped (title): Senior Mobile and Web Developer (React Native & React.js) - Onsite Dubai"
       },
       {
         "step": "verify",
-        "msg": "1 of 6 new LinkedIn jobs added"
+        "msg": "0 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -129,23 +113,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Mobile App Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
