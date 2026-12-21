@@ -1,14 +1,30 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T08:25:05.551Z",
-  "model": "",
+  "generatedAt": "2026-12-21T10:27:34.824Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الروابط المقدمة. تم رفض مشروع منصة التدريب التعاوني لكونه منصة ويب وتطبيق كبيرة خارج نطاق العمل المباشر، وتم رفض إعلان شركة AfterQuery لكونه يتطلب تقييم ونقش نموذج ذكاء اصطناعي وليس بناء تطبيق أو أداة عملية.",
+    "en": "Checked the provided leads. The training platform request was rejected because it involves a large web and app system beyond scope, and the AfterQuery role was rejected as it is an AI evaluation and training gig rather than app development."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "مطلوب مبرمج لمنصة تدريب تعاوني (ويب وتطبيق)",
+      "url": "https://khamsat.com/community/requests/802612-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-%D9%88%D9%8A%D8%A8-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+      "reason": {
+        "ar": "الطلب يتضمن منصة ويب وتطبيق تدريب تعاوني متكاملة، وهو نطاق أكبر بكثير من بناء تطبيق بسيط منفرد.",
+        "en": "The request asks for a complete web and app cooperative training platform, which is a scope much larger than a single mobile app."
+      }
+    },
+    {
+      "title": "Full Stack Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4504546675/",
+      "reason": {
+        "ar": "هذه وظيفة لتقييم وتدريب نماذج الذكاء الاصطناعي وكتابة الكود للتقييم، وليست لتطوير تطبيق مستقل.",
+        "en": "This is a role for evaluating and training AI models and reviewing code, not building an independent app."
+      }
+    },
     {
       "title": "Test Web3 App on Mainnet",
       "url": "https://www.freelancer.com/projects/ethereum/Test-Web-App-Mainnet",
@@ -29,7 +45,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -41,7 +57,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (254 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 116 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (253 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 121 skipped: not app/AI work, 25 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -57,31 +73,39 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 162847ch 28 links; HTTP 200 162873ch 28 links; HTTP 200 165709ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162799ch 28 links; HTTP 200 162874ch 28 links; HTTP 200 165112ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "19 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "20 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 30 (start 18, push 11, worker 1), longest gap 159 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 09:37*startz 10:06*startz 10:45*startz 11:25*pushz 11:55*startz 11:57*startz 12:05*pushz 12:06*startz 12:15*pushz 12:17*startz 12:23*worker! 12:25*pushz 12:25*pushz 12:27*startz 12:35*push 12:37*start 12:45*push 12:47*startz 12:55*pushz 12:57*startz 13:05*pushz 13:06*startz 13:14*pushz 13:16*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 12:23 🟢 مشروع جديد على Freelancer"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 100195ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 101246ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -93,35 +117,75 @@
       },
       {
         "step": "linkedin",
-        "msg": "568 jobs from Gmail alerts (last 5 days)"
+        "msg": "576 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
+        "msg": "AI App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): React Native Developer"
+        "msg": "skipped (on-site/hybrid): LLM Engineer (AI)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): React Native Developer"
+        "msg": "skipped (4+ years required): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Android Engineer - WFH"
+        "msg": "skipped (US-based full-time (needs US residence)): Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (FR Consultancy)): Backend Java Developer AWS (Open to Visa Sponsorship)"
+        "msg": "skipped (US-based full-time (needs US residence)): Agentic AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (8+ years required): Pega"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer - Remote"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Software Engineer – Applied AI- (FDE)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Mid-Level AI-Native Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Engineer - AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer (Applied AI)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4504577645: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – AI & Cloud Applications (GCP)"
       },
       {
         "step": "verify",
-        "msg": "2 of 7 new LinkedIn jobs added"
+        "msg": "7 of 21 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -129,19 +193,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Developer"
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer (Remote)"
+        "msg": "skipped (not in English or Arabic): Ingenieur IA et compétences en entraînement de LLM"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI Engineer, Internal Business Processes"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Machine Learning Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): خبير تقني لفحص التطبيقات والتصاميم ومراجعة جودة التنفيذ"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
