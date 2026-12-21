@@ -1,14 +1,22 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T02:24:25.033Z",
-  "model": "",
+  "generatedAt": "2026-12-21T04:24:53.719Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الروابط المتاحة وتبين أنها لا تتطابق مع الشروط المطلوبة.",
+    "en": "Checked the available leads and found none matching the criteria."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Test Web3 App on Mainnet",
+      "url": "https://www.freelancer.com/projects/ethereum/Test-Web-App-Mainnet",
+      "reason": {
+        "ar": "المشروع يتعلق بطلب اختبار تطبيق Web3 على شبكة إيثريوم ولا يقع ضمن مجالات تطوير تطبيقات الأندرويد، أو ميزات الذكاء الاصطناعي، أو نشر جوجل بلاي، كما أن الميزانية منخفضة جداً.",
+        "en": "The project is for testing a Web3 app on Ethereum and does not fall within Moe's supported scopes (Android apps, AI features, Google Play publishing, or AI agents), plus the budget is very low."
+      }
+    },
     {
       "title": "Agent Builder",
       "url": "https://www.linkedin.com/jobs/view/4462767572/",
@@ -21,7 +29,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -33,7 +41,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (249 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 97 skipped: not app/AI work, 30 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 75 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -49,7 +57,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 3 hours ago: 65 projects on the lists, 0 sent (HTTP 200 163002ch 26 links; HTTP 200 159117ch 27 links; HTTP 200 165054ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 163005ch 26 links; HTTP 200 159117ch 27 links; HTTP 200 165064ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -61,23 +69,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 12 (start 9, push 3), longest gap 199 min, last 2 hours ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 17:31*startz 18:25*pushz 19:00*start 19:40*start 20:19*start 20:34*startz 21:19*pushz 22:08*start! 22:48*startz 23:57*start 00:27*pushz 03:45*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 22:08 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 3 hours ago: 25 projects on the lists, 0 sent (HTTP 200 85286ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 99219ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 3 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 4 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -93,15 +93,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "561 jobs from Gmail alerts (last 5 days)"
+        "msg": "556 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android Developer / Middle East: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Specialist – IT Apps Dev"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Android Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer\nBarcelona"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "1 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -109,7 +129,7 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (web-only (not Android)): UK solicitor (SRA regulated): fixed-fee review of terms, privacy notice and DPIA"
+        "msg": "skipped (not in English or Arabic): Mobile App Developer"
       },
       {
         "step": "filter",
@@ -117,7 +137,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
