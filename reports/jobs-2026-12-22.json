@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T21:14:17.359Z",
-  "model": "",
+  "generatedAt": "2026-12-21T23:27:02.350Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -34,11 +34,28 @@
       "fresh": false
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "title": "Test Travel App With Your Trip",
+      "url": "https://www.freelancer.com/projects/blog-writing/Test-Travel-App-With-Your",
+      "reason": {
+        "ar": "المشروع عبارة عن اختبار تطبيق سفر واختبار مستخدمين (Beta testing) وليس بناء تطبيق جديد.",
+        "en": "The project is for beta testing a travel app and user research, not building a new app."
+      }
+    },
+    {
+      "title": "Nigerian Mobile Banking App Review",
+      "url": "https://www.freelancer.com/projects/user-experience-research/Nigerian-Mobile-Banking-App-Review",
+      "reason": {
+        "ar": "المشروع يتطلب مراجعة وتصوير شاشة لتطبيقات بنوك نيجيرية محددة وليس تطوير تطبيق أو خدمة برمجية.",
+        "en": "The project requires reviewing and screen recording specific Nigerian banking apps, not software development."
+      }
+    }
+  ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -50,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (297 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 26 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (238 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 82 skipped: not app/AI work, 32 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -66,27 +83,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 49 projects on the lists, 1 sent (err timeout; HTTP 200 158992ch 27 links; HTTP 200 165415ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 1 sent (HTTP 200 161284ch 32 links; HTTP 200 158992ch 27 links; HTTP 200 164762ch 29 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "19 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "20 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 19, push 17, worker 2, open 2), longest gap 81 min, last 1 hours ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 18:35*startz 18:39*workerz 18:43*pushz 18:45*startz 18:53*pushz 18:55*startz 19:03*pushz 19:05*startz 19:24*pushz 19:26*startz 19:27*pushz 19:28*startz 19:34*pushz 19:36*startz 19:40*workerz 19:44*pushz 19:46*startz 19:53*open 19:55*open 19:56*push 20:34*pushz 21:24*startz 22:13*startz 23:34*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 99867ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 98390ch 25 links; )"
       },
       {
         "step": "khamsat",
@@ -114,19 +127,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Hays)): Mobile Developer"
+        "msg": "skipped (5+ years required): Software Engineer C++"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS SDK Engineer"
+        "msg": "skipped (title): Senior Flutter Developer | Rydhopa"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Specialist Engineer - R&D (iOS Developer)"
+        "msg": "post 4415964654: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Android Senior Developer - OTT Team (French Services) (Telework/Hybrid)"
+        "msg": "skipped (title): Principal iOS Engineer, New York"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer (m/w/d) – Schwerpunkt Mobile/Flutter"
       },
       {
         "step": "linkedin",
@@ -134,23 +155,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Android OS Engineer - Infotainment"
+        "msg": "skipped (title): Forward Deployed Engineer – Salesforce (Client-Facing Solution Lead)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Mobile Technical Team Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Engineer"
+        "msg": "skipped (title): Senior AI Engineer - Full-Stack"
       },
       {
         "step": "verify",
-        "msg": "4 of 13 new LinkedIn jobs added"
+        "msg": "4 of 12 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -158,23 +171,23 @@
       },
       {
         "step": "filter",
+        "msg": "skipped (not in English or Arabic): Premier développeur ou première développeuse Android - Équipe OTT (Services fran"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
+      },
+      {
+        "step": "filter",
         "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer (Mobile Application)"
+        "msg": "skipped (not an app or AI agent project): Application Developer Levels 1-5 - iOS"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeuse ou développeur mobile, Connectivité et développement des applicatio"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Kotlin Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Sales Partners for E-Commerce Solution"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): رفع تطبيق على أبل"
       },
       {
         "step": "filter",
@@ -182,7 +195,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 0 to judge"
+        "msg": "2 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 2: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
