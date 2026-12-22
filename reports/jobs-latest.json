@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T23:27:02.350Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-22T02:25:47.352Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -55,7 +55,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -67,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (238 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 82 skipped: not app/AI work, 32 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (239 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 45 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,7 +83,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 1 sent (HTTP 200 161284ch 32 links; HTTP 200 158992ch 27 links; HTTP 200 164762ch 29 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 161283ch 32 links; HTTP 200 158993ch 27 links; HTTP 200 164763ch 29 links; )"
       },
       {
         "step": "mostaql",
@@ -91,7 +91,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -99,11 +99,11 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 98390ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 0 sent (HTTP 200 99418ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -119,51 +119,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "529 jobs from Gmail alerts (last 5 days)"
+        "msg": "526 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Kotlin Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer C++"
+        "msg": "skipped (title): Senior Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Flutter Developer | Rydhopa"
+        "msg": "skipped (title): Lead Software Engineer - Backend Engineering - Java/Kotlin"
       },
       {
         "step": "linkedin",
-        "msg": "post 4415964654: HTTP 429"
+        "msg": "skipped (title): Java Developer III (Senior)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Principal iOS Engineer, New York"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
+        "msg": "skipped (title): Senior Android Developer M/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer (m/w/d) – Schwerpunkt Mobile/Flutter"
+        "msg": "skipped (title): Senior Backend Engineer (Saudi National)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
+        "msg": "skipped (on-site/hybrid): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Forward Deployed Engineer – Salesforce (Client-Facing Solution Lead)"
+        "msg": "skipped (on-site/hybrid): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer - Full-Stack"
+        "msg": "skipped (title): Java/Kotlin Lead Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): IT Developer III"
       },
       {
         "step": "verify",
-        "msg": "4 of 12 new LinkedIn jobs added"
+        "msg": "3 of 14 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -171,39 +179,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Premier développeur ou première développeuse Android - Équipe OTT (Services fran"
+        "msg": "skipped (not in English or Arabic): Fullstack Java Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Application Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Developer – Credit Decision Systems"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): ANALYSTE DÉVELOPPEUR SÉNIOR"
+        "msg": "skipped (not in English or Arabic): Er du vår nye erfarne Kotlin-/javautvikler i Bergen?"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Developer Levels 1-5 - iOS"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): رفع تطبيق على أبل"
-      },
-      {
-        "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 2: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
