@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T21:29:22.368Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-22T22:17:34.749Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -55,7 +55,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -67,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (259 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 113 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 113 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,11 +83,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 160466ch 32 links; HTTP 200 154994ch 26 links; HTTP 200 161861ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 160466ch 32 links; HTTP 200 154994ch 26 links; HTTP 200 161861ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -95,7 +95,7 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 19, push 17, alarm 2, worker 2), longest gap 36 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 19, push 17, alarm 2, worker 2), longest gap 36 min, last 1 hours ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
@@ -103,7 +103,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 64209ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 64209ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -123,75 +123,83 @@
       },
       {
         "step": "linkedin",
-        "msg": "584 jobs from Gmail alerts (last 5 days)"
+        "msg": "574 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Canada: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer - Claims AI, Nordic AI Hub"
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): AI Engineer"
+        "msg": "skipped (title): Senior Staff Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (7+ years required): Python Agentic AI Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Digital Software Engineer - Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Founding Engineer"
+        "msg": "skipped (title): Senior Staff Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer - Claims AI, Nordic AI Hub"
+        "msg": "skipped (title): Staff Software Engineer, Android"
       },
       {
         "step": "linkedin",
-        "msg": "post 4505175550: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Software Engineer Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (office days / must live nearby): AI Engineer"
+        "msg": "skipped (on-site/hybrid): Android Developer (Hybrid @ Braga)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Engineer"
+        "msg": "skipped (5+ years required): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Web Developer"
+        "msg": "skipped (title): Application Contact Center Senior Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4503672318: HTTP 429"
+        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
       },
       {
         "step": "linkedin",
-        "msg": "post 4504546783: HTTP 429"
+        "msg": "skipped (title): Senior Mobile Developer / iOS/Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer - Digital Products Development"
+        "msg": "skipped (title): Senior iOS/ Android Technical Lead – Kotlin & Jetpack Compose (Mobile Application Development)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer"
+        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Developer"
+        "msg": "skipped (title): Senior Software Engineer – Mobile Automation | Australia"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+        "msg": "skipped (recruitment agency (Cipher Recruitment)): Backend Software Engineer (Product/Java/Spring Boot/Kotlin)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Salesforce Senior Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "13 of 25 new LinkedIn jobs added"
+        "msg": "6 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -199,67 +207,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (AI Training)"
+        "msg": "skipped (not an app or AI agent project): Software Integration Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer - Aviation (12 months contract role)"
+        "msg": "skipped (not in English or Arabic): Responsable du développement (applications mobiles)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & "
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AMECA Future Track - Full Stack Software Engineering Graduate"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Developer | Remote"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AMECA Future Track - Full Stack Software Design Graduate"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer - Claims AI, Nordic AI Hub"
+        "msg": "skipped (not in English or Arabic): OT-DA Mobile-App-Entwickler / Mobile-App-Developer (m/w/d) für Android"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Generative AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Artificial Intelligence Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Transformation Specialist"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): UK iOS & Android App Testers"
-      },
-      {
-        "step": "filter",
-        "msg": "12 skipped by the app-only filter"
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 0: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
