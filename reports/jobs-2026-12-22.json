@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:24:39.699Z",
+  "generatedAt": "2026-12-22T09:40:10.716Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "مقدم/ة دورات تدريبية ومترجم/ة في مجال الذكاء الاصطناعي خاصة Claude",
+      "url": "https://mostaql.com/project/1300289",
+      "reason": {
+        "ar": "المشروع عبارة عن تقديم دورات تدريبية وترجمة محتوى تعليمي لشركة Anthropic وليس طلب تطوير تطبيق أو برمجة.",
+        "en": "The project is for conducting training courses and translating educational content for Anthropic rather than an app development request."
+      }
+    },
     {
       "title": "إنشاء شركة افتراضية متكاملة باستخدام وكلاء الذكاء الاصطناعي (AI Agents)",
       "url": "https://mostaql.com/project/1300269",
@@ -83,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (288 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 28 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (324 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -99,11 +107,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 0 sent (HTTP 200 160582ch 33 links; err timeout; HTTP 200 164390ch 29 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 1 sent (HTTP 200 161078ch 34 links; HTTP 200 158991ch 27 links; HTTP 200 164261ch 29 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "21 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -111,23 +119,19 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (start 8, push 3, worker 1, open 2), longest gap 210 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 23:34*startz 03:04*start 05:20*pushz 05:25*workerz 06:24*start 07:13*start 07:38*push 07:38*open 07:39*open 08:32*push 08:42*start 09:25*start 10:01*start 11:11*start"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 25 projects on the lists, 0 sent (HTTP 200 100002ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 25 projects on the lists, 1 sent (HTTP 200 100618ch 25 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "5 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
+        "msg": "6 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 2 skipped: not app/AI work)"
       },
       {
         "step": "verify",
-        "msg": "0 new Khamsat requests added from the phone"
+        "msg": "1 new Khamsat requests added from the phone"
       },
       {
         "step": "kafiil",
@@ -139,7 +143,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "538 jobs from Gmail alerts (last 5 days)"
+        "msg": "533 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
@@ -147,23 +151,15 @@
       },
       {
         "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer"
+      },
+      {
+        "step": "linkedin",
         "msg": "skipped (on-site/hybrid): Software Engineer"
       },
       {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Embedded Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Application Developer"
-      },
-      {
         "step": "verify",
-        "msg": "5 of 9 new LinkedIn jobs added"
+        "msg": "3 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -171,27 +167,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Back End Developer (AI Infrastructure)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer - Project Creation"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Back End Developer (AI Infrastructure)"
+        "msg": "skipped (not an app or AI agent project): Dynamics 365 Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): CAM Programmer (Autodesk Fusion)"
+        "msg": "skipped (iOS-only): مطلوب 50 تقييم تطبيق ايفون بحسابات آبل كويتية فقط"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -199,7 +191,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 12: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
