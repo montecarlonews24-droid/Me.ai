@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T06:26:04.209Z",
-  "model": "",
+  "generatedAt": "2026-12-23T08:27:16.234Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Check Android WhatsApp View-Once Recovery",
+      "url": "https://www.freelancer.com/projects/data-recovery/Check-Android-WhatsApp-View-Once",
+      "reason": {
+        "ar": "هذا الطلب يتعلق باستعادة صور واتساب المحذوفة من الجهاز، وهو خارج نطاق تطوير تطبيقات أندرويد والذكاء الاصطناعي.",
+        "en": "This request is about recovering deleted WhatsApp photos from a device, which is outside the scope of Android app and AI development."
+      }
+    },
+    {
+      "title": "Agentic AI Engineer -Mandatory LCAE",
+      "url": "https://www.linkedin.com/jobs/view/4505918300/",
+      "reason": {
+        "ar": "يتطلب الوظيفة خبرة متقدمة جداً وشهادات رسمية محددة مثل LangChain Certified Agent Engineer (LCAE) واستخدام LangGraph و Deep Agents.",
+        "en": "The job requires advanced experience and specific official certifications like LangChain Certified Agent Engineer (LCAE) and deep use of LangGraph and Deep Agents."
+      }
+    },
     {
       "title": "Affordable Rugged 5G Smartphone Research & Performance Comparison",
       "url": "https://www.freelancer.com/projects/research/Affordable-Rugged-Smartphone-Research",
@@ -87,7 +103,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -99,7 +115,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (276 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 24 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (287 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 75 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -115,23 +131,27 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160617ch 32 links; HTTP 200 154995ch 26 links; HTTP 200 162327ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 2 sent (HTTP 200 160452ch 32 links; HTTP 200 158328ch 27 links; HTTP 200 163258ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "24 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 40 (start 17, alarm 2, push 18, worker 2, open 1), longest gap 68 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 06:31*start 06:39*push 06:41*start 06:49*push 06:51*start 06:59*push 07:00*start 07:02*worker 07:09*push 07:10*start 07:18*push 07:20*start 07:26*push 07:28*start 07:28*push 07:29*push 07:31*start 07:39*push 07:40*start 07:43*open 08:18*pushz 09:26*startz 10:04*startz 11:03*pushz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 64872ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 64869ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -151,23 +171,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "581 jobs from Gmail alerts (last 5 days)"
+        "msg": "600 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Mobile Application Developer"
+        "msg": "skipped (needs US work authorization): AI Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4504618710: HTTP 429"
+        "msg": "skipped (needs US work authorization): AI Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Expert Opportunity - Software / AI / IT & Data Generalist ($80/hr, top experts earn $1,600+/week)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Expert Opportunity - AI Engineer ($80/hr, up to $1,600/week)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior CRM Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (8+ years required): Software Engineer- Flexcube"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Solutions Architect"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer – Operations Business Systems"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Full Stack Developer – Java & React"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Randstad Türkiye)): Full Stack Engineer – JS/TS & C++ with Mobile Expertise"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AFSIM Engineer – Remote (Worldwide)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Flutter Software Developer (Full Stack)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): AI Platform Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Software Engineer — T. Rowe Price Labs (Baltimore, MD)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr Agentic AI Engineer I - Global Servicing Technology"
       },
       {
         "step": "verify",
-        "msg": "2 of 3 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -175,19 +251,59 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android"
+        "msg": "skipped (not in English or Arabic): (Junior) Generative AI Engineer (all genders)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Backend Engineer"
+        "msg": "skipped (not in English or Arabic): Från smarta agenter till samhällsnytta"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Java)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Embedded Finance"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): CAM Programmer (Autodesk Fusion)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): GPU Programming Software Engineer - Remote"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تحديث التطبيق"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): عمل فريق محاسبي متكامل بواسطة ai"
+      },
+      {
+        "step": "filter",
+        "msg": "10 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
