@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T04:26:11.710Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-23T06:26:04.209Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -87,7 +87,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -99,7 +99,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (241 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 111 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (276 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -115,7 +115,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160617ch 32 links; HTTP 200 154993ch 26 links; HTTP 200 162326ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160617ch 32 links; HTTP 200 154995ch 26 links; HTTP 200 162327ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -127,19 +127,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (alarm 5, push 15, worker 5, start 15), longest gap 42 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 04:42*startz 05:18z 05:29*push 05:30*push 05:31*start 06:02*worker 06:04*start 06:09*push 06:11*start 06:19*push 06:21*start 06:29*push 06:31*start 06:39*push 06:41*start 06:49*push 06:51*start 06:59*push 07:00*start 07:02*worker 07:09*push 07:10*start 07:18*push 07:20*start"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 01:18 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 64107ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 64872ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -155,75 +147,27 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Kafiil projects added"
+        "msg": "0 new Kafiil projects added"
       },
       {
         "step": "linkedin",
-        "msg": "583 jobs from Gmail alerts (last 5 days)"
+        "msg": "581 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / Australia: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Junior Software Developer – AI, Automation & Data"
+        "msg": "skipped (6+ years required): Mobile Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer II, Forward Market Solutions"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): AI & Automation Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Junior AI Python Developer – AI/LLM"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Hays)): Software Developer – AI & Cloud Specialist | Digital Transformation Company"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Applied AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer – AI Agents & Automation"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI/LLM Engineer (Python) - Remote"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Solutions Developer, Agents & Enterprise Integration"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer II, BrazeAI Operator"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, AI Product Engineering"
+        "msg": "post 4504618710: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "6 of 20 new LinkedIn jobs added"
+        "msg": "2 of 3 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -231,47 +175,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yapay Zeka Mühendisi"
+        "msg": "skipped (not in English or Arabic): Développeur Android"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur solutions IA (H/F)"
+        "msg": "skipped (not an app or AI agent project): Backend Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador/a de Aplicaciones de IA"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack AI Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (Python | LLM | FastAPI | Enterprise AI)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Data Scientist"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطبيق أندرويد دردشة فيديو 1v1 جاهز للرفع على جوجل بلاي"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
