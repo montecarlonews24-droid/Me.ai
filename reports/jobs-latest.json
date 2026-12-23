@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T02:25:52.535Z",
+  "generatedAt": "2026-12-23T02:41:07.808Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -91,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (220 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 129 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (217 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 129 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +107,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160618ch 32 links; HTTP 200 154993ch 26 links; HTTP 200 162329ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160618ch 32 links; HTTP 200 154993ch 26 links; HTTP 200 162327ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -119,11 +119,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 16, push 15, alarm 5, worker 4), longest gap 42 min, last 1 hours ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 15, push 15, alarm 6, worker 4), longest gap 42 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:02*startz 23:10*pushz 23:12*startz 23:42z 00:18*workerz 00:19*pushz 00:21*startz 00:53z 01:18*push! 01:19*push 01:20*worker 01:21*start 01:29*pushz 01:30*startz 02:06z 02:29*workerz 02:31*startz 03:04z 03:34*workerz 03:36*startz 04:18z 04:39*pushz 04:40*pushz 04:42*startz"
+        "msg": "times (Amman): 00:18*workerz 00:19*pushz 00:21*startz 00:53z 01:18*push! 01:19*push 01:20*worker 01:21*start 01:29*pushz 01:30*startz 02:06z 02:29*workerz 02:31*startz 03:04z 03:34*workerz 03:36*startz 04:18z 04:39*pushz 04:40*pushz 04:42*startz 05:18z 05:29*push 05:30*push 05:31*start"
       },
       {
         "step": "keeper",
@@ -131,7 +131,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 64274ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 64114ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -155,67 +155,11 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Mobile Application Developer Contractor"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Flutter Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Application Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): 📱 Senior Flutter Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer (m/w/d) – Schwerpunkt Mobile/Flutter"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Junior Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Flutter Engineer TMT"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Deloitte Innovation Hub I Frontend Developer Senior Technical lead, Cairo, Egypt"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur principal/développeuse principale, Salesforce"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior React C# Developer - Mining Visualisation: 2027 start!"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Automation Technical Principal"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "3 of 17 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -223,19 +167,7 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Developer iOS"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
