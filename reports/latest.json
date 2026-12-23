@@ -1,324 +1,346 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T16:06:15.235Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T22:36:29.524Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم استعراض وتقييم 10 أفكار تطبيقات عالمية باللغة الإنجليزية موجهة لهواتف أندرويد لعام 2026، وتم اختيار أفضل الأفكار التي تستغل تقنيات الذكاء الاصطناعي المحلي وتغيرات نمط الحياة والعمل الهجين.",
+  "summary": "تم تقييم الأفكار بعناية واختيار التطبيقات العالمية باللغة الإنجليزية التي تناسب مطوراً مستقلاً يعمل بالهاتف ويدعمها الذكاء الاصطناعي على الجهاز، مع استبعاد التطبيقات الإقليمية أو المشبعة تماماً.",
   "trends": [
-    "إطلاق ميزات الذكاء الاصطناعي التوليدي المحلية بالكامل (On-device AI) على أحدث هواتف أندرويد لعام 2026.",
-    "تنامي ظاهرة 'استراحة الشاشات الإلزامية' وتبني العائلات لبروتوكولات لتقليل استخدام الهواتف.",
-    "ترسيخ نماذج العمل الهجين (Hybrid Work) مع تطبيق الشركات لنظام الحضور المكتبي لثلاثة أيام أسبوعياً."
+    "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة بدون إنترنت.",
+    "ارتفاع حالات الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي.",
+    "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين."
   ],
   "world": {
     "signals": [
       {
         "area": "التكنولوجيا",
-        "change": "إطلاق ميزات الذكاء الاصطناعي التوليدي المحلية بالكامل (On-device AI) على أحدث هواتف أندرويد لعام 2026، مما يتيح ترجمة فورية ولخصات دون الحاجة للاتصال بالإنترنت.",
-        "who": "مستخدمو الهواتف الذكية والمسافرون الذين يحتاجون إلى خصوصية أكبر وسرعة في إنجاز المهام دون استهلاك بيانات.",
-        "evidence": "إعلانات شركات تصنيع الهواتف الرائدة وتحديثات نظام أندرويد في الربع الأخير من 2026."
+        "change": "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة (On-device AI) في هواتف أندرويد لتعمل دون اتصال بالإنترنت",
+        "who": "مستخدمو الهواتف الذكية الحديثة، حيث تتغير طريقة تفاعلهم مع التطبيقات وسرعة إنجاز المهام اليومية",
+        "evidence": "إطلاقات نظام أندرويد وتحديثات شرائح المعالجة لعام 2025/2026"
       },
       {
         "area": "التكنولوجيا",
-        "change": "انتشار خدمات الرسائل عبر الأقمار الصناعية مباشرة للأجهزة الاستهلاكية العادية لطلب النجدة والتواصل في المناطق النائية.",
-        "who": "سكان المناطق الريفية، هواة التخييم، والمسافرون المتواجدون في مناطق بلا تغطية خلوية.",
-        "evidence": "توسيع شركات الاتصالات الكبرى بالشراكة مع مزودي الأقمار الصناعية لتغطية الم,استمع في أواخر 2026."
+        "change": "دمج الاتصال عبر الأقمار الصناعية للطوارئ والرسائل النصية العادية في الفئات المتوسطة من الهواتف المحمولة",
+        "who": "المسافرون وسكان المناطق النائية الذين بات بإمكانهم البقاء على اتصال دون أبراج شبكة تقليدية",
+        "evidence": "معايير 3GPP وتحديثات نظام أندرويد المضمنة لخدمات الطوارئ الفضائية"
       },
       {
-        "area": "القوانين والمجتمع",
-        "change": "تفعيل الاتحاد الأوروبي لقوانين جديدة صارمة بشأن الشفافية في خوارزميات شبكات التواصل الاجتماعي وحظر الأنماط المضللة (Dark Patterns).",
-        "who": "المستخدمون الأوروبيون والشركات الرقمية الكبرى التي اضطرت لتغيير واجهات تطبيقاتها.",
-        "evidence": "تشريعات الخدمات الرقمية (DSA) ودخول مراحل تنفيذية جديدة في أواخر 2026."
+        "area": "القواعد والمجتمع",
+        "change": "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين من التلاعب بالواجهات",
+        "who": "المستهلكون في أوروبا والشركات التي تبيع عبر الإنترنت وتضطر لتغيير تصميم واجهات منصاتها",
+        "evidence": "تشريعات قانون الأسواق الرقمية DMA وقانون الخدمات الرقمية DSA في الاتحاد الأوروبي"
       },
       {
-        "area": "القوانين والمجتمع",
-        "change": "فرض معايير إمكانية الوصول الرقمي الإلزامي على كافة المواقع الحكومية والتجارية الكبرى في الولايات المتحدة.",
-        "who": "الأشخاص ذوو الإعاقة والمطورون المسؤولون عن تصميم واجهات الويب.",
-        "evidence": "قوانين القسم 508 المحدثة وتطبيق الغرامات بحلول نهاية 2026."
+        "area": "القواعد والمجتمع",
+        "change": "تشديد اللوائح التنظيمية في ولايات أمريكية متعددة بشأن التحقق من العمر لاستخدام شبكات التواصل الاجتماعي",
+        "who": "أولياء الأمور والمراهقون، حيث باتت التطبيقات تطلب إثبات هوية صارماً لإنشاء الحسابات",
+        "evidence": "قوانين حماية قاصرين رقمية دخلت حيز التنفيذ في عدة ولايات أمريكية"
       },
       {
-        "area": "التعليم والهوايات",
-        "change": "إقبال شريحة واسعة على تعلم هندسة المطارات المنزلية للتحكم الذكي وتأمين البيانات شخصياً عبر تقنيات الحوسبة الحافة (Edge Computing).",
-        "who": "المهووسون بالتقنية (Tech Enthusiasts) وأصحاب المنازل الذكية الساعون لتقليل الاعتماد على السحابية العامة.",
-        "evidence": "ارتفاع مبيعات خوادم التخزين المنزلي (NAS) وبرمجيات الأتمتة المفتوحة في الشهور الأخيرة."
+        "area": "التعلم والهوايات",
+        "change": "انتشار منصات التعلم الصغيرة (Micro-learning) المعتمدة على المساعدات الصوتية الذكية لاكتساب مهارات لغوية ومهنية سريعة",
+        "who": "الموظفون والطلاب الذين يستغلون أوقات التنقل اليومية لتعلم مهارات جديدة",
+        "evidence": "تقارير سوق التكنولوجيا التعليمية (EdTech) لعام 2026"
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "انتشار موجة جديدة من الاحتيال عبر الرسائل النصية والذكاء الاصطناعي الصوتي لانتحال شخصيات الأقارب لطلب أموال طارئة.",
-        "who": "كبار السن والعائلات التي تحتاج لتدريب أفرادها على التحقق من الهويات.",
-        "evidence": "تقارير وكالات الأمن السيبراني وتحذيرات البنوك في أواخر 2026."
+        "area": "التعلم والهوايات",
+        "change": "صعود مجتمعات 'صانعي المحتوى المصغر' (Micro-creators) والاعتماد على أدوات تحرير الفيديو بالذكاء الاصطناعي منخفضة التكلفة",
+        "who": "الهواة الطامحون لتحويل شغفهم (كالطبخ أو التصوير) إلى مصادر دخل جانبية",
+        "evidence": "إحصاءات منصات صناعة المحتوى والاقتصاد التشاركي لعام 2026"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي، واستجابة العائلات بتفعيل كلمات مرور سرية عائلية",
+        "who": "كبار السن والعائلات المعرضون لاتصالات خادعة تحاكي أصوات أقاربهم",
+        "evidence": "تحذيرات وكالات الأمن السيبراني ومراكز حماية المستهلك في أمريكا وأوروبا"
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "اعتماد أنظمة إدارة الطاقة المنزلية الذكية بشكل واسع للتحكم التلقائي بأجهزة الاستهلاك وقت الذروة",
+        "who": "أصحاب المنازل الذين يسعون لخفض فواتير الكهرباء المرتفعة",
+        "evidence": "مؤشرات نمو قطع إنترنت الأشياء (IoT) الموفرة للطاقة في الأسواق العالمية"
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تنامي ظاهرة 'استراحة الشاشات الإلزامية' وتبني العائلات لبروتوكولات صارمة لتقليل استخدام الهواتف أثناء وجبات الطعام وفي غرف النوم.",
-        "who": "العائلات، الآباء، والأطفال الساعون لتحسين جودة النوم وتقليل التشتت.",
-        "evidence": "استطلاعات الرأي المجتمعي واتجاهات المستهلكين نحو الأدوات اليدوية والساعات غير الذكية في 2026."
+        "change": "تزايد الاعتماد على نظارات الواقع المختلط والساعات الذكية لمراقبة مستويات التوتر وجودة النوم عبر تتبع تقلب معدل ضربات القلب",
+        "who": "المهنيون والأشخاص المهتمون بصحتهم الوقائية اليومية",
+        "evidence": "بيانات مبيعات الأجهزة القابلة للارتداء وتحديثات تطبيقات الصحة لعام 2026"
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تغيرات في عادات التنقل الحضري مع توسيع مسارات الدراجات الهوائية ومواقف السكوتر الكهربائي المشترك في المدن الكبرى.",
-        "who": "الموظفون والطلاب المتجهون إلى أعمالهم ومدارسهم يومياً.",
-        "evidence": "خطط البنية التحتية الحضرية الجديدة المنفذة في خريف وشتاء 2026."
+        "change": "تغير العادات الغذائية نحو الأغذية النباتية المخمرة والبدائل المحلية بسبب ارتفاع أسعار اللحوم",
+        "who": "المستهلكون الباحثون عن خيارات غذائية صحية وأقل تكلفة",
+        "evidence": "تقارير قطاع تجارة التجزئة والأغذية للربع الأخير"
       },
       {
         "area": "المال والعمل",
-        "change": "استمرار الضغوط التضخمية على الاشتراكات الرقمية الشهرية مما دفع المستهلكين لسياسة 'التناوب' (إلغاء واشتراك متجدد في خدمات البث عند الطلب).",
-        "who": "الأسر وأصحاب الميزانيات المحدودة الباحثون عن تقليل المصاريف الثابتة.",
-        "evidence": "إحصاءات منصات البث وسلوكيات المستهلكين المالية خلال عام 2026."
+        "change": "توجه الشركات الكبرى نحو فرض سياسات عمل هجينة صارمة مع تقليص مخصصات العمل الكامل عن بعد",
+        "who": "الموظفون عن بعد الذين يضطرون لتعديل روتين حياتهم اليومية وتكاليف تنقلاتهم",
+        "evidence": "استطلاعات الموارد البشرية وسياسات الشركات العالمية لعام 2026"
       },
       {
         "area": "المال والعمل",
-        "change": "ترسيخ نماذج العمل الهجين (Hybrid Work) مع قيام الشركات الكبرى بتطبيق نظام الحضور ثلاثة أيام أسبوعياً كحد أدنى للمكاتب.",
-        "who": "الموظفون الإداريون، قطاع العقارات التجارية، ومزودو وسائل النقل العام.",
-        "evidence": "سياسات الشركات العالمية ومعدلات إشغال المكاتب المنشورة في النصف الثاني من 2026."
+        "change": "انتشار خدمات الدفع المجهز بالذكاء الاصطناعي والمصغرة (Micro-subscriptions) لاستهلاك الخدمات الرقمية بالساعة أو بالاستخدام",
+        "who": "المستهلكون الذين يلغون الاشتراكات الشهرية الثقيلة ويتجهون للخدمات حسب الطلب",
+        "evidence": "تقارير سلوك المستهلك المالي في الأسواق الرقمية"
       },
       {
-        "area": "الفضاء والشمس",
-        "change": "رصد عواصف مغناطيسية شمسية متوسطة أثرت مؤقتاً على بعض أنظمة الاتصالات المدارية وشبكات الملاحة.",
-        "who": "مشغلو الأقمار الصناعية وشركات الطيران المدني.",
-        "evidence": "تقارير مراكز الطقس الفضائي الدولية خلال نشاط الدورة الشمسية 2026."
-      },
-      {
-        "area": "المناخ والبيئة",
-        "change": "تطبيق متطلبات كفاءة الطاقة الجديدة على الأجهزة المنزلية الكبيرة في الأسواق العالمية الرئيسية.",
-        "who": "المستهلكون عند شراء أجهزة جديدة، ومصنعو الأجهزة الكهربائية.",
-        "evidence": "تشريعات البيئة والطاقة المعمول بها في أواخر 2026."
+        "area": "الفضاء والشمس (مجال فرعي)",
+        "change": "زيادة اضطرابات إشارات نظام تحديد المواقع (GPS) والاتصالات الفضائية نتيجة النشاط الشمسي المرتفع",
+        "who": "السائقون وشركات الطيران والنقل التي تعتمد على الملاحة الدقيقة",
+        "evidence": "تقارير وكالات الفضاء ومراكز الطقس الفضائي حول الدورة الشمسية الحالية"
       }
     ],
     "links": [
-      "قوانين حماية الخصوصية والذكاء الاصطناعي (القواعد) تدفع الشركات لنقل المعالجة إلى داخل أجهزة المستخدمين عبر ميزات الذكاء الاصطناعي المحلي (التكنولوجيا).",
-      "ارتفاع تكاليف الاشتراكات الرقمية الشهرية (المال والعمل) يؤدي إلى تغيير العادات الترفيهية وتبني أسلوب 'الاشتراك المتناوب' للمحافظة على الميزانية المنزلية.",
-      "انتشار العمل الهجين (المال والعمل) والاعتماد المفرط على الأجهزة يرفع مستويات التشتت، مما يخلق حاجة اجتماعية ملحة لتبني سياسات فصل الشاشات وتقليل وقت الاستخدام (الجسم والحياة اليومية).",
-      "تنامي عمليات الاحتيال الصوتي عبر الذكاء الاصطناعي (السلامة) يجبر كبار السن والعائلات على تغيير طرق التواصل الشخصي والتحقق من الهويات (الحياة اليومية)."
+      "تغيير قواعد العمل عن بعد وفرض العودة للمكاتب -> أدى إلى زيادة تكاليف النقل اليومية وضغط إضافي على الميزانية المنزلية",
+      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي -> دفع العائلات لابتكار كلمات مرور سرية وتغيير طرق التواصل الآمن بين أفراد الأسرة",
+      "ارتفاع تكاليف المعيشة وارتفاع أسعار الفواتير -> سرع من اعتماد أنظمة إدارة الطاقة الذكية في المنازل لخفض الاستهلاك",
+      "تحديث قوانين الخصوصية وحماية المستخدمين رقمياً -> ألزم منصات التطبيقات بتغيير وافادتها وتسهيل إلغاء الاشتراكات الشهرية على المستهلكين"
     ]
   },
   "ideas": [
     {
-      "name": "ScreenFast Companion",
-      "signal": "تنامي ظاهرة 'استراحة الشاشات الإلزامية' وتبني العائلات لبروتوكولات صارمة لتقليل استخدام الهواتف",
-      "pitch": "تطبيق يحول الهواتف العائلية إلى وضع التحدي التفاعلي أثناء الوجبات لتقليل التشتت الرقمي بناءً على مستشعرات الحركة.",
-      "problem": "صعوبة التزام أفراد العائلة بترك الهواتف جانباً أثناء الوجبات وغرف النوم دون تتبع مزعج.",
-      "audience": "العائلات والآباء الساعون لتحسين التواصل الواقعي وتقليل وقت الشاشات.",
-      "whyNow": "استطلاعات الرأي واتجاهات المستهلكين نحو تقليل استخدام الهواتف في أواخر 2026.",
-      "novelty": "تحويل تقليل استخدام الهاتف إلى لعبة عائلية تفاعلية جماعية أثناء الوجبات باستخدام مستشعرات الحركة بدلاً من الحظر التقليدي.",
+      "name": "KinCode Verify",
+      "signal": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي",
+      "pitch": "تطبيق مصغر يولد رموز تحقق بصرية زمنية متغيرة على الشاشة لمشاركتها مع أفراد العائلة عبر مكالمات الفيديو لإثبات الهوية الفورية ضد التزييف الصوتي.",
+      "problem": "عجز أفراد العائلة عن التحقق من هوية المتصلين عندما تكون أصواتهم مطابقة تماماً بسبب برامج الاستنساخ الذكي.",
+      "audience": "العائلات وأولياء الأمور والأشخاص الذين يخشون تعرض أقاربهم لعمليات نصب صوتية.",
+      "whyNow": "الارتفاع الهائل في تحذيرات وكالات الأمن السيبراني لعام 2026 بشأن مكالمات التزييف الصوتي الخادعة للأقارب.",
+      "novelty": "توليد رموز بصرية مؤقتة مخصصة لمكالمات الفيديو العائلية لمكافحة الاحتيال بالتزييف الصوتي.",
       "competition": "منخفضة",
       "competitors": [
-        "SPACE",
-        "Forest"
+        "Google Authenticator"
       ],
-      "edge": "الاعتماد على التفاعل الجماعي المباشر ومستشعرات الحركة أثناء الوجبات حصرياً.",
-      "monetization": "اشتراك سنوي عائلي رمزى.",
+      "edge": "مخصص تماماً للتحقق البصري العائلي السريع أثناء المكالمات بدلاً من حماية الحسابات الرقمية.",
+      "monetization": "شراء لمرة واحدة أو اشتراك عائلي سنوي رمزي.",
       "buildDifficulty": "سهل",
-      "buildDays": 12,
-      "score": 9,
-      "firstScore": 9,
-      "firstStep": "برمجة كشف وضع الهاتف الأفقي عبر مستشعرات التسارع."
+      "buildDays": 7,
+      "score": 9.5,
+      "firstStep": "تصميم واجهة توليد الرموز العائلية المؤقتة واختبارها محلياً."
     },
     {
-      "name": "OnDevice Local Fact",
-      "signal": "إطلاق ميزات الذكاء الاصطناعي التوليدي المحلية بالكامل (On-device AI) على أحدث هواتف أندرويد لعام 2026",
-      "pitch": "مساعد تدقيق محلي يفحص صحة النصوص والعبارات المدخلة يدوياً بالاعتماد على نماذج الهاتف الداخلية فقط.",
-      "problem": "الحاجة للتحقق من المعلومات والعبارات بسرعة فائقة وبخصوصية تامة دون اتصال بالإنترنت.",
-      "audience": "الكتّاب والطلاب والمسافرون الباحثون عن تدقيق فوري وآمن على هواتفهم.",
-      "whyNow": "طفرة أجهزة أندرويد المدعومة بقدرات الذكاء الاصطناعي المحلي في أواخر 2026.",
-      "novelty": "تدقيق الحقائق محلياً بالكامل على الجهاز بدون أي اتصال بالإنترنت أو رفع للبيانات السحابية.",
+      "name": "ConsentGuard Lens",
+      "signal": "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين من التلاعب بالواجهات",
+      "pitch": "أداة كاميرا تفحص واجهات وتطبيقات المتاجر الرقمية لاكتشاف أنماط الخداع البصري (Dark Patterns) وزر إلغاء الاشتراكات المخفي بناءً على قواعد DSA/DMA.",
+      "problem": "يقع المستهلكون ضحية تصاميم الواجهات المضللة التي تجعل إلغاء الاشتراكات أو رفض تتبع البيانات أمراً شبه مستحيل.",
+      "audience": "المستهلكون المهتمون بحماية خصوصيتهم وأموالهم عند التسوق عبر الإنترنت في أوروبا وعالمياً.",
+      "whyNow": "التطبيق الصارم لقوانين الأسواق والخدمات الرقمية في الاتحاد الأوروبي جعل واجهات التطبيقات عرضة للمساءلة والمتابعة المستمرة.",
+      "novelty": "استخدام كاميرا الهاتف ورؤية الكمبيوتر لاكتشاف أنماط الخداع البصري في واجهات المستخدم لحظياً.",
       "competition": "منخفضة",
       "competitors": [
-        "ChatGPT",
-        "Perplexity"
+        "Deceptive Patterns Tracker"
       ],
-      "edge": "التشغيل المستقل تماماً بدون إنترنت والخصوصية المطلقة للبيانات المدخلة.",
-      "monetization": "نسخة مدفوعة بميزات تدقيق متقدمة.",
+      "edge": "تطبيق محمول تفاعلي بالكاميرا بدلاً من المواقع البحثية الثابتة.",
+      "monetization": "نموذج مجاني مع ميزات مدفوعة للتقارير الشاملة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 9,
+      "firstStep": "بناء نموذج رصد بصري بسيط لأنماط الخداع الشائعة عبر الكاميرا."
+    },
+    {
+      "name": "AudioShield Family",
+      "signal": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي",
+      "pitch": "مساعد صوتي محلي على الهاتف يراقب نبرات المكالمات الواردة غير المعروفة ويقارنها بأنماط التزييف الصوتي الشائعة محلياً على الجهاز.",
+      "problem": "وقوع أفراد العائلة غير المتخصصين في فخ المكالمات الاحتيالية التي تستنسخ أصوات المقربين بدقة مذهلة.",
+      "audience": "العائلات والأفراد المعرضون لاتصالات خادعة تحاكي أصوات ذويهم وأصدقائهم.",
+      "whyNow": "التحذيرات الأمنية العالمية المتزايدة من انتشار تقنيات استنساخ الأصوات وتأثيرها المدمر على كبار السن.",
+      "novelty": "تحليل نبرات المكالمات الواردة محلياً لاكتشاف التزييف الصوتي العائلي الفوري.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Truecaller"
+      ],
+      "edge": "تحليل النبرات وصوت المتصل على الجهاز بالذكاء الاصطناعي المحلي دون الاعتماد على قوائم الأرقام فقط.",
+      "monetization": "اشتراك شهري أو سنوي لحماية الأجهزة العائلية.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
       "score": 8.5,
-      "firstScore": 8.5,
-      "firstStep": "ربط واجهة نموذج الذكاء الاصطناعي المحلي بنظام أندرويد."
+      "firstStep": "دمج مكتبة معالجة الصوت المحلية وتطوير خوارزمية كشف النبرات المتغيرة."
     },
     {
-      "name": "Analog Dinner Mode",
-      "signal": "تنامي ظاهرة 'استراحة الشاشات الإلزامية' وتبني العائلات لبروتوكولات صارمة لتقليل استخدام الهواتف",
-      "pitch": "تطبيق يقفل الإشعارات تماماً أثناء الوجبات ويستخدم مستشعرات الهاتف للتحقق من وضع الهاتف مقلوباً على الطاولة.",
-      "problem": "إغراء تفقد الهواتف المستمر حتى أثناء التجمعات العائلية ووجبات الطعام.",
-      "audience": "العائلات الشابة والأصدقاء الساعون لاستعادة التواصل البشري الخالي من التشتت.",
-      "whyNow": "انتشار بروتوكولات استراحة الشاشات الإلزامية في التجمعات العائلية في أواخر 2026.",
-      "novelty": "تطبيق مخصص للوجبات يعتمد حصرياً على مستشعرات الهاتف لقطع الإشعارات تلقائياً.",
+      "name": "LocalPrompt Coach",
+      "signal": "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة (On-device AI) بدون إنترنت",
+      "pitch": "تطبيق محلي بالكامل يدرب الموظفين على صياغة الأوامر البرمجية والنصية (Prompts) الخاصة بالعمل باستخدام معالج الهاتف دون إرسال أي بيانات للخارج.",
+      "problem": "صعوبة تعلم هندسة الأوامر (Prompt Engineering) بشكل آمن وسريع دون الحاجة لرفع بيانات العمل الحساسة إلى السحابة.",
+      "audience": "الموظفون والعاملون المستقلون المهتمون بتحسين إنتاجيتهم عبر الذكاء الاصطناعي الخصوصي.",
+      "whyNow": "مع توفر شرائح أندرويد الداعمة للذكاء الاصطناعي المحلي في 2026، بات بإمكان المطورين بناء أدوات تعتمد على المعالج الداخلي تماماً.",
+      "novelty": "التركيز على التدريب العملي المخصص للموظفين داخل الجهاز وبدون أي اتصال بالإنترنت للحفاظ على سرية العمل.",
       "competition": "منخفضة",
       "competitors": [
-        "Focus Mode",
-        "Flipd"
+        "PromptBase",
+        "ChatGPT"
       ],
-      "edge": "التركيز البحت على وقت الوجبات وتفعيل الوضع الصامت بالقلب الآلي.",
-      "monetization": "عمليات الشراء داخل التطبيق لفتح ثيمات ومكافآت.",
-      "buildDifficulty": "سهل",
+      "edge": "يعمل بالكامل دون إنترنت على شريحة الهاتف لحماية بيانات العمل السرية.",
+      "monetization": "شراء لمرة واحدة مع مكتبة أوامر متقدمة.",
+      "buildDifficulty": "متوسط",
       "buildDays": 10,
       "score": 8,
-      "firstScore": 8,
-      "firstStep": "إعداد كشف دوران الجهاز للتحكم بالإشعارات."
+      "firstStep": "إعداد نماذج الأوامر المحلية وتصميم واجهة التدريب التفاعلية."
     },
     {
-      "name": "Hybrid Task Rotator",
-      "signal": "ترسيخ نماذج العمل الهجين (Hybrid Work) مع قيام الشركات الكبرى تطبيق نظام الحضور ثلاثة أيام أسبوعياً",
-      "pitch": "تطبيق يدير تبديل المهام بين العمل المكتبي والمنزلي بذكاء لتقليل الإجهاد الانتقالي بين البيئتين.",
-      "problem": "صعوبة التأقلم السريع مع تغير طبيعة المكان والمهام بين المنزل والمكتب عدة مرات أسبوعياً.",
-      "audience": "الموظفون الإداريون والعاملون في بيئات العمل الهجين العالمية.",
-      "whyNow": "استقرار تطبيق نظام الحضور المكتبي لثلاثة أيام كحد أدنى في معظم الشركات الكبرى في 2026.",
-      "novelty": "إدارة الانتقال الآلي للمهام وتكييفها حسب جدول الحضور المكتبي والمنزلي.",
+      "name": "SubBurst Pass",
+      "signal": "انتشار خدمات الدفع المجهز بالذكاء الاصطناعي والمصغرة (Micro-subscriptions) واستخدام الخدمات بالساعة",
+      "pitch": "منظم تذاكر مرور رقمية مؤقتة تدير باقات الاستخدام المؤقت للتطبيقات والخدمات الرقمية مع تنبيهات استباقية قبل انتهاء صلاحية الساعة.",
+      "problem": "صعوبة تتبع متى تنتهي صلاحية الخدمات الرقمية المؤقتة المدفوعة بالساعة أو بالاستخدام الفردي.",
+      "audience": "المستخدمون الذين يعتمدون على الخدمات الرقمية المتقطعة وحسب الطلب.",
+      "whyNow": "تغير سلوك المستهلك المالي نحو تفضيل الدفع المؤقت بالاستخدام بدلاً من الالتزامات طويلة الأجل.",
+      "novelty": "إدارة باقات الاستخدام المؤقتة جداً للخدمات الرقمية مع تنبيهات استباقية بالدقائق والساعات.",
       "competition": "منخفضة",
       "competitors": [
-        "Notion",
-        "Trello"
+        "1Password"
       ],
-      "edge": "الربط التلقائي لطبيعة المهام بموقع العمل (منزل أو مكتب).",
-      "monetization": "اشتراك شهري رمزي للمحترفين.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
+      "edge": "مخصص لإدارة الاشتراكات المصغرة بالساعة والدقائق وليس كلمات المرور أو الاشتراكات الشهرية التقليدية.",
+      "monetization": "إصدار مجاني محدود وإصدار برو مدفوع.",
+      "buildDifficulty": "سهل",
+      "buildDays": 8,
       "score": 7.5,
-      "firstScore": 7.5,
-      "firstStep": "تصميم هيكل البيانات لجدول الأيام الهجينة."
+      "firstStep": "تصميم نظام عداد الوقت والتنبيهات المحلية الدقيقة للاشتراكات المؤقتة."
     }
   ],
   "rejected": [
     {
-      "name": "LocalPrompt Journal",
-      "reason": "تشبع فئوي متوسط مع وجود تطبيقات يوميات كبرى مثل Day One وملاحظات مثل Obsidian، ولا يقدم ميزة فريدة كافية."
+      "name": "MicroGig FeeGuard",
+      "reason": "مستوى المنافسة متوسط ووجود تطبيقات كبرى مثل Rocket Money يصعب التغلب عليها في تتبع المصاريف المالية."
     },
     {
-      "name": "HybridDesk Sync",
-      "reason": "يشبه إدارة المهام التقليدية وتطبيقات مثل Todoist مع صعوبة تمييز الميزة التنافسية بشكل قاطع."
+      "name": "MicroStream Setup",
+      "reason": "يرتبط بتصوير الفيديو المباشر والمعدات وهو أقرب لأداة تصوير مستقلة وليست حاجة برمجية يومية ملحة."
     },
     {
-      "name": "OnDevice Offline Map",
-      "reason": "المجال مزدحم بتطبيقات الخرائط غير المتصلة مثل Maps.me وOrganic Maps وصعوبة بناء منافس قوي من شخص واحد."
+      "name": "OnDevice LocalFact",
+      "reason": "يتقاطع كثيراً مع ميزات البحث والتلخيص المدمجة حديثاً في نظام أندرويد."
     },
     {
-      "name": "FamilyDevice Pause",
-      "reason": "فكرة الإشارات الصوتية المحلية غير عملية وتقنية غير مستقرة للتزامن مقارنة بالتطبيقات الأخرى."
+      "name": "ConsentCheck Mobile",
+      "reason": "مستوى المنافسة متوسط وقوانين الخصوصية تطبقها الشركات تلقائياً في إعدادات النظام."
     },
     {
-      "name": "Hybrid Commute Read",
-      "reason": "تطبيقات قراءة وتحويل النصوص لصوت مثل Speechify منتشرة وقوية جداً."
-    },
-    {
-      "name": "OnDevice Clean Prompt",
-      "reason": "تطبيقات الملاحظات ومميزات النظام الأساسية تغطي هذا الغرض بشكل كامل."
+      "name": "MicroGig Studio",
+      "reason": "مشبع جداً بوجود تطبيقات عملاقة مثل CapCut وInShot."
     }
   ],
   "en": {
-    "summary": "10 global Android app ideas in English for 2026 were reviewed and evaluated, selecting the best ideas that leverage local AI technologies, lifestyle changes, and hybrid work.",
+    "summary": "The ideas were carefully evaluated, selecting global English-language apps suited for a solo mobile developer supported by on-device AI, while excluding regional or fully saturated apps.",
     "trends": [
-      "The launch of fully on-device generative AI features on the latest Android phones for 2026.",
-      "The growing phenomenon of mandatory screen breaks and families adopting protocols to reduce phone usage.",
-      "The entrenchment of hybrid work models as companies implement a three-day in-office attendance system weekly."
+      "Expanding offline on-device generative AI features.",
+      "The rise of advanced fraud cases using AI voice cloning.",
+      "Enforcement of new EU digital product safety and consumer protection laws."
     ],
     "ideas": [
       {
-        "name": "ScreenFast Companion",
-        "signal": "The growing phenomenon of mandatory screen breaks and families adopting strict protocols to reduce phone usage",
-        "pitch": "An app that turns family phones into an interactive challenge mode during meals to reduce digital distraction based on motion sensors.",
-        "problem": "The difficulty of family members committing to leaving phones aside during meals and in bedrooms without annoying tracking.",
-        "audience": "Families and parents seeking to improve real-world communication and reduce screen time.",
-        "whyNow": "Polls and consumer trends toward reducing phone usage in late 2026.",
-        "novelty": "Turning phone reduction into an interactive group family game during meals using motion sensors instead of traditional blocking.",
+        "name": "KinCode Verify",
+        "signal": "Rise of advanced fraud tricks using AI voice cloning",
+        "pitch": "A micro-app that generates time-varying visual verification codes on screen to share with family members during video calls to provide instant identity proof against voice spoofing.",
+        "problem": "Family members' inability to verify callers' identities when their voices match perfectly due to smart cloning software.",
+        "audience": "Families, parents, and people who fear their relatives falling victim to voice scams.",
+        "whyNow": "The massive surge in cybersecurity agency warnings for 2026 regarding deceptive voice-spoofing calls targeting relatives.",
+        "novelty": "Generating temporary visual codes tailored for family video calls to combat voice-spoofing fraud.",
         "competition": "Low",
         "competitors": [
-          "SPACE",
-          "Forest"
+          "Google Authenticator"
         ],
-        "edge": "Reliance on direct group interaction and motion sensors exclusively during meals.",
-        "monetization": "Symbolic annual family subscription.",
+        "edge": "Fully customized for quick family visual verification during calls instead of securing digital accounts.",
+        "monetization": "One-time purchase or a symbolic annual family subscription.",
         "buildDifficulty": "Easy",
-        "buildDays": 12,
-        "score": 9,
-        "firstScore": 9,
-        "firstStep": "Programming horizontal phone mode detection via accelerometer sensors."
+        "buildDays": 7,
+        "score": 9.5,
+        "firstStep": "Design the temporary family code generation interface and test it locally."
       },
       {
-        "name": "OnDevice Local Fact",
-        "signal": "The launch of fully on-device generative AI features on the latest Android phones for 2026",
-        "pitch": "A local proofreading assistant that checks the accuracy of manually entered texts and phrases relying solely on internal phone models.",
-        "problem": "The need to verify information and phrases with extreme speed and complete privacy without an internet connection.",
-        "audience": "Writers, students, and travelers looking for instant and secure proofreading on their phones.",
-        "whyNow": "The boom of Android devices powered by local AI capabilities in late 2026.",
-        "novelty": "Fact-checking entirely locally on the device without any internet connection or cloud data uploading.",
+        "name": "ConsentGuard Lens",
+        "signal": "Enforcement of new EU digital product safety and consumer protection laws against UI manipulation",
+        "pitch": "A camera tool that scans digital storefront interfaces and apps to detect dark patterns and hidden unsubscribe buttons based on DSA/DMA rules.",
+        "problem": "Consumers fall victim to deceptive interface designs that make canceling subscriptions or refusing data tracking nearly impossible.",
+        "audience": "Consumers interested in protecting their privacy and money when shopping online in Europe and globally.",
+        "whyNow": "Strict enforcement of digital markets and services laws in the European Union has made app interfaces subject to accountability and continuous monitoring.",
+        "novelty": "Using the phone camera and computer vision to detect dark patterns in user interfaces in real time.",
         "competition": "Low",
         "competitors": [
-          "ChatGPT",
-          "Perplexity"
+          "Deceptive Patterns Tracker"
         ],
-        "edge": "Completely standalone operation without internet and absolute privacy of entered data.",
-        "monetization": "Paid version with advanced proofreading features.",
+        "edge": "An interactive mobile camera app instead of static research websites.",
+        "monetization": "Free model with paid features for comprehensive reports.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 9,
+        "firstStep": "Build a simple visual monitoring prototype for common dark patterns via the camera."
+      },
+      {
+        "name": "AudioShield Family",
+        "signal": "Rise of advanced fraud tricks using AI voice cloning",
+        "pitch": "An on-device local voice assistant that monitors the tones of unknown incoming calls and compares them with locally common voice cloning patterns on the device.",
+        "problem": "Non-specialist family members falling into the trap of scam calls that accurately clone the voices of close ones.",
+        "audience": "Families and individuals vulnerable to deceptive calls mimicking the voices of their relatives and friends.",
+        "whyNow": "Growing global security warnings about the spread of voice cloning technologies and their devastating impact on the elderly.",
+        "novelty": "Analyzing incoming call tones locally to instantly detect family voice spoofing.",
+        "competition": "Low",
+        "competitors": [
+          "Truecaller"
+        ],
+        "edge": "Analyzing tones and the caller's voice on-device using local AI without relying solely on number lists.",
+        "monetization": "Monthly or annual subscription to protect family devices.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
         "score": 8.5,
-        "firstScore": 8.5,
-        "firstStep": "Connecting the local AI model interface to the Android system."
+        "firstStep": "Integrate the local audio processing library and develop the changing tone detection algorithm."
       },
       {
-        "name": "Analog Dinner Mode",
-        "signal": "The growing phenomenon of mandatory screen breaks and families adopting strict protocols to reduce phone usage",
-        "pitch": "An app that completely blocks notifications during meals and uses phone sensors to verify that the phone is placed face down on the table.",
-        "problem": "The temptation of constant phone checking even during family gatherings and mealtimes.",
-        "audience": "Young families and friends seeking to restore distraction-free human connection.",
-        "whyNow": "The spread of mandatory screen break protocols in family gatherings in late 2026.",
-        "novelty": "A dedicated mealtime app that relies exclusively on phone sensors to automatically cut off notifications.",
+        "name": "LocalPrompt Coach",
+        "signal": "Expanding offline on-device AI generative features",
+        "pitch": "A fully local app that trains employees on drafting work prompts using the phone processor without sending any data outside.",
+        "problem": "The difficulty of learning prompt engineering securely and quickly without needing to upload sensitive work data to the cloud.",
+        "audience": "Employees and freelancers interested in improving their productivity through private AI.",
+        "whyNow": "With the availability of Android chips supporting local AI in 2026, developers can build tools that rely entirely on the internal processor.",
+        "novelty": "Focusing on practical training tailored for employees on-device and completely offline to maintain work confidentiality.",
         "competition": "Low",
         "competitors": [
-          "Focus Mode",
-          "Flipd"
+          "PromptBase",
+          "ChatGPT"
         ],
-        "edge": "Pure focus on mealtime and activating silent mode through automatic flipping.",
-        "monetization": "In-app purchases to unlock themes and rewards.",
-        "buildDifficulty": "Easy",
+        "edge": "Works completely offline on the phone chip to protect confidential work data.",
+        "monetization": "One-time purchase with an advanced prompt library.",
+        "buildDifficulty": "Medium",
         "buildDays": 10,
         "score": 8,
-        "firstScore": 8,
-        "firstStep": "Setting up device rotation detection to control notifications."
+        "firstStep": "Set up local prompt templates and design the interactive training interface."
       },
       {
-        "name": "Hybrid Task Rotator",
-        "signal": "The entrenchment of hybrid work models as major companies implement a three-day in-office attendance system",
-        "pitch": "An app that smartly manages task switching between office and home work to reduce transitional stress between the two environments.",
-        "problem": "The difficulty of adapting quickly to changing locations and tasks between home and office multiple times a week.",
-        "audience": "Administrative employees and workers in global hybrid work environments.",
-        "whyNow": "The stability of implementing a minimum three-day office attendance system in most major companies in 2026.",
-        "novelty": "Managing the automated transition of tasks and adapting them according to the office and home attendance schedule.",
+        "name": "SubBurst Pass",
+        "signal": "Spread of AI-powered micro-subscriptions and hourly service usage",
+        "pitch": "A temporary digital pass ticket organizer that manages temporary usage packages for digital apps and services with proactive alerts before the hour expires.",
+        "problem": "Difficulty tracking when temporary digital services paid by the hour or single use expire.",
+        "audience": "Users who rely on intermittent and on-demand digital services.",
+        "whyNow": "The shift in consumer financial behavior toward favoring temporary usage pay-as-you-go instead of long-term commitments.",
+        "novelty": "Managing very temporary usage packages for digital services with proactive alerts down to the minutes and hours.",
         "competition": "Low",
         "competitors": [
-          "Notion",
-          "Trello"
+          "1Password"
         ],
-        "edge": "Automatic linking of task nature to the work location (home or office).",
-        "monetization": "Symbolic monthly subscription for professionals.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
+        "edge": "Dedicated to managing hourly and minute micro-subscriptions rather than passwords or traditional monthly subscriptions.",
+        "monetization": "Limited free version and paid pro version.",
+        "buildDifficulty": "Easy",
+        "buildDays": 8,
         "score": 7.5,
-        "firstScore": 7.5,
-        "firstStep": "Designing the data structure for the hybrid days schedule."
+        "firstStep": "Design the timer system and precise local alerts for temporary subscriptions."
       }
     ],
     "rejected": [
       {
-        "name": "LocalPrompt Journal",
-        "reason": "Medium category saturation with major journaling apps like Day One and notes apps like Obsidian, and it does not offer a sufficiently unique feature."
+        "name": "MicroGig FeeGuard",
+        "reason": "Medium competition level and the presence of major apps like Rocket Money make it difficult to overcome in financial expense tracking."
       },
       {
-        "name": "HybridDesk Sync",
-        "reason": "Similar to traditional task management and apps like Todoist, with difficulty clearly distinguishing the competitive advantage."
+        "name": "MicroStream Setup",
+        "reason": "It relates to live video shooting and equipment, acting more like a standalone shooting tool rather than an urgent daily software need."
       },
       {
-        "name": "OnDevice Offline Map",
-        "reason": "The field is crowded with offline map apps like Maps.me and Organic Maps, and building a strong solo competitor is difficult."
+        "name": "OnDevice LocalFact",
+        "reason": "It overlaps heavily with search and summarization features recently built into the Android system."
       },
       {
-        "name": "FamilyDevice Pause",
-        "reason": "The idea of local audio signals is impractical and an unstable synchronization technology compared to other apps."
+        "name": "ConsentCheck Mobile",
+        "reason": "Medium competition level and privacy laws are automatically applied by companies in system settings."
       },
       {
-        "name": "Hybrid Commute Read",
-        "reason": "Reading and text-to-speech apps like Speechify are widespread and very powerful."
-      },
-      {
-        "name": "OnDevice Clean Prompt",
-        "reason": "Notes apps and core system features cover this purpose completely."
+        "name": "MicroGig Studio",
+        "reason": "Very saturated with the presence of giant apps like CapCut and InShot."
       }
     ]
   },
@@ -332,11 +354,11 @@
       },
       {
         "step": "world",
-        "msg": "12 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعليم والهوايات, السلامة والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس, المناخ والبيئة"
+        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس (مجال فرعي)"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Journal, ScreenFast Companion, HybridDesk Sync, OnDevice Offline Map, FamilyDevice Pause, Hybrid Commute Read, OnDevice Clean Prompt, Analog Dinner Mode, Hybrid Task Rotator, OnDevice Local Fact"
+        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Coach, ConsentGuard Lens, KinCode Verify, MicroGig FeeGuard, MicroStream Setup, SubBurst Pass, OnDevice LocalFact, ConsentCheck Mobile, AudioShield Family, MicroGig Studio"
       },
       {
         "step": "compete",
@@ -344,7 +366,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 4, rejected 6 via gemini-2.5-flash"
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
