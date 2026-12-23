@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T22:17:34.749Z",
-  "model": "",
+  "generatedAt": "2026-12-23T00:26:29.716Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -36,6 +36,30 @@
   ],
   "rejected": [
     {
+      "title": "تحويل تطبيق العقار الى مكياج",
+      "url": "https://mostaql.com/project/1300432",
+      "reason": {
+        "ar": "المشروع يتطلب تحويل تطبيق عقاري ضخم إلى منصة مكياج ومتجر متعدد المتاجر مع لوحة تحكم وإشعارات وتجار وهي تكلفة وفترة عمل أكبر بكثير من نطاق خدمات Moe المنفرد.",
+        "en": "The project requires converting a large real estate app into a complex multi-vendor beauty marketplace with advanced dashboards, far exceeding Moe's solo scope."
+      }
+    },
+    {
+      "title": "Mobile Product Engineer, Android",
+      "url": "https://www.linkedin.com/jobs/view/4503542728/",
+      "reason": {
+        "ar": "دور مهندس منتج محمول في شركة Wispr يتطلب الانضمام لفريق عمل قائم بالشركة ومستوى متقدم جداً، بينما Moe مستقل يعمل من بيته بمفرده.",
+        "en": "The mobile product engineer role at Wispr requires joining an existing corporate team and full-time structure, whereas Moe works independently as a solo remote maker."
+      }
+    },
+    {
+      "title": "iOS Developer",
+      "url": "https://www.linkedin.com/jobs/view/4499426806/",
+      "reason": {
+        "ar": "إعلان مطور iOS لدى Hays مخصص بالكامل لمهام ومطورين يكتبون Swift للـ iOS ولا يناسب Moe الذي يبني أندرويد ويسلم iOS عبر شريك.",
+        "en": "The iOS developer role at Hays is specifically for native Swift iOS development, which does not fit Moe's Android and partner-delivered iOS model."
+      }
+    },
+    {
       "title": "Forward Deployed Engineer (FDE) – AI & Agent Engineering",
       "url": "https://www.linkedin.com/jobs/view/4504614018/",
       "reason": {
@@ -55,7 +79,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -67,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (240 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 113 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (219 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 132 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,27 +107,31 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 66 projects on the lists, 0 sent (HTTP 200 160466ch 32 links; HTTP 200 154994ch 26 links; HTTP 200 161861ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 160612ch 32 links; HTTP 200 154993ch 26 links; HTTP 200 162324ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 19, push 17, alarm 2, worker 2), longest gap 36 min, last 1 hours ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (alarm 4, worker 4, push 16, start 16), longest gap 36 min, last 1 hours ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 21:51*pushz 21:53*startz 22:01*pushz 22:03*startz 22:11*pushz 22:12*startz 22:21*pushz 22:23*startz 22:27*pushz 22:29*startz 22:31*pushz 22:32*startz 22:41*pushz 22:42*startz 22:50*pushz 22:52*startz 23:00*pushz 23:02*startz 23:10*pushz 23:12*startz 23:42z 00:18*workerz 00:19*pushz 00:21*startz"
+        "msg": "times (Amman): 22:31*pushz 22:32*startz 22:41*pushz 22:42*startz 22:50*pushz 22:52*startz 23:00*pushz 23:02*startz 23:10*pushz 23:12*startz 23:42z 00:18*workerz 00:19*pushz 00:21*startz 00:53z 01:18*push! 01:19*push 01:20*worker 01:21*start 01:29*pushz 01:30*startz 02:06z 02:29*workerz 02:31*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 01:18 🔵 مشروع تطبيق جديد على مستقل | 🟢 مشروع جديد على Freelancer"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 64209ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 64279ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -123,59 +151,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "574 jobs from Gmail alerts (last 5 days)"
+        "msg": "576 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (on-site/hybrid): Game Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Software Engineer, Android"
+        "msg": "skipped (recruitment agency (Winable Recruitment)): Backend Engineer - AI Platform"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Digital Software Engineer - Android Developer"
+        "msg": "skipped (title): Senior Software Engineer - Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Software Engineer, Android"
+        "msg": "skipped (title): Sr Mobile Developer - Digital Payments Dev (Hybrid)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer Android"
+        "msg": "skipped (title): Senior Mobile Engineer, (iOS/Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer (Hybrid @ Braga)"
+        "msg": "skipped (title): Senior Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Android Developer"
+        "msg": "skipped (US-based full-time (needs US residence)): Digital Software Engineer - iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Application Contact Center Senior Engineer"
+        "msg": "skipped (on-site/hybrid): Mobile Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
+        "msg": "skipped (title): Sr. iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer / iOS/Android"
+        "msg": "skipped (title): Senior iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS/ Android Technical Lead – Kotlin & Jetpack Compose (Mobile Application Development)"
+        "msg": "skipped (3+ years required): iOS Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Researcher – Human-Robot Interaction (HRI)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Digital Workplace"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Digital Workplace"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Engineering Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Software Engineer"
       },
       {
         "step": "linkedin",
@@ -183,23 +231,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Mobile Automation | Australia"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Cipher Recruitment)): Backend Software Engineer (Product/Java/Spring Boot/Kotlin)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Salesforce Senior Developer"
-      },
-      {
-        "step": "linkedin",
         "msg": "skipped (title): Senior Software Engineer"
       },
       {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior QA Analyst - Mobile (iOS & Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior QA Analyst - Mobile (iOS & Android)"
+      },
+      {
         "step": "verify",
-        "msg": "6 of 23 new LinkedIn jobs added"
+        "msg": "4 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -207,35 +251,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Integration Engineer"
+        "msg": "skipped (not in English or Arabic): App-Entwickler:in Android/iOS (m/w/d)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Responsable du développement (applications mobiles)"
+        "msg": "skipped (AI engineering (not an app)): LLM Data Scientist/Algorithm Engineer (Top Talent Program)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & "
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AMECA Future Track - Full Stack Software Engineering Graduate"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AMECA Future Track - Full Stack Software Design Graduate"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): OT-DA Mobile-App-Entwickler / Mobile-App-Developer (m/w/d) für Android"
-      },
-      {
-        "step": "filter",
-        "msg": "6 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 3 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
