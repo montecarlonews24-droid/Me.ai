@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T18:27:56.173Z",
-  "model": "",
+  "generatedAt": "2026-12-23T20:27:06.049Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Activate US Mobile eSIM Remotely",
+      "url": "https://www.freelancer.com/projects/mobile-development/Activate-Mobile-eSIM-Remotely",
+      "reason": {
+        "ar": "المشروع عبارة عن تفعيل شريحة eSIM وليست برمجة أو تطوير تطبيق أندرويد أو ذكاء اصطناعي.",
+        "en": "The project is about activating an eSIM, not building or developing an Android app or AI solution."
+      }
+    },
     {
       "title": "Mobile Application Developer",
       "url": "https://www.linkedin.com/jobs/view/4505958495/",
@@ -119,7 +127,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -131,7 +139,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (287 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 82 skipped: not app/AI work, 28 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (311 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 83 skipped: not app/AI work, 29 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -147,7 +155,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 67 projects on the lists, 0 sent (HTTP 200 160114ch 32 links; HTTP 200 158015ch 27 links; HTTP 200 163718ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 66 projects on the lists, 0 sent (HTTP 200 160202ch 31 links; HTTP 200 158014ch 27 links; HTTP 200 163271ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -159,15 +167,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 19 (start 12, push 6, open 1), longest gap 78 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 09:26*startz 10:04*startz 11:03*pushz 11:52*startz 12:32*pushz 13:02*pushz 13:31*startz 14:21*pushz 15:03*startz 15:53*startz 16:43*startz 17:06*open 17:06*start 17:44*pushz 18:25*startz 19:43*startz 20:02*startz 20:22*push 21:12*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 66187ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66424ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -187,75 +191,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "613 jobs from Gmail alerts (last 5 days)"
+        "msg": "609 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III- AI, LLM & Data Platforms"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (FR Consultancy)): AI Engineer (Python, Java, Nodejs)"
+        "msg": "skipped (on-site/hybrid): AI Applied Engineer III (Agentic AI)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer II, Platform Infrastructure - Control"
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer, Codex Core Agent"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Software Programmer"
+        "msg": "skipped (US-based full-time (needs US residence)): Customer Agentic AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Java Software Engineer"
+        "msg": "skipped (needs US work authorization): AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4504686473: HTTP 429"
+        "msg": "skipped (title): Senior Angular Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): iOS Developer (Senior)"
+        "msg": "skipped (closed): Web Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): React Native Developer (Senior)"
+        "msg": "skipped (on-site/hybrid): Full Stack Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer - Poland"
+        "msg": "skipped (office days / must live nearby): Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (Zero to One Labs)"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (Zero to One Labs)"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer - Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4497027908: HTTP 429"
+        "msg": "skipped (on-site): Embedded Android Platform Engineer (AOSP / HAL / C++)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer II"
+        "msg": "skipped (closed): Mobile Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Software Engineer"
+        "msg": "skipped (office days / must live nearby): Android Engineer, Terminal, US"
       },
       {
         "step": "linkedin",
-        "msg": "post 4481233946: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)"
       },
       {
         "step": "verify",
-        "msg": "13 of 25 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -263,63 +271,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer, Identity"
       },
       {
         "step": "filter",
-        "msg": "skipped (automation (not an app)): AI Developer – Actuarial Tools & Automation (PathWise)"
+        "msg": "skipped (not in English or Arabic): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
+        "msg": "skipped (not in English or Arabic): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Back-End Engineer Kotlin Stores"
+        "msg": "skipped (not in English or Arabic): Androidutvecklare"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)"
+        "msg": "skipped (not in English or Arabic): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Mid)"
+        "msg": "skipped (not in English or Arabic): Vibe Coder - App & Software Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Developer (Mid)"
+        "msg": "skipped (not an app or AI agent project): Software Engineer Graduate (Multimedia Arch-Live) - 2027 Start (BS/MS)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (automation (not an app)): Fullstack with Automation"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Vice President, AI / Machine Learning Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Engineer I (OFSAA FCCM / ECM Developer)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Software Engineer Graduate (TikTok Foundation) - 2027 Start (BS/MS)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Software Engineer Graduate (Trust and Safety Engineering) - 2027 Start ("
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "13 skipped by the app-only filter"
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 23: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
