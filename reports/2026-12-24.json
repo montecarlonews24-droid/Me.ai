@@ -1,346 +1,354 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T22:36:29.524Z",
+  "generatedAt": "2026-12-24T15:56:22.216Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار بعناية واختيار التطبيقات العالمية باللغة الإنجليزية التي تناسب مطوراً مستقلاً يعمل بالهاتف ويدعمها الذكاء الاصطناعي على الجهاز، مع استبعاد التطبيقات الإقليمية أو المشبعة تماماً.",
+  "summary": "تم تقييم الأفكار المعروضة واستبعاد التطبيقات الإقليمية أو ذات التشبع العالي، واختيار التطبيقات العالمية التي تناسب مطوراً مستقلباً يعمل بالهاتف مع التركيز على الذكاء الاصطناعي المحلي وقوانين الاتحاد الأوروبي الحديثة.",
   "trends": [
-    "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة بدون إنترنت.",
-    "ارتفاع حالات الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي.",
-    "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين."
+    "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي بشكل صارم على منصات التواصل الكبرى.",
+    "تشديد القواعد في الولايات المتحدة وأوروبا على إفصاح المؤثرين عن المحتوى المعدل بالذكاء الاصطناعي.",
+    "انتشار منصات تعلم المهارات المصغرة (Micro-learning) المدعومة بالذكاء الاصطناعي لتطوير المهارات السريعة."
   ],
   "world": {
     "signals": [
       {
-        "area": "التكنولوجيا",
-        "change": "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة (On-device AI) في هواتف أندرويد لتعمل دون اتصال بالإنترنت",
-        "who": "مستخدمو الهواتف الذكية الحديثة، حيث تتغير طريقة تفاعلهم مع التطبيقات وسرعة إنجاز المهام اليومية",
-        "evidence": "إطلاقات نظام أندرويد وتحديثات شرائح المعالجة لعام 2025/2026"
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "دمج الاتصال عبر الأقمار الصناعية للطوارئ والرسائل النصية العادية في الفئات المتوسطة من الهواتف المحمولة",
-        "who": "المسافرون وسكان المناطق النائية الذين بات بإمكانهم البقاء على اتصال دون أبراج شبكة تقليدية",
-        "evidence": "معايير 3GPP وتحديثات نظام أندرويد المضمنة لخدمات الطوارئ الفضائية"
+        "area": "القواعد والمجتمع",
+        "change": "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي بشكل صارم على منصات التواصل الاجتماعي الكبرى، مما يجبرها على توفير خيارات لإيقاف التوصيات المعتمدة على الخوارزميات وتسهيل الإبلاغ عن المحتوى غير القانوني.",
+        "who": "المستخدمون العاديون في أوروبا وشركات التقنية الكبرى التي تواجه غرامات ضخمة.",
+        "evidence": "تقارير المفوضية الأوروبية حول تطبيق قانون DSA في أواخر 2026."
       },
       {
         "area": "القواعد والمجتمع",
-        "change": "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين من التلاعب بالواجهات",
-        "who": "المستهلكون في أوروبا والشركات التي تبيع عبر الإنترنت وتضطر لتغيير تصميم واجهات منصاتها",
-        "evidence": "تشريعات قانون الأسواق الرقمية DMA وقانون الخدمات الرقمية DSA في الاتحاد الأوروبي"
-      },
-      {
-        "area": "القواعد والمجتمع",
-        "change": "تشديد اللوائح التنظيمية في ولايات أمريكية متعددة بشأن التحقق من العمر لاستخدام شبكات التواصل الاجتماعي",
-        "who": "أولياء الأمور والمراهقون، حيث باتت التطبيقات تطلب إثبات هوية صارماً لإنشاء الحسابات",
-        "evidence": "قوانين حماية قاصرين رقمية دخلت حيز التنفيذ في عدة ولايات أمريكية"
+        "change": "تشديد القواعد في الولايات المتحدة وبعض دول الاتحاد الأوروبي على إفصاح المؤثرين عن المحتوى المدعوم بالذكاء الاصطناعي والصور المعدلة.",
+        "who": "صناع المحتوى والمستهلكون الذين يتعرضون للإعلانات المضللة.",
+        "evidence": "تشريعات حماية المستهلك الجديدة الصادرة في نهاية 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "انتشار منصات التعلم الصغيرة (Micro-learning) المعتمدة على المساعدات الصوتية الذكية لاكتساب مهارات لغوية ومهنية سريعة",
-        "who": "الموظفون والطلاب الذين يستغلون أوقات التنقل اليومية لتعلم مهارات جديدة",
-        "evidence": "تقارير سوق التكنولوجيا التعليمية (EdTech) لعام 2026"
+        "change": "انتشار منصات تعليم المهارات المصغرة (Micro-learning) المدعومة بالذكاء الاصطناعي التفاعلي لتعلم لغات وبرمجة وتصميم غير تقليدية في وقت قصير.",
+        "who": "الشباب والباحثون عن تطوير مهاراتهم السريعة بتكلفة منخفضة.",
+        "evidence": "إحصائيات نمو منصات التعليم الإلكتروني في الربع الثالث من 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "صعود مجتمعات 'صانعي المحتوى المصغر' (Micro-creators) والاعتماد على أدوات تحرير الفيديو بالذكاء الاصطناعي منخفضة التكلفة",
-        "who": "الهواة الطامحون لتحويل شغفهم (كالطبخ أو التصوير) إلى مصادر دخل جانبية",
-        "evidence": "إحصاءات منصات صناعة المحتوى والاقتصاد التشاركي لعام 2026"
+        "change": "عودة الاهتمام بالصناعات اليدوية التقليدية (مثل الخزف والحياكة) كطريقة للهروب من طغيان الشاشات والذكاء الاصطناعي.",
+        "who": "هواة الأعمال اليدوية والباحثون عن الاسترخاء الذهني.",
+        "evidence": "ارتفاع مبيعات أدوات الحرف اليدوية بنسبة ملحوظة في الأسواق العالمية."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي، واستجابة العائلات بتفعيل كلمات مرور سرية عائلية",
-        "who": "كبار السن والعائلات المعرضون لاتصالات خادعة تحاكي أصوات أقاربهم",
-        "evidence": "تحذيرات وكالات الأمن السيبراني ومراكز حماية المستهلك في أمريكا وأوروبا"
+        "change": "انتشار موجة جديدة من عمليات الاحتيال الصوتي عبر تقنية استنساخ أصوات الأقارب بالذكاء الاصطناعي لطلب أموال طارئة.",
+        "who": "العائلات وكبار السن المستهدفون بهذه المكالمات الخداعية.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية الصادرة في خريف 2026."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "اعتماد أنظمة إدارة الطاقة المنزلية الذكية بشكل واسع للتحكم التلقائي بأجهزة الاستهلاك وقت الذروة",
-        "who": "أصحاب المنازل الذين يسعون لخفض فواتير الكهرباء المرتفعة",
-        "evidence": "مؤشرات نمو قطع إنترنت الأشياء (IoT) الموفرة للطاقة في الأسواق العالمية"
+        "change": "تطور أنظمة الأمان المنزلية الذكية لتتضمن رصد الأعطال المبكرة في الأجهزة المنزلية عبر حساسات الصوت والاهتزاز.",
+        "who": "أصحاب المنازل الباحثون عن تقليل تكاليف الصيانة المفاجئة.",
+        "evidence": "إطلاقات المنتجات الجديدة لأجهزة إنترنت الأشياء المنزلية في أواخر 2026."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تزايد الاعتماد على نظارات الواقع المختلط والساعات الذكية لمراقبة مستويات التوتر وجودة النوم عبر تتبع تقلب معدل ضربات القلب",
-        "who": "المهنيون والأشخاص المهتمون بصحتهم الوقائية اليومية",
-        "evidence": "بيانات مبيعات الأجهزة القابلة للارتداء وتحديثات تطبيقات الصحة لعام 2026"
+        "change": "تزايد اعتماد الهواتف الذكية على وضع 'التركيز العميق' التلقائي ليلاً لتقليل إشعارات التطبيقات وتحسين جودة النوم.",
+        "who": "المستخدمون الذين يعانون من اضطرابات النوم المرتبطة بالشاشات.",
+        "evidence": "تحديثات أنظمة التشغيل الرئيسية (مثل أندرويد وآي أو إس) في أواخر 2026."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تغير العادات الغذائية نحو الأغذية النباتية المخمرة والبدائل المحلية بسبب ارتفاع أسعار اللحوم",
-        "who": "المستهلكون الباحثون عن خيارات غذائية صحية وأقل تكلفة",
-        "evidence": "تقارير قطاع تجارة التجزئة والأغذية للربع الأخير"
+        "change": "انتشار خدمات رعاية الحيوانات الأليفة عن بُعد عبر كاميرات ذكية تتيح اللعب والتفاعل الصوتي مع الحيوانات أثناء غياب أصحابها.",
+        "who": "الموظفون الذين يعملون لفترات طويلة خارج المنزل ولديهم حيوانات أليفة.",
+        "evidence": "نمو سوق ملحقات الحيوانات الأليفة الذكية بنهاية 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "توجه الشركات الكبرى نحو فرض سياسات عمل هجينة صارمة مع تقليص مخصصات العمل الكامل عن بعد",
-        "who": "الموظفون عن بعد الذين يضطرون لتعديل روتين حياتهم اليومية وتكاليف تنقلاتهم",
-        "evidence": "استطلاعات الموارد البشرية وسياسات الشركات العالمية لعام 2026"
+        "change": "توجه الشركات نحو فرض سياسات عمل هجين أكثر صرامة تتطلب الحضور للمكتب 3 إلى 4 أيام أسبوعياً، مما أعاد تشكيل أنماط التنقل اليومي.",
+        "who": "الموظفون عن بُعد وشركات النقل والمطاعم في مراكز المدن.",
+        "evidence": "استطلاعات سوق العمل العالمية للربع الأخير من 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "انتشار خدمات الدفع المجهز بالذكاء الاصطناعي والمصغرة (Micro-subscriptions) لاستهلاك الخدمات الرقمية بالساعة أو بالاستخدام",
-        "who": "المستهلكون الذين يلغون الاشتراكات الشهرية الثقيلة ويتجهون للخدمات حسب الطلب",
-        "evidence": "تقارير سلوك المستهلك المالي في الأسواق الرقمية"
+        "change": "فرض رسوم إضافية على الاشتراكات الرقمية وبث المحتوى مع إلغاء ميزات المشاركة العائلية الواسعة.",
+        "who": "الأسر والمستهلكون الذين يعتمدون على خدمات البث والترفيه الرقمي.",
+        "evidence": "إعلانات شركات الترفيه الكبرى عن سياسات الأسعار الجديدة في أواخر 2026."
       },
       {
-        "area": "الفضاء والشمس (مجال فرعي)",
-        "change": "زيادة اضطرابات إشارات نظام تحديد المواقع (GPS) والاتصالات الفضائية نتيجة النشاط الشمسي المرتفع",
-        "who": "السائقون وشركات الطيران والنقل التي تعتمد على الملاحة الدقيقة",
-        "evidence": "تقارير وكالات الفضاء ومراكز الطقس الفضائي حول الدورة الشمسية الحالية"
+        "area": "التكنولوجيا",
+        "change": "دمج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف المتوسطة لتتم ترجمة النصوص وتلخيصها بدون الحاجة لإنترنت.",
+        "who": "مستخدمو الهواتف الذكية الذين يهتمون بالخصوصية وسرعة الأداء.",
+        "evidence": "إطلاق معالجات وهواتف جديدة تدعم الذكاء الاصطناعي المحلي في خريف 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "توسيع نطاق الرسائل عبر الأقمار الصناعية في الهواتف الذكية القياسية لتشمل طوارئ السفر والتواصل في المناطق النائية بدون أبراج تغطية.",
+        "who": "المسافرون ومحبّو التخييم والمغامرات الخارجية.",
+        "evidence": "تحديثات شركات الاتصالات ومصنعي الهواتف في الشتاء الحالي 2026."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي وأثره المحتمل على تشويش إشارات نظام تحديد المواقع (GPS) والاتصالات الفضائية قصيرة المدى.",
+        "who": "الملاحة البحرية والجوية وهواة الاتصالات اللاسلكية.",
+        "evidence": "تقارير مراكز الطقس الفضائي الصادرة في ديسمبر 2026."
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "تطبيق معايير بناء جديدة ومقاومة للحرارة العالية والفيضانات المفاجئة في المدن الكبرى.",
+        "who": "السكان والمطورون العقاريون في المناطق المعرضة للتغيرات المناخية.",
+        "evidence": "تحديثات الأكواد البناءة في عدة مدن عالمية خلال أواخر 2026."
       }
     ],
     "links": [
-      "تغيير قواعد العمل عن بعد وفرض العودة للمكاتب -> أدى إلى زيادة تكاليف النقل اليومية وضغط إضافي على الميزانية المنزلية",
-      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي -> دفع العائلات لابتكار كلمات مرور سرية وتغيير طرق التواصل الآمن بين أفراد الأسرة",
-      "ارتفاع تكاليف المعيشة وارتفاع أسعار الفواتير -> سرع من اعتماد أنظمة إدارة الطاقة الذكية في المنازل لخفض الاستهلاك",
-      "تحديث قوانين الخصوصية وحماية المستخدمين رقمياً -> ألزم منصات التطبيقات بتغيير وافادتها وتسهيل إلغاء الاشتراكات الشهرية على المستهلكين"
+      "قوانين حماية البيانات الرقمية الجديدة (القواعد والمجتمع) أدت إلى تطوير ميزات ذكاء اصطناعي تعمل محلياً على الهاتف بدلاً من السحابة (التكنولوجيا) لحماية خصوصية المستخدمين.",
+      "العودة الإجبارية للعمل الهجين من المكاتب (المال والعمل) تسببت في زيادة الحاجة لأنظمة أمان ومراقبة منزلية ذكية للحيوانات الأليفة (الحياة اليومية) أثناء غياب أصحابها.",
+      "ارتفاع أسعار الاشتراكات الرقمية وخدمات البث (المال والعمل) دفع الأسر للبحث عن بدائل ترفيهية محلية وتطوير هوايات يدوية منزلية جديدة (التعلم والهوايات).",
+      "انتشار عمليات الاحتيال الصوتي عبر الذكاء الاصطناعي (الأمان والمنزل) خلق حاجة ملحة لبرامج توعية رقمية تستهدف كبار السن والعائلات عبر منصات تعليم مصغرة (التعلم والهوايات)."
     ]
   },
   "ideas": [
     {
-      "name": "KinCode Verify",
-      "signal": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي",
-      "pitch": "تطبيق مصغر يولد رموز تحقق بصرية زمنية متغيرة على الشاشة لمشاركتها مع أفراد العائلة عبر مكالمات الفيديو لإثبات الهوية الفورية ضد التزييف الصوتي.",
-      "problem": "عجز أفراد العائلة عن التحقق من هوية المتصلين عندما تكون أصواتهم مطابقة تماماً بسبب برامج الاستنساخ الذكي.",
-      "audience": "العائلات وأولياء الأمور والأشخاص الذين يخشون تعرض أقاربهم لعمليات نصب صوتية.",
-      "whyNow": "الارتفاع الهائل في تحذيرات وكالات الأمن السيبراني لعام 2026 بشأن مكالمات التزييف الصوتي الخادعة للأقارب.",
-      "novelty": "توليد رموز بصرية مؤقتة مخصصة لمكالمات الفيديو العائلية لمكافحة الاحتيال بالتزييف الصوتي.",
+      "name": "AuditTag Lens",
+      "signal": "تشديد القواعد في الولايات المتحدة وأوروبا على إفصاح المؤثرين عن المحتوى المدعوم بالذكاء الاصطناعي والصور المعدلة.",
+      "pitch": "أداة فحص سريعة بالهاتف تلتقط الصور أو تحلل منشورات وسائل التواصل لاكتشاف وإنشاء شارات إفصاح قانونية متوافقة مع تشريعات الإعلانات الجديدة.",
+      "problem": "تعرض صناع المحتوى لغرامات ومشكلات قانونية بسبب عدم وضوح حدود الإفصاح عن الصور المعدلة بالذكاء الاصطناعي.",
+      "audience": "المؤثرون وصناع المحتوى المستقلون في أسواق أوروبا وأمريكا.",
+      "whyNow": "تشريعات حماية المستهلك الجديدة الصادرة في نهاية 2026 تفرض عقوبات صارمة على غياب إفصاحات الذكاء الاصطناعي الواضحة.",
+      "novelty": "التركيز الفوري على إنشاء شارات إفصاح قانونية متوافقة مع القوانين الجديدة مباشرة من الكاميرا.",
       "competition": "منخفضة",
       "competitors": [
-        "Google Authenticator"
+        "Adobe Content Authenticity"
       ],
-      "edge": "مخصص تماماً للتحقق البصري العائلي السريع أثناء المكالمات بدلاً من حماية الحسابات الرقمية.",
-      "monetization": "شراء لمرة واحدة أو اشتراك عائلي سنوي رمزي.",
+      "edge": "السرعة الفائقة والتركيز المباشر على امتثال إعلانات السوشيال ميديا دون تعقيدات برمجية.",
+      "monetization": "اشتراك شهري رمزي للمؤثرين أو نموذج مدفوع لكل دفعة تصدير.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 9,
+      "firstStep": "تصميم واجهة الكاميرا البسيطة وربطها بمكتبة معالجة الصور المحلية لتوليد الشارات."
+    },
+    {
+      "name": "Algorithmic Exit",
+      "signal": "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي بشكل صارم على منصات التواصل الاجتماعي الكبرى لتوفير خيارات لإيقاف التوصيات الخوارزمية.",
+      "pitch": "تطبيق يسهل الوصول الفوري لخيارات التصفح الزمني البحت وإلغاء الخوارزميات الموجهة على منصات التواصل الكبرى بنقرة واحدة.",
+      "problem": "إخفاء منصات التواصل الاجتماعي لخيارات إيقاف التوصيات الخوارزمية في قوائم معقدة يصعب على المستخدم العادي الوصول إليها.",
+      "audience": "المستخدمون في الاتحاد الأوروبي الباحثون عن حماية خصوصيتهم وتجارب تصفح خالية من التوجيه الإعلاني.",
+      "whyNow": "التطبيق الصارم لقانون DSA في أواخر 2026 ألزم المنصات بإتاحة هذه الخيارات، مما يفتح الباب لتطبيقات تسهل استغلالها.",
+      "novelty": "اختصار الوصول إلى روابط إعدادات تعطيل الخوارزميات في المنصات الكبرى إلى اختصار واحد مباشر.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Unpluq",
+        "Distraction Free for YouTube"
+      ],
+      "edge": "التركيز على الثغرات التنظيمية الجديدة لقانون الخدمات الرقمية وتوفير اختصارات مباشرة لإلغاء التوصيات.",
+      "monetization": "نسخة مجانية مع ميزات متقدمة للاختصارات التلقائية عبر نموذج مدفوع مرة واحدة.",
       "buildDifficulty": "سهل",
       "buildDays": 7,
-      "score": 9.5,
-      "firstStep": "تصميم واجهة توليد الرموز العائلية المؤقتة واختبارها محلياً."
+      "score": 8.5,
+      "firstStep": "حصر روابط الإعدادات المباشرة لتعطيل الخوارزميات في منصات التواصل الكبرى وبناء واجهة الاختصارات."
     },
     {
-      "name": "ConsentGuard Lens",
-      "signal": "تطبيق قوانين الاتحاد الأوروبي الجديدة لسلامة المنتجات الرقمية وحماية المستهلكين من التلاعب بالواجهات",
-      "pitch": "أداة كاميرا تفحص واجهات وتطبيقات المتاجر الرقمية لاكتشاف أنماط الخداع البصري (Dark Patterns) وزر إلغاء الاشتراكات المخفي بناءً على قواعد DSA/DMA.",
-      "problem": "يقع المستهلكون ضحية تصاميم الواجهات المضللة التي تجعل إلغاء الاشتراكات أو رفض تتبع البيانات أمراً شبه مستحيل.",
-      "audience": "المستهلكون المهتمون بحماية خصوصيتهم وأموالهم عند التسوق عبر الإنترنت في أوروبا وعالمياً.",
-      "whyNow": "التطبيق الصارم لقوانين الأسواق والخدمات الرقمية في الاتحاد الأوروبي جعل واجهات التطبيقات عرضة للمساءلة والمتابعة المستمرة.",
-      "novelty": "استخدام كاميرا الهاتف ورؤية الكمبيوتر لاكتشاف أنماط الخداع البصري في واجهات المستخدم لحظياً.",
+      "name": "Disclosure Guard",
+      "signal": "تشديد القواعد في الولايات المتحدة وبعض دول الاتحاد الأوروبي على إفصاح المؤثرين عن المحتوى المدعوم بالذكاء الاصطناعي.",
+      "pitch": "أداة تصوير رقمية تضيف بشكل تلقائي ومقاوم للتلاعب علامات مائية رقمية وبيانات إفصاح معتمدة لصور وفيديوهات الذكاء الاصطناعي.",
+      "problem": "تعقيد إضافة بيانات الإفصاح القانونية بدقة على الوسائط المنتجة بالذكاء الاصطناعي قبل نشرها.",
+      "audience": "المبدعون وصناع المحتوى الباحثون عن الامتثال للقوانين الجديدة دون تعطيل أعمالهم.",
+      "whyNow": "لوائح حماية المستهلك الجديدة الصادرة في نهاية 2026 جعلت توثيق المحتوى بالذكاء الاصطناعي إلزامياً قانونياً.",
+      "novelty": "تضمين بيانات الإفصاح الرقمي المخفية مباشرة داخل بيانات الوسائط بطريقة مقاومة للحذف.",
       "competition": "منخفضة",
       "competitors": [
-        "Deceptive Patterns Tracker"
+        "Truepic"
       ],
-      "edge": "تطبيق محمول تفاعلي بالكاميرا بدلاً من المواقع البحثية الثابتة.",
-      "monetization": "نموذج مجاني مع ميزات مدفوعة للتقارير الشاملة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
-      "score": 9,
-      "firstStep": "بناء نموذج رصد بصري بسيط لأنماط الخداع الشائعة عبر الكاميرا."
-    },
-    {
-      "name": "AudioShield Family",
-      "signal": "ارتفاع حילות الاحتيال المتقدمة باستخدام استنساخ الأصوات بالذكاء الاصطناعي",
-      "pitch": "مساعد صوتي محلي على الهاتف يراقب نبرات المكالمات الواردة غير المعروفة ويقارنها بأنماط التزييف الصوتي الشائعة محلياً على الجهاز.",
-      "problem": "وقوع أفراد العائلة غير المتخصصين في فخ المكالمات الاحتيالية التي تستنسخ أصوات المقربين بدقة مذهلة.",
-      "audience": "العائلات والأفراد المعرضون لاتصالات خادعة تحاكي أصوات ذويهم وأصدقائهم.",
-      "whyNow": "التحذيرات الأمنية العالمية المتزايدة من انتشار تقنيات استنساخ الأصوات وتأثيرها المدمر على كبار السن.",
-      "novelty": "تحليل نبرات المكالمات الواردة محلياً لاكتشاف التزييف الصوتي العائلي الفوري.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Truecaller"
-      ],
-      "edge": "تحليل النبرات وصوت المتصل على الجهاز بالذكاء الاصطناعي المحلي دون الاعتماد على قوائم الأرقام فقط.",
-      "monetization": "اشتراك شهري أو سنوي لحماية الأجهزة العائلية.",
+      "edge": "البساطة الشديدة والتصميم الملائم للمطور الفرد مع التركيز على منصات الهواتف المحمولة بالكامل.",
+      "monetization": "شراء داخل التطبيق لحزم العلامات المائية المخصصة.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
-      "score": 8.5,
-      "firstStep": "دمج مكتبة معالجة الصوت المحلية وتطوير خوارزمية كشف النبرات المتغيرة."
-    },
-    {
-      "name": "LocalPrompt Coach",
-      "signal": "توسيع نطاق ميزات الذكاء الاصطناعي التوليدي على الأجهزة (On-device AI) بدون إنترنت",
-      "pitch": "تطبيق محلي بالكامل يدرب الموظفين على صياغة الأوامر البرمجية والنصية (Prompts) الخاصة بالعمل باستخدام معالج الهاتف دون إرسال أي بيانات للخارج.",
-      "problem": "صعوبة تعلم هندسة الأوامر (Prompt Engineering) بشكل آمن وسريع دون الحاجة لرفع بيانات العمل الحساسة إلى السحابة.",
-      "audience": "الموظفون والعاملون المستقلون المهتمون بتحسين إنتاجيتهم عبر الذكاء الاصطناعي الخصوصي.",
-      "whyNow": "مع توفر شرائح أندرويد الداعمة للذكاء الاصطناعي المحلي في 2026، بات بإمكان المطورين بناء أدوات تعتمد على المعالج الداخلي تماماً.",
-      "novelty": "التركيز على التدريب العملي المخصص للموظفين داخل الجهاز وبدون أي اتصال بالإنترنت للحفاظ على سرية العمل.",
-      "competition": "منخفضة",
-      "competitors": [
-        "PromptBase",
-        "ChatGPT"
-      ],
-      "edge": "يعمل بالكامل دون إنترنت على شريحة الهاتف لحماية بيانات العمل السرية.",
-      "monetization": "شراء لمرة واحدة مع مكتبة أوامر متقدمة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 10,
       "score": 8,
-      "firstStep": "إعداد نماذج الأوامر المحلية وتصميم واجهة التدريب التفاعلية."
+      "firstStep": "دراسة مكتبات تعديل البيانات الوصفية (Metadata) للصور والفيديوهات محلياً على أندرويد."
     },
     {
-      "name": "SubBurst Pass",
-      "signal": "انتشار خدمات الدفع المجهز بالذكاء الاصطناعي والمصغرة (Micro-subscriptions) واستخدام الخدمات بالساعة",
-      "pitch": "منظم تذاكر مرور رقمية مؤقتة تدير باقات الاستخدام المؤقت للتطبيقات والخدمات الرقمية مع تنبيهات استباقية قبل انتهاء صلاحية الساعة.",
-      "problem": "صعوبة تتبع متى تنتهي صلاحية الخدمات الرقمية المؤقتة المدفوعة بالساعة أو بالاستخدام الفردي.",
-      "audience": "المستخدمون الذين يعتمدون على الخدمات الرقمية المتقطعة وحسب الطلب.",
-      "whyNow": "تغير سلوك المستهلك المالي نحو تفضيل الدفع المؤقت بالاستخدام بدلاً من الالتزامات طويلة الأجل.",
-      "novelty": "إدارة باقات الاستخدام المؤقتة جداً للخدمات الرقمية مع تنبيهات استباقية بالدقائق والساعات.",
+      "name": "Insight Feed Minimal",
+      "signal": "تطبيق قانون الخدمات الرقمية (DSA) في الاتحاد الأوروبي بشكل صارم على منصات التواصل الاجتماعي الكبرى.",
+      "pitch": "واجهة بديلة خفيفة تعمل على الهاتف لتبسيط الإبلاغ عن المحتوى غير القانوني وإلغاء التوصيات الخوارزمية بنقرات معدودة.",
+      "problem": "بطء وعرقلة الإجراءات التقليدية للإبلاغ عن الانتهاكات والمحتوى الضار على المنصات الكبرى.",
+      "audience": "المستخدمون النشطون على منصات التواصل الاجتماعي في الدول الأوروبية.",
+      "whyNow": "التطبيق الفعلي لقانون DSA أواخر 2026 يتيح أدوات تكامل قانونية جديدة لم تكن متوفرة من قبل للمطورين المستقلين.",
+      "novelty": "تسهيل عملية إرسال بلاغات المحتوى غير القانوني عبر واجهة مبسطة تستغل آليات الامتثال الجديدة.",
       "competition": "منخفضة",
       "competitors": [
-        "1Password"
+        "Friendly for Twitter/Facebook"
       ],
-      "edge": "مخصص لإدارة الاشتراكات المصغرة بالساعة والدقائق وليس كلمات المرور أو الاشتراكات الشهرية التقليدية.",
-      "monetization": "إصدار مجاني محدود وإصدار برو مدفوع.",
-      "buildDifficulty": "سهل",
-      "buildDays": 8,
+      "edge": "التركيز الحصري على تسريع وتبسيط مسار الإبلاغ القانوني للمستخدمين الأفراد.",
+      "monetization": "تبرعات أو ترقية متميزة لإزالة الإعلانات الخفيفة داخل التطبيق.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
       "score": 7.5,
-      "firstStep": "تصميم نظام عداد الوقت والتنبيهات المحلية الدقيقة للاشتراكات المؤقتة."
+      "firstStep": "تصميم واجهة متصفح مصغرة تلتقط عناصر الصفحة لتسهيل تقديم البلاغات السريعة."
+    },
+    {
+      "name": "SkillSlice Studio",
+      "signal": "انتشار منصات تعليم المهارات المصغرة (Micro-learning) المدعومة بالذكاء الاصطناعي التفاعلي في أواخر 2026.",
+      "pitch": "منصة مصغرة لانتعاش الذاكرة ومهارات البرمجة والتصميم عبر تحديات تفاعلية مدتها دقيقة واحدة تُبنى محلياً على الجهاز.",
+      "problem": "نسيان المهارات المكتسبة سريعاً بسبب عدم ممارستها في جدول أعمال زمني مزدحم.",
+      "audience": "المطورون والهواة الراغبون في الحفاظ على جاهزيتهم المهنية بأقل جهد.",
+      "whyNow": "النمو الهائل لخدمات التعلم السريع في الربع الثالث من 2026 خلق طلباً على أدوات تذكير وتدريب فائقة السرعة.",
+      "novelty": "توليد تحديات برمجية قصيرة ومحلية بالكامل بدون الحاجة لخوادم خارجية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Enki",
+        "AnkiDroid"
+      ],
+      "edge": "التشغيل المحلي الكامل بالذكاء الاصطناعي على الهاتف لتوليد التحديات بحسب رغبة المستخدم دون إنترنت.",
+      "monetization": "نموذج اشتراك شهري بسيط لفتح مكتبات الأسئلة المتقدمة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 15,
+      "score": 7,
+      "firstStep": "بناء محرك تذاكر البطاقات والتحديات البرمجية البسيطة داخل تطبيق أندرويد محلي."
     }
   ],
   "rejected": [
     {
-      "name": "MicroGig FeeGuard",
-      "reason": "مستوى المنافسة متوسط ووجود تطبيقات كبرى مثل Rocket Money يصعب التغلب عليها في تتبع المصاريف المالية."
+      "name": "Chronos Micro-Bite",
+      "reason": "مستوى المنافسة مرتفع جداً مع تطبيقات عملاقة مثل Duolingo وصعوبة تقديم ميزة صوتية محلية قوية في 3 أسابيع."
     },
     {
-      "name": "MicroStream Setup",
-      "reason": "يرتبط بتصوير الفيديو المباشر والمعدات وهو أقرب لأداة تصوير مستقلة وليست حاجة برمجية يومية ملحة."
+      "name": "DraftShield AI",
+      "reason": "شديد الشبه بتطبيقات تدقيق النصوص الحالية ويفتقر لتمايز حقيقي عن أدوات المراجعة الكبرى."
     },
     {
-      "name": "OnDevice LocalFact",
-      "reason": "يتقاطع كثيراً مع ميزات البحث والتلخيص المدمجة حديثاً في نظام أندرويد."
+      "name": "AuraFocus Zone",
+      "reason": "سوق تطبيقات الاسترخاء والنوم مشبع جداً ويحتوي على منافسين أقوياء مثل Headspace وInsight Timer."
     },
     {
-      "name": "ConsentCheck Mobile",
-      "reason": "مستوى المنافسة متوسط وقوانين الخصوصية تطبقها الشركات تلقائياً في إعدادات النظام."
+      "name": "LexiFeed Clean",
+      "reason": "صعوبة تقنية بالغة في منع المحتوى غير القانوني داخل موجزات منصات التواصل الاجتماعي الكبرى نظراً لقيود واجهات البرمجة."
     },
     {
-      "name": "MicroGig Studio",
-      "reason": "مشبع جداً بوجود تطبيقات عملاقة مثل CapCut وInShot."
+      "name": "MicroSkill Spark",
+      "reason": "يتقاطع بشكل كبير مع أدوات الملاحظات الحالية مثل RemNote ولا يقدم ميزة فريدة كافية."
     }
   ],
   "en": {
-    "summary": "The ideas were carefully evaluated, selecting global English-language apps suited for a solo mobile developer supported by on-device AI, while excluding regional or fully saturated apps.",
+    "summary": "The presented ideas were evaluated, and regional or high-saturation apps were eliminated. Global apps suited for a solo mobile developer were selected, with a focus on local artificial intelligence and modern European Union regulations.",
     "trends": [
-      "Expanding offline on-device generative AI features.",
-      "The rise of advanced fraud cases using AI voice cloning.",
-      "Enforcement of new EU digital product safety and consumer protection laws."
+      "Strict enforcement of the European Union's Digital Services Act (DSA) on major social media platforms.",
+      "Tighter rules in the United States and Europe regarding influencers disclosing AI-modified content.",
+      "The spread of AI-powered micro-learning platforms for rapid skill development."
     ],
     "ideas": [
       {
-        "name": "KinCode Verify",
-        "signal": "Rise of advanced fraud tricks using AI voice cloning",
-        "pitch": "A micro-app that generates time-varying visual verification codes on screen to share with family members during video calls to provide instant identity proof against voice spoofing.",
-        "problem": "Family members' inability to verify callers' identities when their voices match perfectly due to smart cloning software.",
-        "audience": "Families, parents, and people who fear their relatives falling victim to voice scams.",
-        "whyNow": "The massive surge in cybersecurity agency warnings for 2026 regarding deceptive voice-spoofing calls targeting relatives.",
-        "novelty": "Generating temporary visual codes tailored for family video calls to combat voice-spoofing fraud.",
+        "name": "AuditTag Lens",
+        "signal": "Tighter rules in the United States and Europe regarding influencers disclosing AI-supported content and edited images.",
+        "pitch": "A quick mobile scanning tool that captures images or analyzes social media posts to detect and generate legal disclosure badges compliant with new advertising regulations.",
+        "problem": "Content creators face fines and legal issues due to unclear boundaries regarding the disclosure of AI-edited images.",
+        "audience": "Influencers and independent content creators in European and American markets.",
+        "whyNow": "New consumer protection legislation issued at the end of 2026 imposes strict penalties for the absence of clear AI disclosures.",
+        "novelty": "Immediate focus on generating legal disclosure badges compliant with new laws directly from the camera.",
         "competition": "Low",
         "competitors": [
-          "Google Authenticator"
+          "Adobe Content Authenticity"
         ],
-        "edge": "Fully customized for quick family visual verification during calls instead of securing digital accounts.",
-        "monetization": "One-time purchase or a symbolic annual family subscription.",
+        "edge": "Extreme speed and direct focus on social media ad compliance without programming complexities.",
+        "monetization": "A nominal monthly subscription for influencers or a pay-per-export model.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 9,
+        "firstStep": "Design the simple camera interface and connect it to the local image processing library to generate badges."
+      },
+      {
+        "name": "Algorithmic Exit",
+        "signal": "Strict enforcement of the EU Digital Services Act (DSA) on major social media platforms to provide options to disable algorithmic recommendations.",
+        "pitch": "An app that facilitates instant access to pure chronological browsing options and disables targeted algorithms on major social media platforms with a single click.",
+        "problem": "Social media platforms hide options to turn off algorithmic recommendations in complex menus that are hard for average users to reach.",
+        "audience": "Users in the European Union seeking to protect their privacy and browsing experiences free from ad targeting.",
+        "whyNow": "The strict enforcement of the DSA in late 2026 compelled platforms to provide these options, opening the door for apps that make it easier to utilize them.",
+        "novelty": "Shortcutting access to settings links for disabling algorithms on major platforms into a single direct shortcut.",
+        "competition": "Low",
+        "competitors": [
+          "Unpluq",
+          "Distraction Free for YouTube"
+        ],
+        "edge": "Focusing on the new regulatory loopholes of the Digital Services Act and providing direct shortcuts to cancel recommendations.",
+        "monetization": "Free version with advanced features for automated shortcuts via a one-time paid model.",
         "buildDifficulty": "Easy",
         "buildDays": 7,
-        "score": 9.5,
-        "firstStep": "Design the temporary family code generation interface and test it locally."
+        "score": 8.5,
+        "firstStep": "Catalog the direct settings links to disable algorithms on major social media platforms and build the shortcut interface."
       },
       {
-        "name": "ConsentGuard Lens",
-        "signal": "Enforcement of new EU digital product safety and consumer protection laws against UI manipulation",
-        "pitch": "A camera tool that scans digital storefront interfaces and apps to detect dark patterns and hidden unsubscribe buttons based on DSA/DMA rules.",
-        "problem": "Consumers fall victim to deceptive interface designs that make canceling subscriptions or refusing data tracking nearly impossible.",
-        "audience": "Consumers interested in protecting their privacy and money when shopping online in Europe and globally.",
-        "whyNow": "Strict enforcement of digital markets and services laws in the European Union has made app interfaces subject to accountability and continuous monitoring.",
-        "novelty": "Using the phone camera and computer vision to detect dark patterns in user interfaces in real time.",
+        "name": "Disclosure Guard",
+        "signal": "Tighter rules in the United States and some EU countries regarding influencers disclosing AI-supported content.",
+        "pitch": "A digital photography tool that automatically and tamper-resistantly adds digital watermarks and certified disclosure data to AI images and videos.",
+        "problem": "The complexity of accurately adding legal disclosure data to AI-produced media before publishing.",
+        "audience": "Creators and content creators looking to comply with new laws without disrupting their work.",
+        "whyNow": "New consumer protection regulations issued at the end of 2026 made AI content documentation a legal requirement.",
+        "novelty": "Embedding hidden digital disclosure data directly inside media metadata in a way that resists deletion.",
         "competition": "Low",
         "competitors": [
-          "Deceptive Patterns Tracker"
+          "Truepic"
         ],
-        "edge": "An interactive mobile camera app instead of static research websites.",
-        "monetization": "Free model with paid features for comprehensive reports.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
-        "score": 9,
-        "firstStep": "Build a simple visual monitoring prototype for common dark patterns via the camera."
-      },
-      {
-        "name": "AudioShield Family",
-        "signal": "Rise of advanced fraud tricks using AI voice cloning",
-        "pitch": "An on-device local voice assistant that monitors the tones of unknown incoming calls and compares them with locally common voice cloning patterns on the device.",
-        "problem": "Non-specialist family members falling into the trap of scam calls that accurately clone the voices of close ones.",
-        "audience": "Families and individuals vulnerable to deceptive calls mimicking the voices of their relatives and friends.",
-        "whyNow": "Growing global security warnings about the spread of voice cloning technologies and their devastating impact on the elderly.",
-        "novelty": "Analyzing incoming call tones locally to instantly detect family voice spoofing.",
-        "competition": "Low",
-        "competitors": [
-          "Truecaller"
-        ],
-        "edge": "Analyzing tones and the caller's voice on-device using local AI without relying solely on number lists.",
-        "monetization": "Monthly or annual subscription to protect family devices.",
+        "edge": "Extreme simplicity and design suited for the solo developer with a full focus on mobile platforms.",
+        "monetization": "In-app purchase for custom watermark packs.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
-        "score": 8.5,
-        "firstStep": "Integrate the local audio processing library and develop the changing tone detection algorithm."
-      },
-      {
-        "name": "LocalPrompt Coach",
-        "signal": "Expanding offline on-device AI generative features",
-        "pitch": "A fully local app that trains employees on drafting work prompts using the phone processor without sending any data outside.",
-        "problem": "The difficulty of learning prompt engineering securely and quickly without needing to upload sensitive work data to the cloud.",
-        "audience": "Employees and freelancers interested in improving their productivity through private AI.",
-        "whyNow": "With the availability of Android chips supporting local AI in 2026, developers can build tools that rely entirely on the internal processor.",
-        "novelty": "Focusing on practical training tailored for employees on-device and completely offline to maintain work confidentiality.",
-        "competition": "Low",
-        "competitors": [
-          "PromptBase",
-          "ChatGPT"
-        ],
-        "edge": "Works completely offline on the phone chip to protect confidential work data.",
-        "monetization": "One-time purchase with an advanced prompt library.",
-        "buildDifficulty": "Medium",
-        "buildDays": 10,
         "score": 8,
-        "firstStep": "Set up local prompt templates and design the interactive training interface."
+        "firstStep": "Study metadata editing libraries for images and videos locally on Android."
       },
       {
-        "name": "SubBurst Pass",
-        "signal": "Spread of AI-powered micro-subscriptions and hourly service usage",
-        "pitch": "A temporary digital pass ticket organizer that manages temporary usage packages for digital apps and services with proactive alerts before the hour expires.",
-        "problem": "Difficulty tracking when temporary digital services paid by the hour or single use expire.",
-        "audience": "Users who rely on intermittent and on-demand digital services.",
-        "whyNow": "The shift in consumer financial behavior toward favoring temporary usage pay-as-you-go instead of long-term commitments.",
-        "novelty": "Managing very temporary usage packages for digital services with proactive alerts down to the minutes and hours.",
+        "name": "Insight Feed Minimal",
+        "signal": "Strict enforcement of the EU Digital Services Act (DSA) on major social media platforms.",
+        "pitch": "A lightweight alternative mobile interface to simplify reporting illegal content and canceling algorithmic recommendations with a few taps.",
+        "problem": "The slowness and obstruction of traditional procedures for reporting violations and harmful content on major platforms.",
+        "audience": "Active social media users in European countries.",
+        "whyNow": "The actual implementation of the DSA in late 2026 provides new legal integration tools that were previously unavailable to independent developers.",
+        "novelty": "Facilitating the process of submitting illegal content reports via a simplified interface that exploits new compliance mechanisms.",
         "competition": "Low",
         "competitors": [
-          "1Password"
+          "Friendly for Twitter/Facebook"
         ],
-        "edge": "Dedicated to managing hourly and minute micro-subscriptions rather than passwords or traditional monthly subscriptions.",
-        "monetization": "Limited free version and paid pro version.",
-        "buildDifficulty": "Easy",
-        "buildDays": 8,
+        "edge": "Exclusive focus on accelerating and simplifying the legal reporting path for individual users.",
+        "monetization": "Donations or a premium upgrade to remove light in-app ads.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
         "score": 7.5,
-        "firstStep": "Design the timer system and precise local alerts for temporary subscriptions."
+        "firstStep": "Design a mini browser interface that captures page elements to facilitate quick report submissions."
+      },
+      {
+        "name": "SkillSlice Studio",
+        "signal": "The spread of micro-learning platforms powered by interactive AI in late 2026.",
+        "pitch": "A micro-platform for memory refreshment, programming, and design skills via one-minute interactive challenges built locally on the device.",
+        "problem": "Quickly forgetting acquired skills due to a lack of practice in a busy schedule.",
+        "audience": "Developers and hobbyists wanting to maintain their professional readiness with minimal effort.",
+        "whyNow": "The massive growth of quick learning services in the third quarter of 2026 created a demand for ultra-fast reminder and training tools.",
+        "novelty": "Generating short, fully local programming challenges without the need for external servers.",
+        "competition": "Medium",
+        "competitors": [
+          "Enki",
+          "AnkiDroid"
+        ],
+        "edge": "Full local AI operation on the phone to generate challenges according to user preference without internet.",
+        "monetization": "A simple monthly subscription model to unlock advanced question libraries.",
+        "buildDifficulty": "Medium",
+        "buildDays": 15,
+        "score": 7,
+        "firstStep": "Build the flashcard engine and simple programming challenges inside a local Android app."
       }
     ],
     "rejected": [
       {
-        "name": "MicroGig FeeGuard",
-        "reason": "Medium competition level and the presence of major apps like Rocket Money make it difficult to overcome in financial expense tracking."
+        "name": "Chronos Micro-Bite",
+        "reason": "Competition level is very high with giant apps like Duolingo, and the difficulty of delivering a strong local voice feature in 3 weeks."
       },
       {
-        "name": "MicroStream Setup",
-        "reason": "It relates to live video shooting and equipment, acting more like a standalone shooting tool rather than an urgent daily software need."
+        "name": "DraftShield AI",
+        "reason": "Too similar to existing text proofreading apps and lacks true differentiation from major review tools."
       },
       {
-        "name": "OnDevice LocalFact",
-        "reason": "It overlaps heavily with search and summarization features recently built into the Android system."
+        "name": "AuraFocus Zone",
+        "reason": "The relaxation and sleep app market is very saturated and contains strong competitors like Headspace and Insight Timer."
       },
       {
-        "name": "ConsentCheck Mobile",
-        "reason": "Medium competition level and privacy laws are automatically applied by companies in system settings."
+        "name": "LexiFeed Clean",
+        "reason": "Extreme technical difficulty in preventing illegal content inside major social media feeds due to API limitations."
       },
       {
-        "name": "MicroGig Studio",
-        "reason": "Very saturated with the presence of giant apps like CapCut and InShot."
+        "name": "MicroSkill Spark",
+        "reason": "Overlaps significantly with existing note-taking tools like RemNote and does not offer a sufficiently unique feature."
       }
     ]
   },
@@ -354,11 +362,11 @@
       },
       {
         "step": "world",
-        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس (مجال فرعي)"
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: القواعد والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, الفضاء والشمس, الأرض والمناخ"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Coach, ConsentGuard Lens, KinCode Verify, MicroGig FeeGuard, MicroStream Setup, SubBurst Pass, OnDevice LocalFact, ConsentCheck Mobile, AudioShield Family, MicroGig Studio"
+        "msg": "10 candidates via gemini-2.5-flash: Chronos Micro-Bite, AuditTag Lens, DraftShield AI, AuraFocus Zone, SkillSlice Studio, Algorithmic Exit, LexiFeed Clean, MicroSkill Spark, Disclosure Guard, Insight Feed Minimal"
       },
       {
         "step": "compete",
