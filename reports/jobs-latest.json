@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T09:06:22.530Z",
+  "generatedAt": "2026-12-24T11:26:39.849Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Engineer, Terminal, US",
+      "url": "https://www.linkedin.com/jobs/view/4505994561/",
+      "reason": {
+        "ar": "الرابط يقود إلى وظيفة دوام كامل لشركة كبرى (Stripe) في أمريكا وليست عملاً حراً أو عقداً عن بُعد لمشروع مستقل.",
+        "en": "The link leads to a full-time corporate job at Stripe in the US, not a freelance project or remote contract job."
+      }
+    },
+    {
+      "title": "Android Engineer I, Local Shops - Quick Commerce",
+      "url": "https://www.linkedin.com/jobs/view/4496948031/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل (Full-time) بمقر الشركة في برشلونة وليست عملاً مستقلاً أو مشروعاً عن بُعد.",
+        "en": "This is a full-time job on-site in Barcelona, not a freelance project or remote work."
+      }
+    },
     {
       "title": "Agentic Solutions Engineer",
       "url": "https://www.linkedin.com/jobs/view/4503886223/",
@@ -79,7 +95,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -91,7 +107,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (338 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 39 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (329 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 61 skipped: not app/AI work, 34 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +123,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160966ch 30 links; HTTP 200 154064ch 26 links; HTTP 200 162778ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160740ch 31 links; HTTP 200 150300ch 25 links; HTTP 200 162389ch 29 links; )"
       },
       {
         "step": "mostaql",
@@ -115,19 +131,19 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (start 20, worker 2, alarm 1, push 16, open 1), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 21, push 17, worker 1, open 1), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 06:40*push 06:41*start 06:49*push 06:51*start 07:00*push 07:01*start 07:09*push 07:11*start 07:19*push 07:21*start 07:25*push 07:27*start 07:29*push 07:31*start 07:39*push 07:41*start 07:49*push 07:51*start 07:52*open 08:28*push 09:24*startz 10:13*startz 11:13*startz 11:53*startz"
+        "msg": "times (Amman): 07:00*push 07:01*start 07:09*push 07:11*start 07:19*push 07:21*start 07:25*push 07:27*start 07:29*push 07:31*start 07:39*push 07:41*start 07:49*push 07:51*start 07:52*open 08:28*push 09:24*startz 10:13*startz 11:13*startz 11:53*startz 12:13*pushz 13:02*startz 13:52*pushz 14:12*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65632ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66033ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -147,111 +163,55 @@
       },
       {
         "step": "linkedin",
-        "msg": "616 jobs from Gmail alerts (last 5 days)"
+        "msg": "614 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Mobile Application Developer Contractor"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Jr. AI Solutions Engineer"
+        "msg": "skipped (job board (HiredBuddy)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Backend (Product)"
+        "msg": "post 4505994561: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Full Stack Software Engineer"
+        "msg": "skipped (on-site/hybrid): AI Systems Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full-Stack Developer @ Thessaloniki"
+        "msg": "skipped (needs US work authorization): AI Solutions Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Fullstack AI Developer (Python/React)"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Development Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+        "msg": "skipped (7+ years required): Software Engineer - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+        "msg": "skipped (title): Senior Software Engineer (Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Artificial Intelligence Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): ETIC, Software Developer - Copilot / Power Platform Developer - Senior Associate"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Applied AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Agent Systems"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur(se) principal(e) en IA"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (7+ years required): Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4503886223: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Legal Solutions Developer - AI and Automation focus – Legal Transformation Lab"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff AI Deployment Engineer, Australia"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Legal Solutions Developer - AI and Automation focus – Legal Transformation Lab"
+        "msg": "skipped (5+ years required): Android Developer"
       },
       {
         "step": "verify",
-        "msg": "2 of 25 new LinkedIn jobs added"
+        "msg": "6 of 15 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -259,27 +219,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Agentic Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Java/Kotlin Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Google Sheets Text Entry online posting"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer 1 (Android)"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Full Stack Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (design only (not development)): Design Technologist"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (training/consulting (not a delivered app)): مطلوب مرافق طلاب ودعم فني لكورس عربي عن Claude وبناء بزنس خدمات"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
