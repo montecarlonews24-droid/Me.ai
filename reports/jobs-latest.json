@@ -1,14 +1,22 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T16:42:41.866Z",
+  "generatedAt": "2026-12-24T18:27:59.276Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص جميع العروض المتاحة، ووجد أنها إما تتطلب خبيراً بمستوى متقدم جداً، أو تتطلب التواجد في مكتب، أو تتطلب منصات وتقنيات لا يعمل بها.",
-    "en": "All available leads were reviewed and found to either require senior/staff levels, on-site presence, or technologies outside Moe's stack."
+    "ar": "تم فحص الررض المقدم وتبين أنه يتطلب وجوداً محلياً في السنغال واختبار شبكة مشغل محلي، وهو ما لا يتماشى مع طبيعة العمل عن بُعد لدى موه.",
+    "en": "The reviewed lead requires physical location in Senegal and local telecom testing, which does not match Moe's remote app development scope."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "(Senegal) Orange User Acquisition Testing",
+      "url": "https://www.freelancer.com/projects/mobile-app-testing/Senegal-Orange-User-Acquisition-Testing",
+      "reason": {
+        "ar": "الطلب يتطلب وجوداً فعلياً ومحلياً في السنغال واختبار بطاقة SIM لشركة محلية، وليس بناء تطبيق أو تطوير برمجي عن بُعد.",
+        "en": "The request requires physical presence in Senegal and local SIM/network testing, not remote app development."
+      }
+    },
     {
       "title": "(Zimbabwe) Econet Acquisition flow Testing",
       "url": "https://www.freelancer.com/projects/mobile-app-testing/Zimbabwe-Econet-Acquisition-flow-Testing",
@@ -133,7 +141,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -145,7 +153,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (322 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 90 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (326 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 16 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -157,31 +165,35 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "4 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 162669ch 27 links; HTTP 200 150298ch 25 links; HTTP 200 162384ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 64 projects on the lists, 0 sent (HTTP 200 162495ch 28 links; HTTP 200 150298ch 25 links; HTTP 200 163006ch 28 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "21 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 22 (start 13, push 8, open 1), longest gap 70 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 37 (start 20, push 15, worker 1, open 1), longest gap 70 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 07:41*start 07:49*push 07:51*start 07:52*open 08:28*push 09:24*startz 10:13*startz 11:13*startz 11:53*startz 12:13*pushz 13:02*startz 13:52*pushz 14:12*startz 15:01*pushz 16:01*pushz 16:34*startz 17:43*start 18:54*pushz 19:21*startz 19:23*startz 19:32*pushz 19:34*startz"
+        "msg": "times (Amman): 19:23*startz 19:32*pushz 19:34*startz 19:42*pushz 19:42*workerz 19:43*startz 19:45*startz 19:52*pushz 19:53*startz 20:01*pushz! 20:03*startz 20:11*pushz 20:13*startz 20:21*pushz 20:23*startz 20:31*pushz 20:33*startz 20:41*pushz 20:42*startz 20:51*push 20:52*start 20:58*open 21:01*push 21:07*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 20:01 🔷 فريلانس جديد على LinkedIn"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65486ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65793ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -201,103 +213,87 @@
       },
       {
         "step": "linkedin",
-        "msg": "639 jobs from Gmail alerts (last 5 days)"
+        "msg": "646 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Canada: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Java Software Engineer"
+        "msg": "skipped (on-site/hybrid): Technical Game Designer (3C, Camera) UE5, Remote"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer (Android)"
+        "msg": "skipped (on-site/hybrid): Unreal Engine Developer, Remote"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer (Android)"
+        "msg": "skipped (needs US work authorization): TSPV Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer (Android)"
+        "msg": "skipped (on-site/hybrid): Software Engineer – Context Graph /AI Search"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer (Android)"
+        "msg": "post 4496988441: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4492987511: HTTP 429"
+        "msg": "skipped (3+ years required): Software Engineer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Android Engineer, Applied Foundations"
+        "msg": "skipped (on-site/hybrid): Curam Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Android Engineer - Remote"
+        "msg": "post 4480726233: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Expert Opportunity - Software Developer ($80/hr, up to $1,600/week)"
+        "msg": "skipped (needs US work authorization): Android Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Expert Opportunity - Machine Learning Engineer ($80/hr, up to $1,600/week)"
+        "msg": "skipped (5+ years required): Mobile Application Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Mobile Android Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 (iOS Engineer)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 (iOS Engineer)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Android Engineer"
+        "msg": "skipped (title): Senior Mobile Engineer (Monetization) - BeReal"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer"
+        "msg": "skipped (title): Senior iOS Engineer - BeReal"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Android Developer"
+        "msg": "skipped (title): Senior Mobile iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Software Engineer"
+        "msg": "skipped (4+ years required): Software Engineer, Mobile SDK (iOS/Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Fullstack Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Fullstack Mobile Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Frontend & Human-AI Interaction Engineer - Applied AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Android Sistem ve Mobil Siber Güvenlik Test Mühendisi"
+        "msg": "skipped (title): Senior Mobile App Developer"
       },
       {
         "step": "verify",
-        "msg": "2 of 23 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -305,31 +301,71 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Software Engineer (Java/ Kotlin)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): مراجعة أمان لتطبيق SaaS مبني على Lovable وSupabase"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Native Mobile"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): بناء متجر إلكتروني لبيع المواقع والتطبيقات الجاهزة (مثل تطبيقك AI)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer, Identity"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Java Engineer - Software builder experience"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Software Engineer (Remote | $65–$120/hr)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Developer III, Developer Platform"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Software Engineer (Remote | $65–$120/hr)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer - Creative App"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AW"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid |"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Hand | Founding Systems Engineers | SYDNEY, AU (In-Person), potentially remote f"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (AI engineering (not an app)): Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-tim"
+      },
+      {
+        "step": "filter",
+        "msg": "13 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 5 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 19: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
