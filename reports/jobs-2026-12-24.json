@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T08:24:54.187Z",
-  "model": "",
+  "generatedAt": "2026-12-24T09:06:22.530Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Agentic Solutions Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4503886223/",
+      "reason": {
+        "ar": "الوظيفة تتطلب التواجد في بيرث، أستراليا وليست عن بُعد بالكامل.",
+        "en": "The role requires on-site presence in Perth, Australia, and is not fully remote."
+      }
+    },
     {
       "title": "Native Turkish Speakers Needed – Easy Voice Recording Task (5–10 Minutes)",
       "url": "https://www.freelancer.com/projects/voice-acting/Native-Turkish-Speakers-Needed-Easy",
@@ -71,7 +79,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -83,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (312 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 39 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (338 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 39 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -99,7 +107,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 48 projects on the lists, 0 sent (err timeout; HTTP 200 158011ch 27 links; HTTP 200 162194ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 160966ch 30 links; HTTP 200 154064ch 26 links; HTTP 200 162778ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -107,19 +115,19 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 17, start 19, worker 2, alarm 1, open 1), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 20, worker 2, alarm 1, push 16, open 1), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 06:31*start 06:40*push 06:41*start 06:49*push 06:51*start 07:00*push 07:01*start 07:09*push 07:11*start 07:19*push 07:21*start 07:25*push 07:27*start 07:29*push 07:31*start 07:39*push 07:41*start 07:49*push 07:51*start 07:52*open 08:28*push 09:24*startz 10:13*startz 11:13*startz"
+        "msg": "times (Amman): 06:40*push 06:41*start 06:49*push 06:51*start 07:00*push 07:01*start 07:09*push 07:11*start 07:19*push 07:21*start 07:25*push 07:27*start 07:29*push 07:31*start 07:39*push 07:41*start 07:49*push 07:51*start 07:52*open 08:28*push 09:24*startz 10:13*startz 11:13*startz 11:53*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65691ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65632ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -143,15 +151,107 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): (Senior) Flutter Developer | HR SaaS | Teilzeit | Full Remote DE"
+        "msg": "skipped (needs US work authorization): Mobile Application Developer Contractor"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Jr. AI Solutions Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Backend (Product)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Full Stack Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Full-Stack Developer @ Thessaloniki"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Fullstack AI Developer (Python/React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Artificial Intelligence Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): ETIC, Software Developer - Copilot / Power Platform Developer - Senior Associate"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Applied AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Agent Systems"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur(se) principal(e) en IA"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (7+ years required): Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4503886223: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Legal Solutions Developer - AI and Automation focus – Legal Transformation Lab"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff AI Deployment Engineer, Australia"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Legal Solutions Developer - AI and Automation focus – Legal Transformation Lab"
       },
       {
         "step": "verify",
-        "msg": "2 of 3 new LinkedIn jobs added"
+        "msg": "2 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -159,23 +259,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Agentic Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+        "msg": "skipped (not in English or Arabic): Google Sheets Text Entry online posting"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): صيانه وتطوير تطبيق"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 12: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
