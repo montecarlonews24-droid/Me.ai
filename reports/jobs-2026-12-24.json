@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T23:25:19.902Z",
+  "generatedAt": "2026-12-24T01:26:17.143Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -50,7 +50,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (274 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 108 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (268 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 117 skipped: not app/AI work, 22 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -66,7 +66,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 67 projects on the lists, 0 sent (HTTP 200 160786ch 31 links; HTTP 200 158015ch 27 links; HTTP 200 163468ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 68 projects on the lists, 0 sent (HTTP 200 161146ch 31 links; HTTP 200 158014ch 27 links; HTTP 200 163702ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -78,15 +78,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 16 (start 11, open 1, push 4), longest gap 86 min, last less than an hour ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 17 (start 10, open 1, push 5, worker 1), longest gap 131 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 15:03*startz 15:53*startz 16:43*startz 17:06*open 17:06*start 17:44*pushz 18:25*startz 19:43*startz 20:02*startz 20:22*push 21:12*startz 21:51*push 23:03*startz 23:34*startz 00:43*startz 02:09*pushz"
+        "msg": "times (Amman): 16:43*startz 17:06*open 17:06*start 17:44*pushz 18:25*startz 19:43*startz 20:02*startz 20:22*push 21:12*startz 21:51*push 23:03*startz 23:34*startz 00:43*startz 02:09*pushz 04:19*workerz 04:21*pushz 04:23*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 0 projects on the lists, 0 sent (HTTP 200 66575ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66279ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -106,23 +106,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "616 jobs from Gmail alerts (last 5 days)"
+        "msg": "614 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
+        "msg": "42 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Mobile Engineer (iOS / Android)"
+        "msg": "skipped (5+ years required): Full Stack Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4505989809: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (SoTalent)): Android Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Kotlin Multiplatform (KMP) Mobile Software Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (Executive): Co-Founder & CTO | שותפות על בסיס Equity"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI-Native Engineer | Remote"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (office days / must live nearby): Android Engineer, Terminal - CA"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Principal Software Developer, Mobile Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile (App Infrastructure)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Mobile Development Productivity"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer II, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Back-End Java Engineer (CX domain)"
       },
       {
         "step": "verify",
-        "msg": "3 of 4 new LinkedIn jobs added"
+        "msg": "3 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -130,15 +186,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer Intern (Multimedia Arch-Live) - 2027 Start (BS/MS)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Developer - Freelance (Contract)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Engineer, Identity"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer, Identity"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer - Mid Level (iOS & Flutter) - M/H/NB"
+        "msg": "skipped (marketing/sales/content (not development)): Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start"
       },
       {
         "step": "filter",
