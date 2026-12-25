@@ -1,14 +1,30 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T07:26:18.288Z",
+  "generatedAt": "2026-12-25T08:33:30.253Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الرابط المتاح وتبين أنه إعلان لبرنامج تسويق بالعمولة (Affiliate) وليس طلباً لتوظيف أو بناء مشروع.",
-    "en": "The reviewed lead is an affiliate marketing program for a desktop recorder and not a real client project or job request."
+    "ar": "تم فحص العروض المتاحة، ووجدنا أنها تتطلب مهام هندسية متقدمة في بايثون وبنى تحتية معقدة ومستوياتsenior لا تتطابق مع عمل Moe الفردي.",
+    "en": "Reviewed the available leads and found they require advanced Python engineering, complex infrastructure, and senior-level roles that do not match Moe's solo workflow."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "AI Engineer - Agentic Payments",
+      "url": "https://www.linkedin.com/jobs/view/4503887678/",
+      "reason": {
+        "ar": "المشروع يتطلب هندسة أنظمة موزعة معقدة، وبايثون (Python)، وبروتوكول MCP، وخبرة Senior/Mid-Senior في منصات المدفوعات ووسائل الحماية، وهو خارج نطاق عمل Moe الفردي في تطبيقات Android.",
+        "en": "The project requires complex distributed systems engineering, Python, MCP, and Mid-Senior level payments platform experience, which is outside Moe's solo Android app development scope."
+      }
+    },
+    {
+      "title": "AI Engineer (GenAI / Agentic Platform)",
+      "url": "https://www.linkedin.com/jobs/view/4481579350/",
+      "reason": {
+        "ar": "الوظيفة تتطلب مستوى Senior/Mid-Senior ضمن فريق مصرفي وضمن منصات مؤسسية (Nordea) وتطوير RAG معقد داخل البنك، وهي وظيفة بدوام كامل تتطلب خبرة مؤسسية لا تتوافق مع عمل Moe المستقل.",
+        "en": "The role requires a Mid-Senior level position inside a banking enterprise team (Nordea) doing complex RAG and platform work, which does not fit Moe's solo independent contractor model."
+      }
+    },
     {
       "title": "Tapelark | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tapelark.com — Tapelark is a desktop recorder for the Mac, Wi",
       "url": "https://news.ycombinator.com/item?id=50728576",
@@ -21,7 +37,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -33,7 +49,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (376 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work, 11 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (406 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 49 skipped: not app/AI work, 10 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -45,11 +61,11 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 65 projects on the lists, 0 sent (HTTP 200 162281ch 28 links; HTTP 200 146344ch 24 links; HTTP 200 163629ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 65 projects on the lists, 0 sent (HTTP 200 162283ch 28 links; HTTP 200 146346ch 24 links; HTTP 200 163620ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -61,11 +77,15 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 16 (open 6, push 2, start 8), longest gap 161 min, last 1 hours ago (open, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 23:39*open 23:39*push 00:19*startz 02:03*start 04:12*pushz 06:53*start 07:13*start 08:27*startz 09:24*startz 10:25*startz 10:56*start 10:56*open 10:56*open 10:56*open 10:56*open 10:56*open"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66514ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 66511ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -85,51 +105,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "652 jobs from Gmail alerts (last 5 days)"
+        "msg": "660 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "46 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
+        "msg": "skipped (recruitment agency (SoTalent)): Artificial Intelligence Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (7+ years required): Software Engineer - Android"
+        "msg": "skipped (title): Staff Software Engineer (iOS)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Developer"
+        "msg": "skipped (recruitment agency (Harnham)): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
+        "msg": "skipped (recruitment agency (Harnham)): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Developer/ AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Application Engineer - IAM"
+        "msg": "post 4506329859: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (iOS)"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (iOS)"
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (iOS)"
+        "msg": "skipped (recruitment agency (SoTalent)): Mobile Engineer"
       },
       {
         "step": "verify",
-        "msg": "2 of 11 new LinkedIn jobs added"
+        "msg": "3 of 11 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -137,31 +157,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - EA SPORTS Academy"
+        "msg": "skipped (not an app or AI agent project): Mobile Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): CAM Programmer (Autodesk Fusion)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (training/consulting (not a delivered app)): Trivium China | Senior Full Stack Developer – Data Systems and Services | REMOTE"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
