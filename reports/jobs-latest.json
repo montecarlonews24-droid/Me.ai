@@ -1,14 +1,30 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T21:27:31.878Z",
+  "generatedAt": "2026-12-25T23:26:08.489Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص Leads اليوم، ووجدنا أن العروض لا تتطابق مع مجالات عمل موء (تطبيقات أندرويد، نشر على جوجل بلاي، ومساعدات الذكاء الاصطناعي/الوكلاء)، حيث أن أحدها يتعلق بمسابقة مؤسس مشارك لشركة ناشئة والأخر بحث أكاديمي للنشر العلمي.",
-    "en": "Today's leads were checked and found unsuitable for Moe, as they involve a stealth startup co-founder contest and an academic research publishing gig rather than mobile app development or AI agents."
+    "ar": "تم فحص الروابط وتبين أنها إما قوائم توظيف شركات وليست مشاريع مستقلة، أو تتطلب أدوات أتمتة لا يقدمها موه.",
+    "en": "The leads were reviewed and rejected because they are company job board listings rather than direct freelance projects, or require automation tools Moe does not use."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-t",
+      "url": "https://news.ycombinator.com/item?id=50841946",
+      "reason": {
+        "ar": "قائمة توظيف لعدة وظائف برمجية وليست مشروعاً مستقلاً لعميل.",
+        "en": "It is a company job board listing multiple roles rather than a single client freelance project."
+      }
+    },
+    {
+      "title": "Pump Up | https://pumpup.com | AI evangelists / creators | San Francisco, CA, USA | REMOTE | Part-time / Fractional — Pump Up lets you agentic workflows that gr",
+      "url": "https://news.ycombinator.com/item?id=50739801",
+      "reason": {
+        "ar": "طلب لصانع محتوى وترويج باستخدام أدوات أتمتة مثل n8n، وهذا خارج نطاق عمل موه في بناء التطبيقات.",
+        "en": "It is a content creator and automation role using tools like n8n, which is outside Moe's app development scope."
+      }
+    },
     {
       "title": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa",
       "url": "https://news.ycombinator.com/item?id=50840520",
@@ -41,7 +57,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (349 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 14 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (341 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 14 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -53,35 +69,27 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "3 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 61 projects on the lists, 1 sent (HTTP 200 161330ch 27 links; HTTP 200 143001ch 23 links; HTTP 200 165039ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143296ch 23 links; HTTP 200 165863ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 17 (start 12, push 2, worker 1, open 2), longest gap 69 min, last 1 hours ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 13:14*start 13:54*start 14:14*start! 14:53*start 15:33*push 16:22*start 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 14:14 🟢 مشروع جديد على Freelancer || 21:27 🔷 فريلانس جديد على LinkedIn"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66092ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65550ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -101,67 +109,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "706 jobs from Gmail alerts (last 5 days)"
+        "msg": "708 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "44 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "42 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): Software Engineer (SC / DV Cleared)"
+        "msg": "skipped (title): Senior Software Engineer, Native Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (12+ years required): Software Engineer - Android (Technical Leadership)"
+        "msg": "skipped (title): Senior Software Engineer, iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Mobile Software Engineer"
+        "msg": "skipped (title): Sr. iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (Executive): Développeur Android H/F"
+        "msg": "skipped (title): Senior iOS Software Developer (Mobile Payments SDK) - Paris, France"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Développeur Senior Android H/F"
+        "msg": "skipped (title): Senior iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer Android (Kotlin) (F/M/D)"
+        "msg": "skipped (title): Senior Native iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Android Test Otomasyon Mühendisi (JavaScript, TypeScript, Kotlin)"
+        "msg": "skipped (title): Senior iOS Developer IRC309429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Software Engineer (Java & React)"
+        "msg": "skipped (title): Senior Software Engineer – iOS & .NET"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software & AI Engineer"
+        "msg": "skipped (title): Senior iOS Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Développeur Applicatif Full-Stack (Kotlin-Java/React)"
+        "msg": "skipped (title): Senior Mobile Platform Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Ingénieur(e) Senior en Développement Logiciel / Sr. Software Developer"
+        "msg": "skipped (title): Développeur Mobile Senior iOS H/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Développeur(euse) logiciel principal(e) (Développement logiciel AE & LS)"
+        "msg": "skipped (title): Senior Full Stack Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior AI Native Software Engineer, Identity & Trust"
+        "msg": "skipped (title): Senior Fullstack Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Product Manager, Mobile SDK"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Desktop Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Developer, Member Services"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Developer (Software Development CL & SL)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full Stack Engineer (Angular AND Java)"
       },
       {
         "step": "verify",
-        "msg": "6 of 19 new LinkedIn jobs added"
+        "msg": "1 of 20 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -169,35 +201,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur(euse) logiciel"
+        "msg": "skipped (not in English or Arabic): iOS 开发员"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, iOS"
+        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer (Fullstack + QE)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Associate Software Development Engineer Intern"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (web-only (not Android)): عمل نظام موارد بشرية متكامل اون لاين بجوجل شيت أو تطبيق ويب"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -205,7 +217,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 0: active market americas, 0 prime leads"
+        "msg": "Amman hour 2: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
