@@ -1,14 +1,30 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T12:27:21.640Z",
-  "model": "",
+  "generatedAt": "2026-12-25T14:27:20.550Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الروابط المتاحة وتبين أنها غير مناسبة لبيئة عمل مستقل، حيث يتعلق الأول باختبار تطبيق يتطلب حساب Product Hunt والثاني وظيفة كبرى لشركة ماليّة.",
+    "en": "Checked the available leads and found them unsuitable for an independent maker, as the first is a notes app testing task requiring a Product Hunt account and the second is a senior corporate banking job."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Test our notes app and give honest feedback",
+      "url": "https://www.freelancer.com/projects/user-experience-research/Test-our-notes-app-give",
+      "reason": {
+        "ar": "هذا المشروع عبارة عن اختبار تطبيق وتجربة مستخدم مدفوعة لمدة قصيرة مقابل 10 دولار، وليس مشروع بناء تطبيق حقيقي.",
+        "en": "This project is a short paid usability testing task for a notes app, not a real app development project."
+      }
+    },
+    {
+      "title": "Software Engineer III- Android- JPM Personal Investing",
+      "url": "https://www.linkedin.com/jobs/view/4489919976/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة كبرى (JPMorganChase) في لندن بمستوى متقدم تتطلب خبرة واسعة وهندسة متقدمة واختبارات معقدة ولا تتناسب مع عمل مستقل عن بعد.",
+        "en": "A full-time corporate role for JPMorganChase requiring advanced engineering and not matching independent remote freelance/contract scope."
+      }
+    },
     {
       "title": "Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT",
       "url": "https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054",
@@ -53,7 +69,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -65,7 +81,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (390 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 15 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (361 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 11 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -77,11 +93,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "3 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 162368ch 28 links; HTTP 200 146349ch 24 links; HTTP 200 164680ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 62 projects on the lists, 0 sent (HTTP 200 162372ch 28 links; HTTP 200 146349ch 24 links; HTTP 200 164678ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -93,11 +109,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 20 (start 12, open 5, push 2, worker 1), longest gap 74 min, last less than an hour ago (worker, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 06:53*start 07:13*start 08:27*startz 09:24*startz 10:25*startz 10:56*start 10:56*open 10:56*open 10:56*open 10:56*open 10:56*open 11:43*push 12:24*start 13:14*start 13:54*start 14:14*start! 14:53*start 15:33*push 16:22*start 17:12*worker"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 14:14 🟢 مشروع جديد على Freelancer"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66554ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 66375ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -117,7 +141,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "654 jobs from Gmail alerts (last 5 days)"
+        "msg": "668 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
@@ -125,15 +149,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (Remote)"
+        "msg": "skipped (4+ years required): LLM Engineer - Paradox"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): React Native Mobile Developer"
+        "msg": "skipped (on-site/hybrid): AI Software Engineer - EY GDS Spain - Hybrid"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applications Developer, AI & Automation (On-Site)"
+        "msg": "skipped (title): iOS Developer, Sr. (Fully Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Junior FDE"
       },
       {
         "step": "linkedin",
@@ -141,23 +169,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer III - Full-stack Developer with Anthropic Experience"
+        "msg": "skipped (3+ years required): Salesforce Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer, Agents"
+        "msg": "skipped (on-site/hybrid): Software Engineer III - Flutter Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Software Engineer III"
+        "msg": "skipped (on-site/hybrid): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Service Delivery Center-AI Developer-Senior"
+        "msg": "skipped (title): Senior Software Engineer- Android (Kotlin, MVVM)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AIML Python Developer - Software Engineer III"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, OIG"
       },
       {
         "step": "linkedin",
@@ -165,35 +197,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Development Engineer ( Data & AI )"
+        "msg": "skipped (on-site): Software Engineer: C#, SQL"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Development Engineer ( Data & AI )"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer II (Backend) - Fulfillment Shopping"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (4+ years required): Digital Developer"
+        "msg": "skipped (title): Senior Java API Engineer - IT technical specialist"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): AI Developer / Développeur.euse IA senior"
+        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Developer"
+        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Specialist, Agentic AI Engineering"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur en intelligence artificielle (IA) - Intermédiaire et senior"
+        "msg": "skipped (title): Sr. Software Engineer - Cloud, Identity Protection (Hybrid, ISR)"
       },
       {
         "step": "verify",
@@ -205,39 +229,55 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur IA - AWS"
+        "msg": "skipped (not in English or Arabic): Ingénieur développement Android / Kotlin - Montpellier, France (H/F)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer UAE"
+        "msg": "skipped (not in English or Arabic): ANALYSTE PROGRAMMEUR POWER PLATFORM"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yapay Zekâ Çözümleri Uzmanı"
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer (AI-Native)"
+        "msg": "skipped (web/other stack (not Android)): .Net Full-Stack (Mining / Rail)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Developer | Hub Tech"
+        "msg": "skipped (not an app or AI agent project): AI Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Associate AI Development Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Game Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Perry Street Software | Senior Ruby Developer; Senior Mobile Developer | Remote "
       },
       {
         "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): yeet | Chicago, IL / Remote | Full-Time — Building a dynamic runtime on top of t"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com — Spr"
+      },
+      {
+        "step": "filter",
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }
