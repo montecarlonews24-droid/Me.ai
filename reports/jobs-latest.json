@@ -1,91 +1,35 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T20:27:06.212Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:27:31.878Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص العرض الوارد وتبين أنه يتطلب خبرة متقدمة في بناء وكلاء ذكاء اصطناعي معقدة باستخدام LangGraph وقواعد بيانات متجهة، وهي تقنيات لا يستخدمها مو.",
-    "en": "The reviewed lead requires advanced multi-agent enterprise systems with LangGraph and vector databases, which are outside Moe's tech stack."
+    "ar": "تم فحص Leads اليوم، ووجدنا أن العروض لا تتطابق مع مجالات عمل موء (تطبيقات أندرويد، نشر على جوجل بلاي، ومساعدات الذكاء الاصطناعي/الوكلاء)، حيث أن أحدها يتعلق بمسابقة مؤسس مشارك لشركة ناشئة والأخر بحث أكاديمي للنشر العلمي.",
+    "en": "Today's leads were checked and found unsuitable for Moe, as they involve a stealth startup co-founder contest and an academic research publishing gig rather than mobile app development or AI agents."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
     {
-      "title": "Agentic AI Developer",
-      "url": "https://www.linkedin.com/jobs/view/4452773279/",
+      "title": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa",
+      "url": "https://news.ycombinator.com/item?id=50840520",
       "reason": {
-        "ar": "الوظيفة مستوى متقدم (Mid-Senior) وتتطلب أدوات وتقنيات لا يستخدمها مو مثل LangGraph وقواعد البيانات المتجهة ووحدات Python معقدة للشركات الكبرى.",
-        "en": "The role is Mid-Senior level and requires enterprise frameworks like LangGraph, vector databases, and Python backend tools that Moe does not use."
+        "ar": "هذا المشروع هو مسابقة لاختيار مؤسس مشارك لناشئة ذكاء اصطناعي (Technical Co-Founder contest) يتطلب متطلبات خاصة مثل نقل ملفات تأثير أو سجل نجاح فيروسي، وليس بناء تطبيق أندرويد أو وكيل ذكاء اصطناعي مستقل بالطريقة التي يقدمها موء.",
+        "en": "This lead is a technical co-founder contest for an AI startup requiring a proven viral creator track record, not a freelance app or agent development project."
       }
     },
     {
-      "title": "Android Engineer, ChatGPT Library Team",
-      "url": "https://www.linkedin.com/jobs/view/4464135485/",
+      "title": "باحث أكاديمي في هندسة البرمجيات للمساعدة في إعداد ونشر 3 أبحاث تطبيقية سريعة في Scopus أو IEEE",
+      "url": "https://mostaql.com/project/1300917",
       "reason": {
-        "ar": "هذه وظيفة دوام كامل لشركة كبرى (OpenAI) وليست مشروعاً حرّاً أو عقداً عن بُعد للمستقلين، كما أن عنوان المسمى الوظيفي مرتبطة بفرق هندسية داخلية.",
-        "en": "This is a full-time job at a major company (OpenAI), not a freelance project or remote contract for independents, and the title points to an internal engineering team."
-      }
-    },
-    {
-      "title": "Test our notes app and give honest feedback",
-      "url": "https://www.freelancer.com/projects/user-experience-research/Test-our-notes-app-give",
-      "reason": {
-        "ar": "هذا المشروع عبارة عن اختبار تطبيق وتجربة مستخدم مدفوعة لمدة قصيرة مقابل 10 دولار، وليس مشروع بناء تطبيق حقيقي.",
-        "en": "This project is a short paid usability testing task for a notes app, not a real app development project."
-      }
-    },
-    {
-      "title": "Software Engineer III- Android- JPM Personal Investing",
-      "url": "https://www.linkedin.com/jobs/view/4489919976/",
-      "reason": {
-        "ar": "وظيفة دوام كامل لشركة كبرى (JPMorganChase) في لندن بمستوى متقدم تتطلب خبرة واسعة وهندسة متقدمة واختبارات معقدة ولا تتناسب مع عمل مستقل عن بعد.",
-        "en": "A full-time corporate role for JPMorganChase requiring advanced engineering and not matching independent remote freelance/contract scope."
-      }
-    },
-    {
-      "title": "Full-Stack Developer for Web, App & AI - 26/07/2026 09:22 EDT",
-      "url": "https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web-40606054",
-      "reason": {
-        "ar": "هذا إعلان لخدمات مستقل آخر يعرض مهاراته، وليس طلب عمل حقيقي من عميل.",
-        "en": "This is an ad for another freelancer's services, not a real client request."
-      }
-    },
-    {
-      "title": "Full-Stack Developer for Web, App & AI",
-      "url": "https://www.freelancer.com/projects/ai-automation/Full-Stack-Developer-for-Web",
-      "reason": {
-        "ar": "هذا إعلان لخدمات مستقل آخر يعرض مهاراته، وليس طلب عمل حقيقي من عميل.",
-        "en": "This is an ad for another freelancer's services, not a real client request."
-      }
-    },
-    {
-      "title": "AI Engineer - Agentic Payments",
-      "url": "https://www.linkedin.com/jobs/view/4503887678/",
-      "reason": {
-        "ar": "المشروع يتطلب هندسة أنظمة موزعة معقدة، وبايثون (Python)، وبروتوكول MCP، وخبرة Senior/Mid-Senior في منصات المدفوعات ووسائل الحماية، وهو خارج نطاق عمل Moe الفردي في تطبيقات Android.",
-        "en": "The project requires complex distributed systems engineering, Python, MCP, and Mid-Senior level payments platform experience, which is outside Moe's solo Android app development scope."
-      }
-    },
-    {
-      "title": "AI Engineer (GenAI / Agentic Platform)",
-      "url": "https://www.linkedin.com/jobs/view/4481579350/",
-      "reason": {
-        "ar": "الوظيفة تتطلب مستوى Senior/Mid-Senior ضمن فريق مصرفي وضمن منصات مؤسسية (Nordea) وتطوير RAG معقد داخل البنك، وهي وظيفة بدوام كامل تتطلب خبرة مؤسسية لا تتوافق مع عمل Moe المستقل.",
-        "en": "The role requires a Mid-Senior level position inside a banking enterprise team (Nordea) doing complex RAG and platform work, which does not fit Moe's solo independent contractor model."
-      }
-    },
-    {
-      "title": "Tapelark | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tapelark.com — Tapelark is a desktop recorder for the Mac, Wi",
-      "url": "https://news.ycombinator.com/item?id=50728576",
-      "reason": {
-        "ar": "الرابط لعرض تسويق بالعمولة (Affiliate) لتطبيق سطح مكتب وليس طلباً لمشروع برمجي أو تطوير تطبيق.",
-        "en": "The lead is an affiliate marketing program, not a software development project or job request."
+        "ar": "المشروع عبارة عن طلب باحث أكاديمي للمساعدة في إعداد ونشر أبحاث علمية محكّمة (Scopus / IEEE)، وهو خارج نطاق عمل موء الذي يقتصر على بناء تطبيقات الأندرويد، النشر على جوجل بلاي، وتطوير وكلاء الذكاء الاصطناعي وتطبيقات الأندرويد المرتبطة بها.",
+        "en": "This is an academic research and publishing project for Scopus/IEEE, which is completely outside Moe's scope of building Android apps, Google Play publishing, and AI agents."
       }
     }
   ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 2,
     "steps": [
       {
         "step": "memory",
@@ -97,7 +41,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (347 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 124 skipped: not app/AI work, 15 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (349 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 14 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -113,23 +57,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 1 sent (HTTP 200 161330ch 27 links; HTTP 200 143001ch 23 links; HTTP 200 165039ch 26 links; )"
+        "msg": "phone relay last read 2 hours ago: 61 projects on the lists, 1 sent (HTTP 200 161330ch 27 links; HTTP 200 143001ch 23 links; HTTP 200 165039ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "21 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "2 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 19 (push 3, start 13, worker 1, open 2), longest gap 69 min, last less than an hour ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 17 (start 12, push 2, worker 1, open 2), longest gap 69 min, last 1 hours ago (push, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 11:43*push 12:24*start 13:14*start 13:54*start 14:14*start! 14:53*start 15:33*push 16:22*start 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz"
+        "msg": "times (Amman): 13:14*start 13:54*start 14:14*start! 14:53*start 15:33*push 16:22*start 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz"
       },
       {
         "step": "keeper",
@@ -137,7 +81,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65943ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66092ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -157,7 +101,7 @@
       },
       {
         "step": "linkedin",
-        "msg": "700 jobs from Gmail alerts (last 5 days)"
+        "msg": "706 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
@@ -165,59 +109,59 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Software Engineer (Android)"
+        "msg": "skipped (needs US work authorization): Software Engineer (SC / DV Cleared)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Agentic AI Platform Specialist"
+        "msg": "skipped (12+ years required): Software Engineer - Android (Technical Leadership)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): BizOps Developer (Agentic AI)"
+        "msg": "skipped (title): Sr. Mobile Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Elite HR Consultancy)): Generative AI Engineer"
+        "msg": "skipped (Executive): Développeur Android H/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Agentic AI Developer"
+        "msg": "skipped (title): Développeur Senior Android H/F"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer, R&D"
+        "msg": "skipped (title): Senior Software Engineer Android (Kotlin) (F/M/D)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Agentic AI Engineer"
+        "msg": "skipped (on-site): Android Test Otomasyon Mühendisi (JavaScript, TypeScript, Kotlin)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Tata Consultancy Services)): AI Engineer/Forward engineer"
+        "msg": "skipped (title): Senior Full Stack Software Engineer (Java & React)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Experienced AI Engineer - Generative AI/Machine Learning"
+        "msg": "skipped (title): Senior Software & AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer"
+        "msg": "skipped (on-site/hybrid): Développeur Applicatif Full-Stack (Kotlin-Java/React)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Developer"
+        "msg": "skipped (title): Ingénieur(e) Senior en Développement Logiciel / Sr. Software Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Tata Consultancy Services)): IOS /Android Developer"
+        "msg": "skipped (title): Développeur(euse) logiciel principal(e) (Développement logiciel AE & LS)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Software Engineer"
+        "msg": "skipped (title): Senior AI Native Software Engineer, Identity & Trust"
       },
       {
         "step": "verify",
-        "msg": "12 of 25 new LinkedIn jobs added"
+        "msg": "6 of 19 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -225,75 +169,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Backend Engineer"
+        "msg": "skipped (not in English or Arabic): Développeur(euse) logiciel"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, iOS"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full-Stack Software Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Fullstack + QE)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Engineer (Python & LLMs)"
+        "msg": "skipped (not an app or AI agent project): Associate Software Development Engineer Intern"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer (GenAI / LLM / Agentic) - H/F"
+        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Solutions & Integration Specialist"
+        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Developer (LLM & Agentic Systems)"
+        "msg": "skipped (web-only (not Android)): عمل نظام موارد بشرية متكامل اون لاين بجوجل شيت أو تطبيق ويب"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Developer (LLM & Agentic Systems)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Programmeur.euse en apprentissage automatique"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): برمجة تطبيق توصيل متكامل"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Cribl | Staff / Senior Staff Software Engineer, AI Systems | REMOTE (US) | Full-"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): USA Hands-Only Task Video Recording"
-      },
-      {
-        "step": "filter",
-        "msg": "14 skipped by the app-only filter"
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 2 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 23: active market americas, 0 prime leads"
+        "msg": "Amman hour 0: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
       }
     ]
   }

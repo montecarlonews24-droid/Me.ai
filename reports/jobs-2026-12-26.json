@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:27:31.878Z",
+  "model": "gemini-2.5-flash",
+  "summary": {
+    "ar": "تم فحص Leads اليوم، ووجدنا أن العروض لا تتطابق مع مجالات عمل موء (تطبيقات أندرويد، نشر على جوجل بلاي، ومساعدات الذكاء الاصطناعي/الوكلاء)، حيث أن أحدها يتعلق بمسابقة مؤسس مشارك لشركة ناشئة والأخر بحث أكاديمي للنشر العلمي.",
+    "en": "Today's leads were checked and found unsuitable for Moe, as they involve a stealth startup co-founder contest and an academic research publishing gig rather than mobile app development or AI agents."
+  },
+  "fresh": 0,
+  "leads": [],
+  "rejected": [
+    {
+      "title": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa",
+      "url": "https://news.ycombinator.com/item?id=50840520",
+      "reason": {
+        "ar": "هذا المشروع هو مسابقة لاختيار مؤسس مشارك لناشئة ذكاء اصطناعي (Technical Co-Founder contest) يتطلب متطلبات خاصة مثل نقل ملفات تأثير أو سجل نجاح فيروسي، وليس بناء تطبيق أندرويد أو وكيل ذكاء اصطناعي مستقل بالطريقة التي يقدمها موء.",
+        "en": "This lead is a technical co-founder contest for an AI startup requiring a proven viral creator track record, not a freelance app or agent development project."
+      }
+    },
+    {
+      "title": "باحث أكاديمي في هندسة البرمجيات للمساعدة في إعداد ونشر 3 أبحاث تطبيقية سريعة في Scopus أو IEEE",
+      "url": "https://mostaql.com/project/1300917",
+      "reason": {
+        "ar": "المشروع عبارة عن طلب باحث أكاديمي للمساعدة في إعداد ونشر أبحاث علمية محكّمة (Scopus / IEEE)، وهو خارج نطاق عمل موء الذي يقتصر على بناء تطبيقات الأندرويد، النشر على جوجل بلاي، وتطوير وكلاء الذكاء الاصطناعي وتطبيقات الأندرويد المرتبطة بها.",
+        "en": "This is an academic research and publishing project for Scopus/IEEE, which is completely outside Moe's scope of building Android apps, Google Play publishing, and AI agents."
+      }
+    }
+  ],
+  "agent": {
+    "version": 2,
+    "found": 0,
+    "verified": 2,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "1500 leads seen before"
+      },
+      {
+        "step": "verify",
+        "msg": "0 found, 0 real and new"
+      },
+      {
+        "step": "freelancer",
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (349 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 14 skipped: not English/Arabic)"
+      },
+      {
+        "step": "reddit",
+        "msg": "0 [Hiring] posts from the phone relay (last 5 days)"
+      },
+      {
+        "step": "hn",
+        "msg": "34 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 225 replies, 116 want a freelancer, 34 app/AI"
+      },
+      {
+        "step": "verify",
+        "msg": "1 new Hacker News posts added"
+      },
+      {
+        "step": "mostaql",
+        "msg": "phone relay last read 2 hours ago: 61 projects on the lists, 1 sent (HTTP 200 161330ch 27 links; HTTP 200 143001ch 23 links; HTTP 200 165039ch 26 links; )"
+      },
+      {
+        "step": "mostaql",
+        "msg": "23 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+      },
+      {
+        "step": "verify",
+        "msg": "2 new Mostaql projects added from the phone"
+      },
+      {
+        "step": "keeper",
+        "msg": "phone checks in last 12h: 17 (start 12, push 2, worker 1, open 2), longest gap 69 min, last 1 hours ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 13:14*start 13:54*start 14:14*start! 14:53*start 15:33*push 16:22*start 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 14:14 🟢 مشروع جديد على Freelancer || 21:27 🔷 فريلانس جديد على LinkedIn"
+      },
+      {
+        "step": "khamsat",
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66092ch 0 links; )"
+      },
+      {
+        "step": "khamsat",
+        "msg": "1 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 0 skipped: not app/AI work)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Khamsat requests added from the phone"
+      },
+      {
+        "step": "kafiil",
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 2 skipped: over 15 offers, 7 skipped: older)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Kafiil projects added"
+      },
+      {
+        "step": "linkedin",
+        "msg": "706 jobs from Gmail alerts (last 5 days)"
+      },
+      {
+        "step": "linkedin-search",
+        "msg": "44 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Software Engineer (SC / DV Cleared)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (12+ years required): Software Engineer - Android (Technical Leadership)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Mobile Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (Executive): Développeur Android H/F"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur Senior Android H/F"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer Android (Kotlin) (F/M/D)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site): Android Test Otomasyon Mühendisi (JavaScript, TypeScript, Kotlin)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full Stack Software Engineer (Java & React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software & AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Développeur Applicatif Full-Stack (Kotlin-Java/React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Ingénieur(e) Senior en Développement Logiciel / Sr. Software Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Développeur(euse) logiciel principal(e) (Développement logiciel AE & LS)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Native Software Engineer, Identity & Trust"
+      },
+      {
+        "step": "verify",
+        "msg": "6 of 19 new LinkedIn jobs added"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Reddit posts added"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Développeur(euse) logiciel"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, iOS"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Fullstack + QE)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Associate Software Development Engineer Intern"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Technical Project Builder – AI-Assisted Development"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (web-only (not Android)): عمل نظام موارد بشرية متكامل اون لاين بجوجل شيت أو تطبيق ويب"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Freelancer projects added, 2 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 0: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+      }
+    ]
+  }
+}
