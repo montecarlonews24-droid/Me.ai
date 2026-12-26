@@ -1,14 +1,22 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T07:31:26.617Z",
-  "model": "",
+  "generatedAt": "2026-12-26T09:25:17.763Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص العرض المقدم ولم يتم قبول أي مشروع لعدم تطابقه مع خدمات ومجالات عمل موه المحددة.",
+    "en": "The lead was checked and rejected because it does not match Moe's specific software development and AI agent services."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Native Localization and LQA Specialists",
+      "url": "https://www.freelancer.com/projects/language-tutoring/Native-Localization-LQA-Specialists",
+      "reason": {
+        "ar": "العرض يطلب خدمات ترجمة وتدقيق لغوي وتوطين مستندات، وليس بناء تطبيق أندرويد أو ذكاء اصطناعي.",
+        "en": "The project asks for translation, localization, and proofreading services, not Android app development or AI agents."
+      }
+    },
     {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4506382329/",
@@ -69,7 +77,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -81,7 +89,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (378 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 13 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (363 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 12 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -93,11 +101,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 160621ch 29 links; HTTP 200 143299ch 23 links; HTTP 200 165571ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160121ch 30 links; HTTP 200 143235ch 23 links; HTTP 200 165087ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -109,15 +117,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (push 2, start 10, worker 1, open 1), longest gap 155 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 15 (start 11, push 2, worker 1, open 1), longest gap 155 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz 10:27*startz"
+        "msg": "times (Amman): 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz 10:27*startz 11:08*pushz 12:13*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65586ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65758ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -137,15 +145,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "704 jobs from Gmail alerts (last 5 days)"
+        "msg": "702 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Freelance Android Developer / Canada: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Innovance Consultancy)): Full Stack Developer(Java, React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Database Developer-PostgreSQL & Oracle"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): POSTGRESQL Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (10+ years required): Full Stack Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (6+ years required): AI Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Staff Software Engineer, Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer (Remote)"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "2 of 9 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -153,15 +189,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling S"
+        "msg": "skipped (not in English or Arabic): Android Developer - Remote"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Creative Media Producer, Graphic Designer & Web Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 12: active market europe, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
