@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:26:18.452Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-26T05:24:43.724Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص العرض المتاح وتبين أنه وظيفة بدوام كامل في شركة SAP وليست مشروعاً استقليلاً أو تعاقدياً يناسب العمل الفردي لمو.",
-    "en": "The available lead was reviewed and found to be a full-time employment position at SAP rather than a freelance or contract project suitable for Moe's independent setup."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -61,7 +61,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -73,7 +73,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (322 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 93 skipped: not app/AI work, 12 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (351 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 95 skipped: not app/AI work, 14 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -85,11 +85,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143299ch 23 links; HTTP 200 165869ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 45 projects on the lists, 0 sent (HTTP 200 161345ch 29 links; HTTP 200 143299ch 23 links; err timeout; )"
       },
       {
         "step": "mostaql",
@@ -101,19 +101,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 13 (start 9, open 2, push 2), longest gap 155 min, last 1 hours ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 21:27 🔷 فريلانس جديد على LinkedIn"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 2 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65729ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65560ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -133,87 +125,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "716 jobs from Gmail alerts (last 5 days)"
+        "msg": "703 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site): Finacle Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Back End Developer / Integration Engineer (Santander Consumer Finance Global Services)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): UI Angular Developer - Citi Velocity"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Software Engineer II"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Software Engineer I"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior GenAI/Python Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Python Developer - Systematic Applied AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Forward Deployed AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – Cato Apps Team (AI)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal AI SW Engineer (Cortex Content)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead AI Developer (AI-Powered Applications)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead Developer – Innovateur AI & GitHub Copilot"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (3+ years required): Machine Learning Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Machine Learning Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior GCP AI/ML Engineer | AI&Data | Brisbane/Canberra/Sydney/Melbourne"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Appian Lead Consultant"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "7 of 25 new LinkedIn jobs added"
+        "msg": "1 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -221,47 +141,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Builder"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - Fully Remote | Up to $140/hr"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur(se) logiciel IA | AI Software Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Yazılım Mühendisi (LLM & Yapay Zekâ Uygulamaları)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Product Engineer, AI (Junior to Mid-Level)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Junior Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): ANALYSTE PROGRAMMEUR POWER PLATFORM"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack E"
-      },
-      {
-        "step": "filter",
-        "msg": "7 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
