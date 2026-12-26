@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T07:27:22.543Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-26T07:31:26.617Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص الرابط المتاح وتبين أنه إشعار وظيفة من منصة بريد إلكتروني يتطلب التحقق من تسجيل الدخول ولا يحتوي على تفاصيل كافية لمشروع حقيقي.",
-    "en": "The available lead is an alert notification behind a login wall with insufficient details for a real project."
+    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
+    "en": "No new leads that fit you this run. I will search again."
   },
   "fresh": 0,
   "leads": [],
@@ -69,7 +69,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -81,7 +81,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (383 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 13 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (378 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 13 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -93,7 +93,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
@@ -105,15 +105,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 13 (push 2, start 9, worker 1, open 1), longest gap 155 min, last 1 hours ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 14 (push 2, start 10, worker 1, open 1), longest gap 155 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz"
+        "msg": "times (Amman): 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz 10:27*startz"
       },
       {
         "step": "khamsat",
@@ -144,92 +144,8 @@
         "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Machine Learning Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Experienced AI Engineer - Generative AI/Machine Learning"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4506382329: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr AI Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Machine Learning Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI / LLM Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Lead, AI Engineering (m/f/d)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior GenAI Engineer - AI Backbone Community (UK)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Agent Tooling Senior AI Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior/Principal Software Engineer (AI transformation - QA)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer and Agentic Platforms - Network Architecture"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Technical Staff Member – Model Training (applied research) (Remote)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Member of Technical Staff - Sovereign AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Software Engineer – Generative AI (C#/.NET & Python)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Founding AI Engineering (Forward Deployed)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal AI/ML Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal Engineer, Software - Backend, AI Observability/Evaluations (Chronosphere)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Multiple Senior Full-stack .NET and C# AI Engineers"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Data & AI Architect - Adelaide"
-      },
-      {
         "step": "verify",
-        "msg": "3 of 23 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -237,31 +153,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Unreal Engine Developer (Remote)"
+        "msg": "skipped (marketing/sales/content (not development)): Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling S"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI/ML Engineer, Internal Platforms (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): تطوير وربط نظام ذكاء اصطناعي متكامل"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
