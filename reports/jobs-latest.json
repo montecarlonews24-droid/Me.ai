@@ -1,14 +1,22 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:25:54.080Z",
+  "generatedAt": "2026-12-26T03:26:18.452Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم رفض الرابط الوحيد لأنه عبارة عن إعلان لشحن عدة أدوار وليست وظيفة مستقلة أو مشروعاً محدداً.",
-    "en": "The only lead was rejected because it is a team-building announcement for multiple roles rather than a single specific project or freelance job."
+    "ar": "تم فحص العرض المتاح وتبين أنه وظيفة بدوام كامل في شركة SAP وليست مشروعاً استقليلاً أو تعاقدياً يناسب العمل الفردي لمو.",
+    "en": "The available lead was reviewed and found to be a full-time employment position at SAP rather than a freelance or contract project suitable for Moe's independent setup."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Agent Tooling Junior Developer",
+      "url": "https://www.linkedin.com/jobs/view/4495740441/",
+      "reason": {
+        "ar": "العرض هو وظيفة دوام كامل (Full-time) داخل شركة SAP وليست مشروعاً مستقلاً أو عقداً حرّاً لمطور مستقل.",
+        "en": "The lead is a full-time corporate job at SAP rather than an independent freelance or contract project."
+      }
+    },
     {
       "title": "Robotics Engineer",
       "url": "https://www.linkedin.com/jobs/view/4506382066/",
@@ -65,7 +73,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (323 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 13 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (322 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 93 skipped: not app/AI work, 12 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -77,11 +85,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "1 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 3 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143296ch 23 links; HTTP 200 165863ch 27 links; )"
+        "msg": "phone relay last read 2 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143299ch 23 links; HTTP 200 165869ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -93,11 +101,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 14 (worker 1, start 9, open 2, push 2), longest gap 155 min, last 1 hours ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 13 (start 9, open 2, push 2), longest gap 155 min, last 1 hours ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz 00:27*start 01:13*startz 03:48*pushz"
+        "msg": "times (Amman): 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz"
       },
       {
         "step": "keeper",
@@ -105,7 +113,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 3 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65550ch 0 links; )"
+        "msg": "phone relay last read 2 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65729ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -117,7 +125,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 2 skipped: over 15 offers, 7 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 2 skipped: over 15 offers, 3 skipped: older)"
       },
       {
         "step": "verify",
@@ -125,43 +133,87 @@
       },
       {
         "step": "linkedin",
-        "msg": "712 jobs from Gmail alerts (last 5 days)"
+        "msg": "716 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): React Native Developer"
+        "msg": "skipped (on-site): Finacle Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): iOS Software Engineer III"
+        "msg": "skipped (3+ years required): Back End Developer / Integration Engineer (Santander Consumer Finance Global Services)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Mobile"
+        "msg": "skipped (5+ years required): UI Angular Developer - Citi Velocity"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Mobile Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer - Logistics & Digital Services (f/m/x)"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Software Engineer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer - Logistics & Digital Services (f/m/x)"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Software Engineer I"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Dynamics 365 Developers / Technical Consultants"
+        "msg": "skipped (title): Senior GenAI/Python Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Python Developer - Systematic Applied AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Forward Deployed AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Cato Apps Team (AI)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal AI SW Engineer (Cortex Content)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI Developer (AI-Powered Applications)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Developer – Innovateur AI & GitHub Copilot"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Machine Learning Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Machine Learning Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior GCP AI/ML Engineer | AI&Data | Brisbane/Canberra/Sydney/Melbourne"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Appian Lead Consultant"
       },
       {
         "step": "verify",
-        "msg": "6 of 13 new LinkedIn jobs added"
+        "msg": "7 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -169,27 +221,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): SAP Geliştirici"
+        "msg": "skipped (not an app or AI agent project): AI Builder"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur Flutter (H/F)"
+        "msg": "skipped (not in English or Arabic): Développeur(se) logiciel IA | AI Software Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Software Engineer"
+        "msg": "skipped (not in English or Arabic): Yazılım Mühendisi (LLM & Yapay Zekâ Uygulamaları)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Frontend Developer – React / Next.js | $300–$400 USD/Month | Full-Time Remote"
+        "msg": "skipped (not an app or AI agent project): Product Engineer, AI (Junior to Mid-Level)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Engineer"
+        "msg": "skipped (not an app or AI agent project): Junior Developer"
       },
       {
         "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): ANALYSTE PROGRAMMEUR POWER PLATFORM"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Taskade ( https://www.taskade.com ) | AI Forward Deployed Engineer, Full Stack E"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -197,7 +257,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
