@@ -1,14 +1,64 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T09:25:17.763Z",
+  "generatedAt": "2026-12-26T11:26:11.693Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص العرض المقدم ولم يتم قبول أي مشروع لعدم تطابقه مع خدمات ومجالات عمل موه المحددة.",
-    "en": "The lead was checked and rejected because it does not match Moe's specific software development and AI agent services."
+    "ar": "تم فحص العروض المتاحة، وتم رفض العروض التي تتطلب دواماً كاملاً في شركات أجنبية أو مشاريع غير مناسبة، بينما تم قبول مشروع مستقل واحد في منصورة مستقل.",
+    "en": "Reviewed the leads and rejected full-time corporate jobs and mismatched projects, keeping one suitable freelance project from Mostaql."
   },
-  "fresh": 0,
-  "leads": [],
+  "fresh": 1,
+  "leads": [
+    {
+      "title": "إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك",
+      "url": "https://mostaql.com/project/1301006",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع أرغب في بناء تطبيق ويب بسيط ومتجاوب مع الجوال والكمبيوتر باللغة العربية (واجهة احترافية ونظيفة) ليكون أداة تساعد أصحاب المطاعم والأسر المنتجة على تسعير الوجبات. بطاقة المشروع حالة المشروع مفتوح تاريخ النشر",
+      "fit": 8,
+      "why": {
+        "ar": "المشروع عبارة عن تطبيق ويب عربي متجاوب مع الجوال والمميزات تتناسب مع قدرات مو في تطوير تطبيقات الويب والنظام.",
+        "en": "The project is for a responsive Arabic web app, which fits Moe's web and app development skills."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل نظام الاشتراك المطلوب وطريقة احتساب الهدر.",
+        "en": "Make sure to check the subscription system details and waste calculation logic."
+      },
+      "proposal": "السلام عليكم، بناء تطبيق ويب عربي دقيق ومتجاوب لحساب تسعير وجبات المطاعم والأسر المنتجة مع نظام اشتراك هو فكرة ممتازة لمنع البيع بخسارة. أنا أطور التطبيقات باستخدام أدوات الذكاء الاصطناعي، وسبق لي بناء تطبيقات متنوعة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل تحب أن نبدأ بتصميم واجهة الحساب والاشتراكات أولاً؟",
+      "prime": false,
+      "foundAt": "2026-12-26T11:26:11.692Z",
+      "fresh": true
+    }
+  ],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4506601224/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل (Full-time) في ألمانيا بمسمى Seniority: Associate تتطلب خبرة مهنية وشروط توظيف لا تناسب نموذج عمل مو المستقل.",
+        "en": "This is a full-time job in Germany requiring professional experience and corporate employment, which does not fit Moe's freelance model."
+      }
+    },
+    {
+      "title": "Mobile App Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4480047773/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل (Full-time) في لندن تتطلب العمل داخل الشركة وخبرة واسعة ومقابلات.",
+        "en": "This is a full-time corporate job in London requiring on-site or company employment."
+      }
+    },
+    {
+      "title": "Android Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4481131398/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل (Full-time) بشركة كبرى (DraftKings) تتطلب درجة أكاديمية وخبرة سنة على الأقل وتوظيف رسمي.",
+        "en": "This is a full-time corporate job at DraftKings requiring a degree, professional experience, and formal employment."
+      }
+    },
     {
       "title": "Native Localization and LQA Specialists",
       "url": "https://www.freelancer.com/projects/language-tutoring/Native-Localization-LQA-Specialists",
@@ -77,7 +127,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -89,7 +139,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (363 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 86 skipped: not app/AI work, 12 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (378 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 15 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -105,31 +155,27 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160121ch 30 links; HTTP 200 143235ch 23 links; HTTP 200 165087ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 1 sent (HTTP 200 159997ch 31 links; HTTP 200 143236ch 23 links; HTTP 200 165124ch 29 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "22 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "20 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 15 (start 11, push 2, worker 1, open 1), longest gap 155 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz 10:27*startz 11:08*pushz 12:13*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65758ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65820ch 0 links; )"
       },
       {
         "step": "khamsat",
-        "msg": "1 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 0 skipped: not app/AI work)"
+        "msg": "0 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 0 skipped: not app/AI work)"
       },
       {
         "step": "verify",
@@ -145,43 +191,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "702 jobs from Gmail alerts (last 5 days)"
+        "msg": "697 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Freelance Android Developer / Canada: busy (429), stopping search this run"
+        "msg": "Android Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Innovance Consultancy)): Full Stack Developer(Java, React)"
+        "msg": "skipped (5+ years required): Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Database Developer-PostgreSQL & Oracle"
+        "msg": "skipped (closed): Android Software Engineer - AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): POSTGRESQL Developer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): Full Stack Developer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): AI Software Engineer"
+        "msg": "skipped (3+ years required): Android Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Staff Software Engineer, Android"
+        "msg": "skipped (title): Lead Agentic Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer (Remote)"
+        "msg": "skipped (title): Senior Android Engineer - Kotlin (m/f/d)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Imaging Apps"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer, Front End Mobile Applications"
       },
       {
         "step": "verify",
-        "msg": "2 of 9 new LinkedIn jobs added"
+        "msg": "6 of 15 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -189,27 +243,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer - Remote"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Development Engineer Intern (Corporate Service System - Procureme"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Creative Media Producer, Graphic Designer & Web Developer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Graduate Trainee - Technology (UAE Nationals)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (iOS-only): Vertical video of a real person using my iPhone study app (US only)"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 12: active market europe, 0 prime leads"
+        "msg": "Amman hour 14: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
