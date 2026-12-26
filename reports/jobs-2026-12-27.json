@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T21:24:35.600Z",
+  "generatedAt": "2026-12-26T22:38:34.089Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم قبول مشروع واحد لتطوير تطبيق ذكاء اصطناعي لأندرويد مع ميزات صوتية وكاميرا واشتراكات، وتم رفض الأسباب غير المنطبقة.",
-    "en": "One AI-powered Android app project with voice and camera features was accepted, and non-matching leads were rejected."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "تطوير تطبيق أندرويد (بصيرة - Baseera AI) للتحكم الصوتي ومساعدة المكفوفين بالذكاء الاصطناعي",
@@ -31,7 +31,7 @@
       "proposal": "تطوير تطبيق أندرويد لخدمة المكفوفين بالأوامر الصوتية ودمج Google Gemini API لتحليل الصور يتطلب فهماً دقيقاً لخدمات إمكانية الوصول وواجهات الذكاء الاصطناعي. أبني تطبيقات أندرويد بنظام التطوير المساعد بالذكاء الاصطناعي، وقد طورت من قبل تطبيقات تعتمد على الذكاء الاصطناعي مثل تطبيق SCANIQ لتحليل الصور عبر Gemini Vision. بالنسبة لمتطلبات صلاحية Accessibility وسياسات متجر جوجل، سأعمل على تطبيقها بالشكل السليم لضمان جاهزية التطبيق، مع ربط نظام الاشتراكات عبر Google Play Billing وتسليم الكود المصدري كاملاً. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل المفتاح الخاص بـ Google Gemini API جاهز لنبدأ في ربطه بالواجهة الصوتية؟",
       "prime": false,
       "foundAt": "2026-12-26T21:24:35.599Z",
-      "fresh": true
+      "fresh": false
     },
     {
       "title": "إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك",
@@ -59,7 +59,16 @@
       "fresh": false
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "title": "استعادة حافظة وعمل تطبيق",
+      "url": "https://mostaql.com/project/1301084",
+      "reason": {
+        "ar": "هذا المشروع يتعلق بربط قنوات Meta API وإزالة بوت واتساب (BotSailor)، وهو يعتبر عمل بوتات وربط منصات وليس بناء تطبيق أندرويد أو وكيل ذكاء اصطناعي.",
+        "en": "This project involves Meta API channel integration and WhatsApp bot migration (BotSailor), which is bot/automation work rather than building an Android app or AI agent."
+      }
+    }
+  ],
   "agent": {
     "version": 2,
     "found": 0,
@@ -75,7 +84,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (344 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 60 skipped: not app/AI work, 22 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (325 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 68 skipped: not app/AI work, 22 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -87,11 +96,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 1 sent (HTTP 200 161081ch 32 links; HTTP 200 143238ch 23 links; HTTP 200 162932ch 30 links; )"
+        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 159315ch 33 links; HTTP 200 143234ch 23 links; HTTP 200 162551ch 30 links; )"
       },
       {
         "step": "mostaql",
@@ -99,19 +108,23 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 18, start 18, worker 3, alarm 1), longest gap 38 min, last less than an hour ago (worker, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (push 16, start 17, worker 4, alarm 2, open 1), longest gap 38 min, last less than an hour ago (push, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 21:35*start 21:44*push 21:45*start 21:54*push 21:55*start 22:01*push 22:02*start 22:03*push 22:05*start 22:13*push 22:15*start 22:23*pushz 22:25*startz 22:31*worker 22:33*pushz 22:35*startz 22:43*pushz 22:45*startz 22:53*pushz 22:55*startz 23:02*pushz 23:04*startz 23:42z 00:02*worker"
+        "msg": "times (Amman): 22:02*start 22:03*push 22:05*start 22:13*push 22:15*start 22:23*pushz 22:25*startz 22:31*worker 22:33*pushz 22:35*startz 22:43*pushz 22:45*startz 22:53*pushz 22:55*startz 23:02*pushz 23:04*startz 23:42z 00:02*worker 00:04*startz 00:42z 01:03*workerz! 01:04*open 01:05*start 01:32*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 01:03 🔵 مشروع تطبيق جديد على مستقل | 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 68037ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 68123ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -131,23 +144,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "713 jobs from Gmail alerts (last 5 days)"
+        "msg": "702 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): AI Sales Engineer - FSI"
+        "msg": "skipped (7+ years required): Desktop Software Engineer II"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): AI Sales Engineer- ANZ Industries"
+        "msg": "skipped (title): Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer - BeReal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff App Engineer - Discovery & Consideration (all genders)"
       },
       {
         "step": "verify",
-        "msg": "1 of 3 new LinkedIn jobs added"
+        "msg": "1 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -155,35 +180,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Founding Forward Deployed Engineer"
+        "msg": "skipped (not in English or Arabic): Mobilya Ar-Ge ve Ürün Geliştirme Uzmanı"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطبيق دردشة"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Busi"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Восстановление Google аккаунта с играми"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 0: active market americas, 0 prime leads"
+        "msg": "Amman hour 1: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 0 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
