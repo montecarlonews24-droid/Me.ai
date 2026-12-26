@@ -1,14 +1,22 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T23:26:08.489Z",
+  "generatedAt": "2026-12-26T01:25:54.080Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم فحص الروابط وتبين أنها إما قوائم توظيف شركات وليست مشاريع مستقلة، أو تتطلب أدوات أتمتة لا يقدمها موه.",
-    "en": "The leads were reviewed and rejected because they are company job board listings rather than direct freelance projects, or require automation tools Moe does not use."
+    "ar": "تم رفض الرابط الوحيد لأنه عبارة عن إعلان لشحن عدة أدوار وليست وظيفة مستقلة أو مشروعاً محدداً.",
+    "en": "The only lead was rejected because it is a team-building announcement for multiple roles rather than a single specific project or freelance job."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Robotics Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4506382066/",
+      "reason": {
+        "ar": "الإعلان يعلن عن إطلاق مشروع كامل وفريق متعدد الأدوار (Business Developer, Robotics, Data & AI, Mobile App) وليست وظيفة مستقلة أو مشروعاً محدوداً لمتعاون واحد.",
+        "en": "The post announces a full project seeking multiple roles simultaneously rather than a single specific freelance project or remote job."
+      }
+    },
     {
       "title": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-t",
       "url": "https://news.ycombinator.com/item?id=50841946",
@@ -45,7 +53,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -57,7 +65,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (341 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 85 skipped: not app/AI work, 14 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (323 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 13 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -69,11 +77,11 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143296ch 23 links; HTTP 200 165863ch 27 links; )"
+        "msg": "phone relay last read 3 hours ago: 61 projects on the lists, 0 sent (HTTP 200 161343ch 29 links; HTTP 200 143296ch 23 links; HTTP 200 165863ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -85,11 +93,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 14 (worker 1, start 9, open 2, push 2), longest gap 155 min, last 1 hours ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 17:12*worker 17:53*start 18:53*start 18:58*open 18:59*open 19:06*startz 19:53*startz 20:43*start 21:27*start! 22:13*startz 23:22*pushz 00:27*start 01:13*startz 03:48*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 21:27 🔷 فريلانس جديد على LinkedIn"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65550ch 0 links; )"
+        "msg": "phone relay last read 3 hours ago: 0 projects on the lists, 0 sent (HTTP 200 65550ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -109,91 +125,43 @@
       },
       {
         "step": "linkedin",
-        "msg": "708 jobs from Gmail alerts (last 5 days)"
+        "msg": "712 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "42 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Native Mobile"
+        "msg": "skipped (on-site/hybrid): React Native Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, iOS"
+        "msg": "skipped (US-based full-time (needs US residence)): iOS Software Engineer III"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. iOS Engineer"
+        "msg": "skipped (title): Senior Software Engineer - Mobile"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Software Developer (Mobile Payments SDK) - Paris, France"
+        "msg": "skipped (title): Senior Software Engineer, Mobile Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
+        "msg": "skipped (title): Senior Android Developer - Logistics & Digital Services (f/m/x)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Native iOS Engineer"
+        "msg": "skipped (title): Senior Android Developer - Logistics & Digital Services (f/m/x)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Developer IRC309429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer – iOS & .NET"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Platform Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Développeur Mobile Senior iOS H/F"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Fullstack Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr. Product Manager, Mobile SDK"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Desktop Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Developer, Member Services"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Developer (Software Development CL & SL)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer (Angular AND Java)"
+        "msg": "skipped (title): Senior Dynamics 365 Developers / Technical Consultants"
       },
       {
         "step": "verify",
-        "msg": "1 of 20 new LinkedIn jobs added"
+        "msg": "6 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -201,27 +169,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): iOS 开发员"
+        "msg": "skipped (not in English or Arabic): SAP Geliştirici"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Literal Labs | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Junior - Princip"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur Flutter (H/F)"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Frontend Developer – React / Next.js | $300–$400 USD/Month | Full-Time Remote"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 2: active market americas, 0 prime leads"
+        "msg": "Amman hour 4: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
