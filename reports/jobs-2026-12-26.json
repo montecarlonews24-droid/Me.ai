@@ -1,14 +1,22 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:24:43.724Z",
-  "model": "",
+  "generatedAt": "2026-12-26T07:27:22.543Z",
+  "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما لقيت فرص جديدة بتناسبك هالجولة. رح أدوّر مرة تانية.",
-    "en": "No new leads that fit you this run. I will search again."
+    "ar": "تم فحص الرابط المتاح وتبين أنه إشعار وظيفة من منصة بريد إلكتروني يتطلب التحقق من تسجيل الدخول ولا يحتوي على تفاصيل كافية لمشروع حقيقي.",
+    "en": "The available lead is an alert notification behind a login wall with insufficient details for a real project."
   },
   "fresh": 0,
   "leads": [],
   "rejected": [
+    {
+      "title": "Android Developer",
+      "url": "https://www.linkedin.com/jobs/view/4506382329/",
+      "reason": {
+        "ar": "الرابط خلف صفحة تسجيل دخول (LinkedIn login wall) ولا يحتوي على تفاصيل كافية للمشروع، ويجب الحذر من إشعارات البريد التي لا توفر وصفاً واضحاً.",
+        "en": "The link is behind a LinkedIn login wall with insufficient project details."
+      }
+    },
     {
       "title": "Agent Tooling Junior Developer",
       "url": "https://www.linkedin.com/jobs/view/4495740441/",
@@ -61,7 +69,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -73,7 +81,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (351 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 95 skipped: not app/AI work, 14 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (383 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 70 skipped: not app/AI work, 13 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -89,7 +97,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 45 projects on the lists, 0 sent (HTTP 200 161345ch 29 links; HTTP 200 143299ch 23 links; err timeout; )"
+        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 160621ch 29 links; HTTP 200 143299ch 23 links; HTTP 200 165571ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -97,15 +105,19 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 13 (push 2, start 9, worker 1, open 1), longest gap 155 min, last 1 hours ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 23:22*pushz 00:27*start 01:13*startz 03:48*pushz 05:51*startz 06:40*startz 07:00*startz 07:20*worker 07:50*start 08:29*startz 08:49*startz 08:51*open 09:29*startz"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65560ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65586ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -125,15 +137,99 @@
       },
       {
         "step": "linkedin",
-        "msg": "703 jobs from Gmail alerts (last 5 days)"
+        "msg": "704 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Machine Learning Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Experienced AI Engineer - Generative AI/Machine Learning"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4506382329: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr AI Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead, AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead, AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Machine Learning Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI / LLM Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead, AI Engineering (m/f/d)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior GenAI Engineer - AI Backbone Community (UK)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Agent Tooling Senior AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior/Principal Software Engineer (AI transformation - QA)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer and Agentic Platforms - Network Architecture"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Technical Staff Member – Model Training (applied research) (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Member of Technical Staff - Sovereign AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal Software Engineer – Generative AI (C#/.NET & Python)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Founding AI Engineering (Forward Deployed)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal AI/ML Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal Engineer, Software - Backend, AI Observability/Evaluations (Chronosphere)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Multiple Senior Full-stack .NET and C# AI Engineers"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Data & AI Architect - Adelaide"
       },
       {
         "step": "verify",
-        "msg": "1 of 1 new LinkedIn jobs added"
+        "msg": "3 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -141,15 +237,31 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer - Fully Remote | Up to $140/hr"
+        "msg": "skipped (not an app or AI agent project): Unreal Engine Developer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): AI/ML Engineer, Internal Platforms (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): تطوير وربط نظام ذكاء اصطناعي متكامل"
+      },
+      {
+        "step": "filter",
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
