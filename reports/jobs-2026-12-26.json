@@ -1,12 +1,12 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:26:11.693Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-26T13:25:07.585Z",
+  "model": "",
   "summary": {
-    "ar": "تم فحص العروض المتاحة، وتم رفض العروض التي تتطلب دواماً كاملاً في شركات أجنبية أو مشاريع غير مناسبة، بينما تم قبول مشروع مستقل واحد في منصورة مستقل.",
-    "en": "Reviewed the leads and rejected full-time corporate jobs and mismatched projects, keeping one suitable freelance project from Mostaql."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 1 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك",
@@ -31,7 +31,7 @@
       "proposal": "السلام عليكم، بناء تطبيق ويب عربي دقيق ومتجاوب لحساب تسعير وجبات المطاعم والأسر المنتجة مع نظام اشتراك هو فكرة ممتازة لمنع البيع بخسارة. أنا أطور التطبيقات باستخدام أدوات الذكاء الاصطناعي، وسبق لي بناء تطبيقات متنوعة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل تحب أن نبدأ بتصميم واجهة الحساب والاشتراكات أولاً؟",
       "prime": false,
       "foundAt": "2026-12-26T11:26:11.692Z",
-      "fresh": true
+      "fresh": false
     }
   ],
   "rejected": [
@@ -127,7 +127,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 4,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -139,7 +139,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (378 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 15 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (357 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 66 skipped: not app/AI work, 16 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -155,7 +155,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 1 sent (HTTP 200 159997ch 31 links; HTTP 200 143236ch 23 links; HTTP 200 165124ch 29 links; )"
+        "msg": "phone relay last read less than an hour ago: 60 projects on the lists, 0 sent (HTTP 200 160158ch 31 links; HTTP 200 143238ch 23 links; HTTP 200 163629ch 30 links; )"
       },
       {
         "step": "mostaql",
@@ -163,15 +163,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 31 (start 20, worker 2, open 1, push 8), longest gap 65 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 08:51*open 09:29*startz 10:27*startz 11:08*pushz 12:13*startz 13:13*startz 13:43*startz 14:26*pushz! 14:53*startz 15:22*startz 15:24*startz 15:33*pushz 15:35*startz 15:42*pushz 15:44*startz 15:52*pushz 15:54*startz 16:02*pushz 16:04*startz 16:12*pushz 16:13*startz 16:14*worker 16:22*push 16:24*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 14:26 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65820ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65551ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -191,51 +199,63 @@
       },
       {
         "step": "linkedin",
-        "msg": "697 jobs from Gmail alerts (last 5 days)"
+        "msg": "703 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / Canada: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): Mobile Developer"
+        "msg": "skipped (15+ years required): Software Engineer II – AI Infrastructure - Intelligence & Personalisation"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Android Software Engineer - AI"
+        "msg": "skipped (4+ years required): Forward Deployed Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (15+ years required): Software Engineer II – AI Infrastructure - Intelligence & Personalisation"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "skipped (5+ years required): AI Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Android Software Engineer"
+        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Python Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Agentic Software Engineer"
+        "msg": "skipped (recruitment agency (Tata Consultancy Services)): Full Stack Developer with Conversational AI & Streaming Interfaces"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Kotlin (m/f/d)"
+        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer, AI & Agentforce"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Imaging Apps"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Software Engineer, Front End Mobile Applications"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III-Gen AI/RAG/Python"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (closed): Software Engineer, New Grad (Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer - Logistics & Digital Services (f/m/x)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Developer with Kotlin Multiplatform (f/m/x)"
       },
       {
         "step": "verify",
-        "msg": "6 of 15 new LinkedIn jobs added"
+        "msg": "6 of 18 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -243,35 +263,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Application Development Engineer Intern (Corporate Service System - Procureme"
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer"
+        "msg": "skipped (not in English or Arabic): ANALYSTE PROGRAMMEUR POWER PLATFORM"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Graduate Trainee - Technology (UAE Nationals)"
+        "msg": "skipped (not an app or AI agent project): Fullstack AI Developer (Python/React)"
       },
       {
         "step": "filter",
-        "msg": "skipped (iOS-only): Vertical video of a real person using my iPhone study app (US only)"
+        "msg": "skipped (not in English or Arabic): Full Stack Python/AI Developer"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Solutions Software Engineer Fullstack Python / React (H/F)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Digital Solutions Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 4 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 14: active market europe, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 1, rejected 3 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
