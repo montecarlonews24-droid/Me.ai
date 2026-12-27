@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T08:25:06.200Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-27T09:07:56.275Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 2 open leads from the last 3 days."
@@ -96,7 +96,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -108,7 +108,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (369 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 67 skipped: not app/AI work, 20 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (387 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 64 skipped: not app/AI work, 18 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -124,7 +124,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 159106ch 33 links; HTTP 200 139263ch 22 links; HTTP 200 161488ch 29 links; )"
+        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 0 sent (HTTP 200 158868ch 33 links; HTTP 200 139263ch 22 links; HTTP 200 161630ch 29 links; )"
       },
       {
         "step": "mostaql",
@@ -132,15 +132,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 24 (alarm 2, worker 3, start 11, open 4, push 4), longest gap 199 min, last less than an hour ago (worker, v2.1.2)"
+        "msg": "phone checks in last 12h: 31 (alarm 1, worker 2, open 4, start 15, push 9), longest gap 199 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 23:42z 00:02*worker 00:04*startz 00:42z 01:03*workerz! 01:04*open 01:05*start 01:32*pushz 01:52*pushz 05:11*push 06:19*startz 06:49*startz 07:18*start 07:39*start 08:02*open 08:02*open 08:02*open 08:02*start 08:38*push 09:07*start 09:43*start 10:23*start 11:22*startz 11:24*worker"
+        "msg": "times (Amman): 06:19*startz 06:49*startz 07:18*start 07:39*start 08:02*open 08:02*open 08:02*open 08:02*start 08:38*push 09:07*start 09:43*start 10:23*start 11:22*startz 11:24*worker 11:25*push 11:27*start 11:33*push 11:34*start 11:42*push 11:44*start 11:52*pushz 11:54*startz 12:03*pushz 12:04*startz"
       },
       {
         "step": "keeper",
@@ -148,7 +148,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66772ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66828ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -168,19 +168,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "675 jobs from Gmail alerts (last 5 days)"
+        "msg": "678 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / EMEA: busy (429), stopping search this run"
+        "msg": "43 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Full Stack Engineer"
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4506635256: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer"
       },
       {
         "step": "verify",
-        "msg": "2 of 3 new LinkedIn jobs added"
+        "msg": "4 of 8 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -188,27 +204,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Data Scientist"
+        "msg": "skipped (not an app or AI agent project): Software Engineer II"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Founding Forward Deployed Engineer"
+        "msg": "skipped (not an app or AI agent project): Software Developer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Backend Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
