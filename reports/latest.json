@@ -1,360 +1,308 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T15:39:49.084Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T21:53:42.696Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم استبعاد الأفكار ذات المنافسة العالية مثل تطبيقات الترجمة وتتبع النوم، وتم التركيز على تطبيقات عالمية تستهدف تغييرات حقيقية في قوانين النقل، الأمان، والتنظيم المالي.",
+  "summary": "تم تقييم الأفكار المعروضة وفقاً لمعايير صرامة التطوير الفردي والتركيز على التطبيقات العالمية باللغة الإنجليزية (مع واجهة عربية أو وصف بحسب الطلب، مع الالتزام باللغة العربية للشرح)، واستبعاد التطبيقات ذات التشبع العالي أو غير القابلة للتنفيذ في غضون 1-3 أسابيع.",
   "trends": [
-    "اعتماد متزايد على قطارات النوم الليلية في أوروبا لتجنب تكاليف الطيران المرتفعة.",
-    "ارتفاع حاد في محاولات الاحتيال عبر رسائل تتبع الطرود المزيفة.",
-    "بدء تطبيق قانون الحق في قطع الاتصال وغرامات على الشركات."
+    "توسع الشركات في سياسات العمل الهجين وتغيير أنماط التنقل اليومية للموظفين.",
+    "الإقبال المتزايد على دورات ودعم إنتاج المحتوى والمهارات اليدوية بالذكاء الاصطناعي.",
+    "انتشار مقاهي ومساحات خالية من الهواتف لمكافحة الوحدة والعزلة الاجتماعية.",
+    "تعميم خدمات الاتصال عبر الأقمار الصناعية في الهواتف العادية لحالات الطوارئ.",
+    "انتشار أساليب الاحتيال عبر استنساخ الصوت بالذكاء الاصطناعي ودفع العائلات للتحقق الشفهي."
   ],
   "world": {
     "signals": [
       {
-        "area": "الحياة اليومية",
-        "change": "اعتماد متزايد على قطارات النوم الليلية المجدولة حديثاً في أوروبا لتجنب تكاليف الطيران المرتفعة",
-        "who": "المسافرون والموظفون الذين تنقلهم رحلات عمل قصيرة بين عواصم الاتحاد الأوروبي",
-        "evidence": "جداول شركة سكك الحديد الأوروبية لشتاء 2026 وارتفاع حجز المقصورات بنسبة 35%"
+        "area": "الجسم والحياة اليومية",
+        "change": "تزايد اعتماد الهواتف الذكية على أدوات مدمجة لتقليل وقت الشاشة الليلي وتفعيل أوضاع النوم التلقائية بناءً على حركة المستخدم.",
+        "who": "الأشخاص الذين يعانون من الأرق واضطرابات النوم اليومية.",
+        "evidence": "تحديثات أنظمة التشغيل الحديثة في أواخر 2026."
       },
       {
-        "area": "الحياة اليومية",
-        "change": "تطبيق لوائح جديدة في المدن الكبرى لحظر استخدام سماعات الرأس العالية في وسائل النقل العام لتقليل التلوث السمعي",
-        "who": "المستقلون والموظفون الذين يعتمدون على مترو الأنفاق في التنقل اليومي",
-        "evidence": "قوانين النقل البلدي الجديدة الصادرة في ديسمبر 2026 في عواصم أوروبية وآسيوية"
-      },
-      {
-        "area": "المال والعمل",
-        "change": "فرض منصات البث المباشر الكبرى رسوماً إضافية تلقائية على مشاركة الحسابات المنزلية عبر تحليل عناوين IP",
-        "who": "الأسر والعائلات التي تشترك في حسابات رقمية واحدة من منازل مختلفة",
-        "evidence": "تحديثات شروط الخدمة والأسعار الجديدة لمنصات الترفيه لشتاء 2026"
+        "area": "الجسم والحياة اليومية",
+        "change": "انتشار مقاهي ومساحات مخصصة لمكافحة الوحدة تمنع استخدام الهواتف لتشجيع التفاعل البشري المباشر.",
+        "who": "المدنيون وسكان المدن الكبرى الذين يعانون من العزلة الاجتماعية.",
+        "evidence": "تقارير اتجاهات المستهلكين في المدن الأوروبية والأمريكية لشتاء 2026."
       },
       {
         "area": "المال والعمل",
-        "change": "تحول الشركات الكبرى نحو نموذج العمل الهجين الصارم (4 أيام في المكتب) مع تقليص مخصصات العمل عن بعد",
-        "who": "الموظفون الإداريون والعاملون في قطاع التكنولوجيا",
-        "evidence": "تقارير سوق العمل العالمي لربع الأخير من 2026 وبيانات الموارد البشرية لشركات فورتشن 500"
+        "change": "فرض رسوم إضافية على الاشتراكات الرقمية المتعددة ودفع المستهلكين نحو إلغاء الخدمات غير الأساسية.",
+        "who": "الأسر ذات الدخل المتوسط التي تعتمد على خدمات البث والتطبيقات الشهرية.",
+        "evidence": "تقارير التضخم الاستهلاكي الصادرة في ديسمبر 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "توسع الشركات في سياسات العمل الهجين مع تقليص أيام العمل عن بُعد بالكامل، مما يغير أنماط التنقل اليومية.",
+        "who": "الموظفون المكتبيون والعاملون في قطاع التكنولوجيا.",
+        "evidence": "إحصاءات سوق العمل العالمي للربع الأخير من عام 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إلزام مصنعي الهواتف الذكية بتوفير ميزات تتبع النوم المتقدمة والمعتمدة طبياً دون الحاجة لساعات ذكية منفصلة",
-        "who": "مستخدمو الهواتف الذكية الساعون لتحسين جودة نومهم اليومي",
-        "evidence": "تحديثات أنظمة التشغيل الرئيسية أندرويد و iOS الصادرة في نهاية 2026"
+        "change": "إتاحة ميزات الذكاء الاصطناعي التوليدي مباشرة على الأجهزة المحلية (On-device AI) دون الحاجة لاتصال مستمر بالإنترنت.",
+        "who": "مستخدمو الهواتف الذكية الجدد الذين يبحثون عن سرعة أكبر وخصوصية أعلى.",
+        "evidence": "إطلاقات الهواتف الذكية في نهاية عام 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "إطلاق ميزات الذكاء الاصطناعي على الجهاز (On-Device AI) للترجمة الفورية للمكالمات دون اتصال بالإنترنت",
-        "who": "المسافرون الدوليون والعاملون مع عملاء عبر الحدود",
-        "evidence": "إصدارات معالجات الهواتف الرائدة في أواخر 2026 ومواصفات أندرويد الحديثة"
+        "change": "تعميم خدمات الرسائل عبر الأقمار الصناعية في الهواتف العادية لحالات الطوارئ في المناطق النائية.",
+        "who": "المسافرون ومحبو التخييم وسكان المناطق التي تفتقر لتغطية شبكات المحمول.",
+        "evidence": "تحديثات تقنية الاتصالات في أواخر 2026."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "بدء تطبيق قانون الحق في قطع الاتصال (Right to Disconnect) بشكل صارم مع غرامات على الشركات",
-        "who": "الموظفون الذين يتلقون رسائل عمل خارج أوقات الدوام الرسمي",
-        "evidence": "تشريعات العمل الجديدة في دول الاتحاد الأوروبي ودخولها حيز التنفيذ في 2026"
+        "change": "تطبيق تشريعات جديدة للخصوصية الرقمية تلزم التطبيقات بتبسيط إشعارات تتبع البيانات وتسهيل إيقافها بنقرة واحدة.",
+        "who": "مستخدمو الإنترنت في الاتحاد الأوروبي والولايات المتحدة.",
+        "evidence": "قوانين حماية البيانات المعمول بها اعتباراً من أواخر 2026."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "فرض معايير إمكانية الوصول الرقمي (Accessibility) الإجبارية على جميع المتاجر الإلكترونية الصغيرة",
-        "who": "أصحاب المشاريع الرقمية الصغيرة وذوي الاحتياجات الخاصة",
-        "evidence": "قوانين التجارة الإلكترونية الجديدة الخاصة بحماية المستهلك المعتمدة في أواخر 2026"
+        "change": "تشديد القواعد على استخدام الذكاء الاصطناعي في توظيف واختيار المرشحين للوظائف لضمان الشفافية.",
+        "who": "الباحثون عن عمل وأقسام الموارد البشرية في الشركات.",
+        "evidence": "التنظيمات القانونية الجديدة الصادرة في نهاية 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "رواج دورات صناعة المحتوى الواقعي بدون تجميل (Lo-Fi Content Creation) مقابل التشبع من الذكاء الاصطناعي",
-        "who": "صناع المحتوى الهواة والشباب الباحثون عن دخل جانبي",
-        "evidence": "إحصائيات منصات مشاركة الفيديو ونمو الاشتراكات في دورات المهارات اليدوية"
+        "change": "الإقبال المتزايد على دورات تدريبية قصيرة ومكسبرة لتعلم استخدام أدوات الذكاء الاصطناعي في الإنتاج الإبداعي وصناعة المحتوى.",
+        "who": "صناع المحتوى والهواة الراغبون في تطوير مهاراتهم.",
+        "evidence": "بيانات منصات التعليم الإلكتروني الرائدة في ديسمبر 2026."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "انتشار حديقة الشرفات الحضرية الذكية المدعومة بحساسات رطوبة منخفضة التكلفة للمنازل",
-        "who": "سكان المدن والشقق السكنية الضيقة المهتمون بالاستدامة وإنتاج الغذاء",
-        "evidence": "معدلات مبيعات أدوات الزراعة المنزلية الذكية في المتاجر الكبرى لموسم خريف وشتاء 2026"
+        "change": "عودة قوية لهوايات صناعة اليدوية والزراعة المنزلية الحضرية كوسيلة لتخفيف التوتر والاكتفاء الذاتي الجزئي.",
+        "who": "سكان المدن المهتمون بالاستدامة والصحة النفسية.",
+        "evidence": "نمو مبيعات أدوات الزراعة المنزلية في خريف وشتاء 2026."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "ارتفاع حاد في محاولات الاحتيال عبر الرسائل القصيرة المزيفة لشركات الشحن وتتبع الطرود",
-        "who": "المتسوقون عبر الإنترنت والأسر التي تتلقى طروداً منزلية باستمرار",
-        "evidence": "تحذيرات وكالات الأمن السيبراني الوطنية الصادرة في ديسمبر 2026"
-      },
-      {
-        "area": "الأمان والمنزل",
-        "change": "تحديث أنظمة الأقفال المنزلية الذكية لدعم بروتوكول الأمان الموحد الجديد لمقاومة الاختراق الرقمي",
-        "who": "أصحاب المنازل المستأجرة والجديدة",
-        "evidence": "معايير السلامة المنزلية الجديدة الصادرة لشركات التأمين في أواخر 2026"
+        "change": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الصوت بالذكاء الاصطناعي، مما دفع العائلات لإنشاء كلمات مرور سرية شفهية.",
+        "who": "كبار السن والعائلات المعرضون لعمليات النصب الهاتفي.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني في ديسمبر 2026."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "تعطيل مؤقت محتمل لإ IGH الاتصالات اللاسلكية قصيرة المدى بسبب نشاط شمسي مكثف",
-        "who": "سكان المناطق القطبية وهواة الاتصالات لاسلكية (الراديو الهواة)",
-        "evidence": "تنبيهات مراقبة الطقس الفضائي الصادرة عن وكالات الفضاء لشتاء 2026"
-      },
-      {
-        "area": "المناخ والبيئة",
-        "change": "فرض رسوم بلدية جديدة على توليد النفايات المنزلية غير المعاد تدويرها عبر وزن الأكياس",
-        "who": "الأسر وسكان المدن في المناطق الحضرية المطبقة للنظام البيئي الجديد",
-        "evidence": "لوائح البلديات البيئية الجديدة ودخولها حيز التنفيذ مع بداية موسم الشتاء"
+        "change": "زيادة النشاط الشمسي مما يتسبب في اضطرابات طفيفة في إشارات نظام تحديد المواقع (GPS) وبعض شبكات الاتصالات الفضائية.",
+        "who": "الشركات المعتمدة على الملاحة الدقيقة والمزارعون الذين يستخدمون الزراعة الذكية.",
+        "evidence": "بيانات المراصد الفلكية لشتاء 2026."
       }
     ],
     "links": [
-      "فرض سياسات العودة الإلزامية للمكاتب (المال والعمل) يقلص الوقت المتاح للزراعة المنزلية وتطوير الهوايات (التعلم والهوايات)، مما يدفع الناس للبحث عن حلول ذكية وأسرع.",
-      "تحديث قوانين الحق في قطع الاتصال (القوانين والمجتمع) يغير نمط حياة الموظفين اليومي ويجبر الشركات على تعديل فواتير واتفاقيات الاتصال والاشتراكات الرقمية (المال والعمل).",
-      "انتشار محاولات الاحتيال عبر رسائل الطرود (الأمان والمنزل) بالتزامن مع زيادة التسوق الرقمي بسبب ارتفاع الأسعار يفرض على المستهلكين اعتماد أدوات تحقق رقمية جديدة عبر الهواتف (التكنولوجيا).",
-      "ارتفاع تكاليف الطيران ودعم قطارات النوم (الحياة اليومية) أدى إلى تغيير عادات السفر لدى الموظفين عن بعد، مما خلق طلباً جديداً على تطبيقات الحجز المدمجة بالذكاء الاصطناعي (التكنولوجيا)."
+      "زيادة رسوم الاشتراكات الرقمية (المال والعمل) أدت إلى قيام المستهلكين بإلغاء بعض الخدمات الترفيهية، مما دفعهم للبحث عن هوايات منزلية مجانية مثل الزراعة الحضرية (التعلم والهوايات).",
+      "تطبيق قوانين جديدة للخصوصية الرقمية (القوانين والمجتمع) أجبر الشركات على طرح ميزات معالجة البيانات محلياً على الأجهزة (التكنولوجيا)، مما حسّن خصوصية المستخدمين اليومية.",
+      "التحول نحو سياسات العمل الهجين (المال والعمل) زاد من شعور بعض الموظفين بالعزلة، مما خلق سوقاً لمقاهي بلا هواتف لتشجيع التواصل البشري (الجسم والحياة اليومية).",
+      "انتشار احتيال استنساخ الصوت بالذكاء الاصطناعي (الأمان والمنزل) دفع العائلات لتغيير عادات الاتصال اليومية وطريقة التحقق من هوية المتصلين (الجسم والحياة اليومية)."
     ]
   },
   "ideas": [
     {
-      "name": "ParcelSafe AI",
-      "signal": "ارتفاع حاد في محاولات الاحتيال عبر الرسائل القصيرة المزيفة لشركات الشحن وتتبع الطرود",
-      "pitch": "مساعد ذكاء اصطناعي محلي يفحص روابط رسائل تتبع الطرود الواردة ويطابقها مع السجلات الرسمية دون إرسال البيانات للسحابة.",
-      "problem": "المتسوقون عبر الإنترنت يتعرضون لعمليات احتيال واسعة النطاق عبر رسائل نصية مزيفة تحاكي شركات الشحن الشهيرة.",
-      "audience": "المتسوقون عبر الإنترنت والأسر التي تتلقى طروداً منزلية باستمرار.",
-      "whyNow": "تحذيرات وكالات الأمن السيبراني تؤكد الارتفاع الهائل في رسائل الطرود الاحتيالية.",
-      "novelty": "التحقق المحلي بالكامل من الروابط على الجهاز دون الحاجة لرفع البيانات للسحابة.",
+      "name": "AudioPass Family Lock",
+      "signal": "انتشار أساليب احتيال جديدة تعتمد على استنساخ الصوت بالذكاء الاصطناعي، مما دفع العائلات لإنشاء كلمات مرور سرية شفهية.",
+      "pitch": "تطبيق ينشئ ويدير كلمات مرور صوتية مشفرة بين أفراد العائلة للتحقق من الهوية أثناء المكالمات المفاجئة.",
+      "problem": "تعرض كبار السن والعائلات لعمليات النصب الصوتي عبر استنساخ أصوات الأقارب بالذكاء الاصطناعي دون وجود وسيلة تحقق سريعة.",
+      "audience": "كبار السن والعائلات المعرضون لعمليات النصب الهاتفي.",
+      "whyNow": "تحذيرات وكالات الأمن السيبراني المتزايدة في ديسمبر 2026 بشأن خطورة استنساخ الصوت.",
+      "novelty": "أول تطبيق يركز على كلمات مرور عائلية مشفرة وصوتية للتحقق من المكالمات الطارئة بدلاً من التشفير المؤسسي.",
       "competition": "منخفضة",
       "competitors": [
-        "AfterShip",
-        "Malwarebytes"
+        "Voice-it"
       ],
-      "edge": "التركيز الحصري على تتبع الطرود والتحقق المحلي الفوري دون بطء التطبيقات العامة.",
-      "monetization": "اشتراك شهري رمزى لميزة المراقبة التلقائية للرسائل الواردة.",
+      "edge": "مخصص بالكامل للعائلات بواجهة بسيطة وسريعة جداً للاستخدام أثناء المكالمات المفاجئة.",
+      "monetization": "اشتراك سنوي رمزي للعائلة أو نسخة مدفوعة لفتح ميزات مشاركة المفاتيح المشفرة.",
       "buildDifficulty": "سهل",
       "buildDays": 7,
       "score": 9,
-      "firstStep": "بناء واجهة قراءة الرسائل النصية القصيرة وقائمة الروابط المشبوهة."
+      "firstStep": "تصميم شاشة حفظ كلمات المرور السرية وإعداد واجهة التنبيه السريع."
     },
     {
-      "name": "NightTrain Planner",
-      "signal": "اعتماد متزايد على قطارات النوم الليلية المجدولة حديثاً في أوروبا لتجنب تكاليف الطيران المرتفعة",
-      "pitch": "مساعد سفر يدمج جداول قطارات النوم الليلية الجديدة في أوروبا ويخطط رحلات العمل القصيرة تلقائياً بأقل تكلفة.",
-      "problem": "المسافرون والموظفون يواجهون تعقيداً في حجز قطارات النوم الليلية الجديدة التي حلت محل رحلات الطيران القصيرة.",
-      "audience": "المسافرون والموظفون في رحلات عمل قصيرة بين عواصم الاتحاد الأوروبي.",
-      "whyNow": "جداول سكك الحديد الأوروبية تشهد ارتفاعاً بنسبة 35% في حجز مقصورات قطارات النوم.",
-      "novelty": "تخطيط ذكي يدمج رحلات قطارات النوم الليلية حصرياً مع تقليل التكلفة.",
+      "name": "SatText Emergency Companion",
+      "signal": "تعميم خدمات الرسائل عبر الأقمار الصناعية في الهواتف العادية لحالات الطوارئ في المناطق النائية.",
+      "pitch": "دليل طوارئ محلي يجهز رسائل الاستغاثة المقتضبة لتكون جاهزة للإرسال الفوري عبر الأقمار الصناعية عند انقطاع الشبكة.",
+      "problem": "ارتباك المسافرين عند فقدان تغطية المحمول في المناطق النائية وعدم معرفة كيفية صياغة نداءات الطوارئ المختصرة بدقة.",
+      "audience": "المسافرون ومحبو التخييم وسكان المناطق النائية.",
+      "whyNow": "تعميم خدمات الاتصال عبر الأقمار الصناعية في الهواتف الذكية بنهاية 2026.",
+      "novelty": "تجهيز مسبق لرسائل الطوارئ النصية القصيرة المتوافقة مع قيود النطاق الترددي للأقمار الصناعية.",
       "competition": "منخفضة",
       "competitors": [
-        "Rome2rio",
-        "Omio"
+        "Garmin Messenger",
+        "Apple Emergency SOS via Satellite"
       ],
-      "edge": "تركيز خاص ومحدث لقطارات النوم الليلية البديلة للطيران مع توفير جداول زمنية دقيقة.",
-      "monetization": "عمولة إحالة من روابط حجز التذاكر أو ميزات تخطيط متقدمة مدفوعة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 12,
-      "score": 8.5,
-      "firstStep": "جمع بيانات جداول قطارات النوم الأوروبية الرئيسية وبناء خوارزمية التخطيط."
-    },
-    {
-      "name": "TransitVibe",
-      "signal": "تطبيق لوائح جديدة في المدن الكبرى لحظر استخدام سماعات الرأس العالية في وسائل النقل العام لتقليل التلوث السمعي",
-      "pitch": "تطبيق أندرويد يراقب مستوى الصوت المحيط بسماعات الرأس عبر الميكروفون وينبه المستخدم فوراً قبل تجاوز الحد القانوني في مترو الأنفاق.",
-      "problem": "المستقلون والموظفون يعانون من الغرامات بسبب عدم إدراكهم لارتفاع صوت السماعات في وسائل النقل العام مع القوانين الجديدة.",
-      "audience": "المستقلون ومستخدمو مترو الأنفاق في المدن الكبرى عالمياً.",
-      "whyNow": "مع صدور قوانين النقل البلدي الجديدة لحظر الصوت العالي، يحتاج الركاب لأداة تنبيه فورية.",
-      "novelty": "تنبيه مباشر مرتبط بالقوانين البلدية الحالية لضوضاء وسائل النقل.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Sound Amplifier",
-        "Decibel X"
-      ],
-      "edge": "التنبيه التلقائي المخصص لحدود مترو الأنفاق القانونية.",
-      "monetization": "شراء لمرة واحدة لإزالة الإعلانات وفتح ميزات التنبيهات المخصصة.",
+      "edge": "يعمل محلياً بالكامل على أندرويد لإنشاء قوالب استغاثة دقيقة تتناسب مع بروتوكولات الأقمار الصناعية الجديدة.",
+      "monetization": "شراء لمرة واحدة للميزات المتقدمة وتصدير قوالب الطوارئ متعددة اللغات.",
       "buildDifficulty": "سهل",
-      "buildDays": 8,
-      "score": 8,
-      "firstStep": "برمجة التقاط مستوى الصوت عبر ميكروفون الهاتف وضبط عتبة التنبيه."
-    },
-    {
-      "name": "DisconnectTimer",
-      "signal": "بدء تطبيق قانون الحق في قطع الاتصال (Right to Disconnect) بشكل صارم مع غرامات على الشركات",
-      "pitch": "تطبيق يغلق تلقائياً إشعارات وتطبيقات العمل عند انتهاء الدوام الرسمي، ويولد تقارير موثقة للإبلاغ عن انتهاكات أوقات الراحة.",
-      "problem": "الموظفون يتلقون رسائل عمل ضاغطة خارج أوقات الدوام ويصعب عليهم إثبات الانتهاكات لفرض حقوقهم القانونية.",
-      "audience": "الموظفون الإداريون والعاملون عن بعد في الاتحاد الأوروبي ودول العالم.",
-      "whyNow": "دخلت تشريعات الحق في قطع الاتصال حيز التنفيذ بقوة، وتفرض غرامات ضخمة على المخالفين.",
-      "novelty": "توليد تقارير قانونية موثقة لانتهاكات العمل خارج الأوقات الرسمية.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Digital Wellbeing",
-        "Forest"
-      ],
-      "edge": "التركيز على التوثيق القانوني للأدلة بدلاً من مجرد تقييد استخدام الهاتف.",
-      "monetization": "اشتراك شهري للموظفين للحصول على تقارير موثقة قابلة للتصدير.",
-      "buildDifficulty": "متوسط",
       "buildDays": 10,
-      "score": 7.5,
-      "firstStep": "تصميم نظام رصد الإشعارات المرتبطة بتطبيقات العمل وتخزينها محلياً."
+      "score": 8.5,
+      "firstStep": "بناء واجهة قوالب رسائل الطوارئ المقتضبة وضبط أحجام النصوص."
     },
     {
-      "name": "EcoBag Scale",
-      "signal": "فرض رسوم بلدية جديدة على توليد النفايات المنزلية غير المعاد تدويرها عبر وزن الأكياس",
-      "pitch": "تطبيق يساعد الأسر على تتبع وزن النفايات المنزلية وتصنيفها قبل التخلص منها لتجنب الرسوم البلدية الجديدة.",
-      "problem": "الأسر تفاجأ بزيادة الرسوم البلديّة بسبب عدم معرفتهم الدقيقة بوزن وتصنيف النفايات غير المعاد تدويرها.",
-      "audience": "الأسر وسكان المدن في المناطق الحضرية المطبقة للنظام البيئي الجديد.",
-      "whyNow": "بدء تطبيق لوائح البلديات البيئية الجديدة ودخولها حيز التنفيذ مع بداية موسم الشتاء.",
-      "novelty": "تتبع مخصص للرسوم البلدية بناءً على وزن النفايات المنزلية.",
+      "name": "AnalogCafe Finder",
+      "signal": "انتشار مقاهي ومساحات مخصصة لمكافحة الوحدة تمنع استخدام الهواتف تشجيعاً للتفاعل البشري المباشر.",
+      "pitch": "خريطة ومكتشف للمقاهي والمساحات الخالية من الشاشات التي تقيم لقاءات تفاعلية حية لسكان المدن.",
+      "problem": "يعاني سكان المدن الكبرى من العزلة الاجتماعية والرغبة في الهروب من الإدمان الرقمي دون إيجاد وجهات موثوقة.",
+      "audience": "المدنيون وسكان المدن الكبرى الذين يعانون من العزلة.",
+      "whyNow": "انتشار مقاهي منع الهواتف الشتوي في أواخر 2026 كحل للعزلة الناتجة عن العمل الرقمي.",
+      "novelty": "منصة خريطة متخصصة بالكامل في الأماكن التي تمنع الهواتف وتدعم التواصل البشري.",
       "competition": "منخفضة",
       "competitors": [
-        "Smart Waste Tracker",
-        "GreenID"
+        "Google Maps",
+        "Meetup"
       ],
-      "edge": "واجهة بسيطة وسريعة لتسجيل أوزان النفايات اليومية وحساب الرسوم المتوقعة.",
-      "monetization": "نسخة مجانية مع أدوات أساسية وشراء مدفوع لتصدير التقارير الشهرية.",
+      "edge": "تصنيف دقيق للمقاهي الخالية من الشاشات مع نظام إضافة أماكن مجتمعية جديدة للمستخدمين.",
+      "monetization": "إعلانات محلية للمقاهي المشاركة أو ترقية الحسابات لإبراز الفعاليات الجماعية.",
       "buildDifficulty": "سهل",
-      "buildDays": 6,
-      "score": 7,
-      "firstStep": "بناء قواعد بيانات الأوزان وحاسبة الرسوم البلدية البسيطة."
+      "buildDays": 12,
+      "score": 8,
+      "firstStep": "دمج خريطة تفاعلية بسيطة وإضافة قاعدة بيانات أولية للمقاهي المستهدفة."
+    },
+    {
+      "name": "LocalCraft Skill Snap",
+      "signal": "الإقبال المتزايد على دورات تدريبية قصيرة ومكسبرة لتعلم استخدام أدوات الذكاء الاصطناعي في الإنتاج الإبداعي وصناعة المحتوى.",
+      "pitch": "تطبيق يلتقط صوراً للمشاريع اليدوية أو الحرفية ويقترح فوراً خطوات إدخال أدوات الذكاء الاصطناعي المحلي لتطويرها.",
+      "problem": "يجد الهواة وصناع المحتوى صعوبة في ربط مهاراتهم التقليدية بالتقنيات الحديثة دون دورات طويلة ومكلفة.",
+      "audience": "صناع المحتوى والهواة الراغبون في تطوير مهارات الإنتاج الإبداعي.",
+      "whyNow": "النمو الكبير في منصات التعليم المصغر وتوفر الذكاء الاصطناعي المحلي بنهاية 2026.",
+      "novelty": "تحويل المشاريع اليدوية الحقيقية إلى أفكار رقمية مدعومة بالذكاء الاصطناعي عبر صورة واحدة.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Pinterest"
+      ],
+      "edge": "اقتراح خطوات عمل مصغرة ومخصصة فور التقاط صورة الحرفة اليدوية.",
+      "monetization": "نموذج فريومي مع فتح خطط التطوير المتقدمة باشتراك شهري بسيط.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 7.5,
+      "firstStep": "ربط كاميرا التطبيق بتحليل الصور المحلي واستخراج نصوص التوجيه."
     }
   ],
   "rejected": [
     {
-      "name": "OnDevice Translate Call",
-      "reason": "تشبع السوق بوجود عمالقة مثل جوجل ووحدات النظام المدمجة التي تقدم ترجمة المكالمات أصلاً."
+      "name": "UrbanSprout Minimal",
+      "reason": "تشبع عالٍ جداً بوجود تطبيقات عملاقة مثل Planta وPictureThis تسيطر على السوق."
     },
     {
-      "name": "SleePurity Mobile",
-      "reason": "تشبع عالٍ جداً مع تطبيقات مثل Sleep Cycle وشركات الساعات الذكية."
+      "name": "NightSleep Guard",
+      "reason": "تشبع عالٍ لوجود أدوات مدمجة في أنظمة أندرويد الحديثة مثل Digital Wellbeing تؤدي الغرض."
     },
     {
-      "name": "LoFi Studio Mobile",
-      "reason": "مجال واسع جداً ولا يعتمد على تغيير تقنِي أو قانوني محدد يمكن قياسه بدقة في 3 أسابيع."
+      "name": "ConsentClick Shield",
+      "reason": "تشبع متوسط، وتتطلب صلاحيات عميقة في النظام قد ترفضها سياسات متجر جوجل بلاي."
     },
     {
-      "name": "MicroGreen Sensor",
-      "reason": "يتطلب ربطاً بعتاد فيزيائي وحساسات خارجية قد تكون معقدة لتطويرها بنجاح من قبل شخص واحد عبر الهاتف فقط."
+      "name": "HybridCommute Focus",
+      "reason": "صعوبة دمج بيانات المرور الحية مع الحالة البيولوجية للمستخدم في تطبيق مصغر لفرد واحد خلال 3 أيام."
     },
     {
-      "name": "AccessCart Audit",
-      "reason": "مستهدفات بيزنس B2B وصعبة التسويق الفردي السريع على متجر جوجل بلاي مقارنة بالتطبيقات الاستهلاكية."
+      "name": "SubTrim Minimalist",
+      "reason": "يشبه أفكار الاشتراكات المتكررة المستبعدة مسبقاً وتتطلب تكاملاً مع إشعارات البنوك المحلية الصعبة."
     }
   ],
   "en": {
-    "summary": "High-competition ideas such as translation and sleep-tracking apps were excluded, focusing instead on global apps targeting real changes in transport regulations, security, and financial organization.",
+    "summary": "The ideas presented were evaluated based on criteria of individual development rigor, focus on global English applications (with an Arabic interface or description upon request, while adhering to Arabic for explanations), and the exclusion of applications with high saturation or those unfeasible within 1 to 3 weeks.",
     "trends": [
-      "Increasing adoption of night sleeper trains in Europe to avoid high flight costs.",
-      "A sharp rise in scam attempts via fake parcel tracking messages.",
-      "The rollout of the right to disconnect law and fines for companies."
+      "Corporate expansion of hybrid work policies and changing daily employee commuting patterns.",
+      "Growing demand for courses and support for content production and manual skills using artificial intelligence.",
+      "Proliferation of phone-free cafes and spaces to combat loneliness and social isolation.",
+      "Mainstreaming of satellite communication services in regular phones for emergency situations.",
+      "Spread of fraud methods via AI voice cloning and prompting families to use verbal verification."
     ],
     "ideas": [
       {
-        "name": "ParcelSafe AI",
-        "signal": "A sharp rise in scam attempts via fake SMS messages from shipping companies and parcel tracking",
-        "pitch": "A local AI assistant that inspects incoming parcel tracking links and matches them against official records without sending data to the cloud.",
-        "problem": "Online shoppers are exposed to widespread scams via fake text messages imitating famous shipping companies.",
-        "audience": "Online shoppers and families who constantly receive home deliveries.",
-        "whyNow": "Cybersecurity agency warnings confirm the massive surge in fraudulent parcel messages.",
-        "novelty": "Fully local link verification on the device without the need to upload data to the cloud.",
+        "name": "AudioPass Family Lock",
+        "signal": "The spread of new fraud methods relying on AI voice cloning, which has prompted families to create secret verbal passwords.",
+        "pitch": "An application that generates and manages encrypted voice passwords between family members to verify identity during unexpected calls.",
+        "problem": "The vulnerability of the elderly and families to voice scams via AI-cloned relative voices without a quick verification method.",
+        "audience": "The elderly and families vulnerable to phone scams.",
+        "whyNow": "Increasing warnings from cybersecurity agencies in December 2026 regarding the danger of voice cloning.",
+        "novelty": "The first application focused on encrypted voice family passwords for emergency call verification instead of institutional encryption.",
         "competition": "Low",
         "competitors": [
-          "AfterShip",
-          "Malwarebytes"
+          "Voice-it"
         ],
-        "edge": "Exclusive focus on parcel tracking and instant local verification without the sluggishness of general apps.",
-        "monetization": "A nominal monthly subscription for the automatic monitoring feature of incoming messages.",
+        "edge": "Fully customized for families with a very simple and fast interface for use during unexpected calls.",
+        "monetization": "A nominal annual family subscription or a paid version to unlock encrypted key-sharing features.",
         "buildDifficulty": "Easy",
         "buildDays": 7,
         "score": 9,
-        "firstStep": "Build the SMS reading interface and the suspicious links list."
+        "firstStep": "Design the secret password storage screen and set up the quick alert interface."
       },
       {
-        "name": "NightTrain Planner",
-        "signal": "Increasing adoption of newly scheduled night sleeper trains in Europe to avoid high flight costs",
-        "pitch": "A travel assistant that integrates Europe's new night sleeper train schedules and automatically plans short business trips at the lowest cost.",
-        "problem": "Travelers and employees face complexity in booking new night sleeper trains that replaced short-haul flights.",
-        "audience": "Travelers and employees on short business trips between EU capitals.",
-        "whyNow": "European railway schedules are witnessing a 35% increase in sleeper train cabin bookings.",
-        "novelty": "Smart planning that exclusively integrates night sleeper trains while minimizing cost.",
+        "name": "SatText Emergency Companion",
+        "signal": "The mainstreaming of satellite messaging services in regular phones for emergency situations in remote areas.",
+        "pitch": "A local emergency guide that prepares concise distress messages ready for immediate satellite transmission when the network drops.",
+        "problem": "The confusion of travelers when losing mobile coverage in remote areas and not knowing how to accurately phrase brief emergency calls.",
+        "audience": "Travelers, camping enthusiasts, and residents of remote areas.",
+        "whyNow": "The widespread rollout of satellite communication services in smartphones by the end of 2026.",
+        "novelty": "Pre-preparing short text emergency messages compatible with satellite bandwidth constraints.",
         "competition": "Low",
         "competitors": [
-          "Rome2rio",
-          "Omio"
+          "Garmin Messenger",
+          "Apple Emergency SOS via Satellite"
         ],
-        "edge": "Special and updated focus on night sleeper trains as an alternative to flying, with accurate timetables.",
-        "monetization": "Affiliate commission from ticket booking links or advanced paid planning features.",
-        "buildDifficulty": "Medium",
-        "buildDays": 12,
-        "score": 8.5,
-        "firstStep": "Gather key European night train schedule data and build the planning algorithm."
-      },
-      {
-        "name": "TransitVibe",
-        "signal": "Implementation of new regulations in major cities to ban the use of loud headphones on public transport to reduce noise pollution",
-        "pitch": "An Android app that monitors ambient headphone noise levels via the microphone and alerts the user immediately before exceeding the legal limit in the subway.",
-        "problem": "Freelancers and employees suffer from fines due to being unaware of high headphone volume on public transport under new laws.",
-        "audience": "Freelancers and subway users in major global cities.",
-        "whyNow": "With the issuance of new municipal transport laws banning loud noise, commuters need an instant alert tool.",
-        "novelty": "Direct alerts linked to current municipal transit noise laws.",
-        "competition": "Low",
-        "competitors": [
-          "Sound Amplifier",
-          "Decibel X"
-        ],
-        "edge": "Automatic alerts customized for legal subway limits.",
-        "monetization": "One-time purchase to remove ads and unlock custom alert features.",
+        "edge": "Works entirely locally on Android to create accurate distress templates that fit new satellite protocols.",
+        "monetization": "One-time purchase for advanced features and export of multi-language emergency templates.",
         "buildDifficulty": "Easy",
-        "buildDays": 8,
-        "score": 8,
-        "firstStep": "Program sound level capture via the phone microphone and set the alert threshold."
-      },
-      {
-        "name": "DisconnectTimer",
-        "signal": "Strict enforcement of the right to disconnect law with fines for companies",
-        "pitch": " an app that automatically shuts down work notifications and apps at the end of official working hours, and generates documented reports to report rest time violations.",
-        "problem": "Employees receive stressful work messages outside working hours and find it difficult to prove violations to enforce their legal rights.",
-        "audience": "Administrative employees and remote workers in the European Union and worldwide.",
-        "whyNow": "Right to disconnect legislation has come into effect strongly, imposing huge fines on violators.",
-        "novelty": "Generating documented legal reports for work violations outside official hours.",
-        "competition": "Medium",
-        "competitors": [
-          "Digital Wellbeing",
-          "Forest"
-        ],
-        "edge": "Focus on legal documentation of evidence rather than simply restricting phone use.",
-        "monetization": "Monthly subscription for employees to obtain documented, exportable reports.",
-        "buildDifficulty": "Medium",
         "buildDays": 10,
-        "score": 7.5,
-        "firstStep": "Design a system to monitor notifications related to work apps and store them locally."
+        "score": 8.5,
+        "firstStep": "Build the concise emergency message template interface and adjust text sizes."
       },
       {
-        "name": "EcoBag Scale",
-        "signal": "Imposition of new municipal fees on the generation of non-recycled household waste via bag weighing",
-        "pitch": "An app that helps families track household waste weight and sort it before disposal to avoid new municipal fees.",
-        "problem": "Families are surprised by increased municipal fees due to a lack of precise knowledge about the weight and sorting of non-recycled waste.",
-        "audience": "Families and urban city dwellers in areas implementing the new environmental system.",
-        "whyNow": "The rollout of new municipal environmental regulations taking effect at the start of the winter season.",
-        "novelty": "Customized tracking of municipal fees based on household waste weight.",
+        "name": "AnalogCafe Finder",
+        "signal": "The spread of cafes and spaces dedicated to combating loneliness that prohibit phone use to encourage direct human interaction.",
+        "pitch": "A map and finder for screen-free cafes and spaces that host live interactive gatherings for city residents.",
+        "problem": "Major city residents suffer from social isolation and a desire to escape digital addiction without finding reliable destinations.",
+        "audience": "Urbanites and major city residents suffering from isolation.",
+        "whyNow": "The spread of anti-phone winter cafes in late 2026 as a solution to isolation caused by digital work.",
+        "novelty": "A map platform entirely specialized in places that ban phones and support human connection.",
         "competition": "Low",
         "competitors": [
-          "Smart Waste Tracker",
-          "GreenID"
+          "Google Maps",
+          "Meetup"
         ],
-        "edge": "Simple and fast interface to log daily waste weights and calculate expected fees.",
-        "monetization": "Free version with basic tools and a paid purchase to export monthly reports.",
+        "edge": "Precise categorization of screen-free cafes with a system for users to add new community venues.",
+        "monetization": "Local ads for participating cafes or account upgrades to highlight group events.",
         "buildDifficulty": "Easy",
-        "buildDays": 6,
-        "score": 7,
-        "firstStep": "Build weight databases and a simple municipal fee calculator."
+        "buildDays": 12,
+        "score": 8,
+        "firstStep": "Integrate a simple interactive map and add an initial database of targeted cafes."
+      },
+      {
+        "name": "LocalCraft Skill Snap",
+        "signal": "The increasing demand for short, concentrated training courses to learn how to use AI tools in creative production and content creation.",
+        "pitch": "An app that takes photos of manual or craft projects and instantly suggests steps to incorporate local AI tools to develop them.",
+        "problem": "Amateurs and content creators find it difficult to connect their traditional skills with modern technologies without long, expensive courses.",
+        "audience": "Content creators and amateurs looking to develop creative production skills.",
+        "whyNow": "The significant growth in micro-learning platforms and the availability of local AI by the end of 2026.",
+        "novelty": "Turning real manual projects into AI-powered digital ideas through a single photo.",
+        "competition": "Low",
+        "competitors": [
+          "Pinterest"
+        ],
+        "edge": "Suggesting micro and customized workflow steps instantly upon taking a photo of the handicraft.",
+        "monetization": "Freemium model with advanced development plans unlocked via a simple monthly subscription.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 7.5,
+        "firstStep": "Connect the app camera to local image analysis and extract prompt texts."
       }
     ],
     "rejected": [
       {
-        "name": "OnDevice Translate Call",
-        "reason": "Market saturation with giants like Google and built-in system modules that already offer call translation."
+        "name": "UrbanSprout Minimal",
+        "reason": "Very high saturation with giant applications like Planta and PictureThis dominating the market."
       },
       {
-        "name": "SleePurity Mobile",
-        "reason": "Very high saturation with apps like Sleep Cycle and smartwatch companies."
+        "name": "NightSleep Guard",
+        "reason": "High saturation due to built-in tools in modern Android systems like Digital Wellbeing that serve the purpose."
       },
       {
-        "name": "LoFi Studio Mobile",
-        "reason": "A very broad field that does not rely on a specific technical or legal change that can be accurately measured in 3 weeks."
+        "name": "ConsentClick Shield",
+        "reason": "Medium saturation, requiring deep system permissions that Google Play Store policies might reject."
       },
       {
-        "name": "MicroGreen Sensor",
-        "reason": "Requires connection to physical hardware and external sensors that may be complex to develop successfully by a single person using only a phone."
+        "name": "HybridCommute Focus",
+        "reason": "Difficulty merging live traffic data with the user's biological state in a micro-app for a single individual within 3 days."
       },
       {
-        "name": "AccessCart Audit",
-        "reason": "B2B business targets and difficult fast individual marketing on the Google Play Store compared to consumer apps."
+        "name": "SubTrim Minimalist",
+        "reason": "Resembles previously excluded recurring subscription ideas and requires integration with difficult local bank notifications."
       }
     ]
   },
@@ -368,11 +316,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الحياة اليومية, المال والعمل, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الفضاء والشمس, المناخ والبيئة"
+        "msg": "12 world changes, 4 cross-links via gemini-2.5-flash: الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الفضاء والشمس"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: TransitVibe, DisconnectTimer, ParcelSafe AI, OnDevice Translate Call, SleePurity Mobile, LoFi Studio Mobile, EcoBag Scale, MicroGreen Sensor, NightTrain Planner, AccessCart Audit"
+        "msg": "10 candidates via gemini-2.5-flash: HybridCommute Focus, LocalCraft Skill Snap, AnalogCafe Finder, OnDevice Prompt Vault, UrbanSprout Minimal, SubTrim Minimalist, NightSleep Guard, SatText Emergency Companion, AudioPass Family Lock, ConsentClick Shield"
       },
       {
         "step": "compete",
@@ -380,7 +328,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 4, rejected 5 via gemini-2.5-flash"
       },
       {
         "step": "translate",
