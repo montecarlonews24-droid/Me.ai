@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T16:25:57.296Z",
+  "generatedAt": "2026-12-27T18:26:59.751Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -140,7 +140,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (385 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 51 skipped: not app/AI work, 14 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (376 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 71 skipped: not app/AI work, 10 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -156,7 +156,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 60 projects on the lists, 0 sent (HTTP 200 158735ch 35 links; HTTP 200 139263ch 22 links; HTTP 200 161694ch 30 links; )"
+        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 159159ch 35 links; HTTP 200 139263ch 22 links; HTTP 200 161759ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -168,15 +168,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 20, start 19, worker 1), longest gap 9 min, last less than an hour ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 17:44*pushz 17:46*startz 17:54*pushz 17:55*startz 18:04*pushz 18:05*startz 18:14*pushz 18:15*startz 18:23*pushz 18:25*startz 18:26*pushz 18:27*startz 18:33*pushz 18:35*startz 18:36*worker 18:43*push 18:45*start 18:53*push 18:54*start 19:03*push 19:05*startz 19:13*pushz 19:15*startz 19:23*pushz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65012ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 65286ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -188,7 +184,7 @@
       },
       {
         "step": "kafiil",
-        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 2 skipped: over 15 offers, 4 skipped: older)"
+        "msg": "0 open app projects (last 3 days; 0 skipped: not app/AI, 3 skipped: over 15 offers, 3 skipped: older)"
       },
       {
         "step": "verify",
@@ -196,43 +192,91 @@
       },
       {
         "step": "linkedin",
-        "msg": "672 jobs from Gmail alerts (last 5 days)"
+        "msg": "656 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / Middle East: busy (429), stopping search this run"
+        "msg": "45 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineering Intern/Co-op (Canada) - Summer 2027"
+        "msg": "skipped (8+ years required): Applied AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
+        "msg": "skipped (US-based full-time (needs US residence)): Agentic Forward Deployed Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer"
+        "msg": "skipped (5+ years required): Engineer, AI/ML"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - iOS"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): iOS Engineer"
+        "msg": "skipped (title): Senior Mobile Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Engineer II - Account Mobile"
+        "msg": "skipped (needs US work authorization): Mobile Engineer (iOS / Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Product Engineer - iOS/Swift"
+        "msg": "skipped (US-based full-time (needs US residence)): Full Stack Software Engineer, Credit Cards & Banking"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (React Native) (873697F)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): SR Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Full Stack Developer (React + NodeJS)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): xEngineer - eComm Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer (Full Stack)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, iOS"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Engineer - Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Principal Software Developer, Mobile Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): DÉVELOPPEUR / ANALYSTE-PROGRAMMEUR SHAREPOINT SENIOR"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Technical Lead - Mobile (React Native)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Associate Manager – Engineering"
       },
       {
         "step": "verify",
-        "msg": "2 of 9 new LinkedIn jobs added"
+        "msg": "4 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -240,15 +284,23 @@
       },
       {
         "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Software Engineer, Officer"
+      },
+      {
+        "step": "filter",
         "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Architecte de solutions"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur mobile H/F"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (not in English or Arabic): Forward Deployed AI Engineer (m/w/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
