@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T20:51:31.010Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:26:15.316Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -59,72 +59,7 @@
       "fresh": false
     }
   ],
-  "rejected": [
-    {
-      "title": "Android Developer",
-      "url": "https://www.linkedin.com/jobs/view/4506642394/",
-      "reason": {
-        "ar": "الرابط عبارة عن صفحة بحث عامة أو شركة (TaskVerse) وليست وظيفة محددة لعميل يبحث عن مشروع مستقل.",
-        "en": "The link points to a general company search result (TaskVerse) rather than a specific real client hiring for a project."
-      }
-    },
-    {
-      "title": "Test Apple Pay and Google Pay",
-      "url": "https://www.freelancer.com/projects/payment-processing/Test-Apple-Pay-Google-Pay",
-      "reason": {
-        "ar": "المشروع عبارة عن اختبار دفع في الولايات المتحدة وليس بناء تطبيق جوال.",
-        "en": "The project is a payment test in the US rather than building a mobile app."
-      }
-    },
-    {
-      "title": "تطوير منصه ويب وتطبيق جوال تجمع ادوات الذكاء الاصطناعي",
-      "url": "https://mostaql.com/project/1301188",
-      "reason": {
-        "ar": "المنصة تتطلب نظام اشتراكات، أرصدة، وتكامل مع عدة مزودي ذكاء اصطناعي ولوحة تحكم بمعايير معقدة ونطاق أوسع بكثير من المعتاد.",
-        "en": "The platform requires subscription systems, credits, multiple AI provider integrations, and an admin panel with complex requirements and a scope much larger than usual."
-      }
-    },
-    {
-      "title": "مبرمج تطبيقات",
-      "url": "https://kafiil.com/project/27012-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-1",
-      "reason": {
-        "ar": "المشروع يتطلب تطوير بوت Python أو Node.js للاتصال بغرفة عبر بروتوكول مباشر وليس بناء تطبيق أندرويد.",
-        "en": "The project requires developing a Python or Node.js bot to connect to a room via a direct protocol rather than building an Android app."
-      }
-    },
-    {
-      "title": "إدارة ومتابعة تطبيق الواتس آب",
-      "url": "https://mostaql.com/project/1300894",
-      "reason": {
-        "ar": "المشروع يطلب إدارة ومتابعة تطبيق واتساب وحملات تسويقية وردود وليس بناء تطبيق جوال، وهذا خارج ما يقدمه Moe.",
-        "en": "The project asks for managing WhatsApp and marketing campaigns rather than building a mobile app, which is outside Moe's scope."
-      }
-    },
-    {
-      "title": "Research Engineer — Agentic Audio ML Workflows",
-      "url": "https://www.linkedin.com/jobs/view/4506607397/",
-      "reason": {
-        "ar": "الوظيفة تتطلب هندسة تعلم آلي متقدمة لمعالجة الصوت (Audio ML) وعمليات محطة عمل مخصصة ووحدات معالجة رسومية محلية، وهي خارج نطاق تطبيقات الأندرويد ووكلاء الذكاء الاصطناعي الذين يبنيهم Moe.",
-        "en": "The role requires advanced audio ML engineering, on-premises GPU operations, and workflows outside Moe's mobile app and lightweight AI agent scope."
-      }
-    },
-    {
-      "title": "Voice license - American woman 55+, YOUR OWN voice, private non-commercial app",
-      "url": "https://www.freelancer.com/projects/voice-acting/Voice-license-American-woman-YOUR",
-      "reason": {
-        "ar": "المشروع يطلب ترخيص صوت امرأة مسنة لتسجيل صوتي وليست هناك حاجة لتطوير تطبيق أندرويد أو ميزة ذكاء اصطناعي برمجية.",
-        "en": "The project is requesting a voice license for an elderly woman rather than building an Android app or an AI software feature."
-      }
-    },
-    {
-      "title": "استعادة حافظة وعمل تطبيق",
-      "url": "https://mostaql.com/project/1301084",
-      "reason": {
-        "ar": "هذا المشروع يتعلق بربط قنوات Meta API وإزالة بوت واتساب (BotSailor)، وهو يعتبر عمل بوتات وربط منصات وليس بناء تطبيق أندرويد أو وكيل ذكاء اصطناعي.",
-        "en": "This project involves Meta API channel integration and WhatsApp bot migration (BotSailor), which is bot/automation work rather than building an Android app or AI agent."
-      }
-    }
-  ],
+  "rejected": [],
   "agent": {
     "version": 2,
     "found": 0,
@@ -140,7 +75,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (339 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 91 skipped: not app/AI work, 10 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (284 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 105 skipped: not app/AI work, 8 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -156,7 +91,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 159016ch 34 links; HTTP 200 139263ch 22 links; HTTP 200 161100ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 62 projects on the lists, 0 sent (HTTP 200 159016ch 34 links; HTTP 200 139265ch 22 links; HTTP 200 161929ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -172,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66409ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66257ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -192,15 +127,71 @@
       },
       {
         "step": "linkedin",
-        "msg": "647 jobs from Gmail alerts (last 5 days)"
+        "msg": "628 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / Canada: busy (429), stopping search this run"
+        "msg": "44 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): IoT and Wearables Integration Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, Upstart Bank"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Cyber Managed Services - Software Engineer - Privileged Access Management - Senior"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (20+ years required): Developer/Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Backend Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Backend, Big Data & AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Backend, Big Data & Ai"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Software Engineer- Ml Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Backend Infrastructure Engineer – AI & Java"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Backend Engineer - Digital Credentials"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer, Backend (Identity Decisioning)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, Backend (ML Feature Platform)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full-Stack Application Developer (Kotlin-Java/React)"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "4 of 18 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -208,11 +199,31 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Programmer Analyst"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Analyste‑Programmeur"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Développeur Java confirmé F/H"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): 25 Android testers for my app (Google Play closed test, 14 days)"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
