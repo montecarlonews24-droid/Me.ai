@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:24:47.565Z",
+  "generatedAt": "2026-12-27T06:26:27.319Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -61,6 +61,14 @@
   ],
   "rejected": [
     {
+      "title": "Research Engineer — Agentic Audio ML Workflows",
+      "url": "https://www.linkedin.com/jobs/view/4506607397/",
+      "reason": {
+        "ar": "الوظيفة تتطلب هندسة تعلم آلي متقدمة لمعالجة الصوت (Audio ML) وعمليات محطة عمل مخصصة ووحدات معالجة رسومية محلية، وهي خارج نطاق تطبيقات الأندرويد ووكلاء الذكاء الاصطناعي الذين يبنيهم Moe.",
+        "en": "The role requires advanced audio ML engineering, on-premises GPU operations, and workflows outside Moe's mobile app and lightweight AI agent scope."
+      }
+    },
+    {
       "title": "Voice license - American woman 55+, YOUR OWN voice, private non-commercial app",
       "url": "https://www.freelancer.com/projects/voice-acting/Voice-license-American-woman-YOUR",
       "reason": {
@@ -92,7 +100,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (338 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 61 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (353 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 52 skipped: not app/AI work, 24 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -108,7 +116,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 55 projects on the lists, 0 sent (HTTP 200 159127ch 33 links; HTTP 200 139267ch 22 links; HTTP 200 162557ch 30 links; )"
+        "msg": "phone relay last read less than an hour ago: 55 projects on the lists, 0 sent (HTTP 200 159127ch 33 links; HTTP 200 139267ch 22 links; HTTP 200 162557ch 30 links; )"
       },
       {
         "step": "mostaql",
@@ -120,11 +128,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 40 (push 16, start 18, worker 3, alarm 2, open 1), longest gap 199 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 40 (start 18, push 13, worker 3, alarm 2, open 4), longest gap 199 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 22:23*pushz 22:25*startz 22:31*worker 22:33*pushz 22:35*startz 22:43*pushz 22:45*startz 22:53*pushz 22:55*startz 23:02*pushz 23:04*startz 23:42z 00:02*worker 00:04*startz 00:42z 01:03*workerz! 01:04*open 01:05*start 01:32*pushz 01:52*pushz 05:11*push 06:19*startz 06:49*startz 07:18*start"
+        "msg": "times (Amman): 22:53*pushz 22:55*startz 23:02*pushz 23:04*startz 23:42z 00:02*worker 00:04*startz 00:42z 01:03*workerz! 01:04*open 01:05*start 01:32*pushz 01:52*pushz 05:11*push 06:19*startz 06:49*startz 07:18*start 07:39*start 08:02*open 08:02*open 08:02*open 08:02*start 08:38*push 09:07*start"
       },
       {
         "step": "keeper",
@@ -132,7 +140,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 67582ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 67581ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -152,27 +160,75 @@
       },
       {
         "step": "linkedin",
-        "msg": "689 jobs from Gmail alerts (last 5 days)"
+        "msg": "678 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer III - Flutter Engineer"
+        "msg": "skipped (3+ years required): Machine Learning Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Mobile Software Engineer (React Native)"
+        "msg": "skipped (12+ years required): Java Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (React Native)"
+        "msg": "skipped (title): Senior GenAI Developer *"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI/ML Engineer (sign-on bonus eligible)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer - Early in Career"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Primary Markets - Full Stack AI Transformation Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Developpeur(se) IA principal(e)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Software Engineer – AI Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Business Technical Analyst"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Consultant or Senior Consultant"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Manager, ML Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): BizApps Data/AI Lead Architect"
       },
       {
         "step": "verify",
-        "msg": "0 of 3 new LinkedIn jobs added"
+        "msg": "5 of 20 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -180,7 +236,27 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Python Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Analyste Systèmes Informatiques 2"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Ai Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Unity Dedicated Server Migration Assessment & Implementation"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -188,7 +264,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 7: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 9: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
