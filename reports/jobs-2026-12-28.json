@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T07:06:02.168Z",
+  "generatedAt": "2026-12-28T09:25:57.642Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -125,7 +125,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (269 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 154 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (241 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 229 skipped: not app/AI work, 30 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -141,7 +141,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 61 projects on the lists, 0 sent (HTTP 200 159312ch 33 links; HTTP 200 139267ch 22 links; HTTP 200 162154ch 28 links; )"
+        "msg": "phone relay last read 1 hours ago: 64 projects on the lists, 0 sent (HTTP 200 160186ch 32 links; HTTP 200 139267ch 22 links; HTTP 200 162042ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -149,15 +149,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 16 (start 13, push 3), longest gap 134 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 16 (push 4, start 12), longest gap 133 min, last less than an hour ago (push, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 22:21*start 22:43*start 23:26*start 00:02*startz 02:17*pushz 03:26*push 05:39*startz 06:09*startz 06:39*startz 07:24*start! 07:48*start! 08:17*start 08:53*startz 09:23*pushz 09:33*start 10:03*startz"
+        "msg": "times (Amman): 02:17*pushz 03:26*push 05:39*startz 06:09*startz 06:39*startz 07:24*start! 07:48*start! 08:17*start 08:53*startz 09:23*pushz 09:33*start 10:03*startz 10:32*startz 11:22*start 11:42*startz 12:21*pushz"
       },
       {
         "step": "keeper",
@@ -165,7 +165,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 67022ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 67259ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -185,19 +185,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "619 jobs from Gmail alerts (last 5 days)"
+        "msg": "604 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "skipped (title): Senior Mobile Developer (iOS / Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Full Stack Software Development Engineer"
       },
       {
         "step": "verify",
-        "msg": "0 of 1 new LinkedIn jobs added"
+        "msg": "4 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -205,11 +213,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): تطوير تطبيق قبيلتي"
+        "msg": "skipped (not an app or AI agent project): Software Engineer, Product Engineering (Remote)"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, New Grad (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Development Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Developer (On Site)"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
