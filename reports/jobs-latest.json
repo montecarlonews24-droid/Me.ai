@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T20:26:36.187Z",
-  "model": "gemini-2.5-flash",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T22:26:19.273Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 3 open leads from the last 3 days."
@@ -84,84 +84,11 @@
       "fresh": false
     }
   ],
-  "rejected": [
-    {
-      "title": "منسي شات تطبيق دردشة صوتية وتعارف",
-      "url": "https://mostaql.com/project/1301451",
-      "reason": {
-        "ar": "المشروع يتطلب استكمال تطبيق دردشة صوتية ضخم قائم ومكتوب مسبقاً (زينة لايف وشباب شات) مع تقنيات الاتصال الصوتي الفوري RTC وإدارة معقدة للغرف والميكروفونات، وهذا خارج نطاق عمل موه الذي يبني تطبيقاته باستخدام الذكاء الاصطناعي من الصفر.",
-        "en": "The project requires completing an existing large voice chat app with complex real-time audio (RTC) infrastructure and room management, which is outside Moe's scope."
-      }
-    },
-    {
-      "title": "محامي مختص بتطبيقات التوصيل",
-      "url": "https://mostaql.com/project/1301461",
-      "reason": {
-        "ar": "المشروع عبارة عن طلب استشارة قانونية لصياغة قانون شركة في باكستان وليس طلباً لتطوير تطبيق أندرويد.",
-        "en": "The project is a request for legal consultation and company law writing in Pakistan, not an Android app development task."
-      }
-    },
-    {
-      "title": "Test US eSIM Network Activation",
-      "url": "https://www.freelancer.com/projects/telecommunications-engineering/Test-eSIM-Network-Activation",
-      "reason": {
-        "ar": "المشروع عبارة عن اختبار شبكة eSIM سريع لمدة 5 دقائق يتطلب وجود شخص فعلياً في أمريكا مع جهاز هاتف مدعوم، وليس مشروع تطوير تطبيقات.",
-        "en": "The project is a quick 5-minute eSIM network test requiring someone physically located in the US with an unlocked phone, not an app development project."
-      }
-    },
-    {
-      "title": "Agentic Outcome Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4505542941/",
-      "reason": {
-        "ar": "وظيفة دوام كامل (Full-time) تشترط الطلاقة باللغة اليابانية، وليست مشروعاً برمجياً مستقلاً.",
-        "en": "Full-time job post requiring native-level Japanese proficiency, not a freelance project."
-      }
-    },
-    {
-      "title": "Agentic Outcome Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4505543773/",
-      "reason": {
-        "ar": "وظيفة دوام كامل (Full-time) تشترط الطلاقة باللغة اليابانية، وليست مشروعاً برمجياً مستقلاً.",
-        "en": "Full-time job post requiring native-level Japanese proficiency, not a freelance project."
-      }
-    },
-    {
-      "title": "Microsoft Dynamics 365 Developer",
-      "url": "https://www.linkedin.com/jobs/view/4505571149/",
-      "reason": {
-        "ar": "وظيفة مخصصة لتطوير وخصخصة نظام Microsoft Dynamics 365 و Power Platform، وهو خارج نطاق عمل موه في تطبيقات أندرويد ووكلاء الذكاء الاصطناعي.",
-        "en": "A job post for Microsoft Dynamics 365 and Power Platform development, which is outside Moe's scope of Android apps and AI agents."
-      }
-    },
-    {
-      "title": "Full Stack Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4506679071/",
-      "reason": {
-        "ar": "الرابط وظيفة لتقييم نماذج الذكاء الاصطناعي وتدريبها وليس مشروع تطوير تطبيق أو برنامج لعميل.",
-        "en": "The link is for AI model training and evaluation rather than a client app development project."
-      }
-    },
-    {
-      "title": "تطوير وتأمين منصة Flask وتطبيق أندرويد",
-      "url": "https://www.freelancer.com/projects/api-developmet/Flask",
-      "reason": {
-        "ar": "المشروع يتطلب برمجة Python و Flask وإعادة هيكلة منصة مالية وتداول دولار وعملات رقمية (TRC20)، وهذا خارج ما يقدمه مو.",
-        "en": "The project requires Python and Flask, refactoring a financial platform, and handling dollar/crypto transactions (TRC20), which is outside what Moe delivers."
-      }
-    },
-    {
-      "title": "Junior Full Stack Engineer",
-      "url": "https://www.linkedin.com/jobs/view/4486694212/",
-      "reason": {
-        "ar": "الوظيفة دوام كامل بنظام العمل الهجين (Hybrid) في تل أبيب وتتطلب خبرة 1-2 سنوات في React و Node.js، ومو يعمل حصرياً عن بعد من منزله كمستقل.",
-        "en": "The job is full-time hybrid in Tel Aviv requiring React and Node.js experience, while Moe works exclusively remotely from home as an independent app maker."
-      }
-    }
-  ],
+  "rejected": [],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -173,7 +100,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (183 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 275 skipped: not app/AI work, 33 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (175 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 265 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -189,27 +116,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 2 sent (HTTP 200 159986ch 30 links; HTTP 200 135594ch 21 links; HTTP 200 161670ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 61 projects on the lists, 0 sent (HTTP 200 160984ch 28 links; HTTP 200 131692ch 20 links; HTTP 200 162715ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "19 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "18 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 34 (start 20, push 13, open 1), longest gap 59 min, last less than an hour ago (open, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 19:13*startz 20:07*startz 20:57*push 20:59*push 21:46*start 21:47*push 21:49*start 21:56*push 21:58*start 22:07*push 22:09*start 22:16*push 22:18*start 22:26*push 22:28*start 22:36*push 22:38*start 22:46*push 22:48*start 22:56*push 22:58*start 23:06*push 23:08*start 23:14*open"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66165ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 66075ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -229,75 +152,99 @@
       },
       {
         "step": "linkedin",
-        "msg": "630 jobs from Gmail alerts (last 5 days)"
+        "msg": "620 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "43 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): C++ DEVELOPER"
+        "msg": "skipped (title): Senior Software Engineer – Mobile Development (Android)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Junior Native App Developer (m/w/d) 55.000€"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer, iOS"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site): Mobile Engineer"
+        "msg": "skipped (title): Sr. IOS Mobile Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Android Developer"
+        "msg": "skipped (10+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
+        "msg": "skipped (title): Sr. iOS Engineer - Only w2 (NO H1B & OPT)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer – Kotlin Multiplatform & AI"
+        "msg": "skipped (title): Senior Flutter"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Platform Engineer Contractor"
+        "msg": "skipped (title): Senior Android Developer (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Poland (m/f/d)"
+        "msg": "skipped (title): Senior Android Developer (m/f/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Poland (m/f/d)"
+        "msg": "skipped (title): Senior Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): Software Engineer, Android, Level 5"
+        "msg": "skipped (title): Senior iOS Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Android Application Developer IRC304218"
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
+        "msg": "skipped (title): Développeur·euse full-stack Senior (+ 7ans) , 110k +"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (6+ years required): AI Customer Engineer, Startups, Google Cloud"
+        "msg": "skipped (title): DÉVELOPPEUR / ANALYSTE-PROGRAMMEUR SHAREPOINT SENIOR"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (8+ years required): Forward Deployed Engineer, Generative AI, Google Cloud"
+        "msg": "skipped (3+ years required): Specialist – IT Apps Dev"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Full Stack Developer"
+        "msg": "skipped (title): Software Architect"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Fullstack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Forward Deployed Engineer Principal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Forward Deployed Engineer Principal"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior .NET Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Microsoft Dynamics 365 & Power Platform Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Technical Lead"
       },
       {
         "step": "verify",
-        "msg": "10 of 25 new LinkedIn jobs added"
+        "msg": "2 of 23 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -305,59 +252,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4"
+        "msg": "skipped (training/consulting (not a delivered app)): Consultant - SharePoint & Full-Stack Development (React / .NET)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Software Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Junior Game Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Full Stack Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Java Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Acurity"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Engineer - Creative App"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer (Talent Pool)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer (Backbase)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): MOBILE DEVELOPER - Rif.N28MDT"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Mobile Application Developer (Android/iOS)"
-      },
-      {
-        "step": "filter",
-        "msg": "10 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 23: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
