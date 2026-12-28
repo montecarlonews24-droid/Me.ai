@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T17:26:44.301Z",
+  "generatedAt": "2026-12-28T17:59:38.300Z",
   "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -157,7 +157,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (246 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 187 skipped: not app/AI work, 20 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (230 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 228 skipped: not app/AI work, 19 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -173,7 +173,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160491ch 30 links; HTTP 200 139268ch 22 links; HTTP 200 161404ch 28 links; )"
+        "msg": "phone relay last read less than an hour ago: 63 projects on the lists, 0 sent (HTTP 200 160489ch 30 links; HTTP 200 139268ch 22 links; HTTP 200 161398ch 28 links; )"
       },
       {
         "step": "mostaql",
@@ -185,15 +185,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 18 (start 15, push 3), longest gap 59 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 08:53*startz 09:23*pushz 09:33*start 10:03*startz 10:32*startz 11:22*start 11:42*startz 12:21*pushz 12:31*startz 13:21*startz 14:13*startz 15:03*startz 15:53*startz 16:43*startz 17:26*startz 18:25*pushz 19:13*startz 20:07*startz"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66518ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 66426ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -213,79 +209,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "639 jobs from Gmail alerts (last 5 days)"
+        "msg": "632 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "40 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer (10343)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (TalenTown İnsan Kaynakları - İşe Alım Ajansı)): AI Platform Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (5+ years required): AI Solutions Engineer – Applied AI & Automation"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Azure GenAI & Agentic AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Junior LLM Application Engineer / Entry-Level Generative AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Agentic Ontology Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (closed): Full Stack Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (emagine)): Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Hiring: Freelance ISenior Mobile Application Developer (Kotlin Multiplatform & AI) / Scrum Master | 11 Months Contract | Brussels, Belgium"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (office days / must live nearby): Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Sr Android Developer (Kotlin + Agentic AI)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer, Android"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "9 of 25 new LinkedIn jobs added"
+        "msg": "1 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -293,43 +225,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Ingeniero/a de IA (LLM, RAG y agentes)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): AI Engineer - Gen AI & KI-Agenten"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Forward Deployed Engineer, Agentic Platform"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
