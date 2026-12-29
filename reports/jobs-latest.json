@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:27:09.889Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-29T05:26:17.165Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 3 open leads from the last 3 days."
@@ -97,7 +97,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -109,7 +109,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (173 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 212 skipped: not app/AI work, 30 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (235 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 167 skipped: not app/AI work, 27 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -125,7 +125,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 60 projects on the lists, 0 sent (HTTP 200 160068ch 29 links; HTTP 200 127936ch 19 links; HTTP 200 162227ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 60 projects on the lists, 0 sent (HTTP 200 159834ch 29 links; HTTP 200 127936ch 19 links; HTTP 200 162224ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -137,15 +137,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 29 (push 14, start 14, open 1), longest gap 158 min, last less than an hour ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 29 (push 13, start 15, open 1), longest gap 158 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 21:46*start 21:47*push 21:49*start 21:56*push 21:58*start 22:07*push 22:09*start 22:16*push 22:18*start 22:26*push 22:28*start 22:36*push 22:38*start 22:46*push 22:48*start 22:56*push 22:58*start 23:06*push 23:08*start 23:14*open 23:35*push 01:33*start 03:34*start 06:12*pushz"
+        "msg": "times (Amman): 21:56*push 21:58*start 22:07*push 22:09*start 22:16*push 22:18*start 22:26*push 22:28*start 22:36*push 22:38*start 22:46*push 22:48*start 22:56*push 22:58*start 23:06*push 23:08*start 23:14*open 23:35*push 01:33*start 03:34*start 06:12*pushz 06:42*start 07:11*start 08:01*start"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -165,75 +165,79 @@
       },
       {
         "step": "linkedin",
-        "msg": "595 jobs from Gmail alerts (last 5 days)"
+        "msg": "591 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "49 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
+        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer II - Financial Crimes"
+        "msg": "skipped (recruitment agency (SoTalent)): Artificial Intelligence Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Developer - APIs and Data Services"
+        "msg": "skipped (US-based full-time (needs US residence)): Agentic Ontology Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Developer - APIs and Data Services"
+        "msg": "skipped (on-site/hybrid): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Software Engineer - Android Lead"
+        "msg": "skipped (8+ years required): Java Full Stack Developer_"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Entwickler (m/w/d)"
+        "msg": "skipped (on-site): Full Stack Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer - Wealth & Issuing"
+        "msg": "skipped (title): Senior Agentic AI Engineer — Healthcare AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Applikationsutvecklare"
+        "msg": "skipped (title): Senior Forward Deployed Engineer, Frontier GenAI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Mid/Senior Java Developer"
+        "msg": "skipped (title): Principal AI/ML Engineer – Market Access"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Java Engineers"
+        "msg": "skipped (title): Principal AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Engineer (EST)"
+        "msg": "skipped (7+ years required): Software Engineer - AI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineering - Device Data Capture"
+        "msg": "skipped (title): Senior Lead - AI Engineer - LLM's and Agents"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer - Halifax"
+        "msg": "skipped (title): Senior Lead - AI Engineer - LLM's and Agents"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer - Backend"
+        "msg": "skipped (title): (Senior) AI Engineer GenAI (m/w/d)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer — Agentic Coding"
+        "msg": "skipped (title): Senior Python Developer | GenAI & RAG | 100% Remoto"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior MLOps Engineer"
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Systems Engineer"
       },
       {
         "step": "verify",
-        "msg": "7 of 22 new LinkedIn jobs added"
+        "msg": "6 of 22 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -241,27 +245,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Integration Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer (Mobile Application)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Integration Engineer"
+        "msg": "skipped (not an app or AI agent project): Integration Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Spécialiste en développement Java, Spring et Angular"
+        "msg": "skipped (not an app or AI agent project): Generative AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Yazılım Mühendisi (Krediler)"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollador de Android"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Data Scientist"
       },
       {
         "step": "filter",
@@ -269,15 +273,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
