@@ -1,358 +1,348 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T19:30:30.511Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T01:30:18.873Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار بعناية بناءً على التغيرات العالمية الحديثة لعالم التطبيقات باللغة الإنجليزية والموجهة للأسواق العالمية، وتم اختيار الأفكار التي يمكن لمبرمج مستقل تنفيذها خلال 1 إلى 3 أسابيع.",
+  "summary": "اليوم ركزنا على ابتكار تطبيقات أندرويد عالمية باللغة الإنجليزية لمؤسس مستقل واحد، تستغل تقنيات الذكاء الاصطناعي المحلي وقوانين حق الإصلاح وحماية العائلات، مع استبعاد التطبيقات الإقليمية أو ذات المنافسة المشبعة.",
   "trends": [
-    "ارتفاع أسعار الاشتراكات الرقمية دفع المستهلكين للبحث عن بدائل اقتصادية وإعادة تدوير الأجهزة.",
-    "انتشار ميزات الذكاء الاصطناعي التوليدي المحمولة على الأجهزة المحلية بدون إنترنت.",
-    "تفعيل قوانين حق الإصلاح الأوروبية وتوافر قطع الغيار للأجهزة الإلكترونية."
+    "انتشار ميزات الذكاء الاصطناعي التوليدي المحلي (On-Device AI) على الهواتف المتوسطة.",
+    "تفعيل ميزات الطوارئ عبر الأقمار الصناعية بشكل مجاني لرسائل النص الأساسية.",
+    "تطبيق تشريعات 'حق الإصلاح' الجديدة في أوروبا والعالم لتسهيل صيانة الأجهزة.",
+    "انتشار عمليات الاحتيال الصوتي بالذكاء الاصطناعي مما دفع العائلات لابتكار طرق تحقق."
   ],
   "world": {
     "signals": [
       {
-        "area": "المال والأعمال",
-        "change": "ارتفاع رسوم الاشتراكات الرقمية وخدمات البث المباشر وتطبيقات الذكاء الاصطناعي بنسبة تتراوح بين 10% إلى 15%",
-        "who": "المستهلكون والأسر التي تعتمد على الترفيه الرقمي وأدوات الإنتاجية الشهرية",
-        "evidence": "تقارير الأسواق المالية لشتاء 2026 وإعلانات شركات التكنولوجيا الكبرى عن تعديل خطط الأسعار"
-      },
-      {
-        "area": "المال والأعمال",
-        "change": "نمو منصات التجارة الاجتماعية وإعادة بيع السلع المستعملة عبر الهواتف الذكية مع فرض ضرائب جديدة على المتاجر الأفراد",
-        "who": "البائعون المستقلون والمستهلكون الباحثون عن توفير النفقات",
-        "evidence": "تحديثات تشريعات التجارة الإلكترونية والضرائب المعمول بها مع بداية عام 2026"
+        "area": "التكنولوجيا",
+        "change": "انتشار ميزات الذكاء الاصطناعي التوليدي المحلي (On-Device AI) على الهواتف المتوسطة، مما يتيح ترجمة فورية ولخصات دون الحاجة للاتترنت.",
+        "who": "مستخدمو الهواتف الذكية الذين يحتاجون لخصوصية أعلى وسرعة في إنجاز المهام.",
+        "evidence": "إعلانات شركات الهواتف الذكية الرائدة لتحديثات نظام أندرويد في أواخر 2026."
       },
       {
         "area": "التكنولوجيا",
-        "change": "انتشار ميزات الذكاء الاصطناعي التوليدي المحمولة حصرياً على الأجهزة المحلية دون اتصال بالإنترنت",
-        "who": "مستخدمو الهواتف الذكية الحديثة من الفئة المتوسطة والعليا",
-        "evidence": "إطلاقات معالجات الهواتف الجديدة وأنظمة تشغيل أندرويد لعام 2026"
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "تفعيل خدمات الرسائل عبر الأقمار الصناعية مباشرة للمستهلكين في الهواتف الذكية القياسية دون الحاجة لأجهزة خاصة",
-        "who": "المسافرون وسكان المناطق النائية ومحبو رحلات التخييم",
-        "evidence": "توسع شراكات شركات الاتصالات الكبرى مع شبكات الأقمار الصناعية في أواخر 2025 وبداية 2026"
+        "change": "تفعيل ميزات الطوارئ عبر الأقمار الصناعية (Satellite Messaging) بشكل مجاني لرسائل النص الأساسية في المزيد من طرز الهواتف.",
+        "who": "المسافرون ومحبو التخييم وسكان المناطق النائية دون تغطية شبكة.",
+        "evidence": "توسع خدمات شرائح الاتصال وأنظمة التشغيل لدعم الاتصال المباشر بالأقمار الصناعية."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تطبيق معايير قانونية جديدة للاتحاد الأوروبي تخص حق إصلاح الأجهزة الإلكترونية وتوافر قطع الغيار لمدة أطول",
-        "who": "المستهلكون وشركات تصنيع الهواتف والأجهزة المنزلية",
-        "evidence": "تشريعات الحق في الإصلاح الأوروبية التي دخلت حيز التنفيذ الكامل"
+        "change": "تطبيق توجيهات الاتحاد الأوروبي الجديدة بشأن إجبار الشركات على توفير حق إصلاح الأجهزة الإلكترونية بسهولة وبأسعار معقولة.",
+        "who": "المستهلكون في أوروبا والشركات المصنعة للأجهزة.",
+        "evidence": "قوانين الحق في الإصلاح (Right to Repair) المحدثة والتي دخلت حيز التنفيذ مؤخراً."
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تشديد قوانين حماية البيانات الشخصية والخصوصية المتعلقة بملفات تعريف الارتباط وتتبع الإعلانات على المنصات الرقمية",
-        "who": "مستخدومو الإنترنت والشركات المعلنة وصناع المحتوى",
-        "evidence": "تحديث اللائحة العامة لحماية البيانات (GDPR) وقوانين الخصوصية الأمريكية الجديدة"
+        "change": "فرض قيود صارمة على استخدام الهواتف المحمولة داخل المدارس في عدة ولايات أمريكية ودول أوروبية لحماية تركيز الطلاب.",
+        "who": "الطلاب، أولياء الأمور، والمعلمون.",
+        "evidence": "سياسات حظر الهواتف الجديدة في المدارس مع بداية العام الدراسي 2026-2027."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "ازدياد الإقبال على دورات التدريب المهني السريعة لاكتساب مهارات التعامل مع أدوات الأتمتة والذكاء الاصطناعي في العمل",
-        "who": "الموظفون والعاملون المستقلون الباحثون عن تحسين الدخل",
-        "evidence": "نمو منصات التعليم المهني الرقمي وإحصاءات التسجيل في كورسات المهارات التقنية لعام 2026"
+        "change": "نمو منصات صناعة المحتوى المصغرة التي تعتمد على التفاعل المباشر والتعلّم الجماعي عبر البث الحجي المخصص للألعاب والمهارات اليدوية.",
+        "who": "صناع المحتوى المبتدئون والمهتمون بتعلم مهارات سريعة.",
+        "evidence": "إحصائيات نمو تفاعل المستخدمين على منصات البث الرقمي والتعليم المصغر."
       },
       {
-        "area": "التعلم والهوايات",
-        "change": "تحول واسع في صناعة المحتوى نحو البث الصوتي المرئي (فيديو بودكاست) والقصص التفاعلية القصيرة",
-        "who": "صناع المحتوى والمستهلكون للمنصات الترفيهية",
-        "evidence": "إحصاءات منصات الوسائط الرقمية واستبيانات تفضيلات الجمهور لشتاء 2026"
-      },
-      {
-        "area": "الأمان والمنزل",
-        "change": "انتشار أساليب احتيال مالية جديدة تعتمد على استنساخ أصوات الأقارب بالذكاء الاصطناعي لطلب أموال طارئة",
-        "who": "العائلات وكبار السن والمستخدمون غير المحترفين تقنياً",
-        "evidence": "تحذيرات وكالات الأمن السيبراني وحماية المستهلك الدولية في الشهور الأخيرة"
+        "area": "المان والمنزل",
+        "change": "انتشار تقنيات الاحتيال الصوتي المعتمدة على استنساخ أصوات الأقارب بالذكاء الاصطناعي، مما دفع العائلات لابتكار كلمات مرور سرية.",
+        "who": "العائلات وكبار السن المستهدفين بالاتصالات الاحتيالية.",
+        "evidence": "تحذيرات وكالات حماية المستهلك الدولية من عمليات الاحتيال الصوتي."
       },
       {
         "area": "الأمان والمنزل",
-        "change": "ارتفاع تكاليف صيانة المنازل والطاقة دفع الملاك نحو حلول المنازل الذكية الموفرة للاستهلاك",
-        "who": "أصحاب المنازل والمستأجرون",
-        "evidence": "تقارير أسواق العقارات والطاقة المنزلية مع دخول فصل الشتاء 2026"
+        "change": "ارتفاع تكاليف التأمين المنزلي بسبب زيادة الظواهر المناخية المتطرفة، مما أجبر أصحاب المنازل على تغيير بوليصات التأمين.",
+        "who": "أصحاب المنازل والعقارات السكنية.",
+        "evidence": "تقارير قطاع التأمين العالمي حول ارتفاع أسعار الأقساط في 2026."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "انتشار تطبيقات تتبع النوم المتقدمة القائمة على المؤشرات الحيوية المستمرة عبر الساعات الذكية",
-        "who": "الباحثون عن تحسين جودة الحياة والصحة العامة",
-        "evidence": "تحديثات البرمجيات الصحية في الأجهزة القابلة للارتداء لعام 2026"
+        "change": "انتشار ظاهرة 'التخلص الرقمي من السموم' (Digital Detox) وظهور مقاهي ومساحات عمل خالية تماماً من الشاشات.",
+        "who": "الموظفون والشباب الباحثون عن تقليل التوتر الناتج عن كثرة الإشعارات.",
+        "evidence": "زيادة الإقبال على الفنادق والفعاليات التي تمنع استخدام الهواتف."
       },
       {
         "area": "الجسم والحياة اليومية",
-        "change": "تغيير في أنماط التنقل اليومي مع زيادة الاعتماد على وسائل النقل المشترك المصغرة وتطبيقات التنقل الذكي",
-        "who": "الموظفون والطلاب في المدن الكبرى",
-        "evidence": "خطط النقل الحضري والمدن الذكية للعام الحالي"
+        "change": "تزايد اعتماد العائلات على تطبيقات تنظيم الوجبات المنزلية المدعومة بالذكاء الاصطناعي لتقليل هدر الطعام وتوفير الميزانية.",
+        "who": "الآباء والأمهات والمسؤولون عن إعداد الطعام في المنازل.",
+        "evidence": "نمو تحميل تطبيقات إدارة المطبخ والتسوق الذكي."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "تحول الشركات نحو نماذج العمل الهجين الصارم (Hybrid Work) مع اشتراط الحضور لأيام محددة، مما غير أنماط التنقل الصباحي.",
+        "who": "الموظفون عن بعد والشركات العقارية التجارية.",
+        "evidence": "جداول العمل الجديدة لشركات كبرى ودراسات سوق العمل."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "نمو سوق إعادة بيع الأجهزة والملابس المستعملة (Recommerce) بشكل قياسي لمواجهة تضخم الأسعار.",
+        "who": "المستهلكون الباحثون عن توفير المال والمهتمون بالاستدامة.",
+        "evidence": "أرقام نمو منصات البيع الثانوى وإعادة التدوير الاستهلاكي."
       },
       {
         "area": "الفضاء والشمس",
-        "change": "زيادة النشاط الشمسي وتأثيره المحتمل على موجات الاتصالات اللاسلكية وأنظمة تحديد المواقع (GPS)",
-        "who": "شركات الاتصالات ومستخدمو الملاحة الرقمية",
-        "evidence": "مراصد الطقس الفضائي وتقارير النشاط الشمسي لدورة الشمس الحالية"
-      },
-      {
-        "area": "المناخ والبيئة",
-        "change": "فرض رسوم جديدة على المنتجات ذات البصمة الكربونية العالية في بعض الأسواق الاستهلاكية",
-        "who": "المتسوقون وقطاع التجزئة",
-        "evidence": "قرارات بيئية جديدة دخلت حيز التنفيذ في مطلع عام 2026 لتقليل الانبعاثات"
+        "change": "تأثير العواصف الشمسية الدورية على دقة أنظمة الملاحة GPS الأرضية وتطبيقات التوصيل.",
+        "who": "سائقي تطبيقات التوصيل والمزارعين الذين يعتمدون على الزراعة الدقيقة.",
+        "evidence": "مراصد الفضاء ومتابعي الطقس الفضائي."
       }
     ],
     "links": [
-      "ارتفاع رسوم الاشتراكات الرقمية والخدمات (المال والأعمال) أدى إلى لجوء المستهلكين إلى منصات إعادة بيع الأجهزة المستفيدة من قوانين حق الإصلاح الجديدة (القوانين والمجتمع).",
-      "انتشار أساليب الاحتيال الصوتي بالذكاء الاصطناعي (الأمان والمنزل) فرض على المستخدمين توخي الحذر والاعتماد على ميزات الأمان المتقدمة في الهواتف الذكية الجديدة (التكنولوجيا).",
-      "نمو ثقافة العمل عن بعد والأتمتة زاد من شعور العزلة، مما دفع الناس نحو اهتمامات جديدة مثل التعلم المجتمعي والهوايات المنزلية الذكية (التعلم والهوايات).",
-      "تغير أسعار الطاقة المنزلية (الأمان والمنزل) دفع المستهلكين لتعديل عاداتهم اليومية واستهلاكهم للطاقة بناءً على تنبيهات الأجهزة الذكية القابلة للارتداء (الجسم والحياة اليومية)."
+      "قوانين تقييد الهواتف في المدارس (قواعد) أدت إلى بحث أولياء الأمور عن أجهزة تتبع بسيطة غير ذكية للأطفال (تكنولوجيا).",
+      "ارتفاع تكاليف المعيشة وتضخم الأسعار (مال وعمل) دفع الناس نحو سوق إعادة بيع الأجهزة المستعملة وتدريب أنفسهم على إصلاحها بأنفسهم (تعلم وهوايات).",
+      "انتشار الذكاء الاصطناعي الصوتي الاحتيالي (أمان) أجبر العائلات على وضع قوانين منزلية جديدة للتواصل والتحقق من الهوية (حياة يومية).",
+      "نمو العمل الهجين (مال وعمل) غيّر أنماط حياة الناس اليومية وأوقات تنقلهم وزاد من الحاجة لتطبيقات إدارة الوقت العائلي (حياة يومية)."
     ]
   },
   "ideas": [
     {
-      "name": "ThriftPart Finder",
-      "signal": "تطبيق معايير قانونية جديدة للاتحاد الأوروبي تخص حق إصلاح الأجهزة الإلكترونية وتوافر قطع الغيار لمدة أطول",
-      "pitch": "أداة ذكية تطابق أرقام قطع الأجهزة التالفة مع المكونات المتوافقة ومصادر إعادة التدوير المتاحة محلياً بناءً على قوانين الإصلاح الجديدة.",
-      "problem": "صعوبة العثور على قطع الغيار المتوافقة بدقة للأجهزة الإلكترونية المنزلية رغم القوانين الجديدة الداعمة للإصلاح.",
-      "audience": "المستهلكون الباحثون عن توفير نفقات صيانة الأجهزة وإطالة عمرها",
-      "whyNow": "تزامنًا مع التطبيق الكامل لتشريعات الحق في الإصلاح وتوافر قطع الغيار.",
-      "novelty": "الربط الآلي بين أرقام الأجزاء التالفة ومخازن إعادة التدوير المحلية وفقاً للتشريعات.",
+      "name": "RepairPart Lens",
+      "signal": "تطبيق توجيهات الاتحاد الأوروبي بشأن حق الإصلاح وسعي المستهلكين لتخفيض التكاليف.",
+      "pitch": "تطبيق يستخدم كاميرا الهاتف والذكاء الاصطناعي المحلي للتعرف الفوري على القطع التالفة في الأجهزة المنزلية وتوجيه المستخدم بخطوات بسيطة لإصلاحها بنفسه.",
+      "problem": "ارتفاع تكاليف صيانة الأجهزة المنزلية والإلكترونية وعدم معرفة المستهلك العادي بطريقة استبدال القطع البسيطة المشمولة بقوانين حق الإصلاح.",
+      "audience": "المستهلكون الباحثون عن توفير المال والاستدامة عالمياً.",
+      "whyNow": "تزامن ذلك مع تطبيق تشريعات 'حق الإصلاح' الجديدة التي تجبر الشركات على تسهيل صيانة الأجهزة وتوفير قطع الغيار.",
+      "novelty": "التشخيص البصري الفوري بالذكاء الاصطناعي المحلي دون الحاجة لرفع صور الجهاز للسحابة أو تصفح أدلة معقدة.",
       "competition": "منخفضة",
       "competitors": [
-        "iFixit"
+        "iFixit",
+        "Planticus"
       ],
-      "edge": "التركيز على مواءمة قطع الغيار من مصادر إعادة التدوير المحلية بشكل مباشر.",
-      "monetization": "اشتراك شهري رمزي أو عمولة إحالة للمتاجر المحلية.",
+      "edge": "التركيز على الكاميرا والذكاء الاصطناعي المحلي لإعطاء خطوات إصلاح سريعة ومخصصة للقطعة التالفة فوراً.",
+      "monetization": "اشتراك شهري رمزي أو شراء لمرة واحدة لفتح الأدلة المتقدمة.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
       "score": 9,
-      "firstStep": "تصميم واجهة إدخال أرقام قطع الأجهزة وربطها بقاعدة بيانات محلية تجريبية."
+      "firstStep": "بناء واجهة الكاميرا وتدريب نموذج مصغر للتعرف على الأجزاء الشائعة."
     },
     {
-      "name": "EcoTax Smart",
-      "signal": "فرض رسوم جديدة على المنتجات ذات البصمة الكربونية العالية في بعض الأسواق الاستهلاكية",
-      "pitch": "ماسح باركود ذكي يقدر البصمة الكربونية للمنتجات الاستهلاكية والرسوم البيئية الإضافية المقررة عليها قبل الشراء.",
-      "problem": "غياب الشفافية للمستهلكين حول المنتجات التي تحمل رسوماً بيئية إضافية بناءً على بصمتها الكربونية.",
-      "audience": "المتسوقون الواعون بيئياً والباحثون عن تجنب التكاليف الخفية",
-      "whyNow": "بعد دخول القرارات البيئية الجديدة حيز التنفيذ في مطلع عام 2026.",
-      "novelty": "حساب الرسوم البيئية والتنبيه بها قبل إتمام عملية الشراء.",
+      "name": "KinCode Verify",
+      "signal": "انتشار عمليات الاحتيال الصوتي المعتمدة على استنساخ أصوات الأقارب بالذكاء الاصطناعي.",
+      "pitch": "أداة أمان محلية تعمل على مطابقة نبرات المكالمات الطارئة الواردة مع عبارات تحقق سرية مشفرة محلياً على جهاز المستخدم.",
+      "problem": "قلق العائلات المستمر من المكالمات الاحتيالية المعتمدة على استنساخ أصوات أفراد العائلة بالذكاء الاصطناعي لطلب أموال طارئة.",
+      "audience": "العائلات وكبار السن في الدول الغربية.",
+      "whyNow": "الارتفاع القياسي في تحذيرات وكالات حماية المستهلك الدولية من عمليات الاحتيال الصوتي.",
+      "novelty": "التحقق من هوية المتصل عبر نبرات الصوت وكلمات السر المشفرة محلياً دون الاعتماد على قواعد بيانات سحابية خارجية.",
       "competition": "منخفضة",
       "competitors": [
-        "Yuka",
-        "Good On You"
+        "Truecaller"
       ],
-      "edge": "التركيز الحصري على التكاليف المالية المرتبطة بالبصمة الكربونية والرسوم الجديدة.",
-      "monetization": "الإعلانات المدعومة أو النسخة المميزة لمتابعة التكاليف.",
+      "edge": "التركيز المطلق على الخصوصية والتحقق الصوتي المحلي للعائلات ضد الاحتيال بالذكاء الاصطناعي.",
+      "monetization": "نموذج مجاني أساسي مع ميزات أمان عائلية مدفوعة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 8.5,
+      "firstStep": "تصميم نظام التشفير المحلي لكلمات السر وتكامل استقبال المكالمات."
+    },
+    {
+      "name": "Detox Space Finder",
+      "signal": "انتشار ظاهرة 'التخلص الرقمي من السموم' وظهور مساحات عمل خالية تماماً من الشاشات.",
+      "pitch": "تطبيق يساعد الموظفين والأفراد على اكتشاف وحجز مقاهي ومساحات عمل محلية تفرض حظراً كاملاً على الشاشات لتقليل التوتر.",
+      "problem": "الإرهاق الرقمي وكثرة الإشعارات التي يعاني منها الموظفون عن بعد والباحثون عن بيئة هادئة بعيدة عن الهواتف.",
+      "audience": "الموظفون والشباب المهتمون بالصحة النفسية وتقليل التوتر.",
+      "whyNow": "النمو الملحوظ في إقبال المستخدمين على الفنادق والمقاهي التي تمنع استخدام الهواتف.",
+      "novelty": "دليل مخصص ومفلتر بالكامل للمקاهي والأماكن التي تمنع الشاشات وتدعم الانفصال الرقمي.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Maps",
+        "Forest"
+      ],
+      "edge": "قاعدة بيانات تركز حصرياً على الأماكن الخالية من الشاشات مع أدوات تقييم بيئة الهدوء.",
+      "monetization": "عمولة حجز رمزية أو إعلانات للمقاهي الصديقة للبيئة الرقمية.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
-      "score": 8.5,
-      "firstStep": "بناء ماسح الباركود وربطه بمحرك حساب تقديري للبصمة الكربونية."
-    },
-    {
-      "name": "SolarGPS Guard",
-      "signal": "زيادة النشاط الشمسي وتأثيره المحتمل على موجات الاتصالات اللاسلكية وأنظمة تحديد المواقع (GPS)",
-      "pitch": "مساعد ملاحة بديل ينبه المستخدمين باحتمال انقطاع إشارات تحديد المواقع ويوفر خرائط إرشادية محلية مسبقة التحميل.",
-      "problem": "اعتماد التطبيقات كليا على نظام GPS المعرض للاضطرابات الناتجة عن النشاط الشمسي المتزايد.",
-      "audience": "المسافرون والسائقون ومستخدمو الملاحة الرقمية المستمرة",
-      "whyNow": "استناداً إلى تقارير مراصد الطقس الفضائي ودورة النشاط الشمسي الحالية.",
-      "novelty": "التنبؤ المبكر باضطرابات الـ GPS وتوفير بدائل ملاحة محلية فورية.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Here WeGo",
-        "GPS Test"
-      ],
-      "edge": "الدمج بين تنبيهات الطقس الفضائي وتوفير الخرائط البديلة في تطبيق واحد.",
-      "monetization": "ميزات مدفوعة للخرائط المتقدمة والتنبيهات الفورية.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
       "score": 8,
-      "firstStep": "استيراد بيانات النشاط الشمسي ودمج نظام خرائط أوفلاين بسيط."
+      "firstStep": "إنشاء هيكل التطبيق وقائمة الأماكن التجريبية مع خريطة تفاعلية."
     },
     {
-      "name": "CommuteCycle Share",
-      "signal": "تغيير في أنماط التنقل اليومي مع زيادة الاعتماد على وسائل النقل المشترك المصغرة وتطبيقات التنقل الذكي",
-      "pitch": "تطبيق تنسيق محلي يربط المستخدمين المتجهين نفس الوجهات لاستخدام وسائل النقل المشترك المصغرة بفعالية وتوفير التكاليف.",
-      "problem": "ارتفاع تكاليف التنقل الفردي وزحام المدن دفع المستوصفين للبحث عن خيارات نقل مشترك ذكية.",
-      "audience": "الموظفون والطلاب في المدن الكبرى",
-      "whyNow": "مع تفعيل خطط النقل الحضري والمدن الذكية الجديدة لعام 2026.",
-      "novelty": "التركيز على وسائل النقل المشترك المصغرة بدلاً من السيارات الكبيرة.",
-      "competition": "منخفضة",
+      "name": "SatEmergency Lite",
+      "signal": "تفعيل ميزات الطوارئ عبر الأقمار الصناعية بشكل مجاني لرسائل النص الأساسية.",
+      "pitch": "أداة طوارئ خفيفة تختبر اتصال الأقمار الصناعية المباشر في الهاتف وتجهز رسائل استغاثة نصية جاهزة ومضغوطة للمناطق النائية.",
+      "problem": "صعوبة إرسال رسائل استغاثة واضحة عند التخييم أو السفر في مناطق بدون تغطية شبكة الاتصالات التقليدية.",
+      "audience": "المسافرون ومحبو التخييم وسكان المناطق النائية.",
+      "whyNow": "التوسع المجاني الأخير لخدمات الاتصال المباشر بالأقمار الصناعية في الهواتف الذكية.",
+      "novelty": "أداة خفيفة لضغط الرسائل واختبار الاتصال المباشر بالأقمار الصناعية دون الحاجة لعتاد خارجي معقد.",
+      "competition": "متوسطة",
       "competitors": [
-        "Waze Carpool",
-        "BlaBlaCar"
+        "Garmin Messenger",
+        "Apple Satellite SOS"
       ],
-      "edge": "التركيز على الرحلات القصيرة ووسائل النقل المصغرة.",
-      "monetization": "اشتراك رمزي أو إعلانات محلية.",
+      "edge": "تطبيق أندرويد مستقل يعمل كمساعد خفيف لتجهيز رسائل الطوارئ وضغطها لجميع الهواتف الداعمة للأقمار الصناعية.",
+      "monetization": "شراء لمرة واحدة للميزات المتقدمة وتصدير خرائط الطوارئ.",
       "buildDifficulty": "متوسط",
       "buildDays": 12,
       "score": 7.5,
-      "firstStep": "تطميم واجهة تحديد الوجهات المتطابقة للركاب المحليين."
+      "firstStep": "دراسة واجهات برمجة التطبيقات للاتصال بالأقمار الصناعية وتصميم قوالب الرسائل."
     },
     {
-      "name": "LocalPrompt Vault",
-      "signal": "انتشار ميزات الذكاء الاصطناعي التوليدي المحمولة حصرياً على الأجهزة المحلية دون اتصال بالإنترنت",
-      "pitch": "تطبيق أندرويد يخزن وينظم الأوامر والنصوص المخصصة للذكاء الاصطناعي المحلي على الجهاز مع حماية تامة للخصوصية وبدون أي تكلفة سحابية.",
-      "problem": "يواجه المستخدمون صعوبة في إدارة وحفظ الأوامر الفعالة التي يستخدمونها مع نماذج الذكاء الاصطناعي المحلية على هواتفهم الحديثة.",
-      "audience": "مستخدمو الهواتف الذكية الحديثة المهتمون بالذكاء الاصطناعي والإنتاجية الشخصية",
-      "whyNow": "مع توفر معالجات جديدة تدعم الذكاء الاصطناعي المحلي بالكامل في شتاء 2026.",
-      "novelty": "إدارة الأوامر محلياً بالكامل بدون إرسال أي بيانات للسحابة.",
-      "competition": "متوسطة",
+      "name": "Hybrid Route Rotator",
+      "signal": "تحول الشركات نحو نماذج العمل الهجين الصارم وتغيير أنماط التنقل الصباحي.",
+      "pitch": "تطبيق ينظم مواعيد التنقل الأسبوعية بناءً على جداول العمل الهجين لتقليل الازدحام واختيار أوقات السفر الأكثر كفاءة.",
+      "problem": "الارتباك المروري وتغير أوقات التنقل الصباحي بسبب فرض الشركات لأيام حضور محددة في المكتب.",
+      "audience": "الموظفون الذين يعملون بنظام العمل الهجين في المدن الكبرى.",
+      "whyNow": "إعلان الشركات الكبرى عن جداول عمل هجينة صارمة جديدة.",
+      "novelty": "ربط جدول العمل الهجين الذاتي بأفضل أوقات التنقل لتجنب ساعات الذروة المتغيرة.",
+      "competition": "منخفضة",
       "competitors": [
-        "PromptBox",
-        "Notion"
+        "Google Maps",
+        "Waze"
       ],
-      "edge": "التخزين المحلي الصارم والتكامل مع النماذج المحمولة على الهاتف.",
-      "monetization": "شراء لمرة واحدة لفتح الميزات المتقدمة.",
+      "edge": "مُخطط شخصي ذكي مخصص لأصحاب العمل الهجين لتنظيم أيام المكتب ورحلاتها أسبوعياً.",
+      "monetization": "اشتراك شهري اختياري للمزامنة المتقدمة والتنبيهات الذكية.",
       "buildDifficulty": "سهل",
-      "buildDays": 8,
-      "score": 7,
-      "firstStep": "بناء قاعدة بيانات محلية لتخزين النصوص والأوامر وتصنيفها."
+      "buildDays": 10,
+      "score": 7.5,
+      "firstStep": "بناء تقويم أسبوعي بسيط لإدخال أيام العمل المكتبي وتنبيهات الأوقات."
     }
   ],
   "rejected": [
     {
-      "name": "SkillShift Micro",
-      "reason": "السوق مشبع جداً بتطبيقات التعلم السريع ولينغوو ولا يوجد تمييز كافٍ."
+      "name": "MealWaste AI",
+      "reason": "مشبع جداً بوجود تطبيقات مطبخ ومكونات ثلاجة قوية وعالمية مثل SuperCook."
     },
     {
-      "name": "SleepPulse Sync",
-      "reason": "يعتمد بشكل مفرط على تكامل معقد مع الساعات الذكية ويتجاوز قدرات المطور الفرد في 3 أسابيع."
+      "name": "LocalPrompt Kids",
+      "reason": "فكرة قريبة من تطبيقات التعليم والمراقبة الأبوية الموجودة بكثافة في المتاجر."
     },
     {
-      "name": "AudioRecycle Swap",
-      "reason": "منصة إعلانات مبوبة تحتاج شبكة مستخدمين ضخمة لتنجح، وهي أصعب من أن تُبنى بمفردك."
+      "name": "Recom Swap Guide",
+      "reason": "يتطلب ربطاً معقدًا بمنصات البيع المحلية API ووكل دولة لها منصات مختلفة مما يصعب تنفيذه لمطور منفرد."
     },
     {
-      "name": "ConsentAudit Pro",
-      "reason": "موضوع فحص الأذونات تقني بحت وموجود بشكل مدمج في إعدادات أندرويد الحديثة."
+      "name": "Local Skill Stream",
+      "reason": "منصات البث القصيرة مثل تيك توك وإنستغرام تغطي هذا المجال بشكل واسع جداً."
     },
     {
-      "name": "VibeCast Studio",
-      "reason": "تطبيقات تحرير الفيديو والصوت مثل CapCut تغطي معظم احتياجات المبتدئين بقوة."
+      "name": "OnDevice Local Fact",
+      "reason": "تطبيقات التلخيص والذكاء الاصطناعي المحلي تبنيها شركات الهواتف مباشرة داخل النظام (مثل Google و Apple)."
     }
   ],
   "en": {
-    "summary": "The ideas were carefully evaluated based on recent global changes in the English app landscape, targeting global markets, and selecting ideas that a solo developer can implement within 1 to 3 weeks.",
+    "summary": "Today we focused on creating global English Android apps for a single solo founder, leveraging local AI technologies, right-to-repair laws, and family protection, while excluding regional apps or those with saturated competition.",
     "trends": [
-      "Rising digital subscription prices have driven consumers to look for budget-friendly alternatives and device recycling.",
-      "The proliferation of local on-device generative AI features that run offline.",
-      "The enactment of European right-to-repair laws and the availability of spare parts for electronic devices."
+      "The spread of on-device generative AI features on mid-range phones.",
+      "The free activation of satellite emergency features for basic text messages.",
+      "The implementation of new right-to-repair legislation in Europe and globally to facilitate device repair.",
+      "The spread of AI voice scams, prompting families to invent verification methods."
     ],
     "ideas": [
       {
-        "name": "ThriftPart Finder",
-        "signal": "Application of new EU legal standards regarding the right to repair electronic devices and the longer availability of spare parts.",
-        "pitch": "A smart tool that matches broken device part numbers with compatible components and locally available recycling sources based on the new repair laws.",
-        "problem": "The difficulty of accurately finding compatible spare parts for home electronic appliances despite the new repair-supportive laws.",
-        "audience": "Consumers looking to save on appliance maintenance costs and extend their lifespan.",
-        "whyNow": "Coinciding with the full implementation of right-to-repair legislation and the availability of spare parts.",
-        "novelty": "Automated linking between broken part numbers and local recycling warehouses according to legislation.",
+        "name": "RepairPart Lens",
+        "signal": "The implementation of European Union directives regarding the right to repair and consumer efforts to reduce costs.",
+        "pitch": "An app that uses the phone camera and on-device AI to instantly recognize damaged parts in home appliances and guide the user with simple steps to repair them themselves.",
+        "problem": "High costs of home appliance and electronics repair and the average consumer's lack of knowledge on how to replace simple parts covered by right-to-repair laws.",
+        "audience": "Consumers looking to save money and promote global sustainability.",
+        "whyNow": "Coinciding with the implementation of new right-to-repair legislation that forces companies to make device repair easier and provide spare parts.",
+        "novelty": "Instant visual diagnosis using on-device AI without the need to upload device images to the cloud or browse complex manuals.",
         "competition": "Low",
         "competitors": [
-          "iFixit"
+          "iFixit",
+          "Planticus"
         ],
-        "edge": "Focusing on directly matching spare parts from local recycling sources.",
-        "monetization": "A nominal monthly subscription or referral commission for local stores.",
+        "edge": "Focusing on the camera and on-device AI to provide quick repair steps customized for the damaged part instantly.",
+        "monetization": "A nominal monthly subscription or a one-time purchase to unlock advanced guides.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
         "score": 9,
-        "firstStep": "Design an interface for entering device part numbers and link it to a test local database."
+        "firstStep": "Build the camera interface and train a micro-model to recognize common parts."
       },
       {
-        "name": "EcoTax Smart",
-        "signal": "Imposition of new fees on products with a high carbon footprint in certain consumer markets.",
-        "pitch": "A smart barcode scanner that estimates the carbon footprint of consumer products and the additional environmental fees imposed on them before purchase.",
-        "problem": "A lack of transparency for consumers regarding products that carry extra environmental fees based on their carbon footprint.",
-        "audience": "Eco-conscious shoppers looking to avoid hidden costs.",
-        "whyNow": "Following the entry into force of new environmental decisions at the beginning of 2026.",
-        "novelty": "Calculating environmental fees and alerting about them before completing the purchase.",
+        "name": "KinCode Verify",
+        "signal": "The spread of voice scam operations relying on AI voice cloning of relatives.",
+        "pitch": "A local security tool that matches incoming emergency call tones with locally encrypted secret verification phrases on the user's device.",
+        "problem": "Continuous family anxiety about scam calls relying on AI-cloned voices of family members requesting emergency money.",
+        "audience": "Families and seniors in Western countries.",
+        "whyNow": "The record rise in warnings from international consumer protection agencies regarding voice scams.",
+        "novelty": "Verifying caller identity through voice tones and locally encrypted passwords without relying on external cloud databases.",
         "competition": "Low",
         "competitors": [
-          "Yuka",
-          "Good On You"
+          "Truecaller"
         ],
-        "edge": "Exclusive focus on financial costs associated with the carbon footprint and new fees.",
-        "monetization": "Ad-supported or a premium version for tracking costs.",
+        "edge": "Absolute focus on privacy and local voice verification for families against AI scams.",
+        "monetization": "A basic free model with paid family security features.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 8.5,
+        "firstStep": "Design the local password encryption system and call reception integration."
+      },
+      {
+        "name": "Detox Space Finder",
+        "signal": "The spread of the digital detox phenomenon and the emergence of completely screen-free workspaces.",
+        "pitch": "An app that helps employees and individuals discover and book local cafes and workspaces that enforce a complete screen ban to reduce stress.",
+        "problem": "Digital exhaustion and the multitude of notifications suffered by remote workers and those seeking a quiet environment away from phones.",
+        "audience": "Employees and youth interested in mental health and stress reduction.",
+        "whyNow": "The noticeable growth in user demand for hotels and cafes that ban phone use.",
+        "novelty": "A dedicated and fully filtered guide for cafes and places that ban screens and support digital disconnection.",
+        "competition": "Low",
+        "competitors": [
+          "Google Maps",
+          "Forest"
+        ],
+        "edge": "A database focusing exclusively on screen-free places with quiet environment rating tools.",
+        "monetization": "A nominal booking commission or ads for digital-eco-friendly cafes.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
-        "score": 8.5,
-        "firstStep": "Build the barcode scanner and connect it to a carbon footprint estimation calculation engine."
-      },
-      {
-        "name": "SolarGPS Guard",
-        "signal": "Increased solar activity and its potential impact on wireless communication waves and GPS systems.",
-        "pitch": "An alternative navigation assistant that alerts users to potential GPS signal outages and provides pre-downloaded local guide maps.",
-        "problem": "Apps relying entirely on the GPS system, which is vulnerable to disruptions caused by increasing solar activity.",
-        "audience": "Travelers, drivers, and users of continuous digital navigation.",
-        "whyNow": "Based on space weather observatory reports and the current solar activity cycle.",
-        "novelty": "Early prediction of GPS disruptions and immediate provision of local navigation alternatives.",
-        "competition": "Low",
-        "competitors": [
-          "Here WeGo",
-          "GPS Test"
-        ],
-        "edge": "Combining space weather alerts with alternative map provision in a single app.",
-        "monetization": "Paid features for advanced maps and instant alerts.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
         "score": 8,
-        "firstStep": "Import solar activity data and integrate a simple offline map system."
+        "firstStep": "Create the app structure and a list of trial places with an interactive map."
       },
       {
-        "name": "CommuteCycle Share",
-        "signal": "A shift in daily commuting patterns with an increase in reliance on micro-shared mobility and smart transit apps.",
-        "pitch": "A local coordination app that connects users heading to the same destinations to use micro-shared transit effectively and save costs.",
-        "problem": "High individual transport costs and city traffic have driven commuters to look for smart shared transport options.",
-        "audience": "Employees and students in major cities.",
-        "whyNow": "With the activation of new urban transport and smart city plans for 2026.",
-        "novelty": "Focusing on micro-shared transport instead of large cars.",
-        "competition": "Low",
+        "name": "SatEmergency Lite",
+        "signal": "The free activation of satellite emergency features for basic text messages.",
+        "pitch": "A lightweight emergency tool that tests direct satellite connection on the phone and prepares ready, compressed text distress messages for remote areas.",
+        "problem": "The difficulty of sending clear distress messages when camping or traveling in areas without traditional network coverage.",
+        "audience": "Travelers, camping enthusiasts, and residents of remote areas.",
+        "whyNow": "The recent free expansion of direct satellite communication services in smartphones.",
+        "novelty": "A lightweight tool to compress messages and test direct satellite connection without the need for complex external hardware.",
+        "competition": "Medium",
         "competitors": [
-          "Waze Carpool",
-          "BlaBlaCar"
+          "Garmin Messenger",
+          "Apple Satellite SOS"
         ],
-        "edge": "Focusing on short trips and micro-transport means.",
-        "monetization": "A nominal subscription or local ads.",
+        "edge": "A standalone Android app that works as a lightweight assistant to prepare and compress emergency messages for all satellite-supported phones.",
+        "monetization": "A one-time purchase for advanced features and exporting emergency maps.",
         "buildDifficulty": "Medium",
         "buildDays": 12,
         "score": 7.5,
-        "firstStep": "Design an interface for matching identical destinations for local passengers."
+        "firstStep": "Study satellite communication APIs and design message templates."
       },
       {
-        "name": "LocalPrompt Vault",
-        "signal": "The spread of generative AI features hosted exclusively on local devices without an internet connection.",
-        "pitch": "An Android app that stores and organizes prompts and custom texts for local on-device AI with complete privacy protection and no cloud costs.",
-        "problem": "Users face difficulty managing and saving effective prompts they use with local AI models on their modern phones.",
-        "audience": "Modern smartphone users interested in AI and personal productivity.",
-        "whyNow": "With the availability of new processors that fully support local AI in the winter of 2026.",
-        "novelty": "Fully local prompt management without sending any data to the cloud.",
-        "competition": "Medium",
+        "name": "Hybrid Route Rotator",
+        "signal": "The shift of companies toward strict hybrid work models and changing morning commute patterns.",
+        "pitch": "An app that organizes weekly commute schedules based on hybrid work schedules to reduce congestion and choose the most efficient travel times.",
+        "problem": "Traffic confusion and changing morning commute times due to companies enforcing specific office attendance days.",
+        "audience": "Employees working under a hybrid work system in major cities.",
+        "whyNow": "Major companies announcing new strict hybrid work schedules.",
+        "novelty": "Linking the self-managed hybrid work schedule with the best travel times to avoid changing rush hours.",
+        "competition": "Low",
         "competitors": [
-          "PromptBox",
-          "Notion"
+          "Google Maps",
+          "Waze"
         ],
-        "edge": "Strict local storage and integration with phone-hosted models.",
-        "monetization": "A one-time purchase to unlock advanced features.",
+        "edge": "A smart personal planner dedicated to hybrid workers to organize office days and their weekly trips.",
+        "monetization": "An optional monthly subscription for advanced sync and smart alerts.",
         "buildDifficulty": "Easy",
-        "buildDays": 8,
-        "score": 7,
-        "firstStep": "Build a local database to store texts and prompts and categorize them."
+        "buildDays": 10,
+        "score": 7.5,
+        "firstStep": "Build a simple weekly calendar to input office work days and time alerts."
       }
     ],
     "rejected": [
       {
-        "name": "SkillShift Micro",
-        "reason": "The market is heavily saturated with quick learning apps and Duolingo, and there is not enough differentiation."
+        "name": "MealWaste AI",
+        "reason": "Very saturated with the existence of kitchen apps and strong global fridge ingredient apps like SuperCook."
       },
       {
-        "name": "SleepPulse Sync",
-        "reason": "It relies too heavily on complex integration with smartwatches, exceeding a solo developer's capabilities in 3 weeks."
+        "name": "LocalPrompt Kids",
+        "reason": "An idea close to educational and parental control apps that exist heavily in the stores."
       },
       {
-        "name": "AudioRecycle Swap",
-        "reason": "A classified ads platform requires a massive user network to succeed, which is too hard to build alone."
+        "name": "Recom Swap Guide",
+        "reason": "Requires complex integration with local sales platform APIs, and every country has different platforms, making it difficult for a solo developer to implement."
       },
       {
-        "name": "ConsentAudit Pro",
-        "reason": "The topic of permission auditing is purely technical and already built natively into modern Android settings."
+        "name": "Local Skill Stream",
+        "reason": "Short-form streaming platforms like TikTok and Instagram cover this field very widely."
       },
       {
-        "name": "VibeCast Studio",
-        "reason": "Video and audio editing apps like CapCut strongly cover most beginner needs."
+        "name": "OnDevice Local Fact",
+        "reason": "Summarization and local AI apps are built directly into the system by phone companies (like Google and Apple)."
       }
     ]
   },
@@ -366,11 +356,11 @@
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: المال والأعمال, التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, الفضاء والشمس, المناخ والبيئة"
+        "msg": "12 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, المان والمنزل, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, الفضاء والشمس"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Vault, ThriftPart Finder, AudioRecycle Swap, ConsentAudit Pro, SkillShift Micro, VibeCast Studio, CommuteCycle Share, EcoTax Smart, SleepPulse Sync, SolarGPS Guard"
+        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Kids, RepairPart Lens, KinCode Verify, Detox Space Finder, MealWaste AI, Recom Swap Guide, Hybrid Route Rotator, SatEmergency Lite, Local Skill Stream, OnDevice Local Fact"
       },
       {
         "step": "compete",
