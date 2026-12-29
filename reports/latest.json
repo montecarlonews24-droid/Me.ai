@@ -1,352 +1,350 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:50:48.263Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T23:05:45.838Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار بعناية واختيار الأفضل الموجهة لسوق عالمي باللغة الإنجليزية، مع استبعاد التطبيقات الإقليمية أو المشبعة لتناسب إمكانيات مطور مستقل يعمل بالهاتف وبمساعدة الذكاء الاصطناعي.",
+  "summary": "تم اختيار وتقييم مجموعة من التطبيقات العالمية باللغة الإنجليزية بناءً على التغيرات العالمية الحديثة مثل تشريعات الخصوصية، الذكاء الاصطناعي على الأجهزة المحلية، ونماذج العمل الهجين، مع استبعاد التطبيقات الإقليمية والمشبعة.",
   "trends": [
-    "تفعيل ميزات الرسائل عبر الأقمار الصناعية في الهواتف الاقتصادية وتوسيع نطاق استخدامها للمسافرين.",
-    "انتشار نماذج الذكاء الاصطناعي المحلية على الهواتف دون الحاجة للاتصال بالإنترنت.",
-    "نمو ظاهرة المقاهي الخالية من الشاشات لمكافحة الشعور بالعزلة الرقمية."
+    "تفعيل ميزات الذكاء الاصطناعي التوليدي على الأجهزة المحلية (On-device AI) لمعالجة البيانات بخصوصية كاملة دون إنترنت.",
+    "تطبيق تشريعات تنظيم الأسواق الرقمية الجديدة التي تلزم بفتح المنصات وتسهيل نقل البيانات.",
+    "استمرار نماذج العمل الهجين وفرض سياسات العودة للمكاتب مما زاد من تعقيد التنقل وتكاليفه.",
+    "ارتفاع تكاليف المعيشة ودفع المستهلكين لإلغاء الاشتراكات الرقمية والبحث عن بدائل ذكية."
   ],
   "world": {
     "signals": [
       {
         "area": "التكنولوجيا",
-        "change": "انتشار ميزات الذكاء الاصطناعي التوليدي مباشرة على أجهزة الهواتف الذكية دون الحاجة للاتصال بالإنترنت بفضل معالجات العصبية الجديدة",
-        "who": "مستخدمو الهواتف الذكية الحديثة، حيث بات بإمكانهم ترجمة النصوص ومعالجة الصور فورياً وبشكل آمن",
-        "evidence": "إطلاقات أندرويد وشركات الأجهزة في أواخر 2026 لاعتماد نماذج محلية أصغر حجماً"
+        "change": "تفعيل ميزات الذكاء الاصطناعي التوليدي على الأجهزة المحلية (On-device AI) في الهواتف الذكية الجديدة لتنفيذ المهام دون اتصال بالإنترنت",
+        "who": "مستخدمو الهواتف الذكية، حيث تتحسن سرعة معالجة البيانات وتزداد خصوصية المستخدمين",
+        "evidence": "إعلانات شركات الهواتف الكبرى عن شرائح المعالجة الجديدة المدعومة بوحدات معالجة عصبية NPU متقدمة في أواخر 2026"
       },
       {
         "area": "التكنولوجيا",
-        "change": "تفعيل ميزات الرسائل عبر الأقمار الصناعية للطوارئ والرسائل النصية العادية في الهواتف الاقتصادية والمتوسطة",
-        "who": "المسافرون وهواة الرحلات في المناطق النائية دون تغطية شبكة المحمول",
-        "evidence": "تحديثات أنظمة التشغيل في نهاية 2026 لتوسيع نطاق دعم الاتصال المباشر بالأقمار"
+        "change": "الانتشار الواسع لخدمات المراسلة عبر الأقمار الصناعية مباشرة للهواتف الذكية العادية",
+        "who": "المسافرون وسكان المناطق النائية الذين بات بإمكانهم إرسال رسائل طوارئ بدون تغطية أبراج الاتصالات",
+        "evidence": "توسع شركات الاتصالات الكبرى في شراكاتها مع مزودي الأقمار الصناعية لتفعيل الخدمة تلقائياً في الأجهزة المحدثة"
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "تطبيق تشريعات جديدة للاتحاد الأوروبي تفرض على مصنعي الأجهزة تسهيل استبدال البطاريات من قبل المستخدمين أنفسهم",
-        "who": "المستهلكون ومصنعو الهواتف والأجهزة الذكية في السوق الأوروبية والعالمية",
-        "evidence": "لوائح قانون الحق في الإصلاح الأوروبية التي دخلت حيز التنفيذ مؤخراً"
+        "change": "تطبيق تشريعات أوروبية وعالمية جديدة تلزم شركات التقنية بفتح أنظمتها الأساسية وتسهيل نقل البيانات بين التطبيقات المختلفة",
+        "who": "المستهلكون والشركات التقنية الصغيرة التي بات بإمكانها منافسة المنصات الكبرى بمرونة أكبر",
+        "evidence": "دخول حزم تنظيم الأسواق الرقمية حيز التنفيذ الكامل في عدة دول كبرى مع بداية 2027"
       },
       {
         "area": "القوانين والمجتمع",
-        "change": "فرض قيود عمرية صارمة وإلزام منصات التواصل الاجتماعي بالتحقق من الهوية لحماية القاصرين",
-        "who": "الأهالي والأطفال والمراهقون المستخدمون لمنصات التواصل الاجتماعي",
-        "evidence": "القوانين الرقمية الجديدة في عدة ولايات أمريكية ودول أوروبية مع نهاية 2026"
-      },
-      {
-        "area": "المال والعمل",
-        "change": "ارتفاع تكاليف الاشتراكات الرقمية وتجميع الخدمات (البث والبرمجيات) في باقات موحدة أعلى سعراً",
-        "who": "الأفراد والعائلات الذين يديرون ميزانية شهرية للترفيه والبرمجيات",
-        "evidence": "إعلانات شركات البث الكبرى عن زيادة الأسعار وتعديل الهياكل السعرية في الشهور الأخيرة"
-      },
-      {
-        "area": "المال والعمل",
-        "change": "التحول نحو نماذج العمل الهجين المدعوم بأدوات تقييم أداء تعتمد على الذكاء الاصطناعي بدلاً من الحضور المكتبي التقليدي",
-        "who": "الموظفون عن بعد والشركات التي تبحث عن كفاءة أعلى في إدارة الوقت",
-        "evidence": "استطلاعات سوق العمل العالمية وممارسات الموارد البشرية السائدة في أواخر 2026"
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "نمو ظاهرة المقاهي الخالية من الشاشات والهواتف لتعزيز التواصل الاجتماعي المباشر ومكافحة الشعور بالوحدة",
-        "who": "سكان المدن الباحثون عن استراحة من التشتت الرقمي وتكوين علاقات حقيقية",
-        "evidence": "انتشار المبادرات المجتمعية والمقاهي المتخصصة في المدن الكبرى خلال موسم الشتاء"
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "تغير عادات النوم والاسترخاء مع تزايد استخدام مراتب وسائد ذكية تقيس معدلات التנفس وتصدر أصواتاً متكيفة",
-        "who": "الأشخاص الذين يعانون من اضطرابات النوم ويبحثون عن حلول تقنية منزلية",
-        "evidence": "إصدارات أجهزة تتبع الصحة المنزلية والملابس الذكية الموجهة للتحكم بجودة النوم"
+        "change": "تشديد قواعد حماية خصوصية الأطفال على منصات التواصل الاجتماعي ومنع خوارزميات الإدمان لمن دون سن معين",
+        "who": "الأهالي والمراهقون، حيث تتغير تجربة استخدام التطبيقات الافتراضية للقصّر",
+        "evidence": "إقرار قوانين جديدة في عدة ولايات أمريكية ودول أوروبية تدخل حيز التنفيذ تدريجياً"
       },
       {
         "area": "التعلم والهوايات",
-        "change": "الإقبال الواسع على دورات تدريبية قصيرة لصناعة المحتوى باستخدام أدوات توليد الفيديو بالذكاء الاصطناعي",
-        "who": "صناع المحتوى المبتدئون والأفراد الراغبون في بناء مصدر دخل جانبي",
-        "evidence": "نمو منصات التعليم المهني الرقمي والطلب على مهارات تعديل الوسائط بالذكاء الاصطناعي"
-      },
-      {
-        "area": "التعلم والهوايات",
-        "change": "عودة قوية لهوايات صناعة اليدوية المنزلية (الخياطة، الفخار، الزراعة الحضرية المصغرة) كوسيلة لتخفيف التوتر",
-        "who": "الشباب والعاملون بمجالات مكتبية بحثاً عن تفريغ طاقات الإبداع بعيداً عن الشاشات",
-        "evidence": "مبيعات أدوات الحرف اليدوية وورش العمل المجتمعية المسجلة في الفترات الأخيرة"
+        "change": "نمو منصات التعليم الذاتي القائمة على وكلاء الذكاء الاصطناعي المخصصين لتصميم مسارات تعلم مهارات رقمية وصناعة المحتوى",
+        "who": "صناع المحتوى والهواة الساعون لاكتساب مهارات المونتاج المتقدم وبرمجة التطبيقات المصغرة",
+        "evidence": "إقبال قياسي على الأدوات التعليمية التفاعلية الجديدة خلال مواسم التعلم الذاتي"
       },
       {
         "area": "الأمان والمنزل",
-        "change": "انتشار نوع جديد من الاحتيال المالي الصوتي باستخدام استنساخ أصوات الأقارب عبر الذكاء الاصطناعي لطلب أموال طارئة",
-        "who": "كبار السن والعائلات غير المنتبهين لتقنيات التزييف العميق للصوت",
-        "evidence": "تحذيرات وكالات الأمن السيبراني والمصارف في أواخر 2026 من المكالمات الاحتيالية"
+        "change": "انتشار أساليب احتيال صوتي ومرئي جديدة تعتمد على استنساخ أصوات الأقارب عبر الذكاء الاصطناعي",
+        "who": "العائلات وكبار السن، مما يستدعي وضع كلمات مرور سرية عائلية للتحقق من الاتصالات الطارئة",
+        "evidence": "تحذيرات رسمية متكررة من وكالات الأمن السيبراني بشأن عمليات النصب عبر انتحال الشخصيات بالذكاء الاصطناعي"
       },
       {
-        "area": "الأمان والمنزل",
-        "change": "ارتفاع أسعار كفاءة الطاقة المنزلية والتحول نحو أنظمة التدفئة الذكية لتقليل فواتير الشتاء",
-        "who": "أصحاب المنازل والمستأجرون الساعون لخفض تكاليف المعيشة",
-        "evidence": "معدلات الطلب على منظمات الحرارة الذكية ومواد العزل المنزلي الحديثة"
+        "area": "الجسد والحياة اليومية",
+        "change": "انتشار تطبيقات تتبع المؤشرات الحيوية المتقدمة عبر الساعات الذكية لقياس مستويات الإجهاد وجودة التعافي اليومي",
+        "who": "الموظفون والعاملون الباحثون عن تحسين روتين نومهم وطاقتهم اليومية",
+        "evidence": "تحديثات أنظمة التشغيل القابلة للارتداء التي تركز بشكل أساسي على مقاييس التعافي بدل العد التقليدي للخطوات"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "إلغاء أو إعادة هيكلة واسعة للاشتراكات الرقمية الشهرية المتعددة من قبل المستهلكين لمواجهة تضخم تكاليف المعيشة",
+        "who": "الأسر والأفراد الذين يراجعون مصاريفهم الرقمية والترفيهية بانتظام",
+        "evidence": "تقارير سلوك المستهلك التي تشير إلى زيادة معدل إلغاء الخدمات غير الأساسية مقابل التركيز على الخدمات الضرورية"
+      },
+      {
+        "area": "المال والعمل",
+        "change": "استمرار وتطور نماذج العمل الهجين مع فرض الشركات لسياسات عودة جزئية للمكاتب، مما أثر على أنماط التنقل اليومي",
+        "who": "الموظفون عن بُعد، حيث زادت تكاليف النقل وظهرت حاجة لتنظيم الأوقات بين البيت والمكتب",
+        "evidence": "إحصاءات أسواق العمل واستطلاعات الرأي حول استقرار نماذج العمل المرن عالمياً"
       },
       {
         "area": "الفضاء والشمس",
-        "change": "تسجيل نشاط شمسي مرتفع يؤدي أحياناً لاضطرابات طفيفة في شبكات الاتصالات والأقمار الصناعية وتوهجات قطبية مرئية",
-        "who": "سكان المناطق الشمالية وهواة الفلك والمشغلين لأنظمة الملاحة",
-        "evidence": "تقارير مراكز الطقس الفضائي ووكالات الفضاء حول الدورة الشمسية النشطة"
+        "change": "زيادة النشاط الشمسي مسبباً ظواهر شفق قطبي أوسع نطاقاً واضطرابات طفيفة محتملة في اتصالات الأقمار الصناعية",
+        "who": "هواة الفلك والمصورون ومزودو خدمات الملاحة والاتصالات عبر الأقمار الصناعية",
+        "evidence": "بيانات مراكز التنبؤ بالطقس الفضائي التابعة لوكالات الفضاء العالمية"
+      },
+      {
+        "area": "المناخ",
+        "change": "تزايد اعتماد أنظمة الإنذار المبكر بالطقس الحاد المدمجة في الهواتف الذكية لتنبيه السكان محلياً قبل العواصف",
+        "who": "السكان في المناطق المعرضة لتقلبات طقس حادة مفاجئة",
+        "evidence": "تحديثات خدمات الطوارئ الوطنية بالتعاون مع شركات الهواتف المحمولة لإرسال إشعارات دقيقة"
+      },
+      {
+        "area": "الحياة اليومية",
+        "change": "انتشار منصات إعادة بيع وتأجير الأجهزة المنزلية والملابس المستعملة كبديل اقتصادي للشراء الجديد",
+        "who": "الشباب والأسر الباحثون عن توفير المال وتقليل النفايات الاستهلاكية",
+        "evidence": "نمو منصات التجارة الدائرية (Circular Economy) وزيادة الإقبال عليها مقارنة بالأسواق التقليدية"
       }
     ],
     "links": [
-      "قوانين تقليل النفايات الإلكترونية (مثل إجبارية استبدال البطاريات) تؤدي إلى زيادة عمر الهواتف، مما يغير دورات شراء المستهلكين ويدفعهم نحو صيانة الأجهزة بدلاً من استبدالها السريع.",
-      "الاعتماد المفرط على تقنيات الذكاء الاصطناعي والعمل عن بعد يولد شعوراً متزايداً بالعزلة، مما يفسر الإقبال الحالي على مساحات الحياة الاجتماعية الواقعية المقاهي الخالية من الشاشات.",
-      "ارتفاع أسعار الاشتراكات الرقمية وفواتير الخدمات المنزلية يدفع الناس للبحث عن مصادر دخل جانبية من خلال مهارات رقمية جديدة مثل صناعة المحتوى بالذكاء الاصطناعي.",
-      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي يجبر العائلات على وضع قواعد أمان منزلية جديدة وطرق تحقق شخصية للتواصل بين أفراد الأسرة الواحدة."
+      "قوانين خصوصية الأطفال الجديدة (قواعد ومجتمع) تفرض على الشركات تعديل التطبيقات، مما يدفع الأسر لتغيير عادات إدارة وقت الشاشة لأبنائهم (حياة يومية).",
+      "تضخم تكاليف المعيشة وارتفاع أسعار الاشتراكات الرقمية (مال وعمل) يدفع المستهلكين لإلغاء الخدمات الترفيهية والاعتماد على أدوات الذكاء الاصطناعي المجانية على الأجهزة المحلية (تكنولوجيا).",
+      "زيادة نماذج العمل الهجين (مال وعمل) تتطلب مراقبة مستمرة للمؤشرات الحيوية والإجهاد عبر الساعات الذكية (حياة يومية) للتعامل مع ضغوط التنقل والعمل.",
+      "انتشار احتيال استنساخ الأصوات بالذكاء الاصطناعي (أمان منزلي) يجبر الأسر على استحداث كلمات مرور عائلية وتغيير طريقة تواصلهم الطارئ (حياة يومية)."
     ]
   },
   "ideas": [
     {
-      "name": "LocalPrompt Studio",
-      "signal": "انتشار ميزات الذكاء الاصطناعي التوليدي مباشرة على أجهزة الهواتف الذكية دون الحاجة للاتصال بالإنترنت",
-      "pitch": "استوديو محلي يعمل بالكامل على معالج الهاتف العصبي لإنشاء نصوص وقوالب المحتوى للراغبين ببناء دخل جانبي دون استهلاك بيانات أو سحابة.",
-      "problem": "صعوبة تعلم هندسة الأوامر والاعتماد على أدوات سحابية مكلفة وبطيئة لصناعة المحتوى.",
-      "audience": "صناع المحتوى المبتدئون والباحثون عن دخل جانبي عالمياً.",
-      "whyNow": "بفضل توفر معالجات عصبية حديثة على الهواتف تدعم النماذج المحلية.",
-      "novelty": "أول تطبيق محلي بالكامل موجه خصيصاً لهندسة أوامر صناعة الدخل الجانبي بدون سحابة.",
+      "name": "LocalPrompt Coach",
+      "signal": "تفعيل ميزات الذكاء الاصطناعي التوليدي على الأجهزة المحلية في الهواتف الذكية لتنفيذ المهام دون اتصال بالإنترنت",
+      "pitch": "تطبيق محلي بالكامل يعلم المبتدئين هندسة الأوامر النصية باستخدام معالج الهاتف العصبي NPU دون الحاجة لإنترنت.",
+      "problem": "صعوبة تعلم كتابة الأوامر للذكاء الاصطناعي للمبتدئين واعتماد الأدوات الحالية على الاتصال الدائم بالسحابة واستهلاك البيانات.",
+      "audience": "المبتدئون وهواة الذكاء الاصطناعي المهتمون بالخصوصية.",
+      "whyNow": "مع توفر شرائح NPU الجديدة، بات ممكناً تشغيل بيئات تدريب محلية خفيفة على الهواتف.",
+      "novelty": "تدريب محلي كامل بالاعتماد على معالج الهاتف العصبي دون أي اتصال بالإنترنت.",
       "competition": "منخفضة",
       "competitors": [
-        "AICore",
-        "PocketPal AI"
+        "Prompt Engineering Guide App",
+        "ChatGPT Official App"
       ],
-      "edge": "يعمل بالكامل بدون إنترنت ومخصص حصراً لإنتاج نصوص الدخل الجانبي وصناع المحتوى بخلاف النماذج العامة المعقدة.",
-      "monetization": "شراء قوالب متقدمة داخل التطبيق لمرة واحدة.",
+      "edge": "الاعتماد الكامل على معالج الهاتف العصبي (NPU) محلياً بدون إنترنت لتعليم المبتدئين بحصوصية تامة.",
+      "monetization": "مشتريات داخل التطبيق لفتح مستويات متقدمة من الدروس.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 9,
+      "firstStep": "بناء الواجهة الأساسية واختبار تشغيل نموذج محلي صغير على معالج NPU."
+    },
+    {
+      "name": "AeroStream Alert",
+      "signal": "تزايد اعتماد أنظمة الإنذار المبكر بالطقس الحاد المدمجة في الهواتف الذكية لتنبيه السكان محلياً قبل العواصف",
+      "pitch": "منظم شخصي خفيف يربط تنبيهات الطقس الحاد بجدول المهام اليومي لاقتراح تعديلات تلقائية على مواعيد الخروج والتنقل.",
+      "problem": "تعطل الخطط اليومية للموظفين بسبب العواصف والتقلبات المناخية المفاجئة دون وجود ربط ذكي بين الإنذارات وجداولهم.",
+      "audience": "الموظفون والعاملون الذين يتنقلون يومياً وسط طقس متقلب.",
+      "whyNow": "التحديثات المستمرة لخدمات الطوارئ الوطنية وتكاملها مع مستشعرات وهواتف المستخدمين.",
+      "novelty": "التكامل التلقائي الفوري بين إنذارات الطقس وجداول المهام الشخصية.",
+      "competition": "منخفضة",
+      "competitors": [
+        "AccuWeather",
+        "Google Calendar"
+      ],
+      "edge": "الربط الحي المباشر بين تنبيهات الطقس الحاد وجدول المهام لاقتراح تعديلات تلقائية على أوقات الخروج.",
+      "monetization": "نسخة مدفوعة توفر ميزات التنبؤ المتقدم والتكامل مع عدة تقويمات.",
       "buildDifficulty": "سهل",
       "buildDays": 10,
-      "score": 9,
-      "firstStep": "إعداد واجهة المستخدم وربط نموذج لغوي محلي خفيف يعمل على معالج الهاتف."
-    },
-    {
-      "name": "AnalogMeetup Locator",
-      "signal": "نمو ظاهرة المقاهي الخالية من الشاشات والهواتف لتعزيز التواصل الاجتماعي المباشر ومكافحة الشعور بالوحدة",
-      "pitch": "تطبيق ينبهك عند الدخول في نطاق مقاهٍ ومساحات خالية من الهواتف، ويقترح ألعاب تفاعلية محلية لكسر الجليد مع الحاضرين.",
-      "problem": "الشعور بالعزلة الرقمية وصعوبة الاندماج في الفضاءات الاجتماعية الواقعية دون تشتت الهواتف.",
-      "audience": "سكان المدن الكبرى الباحثون عن استراحة من التشتت الرقمي وتكوين علاقات حقيقية.",
-      "whyNow": "مع انتشار المبادرات المجتمعية ومقاهي منع الهواتف في المدن الكبرى.",
-      "novelty": "يركز على التفاعل الواقعي في الأماكن الخالية من الشاشات واقتراح ألعاب تفاعلية مباشرة.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Meetup",
-        "Bumble BFF"
-      ],
-      "edge": "اكتشاف المقاهي الخالية من الشاشات جغرافياً وتوفير ألعاب كسر جليد فورية للمتواجدين دون الحاجة للتخطيط المسبق.",
-      "monetization": "اشتراك شهري رمزى للمقاهي المشاركة أو ميزات مميزة للمستخدمين.",
-      "buildDifficulty": "سهل",
-      "buildDays": 12,
       "score": 8.5,
-      "firstStep": "تصميم خريطة محلية لتحديد الأماكن وإضافة قاعدة بيانات للألعاب البسيطة."
+      "firstStep": "ربط واجهة برمجة التطبيقات للطقس مع تقويم الجهاز المحلي."
     },
     {
-      "name": "VoiceClone FamilyVault",
-      "signal": "انتشار نوع جديد من الاحتيال المالي الصوتي باستخدام استنساخ أصوات الأقارب عبر الذكاء الاصطناعي لطلب أموال طارئة",
-      "pitch": "نظام تحقق عائلي مشفر على الهاتف يولد عبارات سرية متغيرة تفحص نبرات المتصلين محلياً لاكتشاف أي تزييف عميق صوتي.",
-      "problem": "تعرض كبار السن والعائلات لعمليات نصب مالي محترفة عبر مكالمات مقلدة لأقاربهم.",
-      "audience": "العائلات وكبار السن المستهدفون بعمليات الاحتيال الصوتي.",
-      "whyNow": "بسبب التحذيرات المتكررة من وكالات الأمن السيبراني من المكالمات الاحتيالية.",
-      "novelty": "استخدام كلمات سرية متغيرة وتحليل محلي للنبرات لحماية أفراد الأسرة من التزييف العميق.",
+      "name": "AuditTag Lens",
+      "signal": "تطبيق تشريعات أوروبية وعالمية جديدة تلزم شركات التقنية بفتح أنظمتها الأساسية وتسهيل نقل البيانات بين التطبيقات",
+      "pitch": "تطبيق كاميرا محلي يساعد المستخدمين في استخراج وتصنيف بياناتهم الشخصية المخزنة في التطبيقات الكبرى لتسهيل تصديرها وحذفها.",
+      "problem": "تعقيد عمليات استخراج وتخزين ونقل البيانات الشخصية بين المنصات رغم وجود القوانين الجديدة المسهلة لذلك.",
+      "audience": "المستهلكون المهتمون بالخصوصية الرقمية وإدارة بياناتهم بحرية.",
+      "whyNow": "دخول حزم تنظيم الأسواق الرقمية حيز التنفيذ الفعلي مع بداية 2027.",
+      "novelty": "استخدام رؤية الكاميرا المحلية لمسح وتوجيه المستخدم نحو إعدادات تصدير البيانات في التطبيقات.",
       "competition": "منخفضة",
       "competitors": [
-        "Truecaller"
+        "Google Takeout",
+        "Privacy Dashboard"
       ],
-      "edge": "لا يعتمد على السحابة بل يركز على نظام كلمات سرية عائلية مشفرة ومحلية بالكامل.",
-      "monetization": "نسخة مدفوعة عائلية تشمل عدة أجهزة.",
+      "edge": "استخدام الكاميرا محلياً لمساعدة المستخدمين في تتبع وتصدير بياناتهم من التطبيقات الكبرى بسهولة.",
+      "monetization": "تبرعات اختيارية وميزات تصدير متقدمة مدفوعة.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
       "score": 8,
-      "firstStep": "بناء نظام توليد كلمات السر المشفرة وإعداد واجهة فحص المكالمات الواردة."
+      "firstStep": "تصميم خوارزمية تحليل لقطات الشاشة محلياً لاستخراج مسارات إعدادات الخصوصية."
     },
     {
-      "name": "SatText Remote Link",
-      "signal": "تفعيل ميزات الرسائل عبر الأقمار الصناعية للطوارئ والرسائل النصية العادية في الهواتف الاقتصادية والمتوسطة",
-      "pitch": "مساعد طوارئ خفيف يستثمر قدرات الاتصال المباشر بالأقمار الصناعية لتجهيز وإرسال نصوص استغاثة مضغوطة للمناطق النائية.",
-      "problem": "انقطاع الاتصال الخلوي الكامل أثناء السفر والرحلات في الأماكن النائية وعدم معرفة طريقة استخدام رسائل الأقمار.",
-      "audience": "المسافرون وهواة الرحلات ومغامرو الطبيعة عالمياً.",
-      "whyNow": "مع تحديثات أنظمة التشغيل الواسعة لتوسيع دعم الاتصال بالأقمار.",
-      "novelty": "ضغط رسائل الاستغاثة لتناسب القيود الصارمة لرسائل الأقمار الصناعية الاقتصادية.",
-      "competition": "متوسطة",
-      "competitors": [
-        "Garmin Messenger",
-        "Apple Emergency SOS"
-      ],
-      "edge": "مصمم للعمل على الهواتف المتوسطة والاقتصادية مع ضغط ذكي للنصوص لتسريع الإرسال عبر الأقمار.",
-      "monetization": "شراء لمرة واحدة أو ميزات طوارئ متقدمة.",
-      "buildDifficulty": "متوسط",
-      "buildDays": 15,
-      "score": 7.5,
-      "firstStep": "تطوير خوارزمية ضغط النصوص واختبار واجهة برمجة تطبيقات الأقمار الصناعية في أندرويد."
-    },
-    {
-      "name": "SolarActivity NavSafe",
-      "signal": "تسجيل نشاط شمسي مرتفع يؤدي أحياناً لدورات اضطرابات طفيفة في شبكات الاتصالات والأقمار الصناعية",
-      "pitch": "مساعد ملاحة محلي ينبهك لاحتمال تذبذب إشارات الملاحة والأقمار الصناعية ويحمل خرائط بديلة استباقياً.",
-      "problem": "فجوات الملاحة المفاجئة والتشويش على خدمات تحديد المواقع أثناء الرحلات الخارجية.",
-      "audience": "سكان المناطق الشمالية وهواة الرحلات والملاحة.",
-      "whyNow": "مع تقارير مراكز الطقس الفضائي النشطة ودورة النشاط الشمسي الحالية.",
-      "novelty": "ربط بيانات الطقس الفضائي بتوقع انقطاع نظام GPS والتحميل الاستباقي للخرائط.",
+      "name": "DeskShift Pulse",
+      "signal": "استمرار وتطور نماذج العمل الهجين مع فرض الشركات لسياسات عودة جزئية للمكاتب، مما أثر على أنماط التنقل",
+      "pitch": "مساعد شخصي ينظم بدقة أيام العمل بين المنزل والمكتب، ويحسب تكاليف التنقل المتغيرة ويقترح أفضل أوقات السفر لتجنب الإجهاد.",
+      "problem": "صعوبة إدارة إجهاد التنقل المتكرر وتكاليفه غير المستقرة الناتجة عن سياسات العمل الهجين الجديدة.",
+      "audience": "الموظفون عن بُعد ممن يطبق عليهم نظام العودة الجزئية للمكاتب.",
+      "whyNow": "الاستقرار الحالي لسياسات العمل الهجين عالمياً وظهور تحديات تنظيم الوقت والتنقل.",
+      "novelty": "جمع إدارة الجدول الهجين مع حساب التكاليف المتغيرة وتنبيهات الإجهاد في مكان واحد.",
       "competition": "منخفضة",
       "competitors": [
-        "GPS Status & Toolbox",
-        "Space Weather apps"
+        "Hybrid Hero",
+        "Waze"
       ],
-      "edge": "التنبؤ الاستباقي بتأثير النشاط الشمسي على الملاحة وتوجيه المستخدم بتحميل الخرائط المحلية قبل انقطاع الإشارة.",
-      "monetization": "إصدار بريميوم مع تنبيهات فورية مخصصة وملاحة غير متصلة.",
+      "edge": "تنظيم أيام العمل الهجين مع حساب تكاليف التنقل المتغيرة واقتراح أوقات السفر لتجنب الإجهاد شخصياً.",
+      "monetization": "اشتراك شهري رمزى لميزات التتبع المالي المتقدمة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 9,
+      "score": 7.5,
+      "firstStep": "بناء نموذج إدخال جدول العمل الأسبوعي وحساب التكاليف التلقائي."
+    },
+    {
+      "name": "HeatSchedule Shift",
+      "signal": "انتشار تطبيقات تتبع المؤشرات الحيوية المتقدمة عبر الساعات الذكية لقياس مستويات الإجهاد وجودة التعافي",
+      "pitch": "تطبيق يحلل بيانات الإجهاد المستخرجة من الساعات الذكية ليقترح فترات راحة قصيرة ومخصصة أثناء ساعات العمل الضاغطة.",
+      "problem": "تجاهل المؤشرات الحيوية للإجهاد أثناء العمل المتواصل مما يؤدي إلى الإرهاق وانخفاض الإنتاجية.",
+      "audience": "الموظفون والعاملون الباحثون عن تحسين طاقاتهم وروتين تعافيهم اليومي.",
+      "whyNow": "التركيز الواسع لأنظمة الساعات الذكية الحديثة على مقاييس التعافي والإجهاد بدل العد التقليدي.",
+      "novelty": "تحويل قراءات الإجهاد الحية من الساعات إلى فترات راحة ديناميكية مجدولة تلقائياً.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Welltality",
+        "Pomodoro Apps"
+      ],
+      "edge": "تحليل بيانات الإجهاد من الساعات الذكية واقتراح فترات راحة ديناميكية ومخصصة أثناء ساعات العمل.",
+      "monetization": "فتح تقارير التحليل الأسبوعية للإجهاد عبر شراء لمرة واحدة.",
       "buildDifficulty": "متوسط",
-      "buildDays": 14,
-      "score": 7,
-      "firstStep": "جلب بيانات الطقس الفضائي وربطها بنظام التنبيهات المحلي في التطبيق."
+      "buildDays": 11,
+      "score": 7.5,
+      "firstStep": "الربط مع واجهات قراءة بيانات الصحة المحلية للساعات الذكية."
     }
   ],
   "rejected": [
     {
-      "name": "BatteryLifespan Coach",
-      "reason": "المنافسة قوية وجود تطبيقات شهيرة مثل AccuBattery تغطي جزءاً كبيراً من هذه الوظيفة."
+      "name": "MicroCraft Local Hub",
+      "reason": "المنافسة عالية جداً في منصات التعليم الذاتي وبرمجة التطبيقات المصغرة."
     },
     {
-      "name": "SleepAudio Adaptive",
-      "reason": "السوق مشبع جداً بتطبيقات الاسترخاء والنوم ولا يقدم ميزة فريدة كافية."
+      "name": "SubTrim Minimal",
+      "reason": "تشابه فكرة رصد الاشتراكات وتكرارها مع تطبيقات سابقة تم رفضها سابقاً."
     },
     {
-      "name": "MicroCraft Guide",
-      "reason": "يتطلب ميزات رؤية حاسوبية معقدة جداً لصعوبة بناء مطور فرد لها في 3 أسابيع على الهاتف."
+      "name": "EcoTax Smart",
+      "reason": "صعوبة حساب الأثر البيئي والمالي بدقة عبر الهاتف دون مدخلات معقدة من المستخدم."
     },
     {
-      "name": "HybridPerformance AI",
-      "reason": "فكرة متكررة ومشبعة ضمن تطبيقات إدارة الوقت والتركيز."
+      "name": "EUApp Freeform",
+      "reason": "تقني بحت ومعقد جداً للتنفيذ بواسطة مطور واحد خلال فترة قصيرة."
     },
     {
-      "name": "SubBundle Manager",
-      "reason": "يعتمد على قراءة إشعارات الحسابات البنكية بحساسية عالية ويواجه صعوبات في الأمان والثقة."
+      "name": "MicroGig FeeGuard",
+      "reason": "سوق الوظائف المصغرة وتكاليف التنقل الهجين متشعب ويحتوي على بدائل كثيرة."
     }
   ],
   "en": {
-    "summary": "The ideas were carefully evaluated and the best ones targeting a global English-speaking market were selected, while excluding regional or saturated apps to suit the capabilities of an independent developer working on a mobile phone with AI assistance.",
+    "summary": "A selection of global English-language applications has been evaluated and chosen based on recent global shifts such as privacy regulations, on-device AI, and hybrid work models, while excluding regional and saturated applications.",
     "trends": [
-      "Enabling satellite messaging features in budget phones and expanding their use for travelers.",
-      "The proliferation of local AI models on phones without requiring an internet connection.",
-      "The growth of the screen-free cafe phenomenon to combat the feeling of digital isolation."
+      "Enabling generative AI features on local devices (On-device AI) to process data with complete privacy without internet access.",
+      "Implementing new digital market regulation legislations that mandate the opening of platforms and facilitate data portability.",
+      "The continuation of hybrid work models and the enforcement of return-to-office policies, which have increased commuting complexity and costs.",
+      "The rise in living costs, pushing consumers to cancel digital subscriptions and search for smart alternatives."
     ],
     "ideas": [
       {
-        "name": "LocalPrompt Studio",
-        "signal": "The spread of generative AI features directly on smartphones without the need for an internet connection.",
-        "pitch": "A local studio running entirely on the phone neural processor to generate texts and content templates for those wanting to build a side income without consuming data or cloud resources.",
-        "problem": "The difficulty of learning prompt engineering and relying on expensive, slow cloud tools for content creation.",
-        "audience": "Beginner content creators and side-income seekers globally.",
-        "whyNow": "Thanks to the availability of modern neural processors on phones supporting local models.",
-        "novelty": "The first fully local app specifically aimed at prompt engineering for side income generation without the cloud.",
+        "name": "LocalPrompt Coach",
+        "signal": "Enabling generative AI features on local devices in smartphones to execute tasks without an internet connection",
+        "pitch": "A fully local application that teaches beginners prompt engineering using the phone's neural processor (NPU) without needing the internet.",
+        "problem": "The difficulty beginners face in learning how to write prompts for AI, and the reliance of current tools on permanent cloud connectivity and data consumption.",
+        "audience": "Beginners and AI enthusiasts interested in privacy.",
+        "whyNow": "With the availability of new NPU chips, it has become possible to run lightweight local training environments on phones.",
+        "novelty": "Full local training relying on the phone's neural processor without any internet connection.",
         "competition": "Low",
         "competitors": [
-          "AICore",
-          "PocketPal AI"
+          "Prompt Engineering Guide App",
+          "ChatGPT Official App"
         ],
-        "edge": "Works completely offline and is dedicated exclusively to producing side-income texts and content creators, unlike complex general models.",
-        "monetization": "One-time in-app purchase for advanced templates.",
+        "edge": "Complete reliance on the phone's neural processor (NPU) locally without internet to teach beginners with complete privacy.",
+        "monetization": "In-app purchases to unlock advanced lesson levels.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 9,
+        "firstStep": "Building the basic interface and testing the execution of a small local model on the NPU processor."
+      },
+      {
+        "name": "AeroStream Alert",
+        "signal": "The increasing adoption of severe weather early warning systems integrated into smartphones to alert residents locally before storms",
+        "pitch": "A lightweight personal organizer that links severe weather alerts to the daily task schedule to suggest automatic adjustments to departure and commute times.",
+        "problem": "Disruption of daily employee plans due to storms and sudden weather fluctuations without smart linking between alerts and their schedules.",
+        "audience": "Employees and workers who commute daily amidst volatile weather.",
+        "whyNow": "Continuous updates to national emergency services and their integration with user sensors and phones.",
+        "novelty": "Immediate automatic integration between weather alerts and personal task schedules.",
+        "competition": "Low",
+        "competitors": [
+          "AccuWeather",
+          "Google Calendar"
+        ],
+        "edge": "Direct live linking between severe weather alerts and the task schedule to suggest automatic adjustments to departure times.",
+        "monetization": "Paid version providing advanced forecasting features and integration with multiple calendars.",
         "buildDifficulty": "Easy",
         "buildDays": 10,
-        "score": 9,
-        "firstStep": "Set up the user interface and connect a lightweight local language model running on the phone processor."
-      },
-      {
-        "name": "AnalogMeetup Locator",
-        "signal": "The growth of the screen-free and phone-free cafes phenomenon to foster direct social communication and combat loneliness.",
-        "pitch": "An app that alerts you when entering the range of phone-free cafes and spaces, and suggests local interactive icebreaker games with attendees.",
-        "problem": "The feeling of digital isolation and the difficulty of integrating into real-world social spaces without phone distractions.",
-        "audience": "Big city residents looking for a break from digital distraction and wanting to form real relationships.",
-        "whyNow": "With the spread of community initiatives and phone-ban cafes in major cities.",
-        "novelty": "Focuses on real-world interaction in screen-free places and suggests direct interactive games.",
-        "competition": "Low",
-        "competitors": [
-          "Meetup",
-          "Bumble BFF"
-        ],
-        "edge": "Geographically discovering screen-free cafes and providing instant icebreaker games for those present without prior planning.",
-        "monetization": "A nominal monthly subscription for participating cafes or premium features for users.",
-        "buildDifficulty": "Easy",
-        "buildDays": 12,
         "score": 8.5,
-        "firstStep": "Design a local map to locate places and add a database of simple games."
+        "firstStep": "Connecting the weather API with the local device calendar."
       },
       {
-        "name": "VoiceClone FamilyVault",
-        "signal": "The emergence of a new type of financial audio scam using AI-cloned voices of relatives to ask for emergency money.",
-        "pitch": "An encrypted family verification system on the phone that generates variable secret phrases, analyzing callers' tones locally to detect any voice deepfakes.",
-        "problem": "Elderly people and families falling victim to professional financial scams via calls mimicking their relatives.",
-        "audience": "Families and seniors targeted by voice scam operations.",
-        "whyNow": "Due to frequent warnings from cybersecurity agencies about fraudulent calls.",
-        "novelty": "Using variable secret words and local tone analysis to protect family members from deepfakes.",
+        "name": "AuditTag Lens",
+        "signal": "The implementation of new European and global regulations obligating tech companies to open their core systems and facilitate data transfer between applications",
+        "pitch": "A local camera application that helps users extract and categorize their personal data stored in major applications to facilitate exporting and deleting it.",
+        "problem": "The complexity of extracting, storing, and transferring personal data between platforms despite the existence of new laws facilitating this.",
+        "audience": "Consumers interested in digital privacy and managing their data freely.",
+        "whyNow": "Digital markets regulatory packages entering actual enforcement at the beginning of 2027.",
+        "novelty": "Using local camera vision to scan and guide the user toward data export settings in applications.",
         "competition": "Low",
         "competitors": [
-          "Truecaller"
+          "Google Takeout",
+          "Privacy Dashboard"
         ],
-        "edge": "Does not rely on the cloud; focuses entirely on a local, encrypted family secret-word system.",
-        "monetization": "A paid family version covering multiple devices.",
+        "edge": "Using the camera locally to help users easily track and export their data from major apps.",
+        "monetization": "Optional donations and advanced paid export features.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
         "score": 8,
-        "firstStep": "Build the encrypted secret-word generation system and set up the incoming call screening interface."
+        "firstStep": "Designing a local screenshot analysis algorithm to extract privacy settings paths."
       },
       {
-        "name": "SatText Remote Link",
-        "signal": "Enabling satellite messaging features for emergencies and regular text messages in budget and mid-range phones.",
-        "pitch": "A lightweight emergency assistant that leverages direct satellite communication capabilities to prepare and send compressed distress texts for remote areas.",
-        "problem": "Complete loss of cellular communication during travel and trips in remote places, and not knowing how to use satellite messages.",
-        "audience": "Travelers, trip enthusiasts, and nature adventurers globally.",
-        "whyNow": "With widespread operating system updates expanding satellite communication support.",
-        "novelty": "Compressing distress messages to fit the strict constraints of budget satellite messaging.",
-        "competition": "Medium",
-        "competitors": [
-          "Garmin Messenger",
-          "Apple Emergency SOS"
-        ],
-        "edge": "Designed to work on mid-range and budget phones with smart text compression to speed up satellite transmission.",
-        "monetization": "One-time purchase or advanced emergency features.",
-        "buildDifficulty": "Medium",
-        "buildDays": 15,
-        "score": 7.5,
-        "firstStep": "Develop the text compression algorithm and test the Android satellite API."
-      },
-      {
-        "name": "SolarActivity NavSafe",
-        "signal": "High solar activity occasionally leading to minor disruption cycles in communication networks and satellites.",
-        "pitch": "A local navigation assistant that alerts you to potential fluctuations in navigation and satellite signals and proactively downloads alternative maps.",
-        "problem": "Sudden navigation gaps and jamming of positioning services during outdoor trips.",
-        "audience": "Northern residents, trip enthusiasts, and navigators.",
-        "whyNow": "With active space weather reports and the current solar activity cycle.",
-        "novelty": "Connecting space weather data with GPS outage prediction and proactive map downloading.",
+        "name": "DeskShift Pulse",
+        "signal": "The continuation and evolution of hybrid work models with companies enforcing partial return-to-office policies, affecting commuting patterns",
+        "pitch": "A personal assistant that precisely organizes workdays between home and the office, calculates changing commute costs, and suggests the best travel times to avoid stress.",
+        "problem": "The difficulty of managing frequent commute stress and unstable costs resulting from new hybrid work policies.",
+        "audience": "Remote employees subject to a partial return-to-office system.",
+        "whyNow": "The current global stability of hybrid work policies and the emergence of time management and commuting challenges.",
+        "novelty": "Combining hybrid schedule management with variable cost calculation and stress alerts in one place.",
         "competition": "Low",
         "competitors": [
-          "GPS Status & Toolbox",
-          "Space Weather apps"
+          "Hybrid Hero",
+          "Waze"
         ],
-        "edge": "Proactively predicting the impact of solar activity on navigation and guiding the user to download local maps before signal loss.",
-        "monetization": "Premium edition with customized instant alerts and offline navigation.",
+        "edge": "Organizing hybrid workdays while calculating changing commute costs and suggesting travel times to personally avoid stress.",
+        "monetization": "A nominal monthly subscription for advanced financial tracking features.",
+        "buildDifficulty": "Easy",
+        "buildDays": 9,
+        "score": 7.5,
+        "firstStep": "Building the weekly work schedule input model and automatic cost calculation."
+      },
+      {
+        "name": "HeatSchedule Shift",
+        "signal": "The proliferation of advanced biometric tracking applications via smartwatches to measure stress levels and recovery quality",
+        "pitch": "An application that analyzes stress data extracted from smartwatches to suggest short and customized rest periods during stressful work hours.",
+        "problem": "Ignoring biological stress indicators during continuous work, leading to exhaustion and decreased productivity.",
+        "audience": "Employees and workers looking to optimize their energy and daily recovery routine.",
+        "whyNow": "The wide focus of modern smartwatch systems on recovery and stress metrics instead of traditional step counting.",
+        "novelty": "Converting live stress readings from watches into dynamically scheduled rest periods automatically.",
+        "competition": "Low",
+        "competitors": [
+          "Welltality",
+          "Pomodoro Apps"
+        ],
+        "edge": "Analyzing stress data from smartwatches and suggesting dynamic and customized rest periods during work hours.",
+        "monetization": "Unlocking weekly stress analysis reports via a one-time purchase.",
         "buildDifficulty": "Medium",
-        "buildDays": 14,
-        "score": 7,
-        "firstStep": "Fetch space weather data and link it to the local alert system in the app."
+        "buildDays": 11,
+        "score": 7.5,
+        "firstStep": "Connecting with local smartwatch health data reading interfaces."
       }
     ],
     "rejected": [
       {
-        "name": "BatteryLifespan Coach",
-        "reason": "Competition is strong and popular apps like AccuBattery cover a large part of this functionality."
+        "name": "MicroCraft Local Hub",
+        "reason": "Competition is very high in self-education platforms and micro-app programming."
       },
       {
-        "name": "SleepAudio Adaptive",
-        "reason": "The market is very saturated with relaxation and sleep apps and does not offer a sufficiently unique feature."
+        "name": "SubTrim Minimal",
+        "reason": "The idea of tracking and repeating subscriptions is too similar to previously rejected apps."
       },
       {
-        "name": "MicroCraft Guide",
-        "reason": "Requires very complex computer vision features, making it difficult for an individual developer to build in 3 weeks on a phone."
+        "name": "EcoTax Smart",
+        "reason": "The difficulty of accurately calculating environmental and financial impact via phone without complex user inputs."
       },
       {
-        "name": "HybridPerformance AI",
-        "reason": "A recurring and saturated idea within time management and focus apps."
+        "name": "EUApp Freeform",
+        "reason": "Purely technical and too complex for a single developer to implement in a short period."
       },
       {
-        "name": "SubBundle Manager",
-        "reason": "Relies on reading bank account notifications with high sensitivity and faces security and trust challenges."
+        "name": "MicroGig FeeGuard",
+        "reason": "The micro-job market and hybrid commute costs are complex and contain many alternatives."
       }
     ]
   },
@@ -360,11 +358,11 @@
       },
       {
         "step": "world",
-        "msg": "13 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, المال والعمل, الجسد والحياة اليومية, التعلم والهوايات, الأمان والمنزل, الفضاء والشمس"
+        "msg": "12 world changes, 4 cross-links via gemini-2.5-flash: التكنولوجيا, القوانين والمجتمع, التعلم والهوايات, الأمان والمنزل, الجسد والحياة اليومية, المال والعمل, الفضاء والشمس, المناخ, الحياة اليومية"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: BatteryLifespan Coach, LocalPrompt Studio, AnalogMeetup Locator, SleepAudio Adaptive, MicroCraft Guide, VoiceClone FamilyVault, HybridPerformance AI, SubBundle Manager, SatText Remote Link, SolarActivity NavSafe"
+        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Coach, SubTrim Minimal, MicroCraft Local Hub, AeroStream Alert, AuditTag Lens, EcoTax Smart, DeskShift Pulse, HeatSchedule Shift, EUApp Freeform, MicroGig FeeGuard"
       },
       {
         "step": "compete",
