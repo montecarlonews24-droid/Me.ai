@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T14:25:18.228Z",
+  "generatedAt": "2026-12-29T16:27:59.021Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -60,6 +60,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Platform and Applications R&D-2658",
+      "url": "https://www.linkedin.com/jobs/view/4505068522/",
+      "reason": {
+        "ar": "هذا عرض وظيفة لشركة أمنية حكومية يتطلب خبرة في هندسة النظام وتطوير المنصة والتحليل الجنائي، وليس مشروع تطبيق مستقل.",
+        "en": "This is a full-time job at a security agency requiring OS-level R&D and forensic analysis, not an independent freelance app project."
+      }
+    },
     {
       "title": "اختبار مغلق لتطبيق أندرويد مع 15 مختبرًا حتى موافقة Google Play على النشر العام",
       "url": "https://mostaql.com/project/1301572",
@@ -152,7 +160,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 5,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -164,7 +172,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (306 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 90 skipped: not app/AI work, 23 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (317 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 88 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -180,7 +188,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 1 sent (HTTP 200 161227ch 28 links; HTTP 200 124021ch 18 links; HTTP 200 164688ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 161709ch 28 links; HTTP 200 131265ch 21 links; HTTP 200 165886ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -188,15 +196,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 27 (start 13, push 5, open 8, worker 1), longest gap 60 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 08:48*open 08:50*open 08:50*open 08:50*open 09:28*open 09:28*push 10:24*start! 11:13*startz 11:53*pushz 11:54*worker 11:55*open 12:42*start 13:27*startz 14:11*startz 14:31*startz 15:20*pushz 15:53*startz 16:43*startz 17:43*startz! 18:33*start 18:33*open 18:34*push 18:34*open 19:24*start"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 10:24 🔵 مشروع تطبيق جديد على مستقل || 17:43 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -216,31 +232,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "609 jobs from Gmail alerts (last 5 days)"
+        "msg": "595 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Randstad Türkiye)): Java Engineer (Disabled)"
+        "msg": "post 4505573197: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (job board (Jobgether)): Software Engineer II"
+        "msg": "post 4507030810: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (office days / must live nearby): Graduate Programme 2027: Software Engineer (Java)"
+        "msg": "skipped (office days / must live nearby): Internship Programme 2027: Software Engineer (iOS)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (office days / must live nearby): Graduate Programme 2027: Software Engineer (Android)"
+        "msg": "skipped (on-site): Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Java Backend Software Engineer III"
+        "msg": "skipped (15+ years required): Software Engineer II - React Native - Consumer Growth"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer – Android Test Automation & Infrastructure"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (4+ years required): Android Engineer (Kotlin and Java)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Android Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (8+ years required): Platform Migration Engineer- AU Citizen with Security Clearance"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr Software Engineer - Android"
       },
       {
         "step": "linkedin",
@@ -248,15 +284,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): Partner Forward Deployed Engineer, Strategic Partners, Google Cloud"
+        "msg": "skipped (title): Senior Android Developer, Launcher"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): AI Intrusion Detection Engineer"
+        "msg": "skipped (title): Senior Android Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Android Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Mobile Android Developer (Senior-Lead)"
       },
       {
         "step": "verify",
-        "msg": "7 of 15 new LinkedIn jobs added"
+        "msg": "7 of 21 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -264,31 +312,43 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Backend Engineer - AI Solutions"
+        "msg": "skipped (not in English or Arabic): Développeur Android / Java Spring Boot / Angular (F/H)"
       },
       {
         "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Backend Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Game Development Engineer | $40/hr Remote"
       },
       {
         "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): iOS Developer (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "6 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 5 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 17: active market americas, 0 prime leads"
+        "msg": "Amman hour 19: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
