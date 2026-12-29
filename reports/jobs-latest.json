@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:27:07.744Z",
+  "generatedAt": "2026-12-29T12:26:20.637Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "ما في فرص جديدة بهالجولة. هاي 3 فرص من آخر 3 أيام لسا مفتوحة.",
-    "en": "No new leads this run. Here are 3 open leads from the last 3 days."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 2 open leads from the last 3 days."
   },
   "fresh": 0,
   "leads": [
@@ -57,34 +57,17 @@
       "prime": false,
       "foundAt": "2026-12-26T21:24:35.599Z",
       "fresh": false
-    },
-    {
-      "title": "إنشاء تطبيق ويب عربي لحاسبة تسعير وجبات المطاعم مع نظام اشتراك",
-      "url": "https://mostaql.com/project/1301006",
-      "platform": "Mostaql",
-      "market": "arab",
-      "country": "",
-      "budget": "",
-      "posted": "",
-      "proposals": "",
-      "language": "ar",
-      "summary": "تفاصيل المشروع أرغب في بناء تطبيق ويب بسيط ومتجاوب مع الجوال والكمبيوتر باللغة العربية (واجهة احترافية ونظيفة) ليكون أداة تساعد أصحاب المطاعم والأسر المنتجة على تسعير الوجبات. بطاقة المشروع حالة المشروع مفتوح تاريخ النشر",
-      "fit": 8,
-      "why": {
-        "ar": "المشروع عبارة عن تطبيق ويب عربي متجاوب مع الجوال والمميزات تتناسب مع قدرات مو في تطوير تطبيقات الويب والنظام.",
-        "en": "The project is for a responsive Arabic web app, which fits Moe's web and app development skills."
-      },
-      "watch": {
-        "ar": "تأكد من تفاصيل نظام الاشتراك المطلوب وطريقة احتساب الهدر.",
-        "en": "Make sure to check the subscription system details and waste calculation logic."
-      },
-      "proposal": "السلام عليكم، بناء تطبيق ويب عربي دقيق ومتجاوب لحساب تسعير وجبات المطاعم والأسر المنتجة مع نظام اشتراك هو فكرة ممتازة لمنع البيع بخسارة. أنا أطور التطبيقات باستخدام أدوات الذكاء الاصطناعي، وسبق لي بناء تطبيقات متنوعة. تطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي. هل تحب أن نبدأ بتصميم واجهة الحساب والاشتراكات أولاً؟",
-      "prime": false,
-      "foundAt": "2026-12-26T11:26:11.692Z",
-      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "Software Engineer - Android",
+      "url": "https://www.linkedin.com/jobs/view/4499441940/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة كبرى (PayPal) وليست مشروعاً مستقلاً، كما أنها لا تتماشى مع معايير المهام المطلوبة.",
+        "en": "It is a full-time corporate job at PayPal, not an independent freelance project."
+      }
+    },
     {
       "title": "Interior Designer to Create Furniture Matching Rules for an AI Design App (Saudi Homes)",
       "url": "https://www.freelancer.com/projects/consulting/Interior-Designer-Create-Furniture",
@@ -129,7 +112,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -141,7 +124,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (295 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 75 skipped: not app/AI work, 30 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (318 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work, 26 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -157,7 +140,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 160339ch 28 links; HTTP 200 124020ch 18 links; HTTP 200 162313ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 160442ch 28 links; HTTP 200 124020ch 18 links; HTTP 200 162353ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -169,11 +152,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 23 (start 11, push 5, open 6, worker 1), longest gap 158 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 03:34*start 06:12*pushz 06:42*start 07:11*start 08:01*start 08:32*start 08:48*push 08:48*open 08:50*open 08:50*open 08:50*open 09:28*open 09:28*push 10:24*start! 11:13*startz 11:53*pushz 11:54*worker 11:55*open 12:42*start 13:27*startz 14:11*startz 14:31*startz 15:20*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 10:24 🔵 مشروع تطبيق جديد على مستقل"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -193,23 +184,67 @@
       },
       {
         "step": "linkedin",
-        "msg": "594 jobs from Gmail alerts (last 5 days)"
+        "msg": "601 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Frontend Engineer"
+        "msg": "skipped (on-site/hybrid): Analyst, Data Science & AI developper"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Flutter iOS & Android Developer"
+        "msg": "skipped (job board (Jobot)): AI Engineer (Microsoft Copilot Studio & Azure AI Foundry)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI Application Software Engineer - TS/SCI Poly (Ft. Meade)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer (Mid-Level)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate Full-Stack Product Engineer (AI-Forward)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site): Full Stack AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Software Engineer II, Fullstack (App Experience)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer, Flutter (iOS & Android) - Layla AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Mobile App Developer – iOS/Android - Bournemouth"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): (Senior) Software Engineer — Frontend (Mobile)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Android Developer"
       },
       {
         "step": "verify",
-        "msg": "3 of 5 new LinkedIn jobs added"
+        "msg": "8 of 21 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -217,23 +252,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Desarrollo Mobile"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Entwickler iOS (w/m/d)"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Software Engineer (Electron.js) (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, New Grad (Remote)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full-stack Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): ANALYSTE PROGRAMMEUR POWER PLATFORM"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Python Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer II"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 3 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
