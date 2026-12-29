@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:52:56.328Z",
+  "generatedAt": "2026-12-29T18:29:13.331Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 2 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -60,6 +60,22 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Review food safety texts used in a mobile app",
+      "url": "https://www.freelancer.com/projects/food-safety/Review-food-safety-texts-used",
+      "reason": {
+        "ar": "المشروع عبارة عن مراجعة نصوص سلامة غذائية واستشارة وليست عملية تطوير تطبيقات.",
+        "en": "The project is about reviewing food safety texts and consulting, not app development."
+      }
+    },
+    {
+      "title": "15 مختبِر من الخليج أو العراق أو الأردن لتطبيق ملاحة برية على أندرويد (14 يوم)",
+      "url": "https://mostaql.com/project/1301605",
+      "reason": {
+        "ar": "المشروع يطلب مختبرين حقيقيين من دول معينة لتجربة تطبيق ملاحة وليس مطوراً لبناء أو تعديل تطبيق.",
+        "en": "The project asks for real testers from specific countries to test a navigation app, not a developer to build or modify an app."
+      }
+    },
     {
       "title": "Miami iPhone Buying Agent/ Errannd runner/ Assistance Needed",
       "url": "https://www.freelancer.com/projects/electronics/Miami-iPhone-Buying-Agent-Errannd",
@@ -188,7 +204,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (308 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (298 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 82 skipped: not app/AI work, 28 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -200,11 +216,11 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 161711ch 28 links; HTTP 200 131261ch 21 links; HTTP 200 165879ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 60 projects on the lists, 0 sent (HTTP 200 162424ch 28 links; HTTP 200 131263ch 21 links; HTTP 200 166902ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -212,7 +228,7 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -240,31 +256,107 @@
       },
       {
         "step": "linkedin",
-        "msg": "598 jobs from Gmail alerts (last 5 days)"
+        "msg": "586 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "47 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Hays)): AI Engineer (m/f/d)"
+        "msg": "post 4496489242: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4507057008: HTTP 429"
+        "msg": "skipped (office days / must live nearby): Technology Analyst - GenAI"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer, Codex Core Agent"
+        "msg": "skipped (title): Senior Android Video Player Engineer - Remote"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Software Engineer III"
+        "msg": "skipped (title): Senior Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead AI/ML Engineer - Remote"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Agentic AI Engineer — Healthcare AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Engineer Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Engineer Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Solution Software Engineer (Staff/Principal)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Engineer - Machine Learning"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Agent Engineer, Multi-Agent Systems (100% Remote)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507025187: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507050045: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Machine Learning Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Agentic Developer - Data and AI Intelligence"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Technology Lead - GenAI"
       },
       {
         "step": "verify",
-        "msg": "4 of 7 new LinkedIn jobs added"
+        "msg": "5 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -272,11 +364,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Ai Engineer (Genai)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Founding Software Engineer, AI Agents"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Copilot & Microsoft AI Solutions Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Artificial Intelligence Engineer"
       },
       {
         "step": "filter",
@@ -284,11 +380,11 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (full platform (driver/customer apps, dashboard...) with a budget under 500 USD): InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | F"
+        "msg": "skipped (not an app or AI agent project): AI Developer"
       },
       {
         "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -296,7 +392,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 19: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
