@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:24:24.923Z",
+  "generatedAt": "2026-12-30T03:11:15.885Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -36,6 +36,30 @@
   ],
   "rejected": [
     {
+      "title": "تسجيل أجزاء كبيرة من القرآن بصوت بنت وصوت ولد لتطبيق أطفال بداية بالفاتحة",
+      "url": "https://mostaql.com/project/1301592",
+      "reason": {
+        "ar": "المشروع عبارة عن تسجيل صوتي لتلاوة القرآن (صوت طفل وطفلة)، وليس مشروع برمجة أو تطوير تطبيق.",
+        "en": "The project is for audio recording of Quran recitation by children, not an app development project."
+      }
+    },
+    {
+      "title": "Graduate Programme 2027: Software Engineer (Android)",
+      "url": "https://www.linkedin.com/jobs/view/4418844091/",
+      "reason": {
+        "ar": "إعلان لبرنامج خريجين وليس مشروعاً مستقلاً أو عملاً عن بعد يناسب مو.",
+        "en": "A graduate programme listing, not a freelance or remote project fitting Moe."
+      }
+    },
+    {
+      "title": "Mobile Engineer (iOS / Android)",
+      "url": "https://www.linkedin.com/jobs/view/4506248227/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة وليست مشروعاً مستقلاً أو عقداً حراً.",
+        "en": "A full-time company job, not an independent project or freelance contract."
+      }
+    },
+    {
       "title": "USA Android App Functionality Test",
       "url": "https://www.freelancer.com/projects/android-app-development/USA-Android-App-Functionality-Test",
       "reason": {
@@ -55,7 +79,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -67,7 +91,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (271 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 18 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (268 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 16 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,31 +107,23 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 1 sent (err Software caused connection abort; HTTP 200 131264ch 21 links; HTTP 200 167705ch 25 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 1 sent (HTTP 200 163361ch 27 links; HTTP 200 131264ch 21 links; HTTP 200 167832ch 25 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "18 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "19 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "0 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 15 (start 6, open 4, push 5), longest gap 334 min, last less than an hour ago (push, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 17:43*startz! 18:33*start 18:33*open 18:34*push 18:34*open 19:24*start 19:53*startz! 20:41*open! 20:41*start 21:12*push 21:48*start 21:48*open 22:41*pushz 23:31*pushz 05:05*pushz"
-      },
-      {
-        "step": "keeper",
-        "msg": "alerts posted: 17:43 🔵 مشروع تطبيق جديد على مستقل || 19:53 🟢 مشروع جديد على Freelancer || 20:41 🔵 مشروع تطبيق جديد على مستقل"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -127,15 +143,83 @@
       },
       {
         "step": "linkedin",
-        "msg": "559 jobs from Gmail alerts (last 5 days)"
+        "msg": "565 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / Australia: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4418844091: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4506248227: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior iOS Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer (Full Stack Mobile)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal, Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Android Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): iOS Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): iOS Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (3+ years required): Software Engineer (iOS)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Frontend Developer (iOS/Android) + IA remoto"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior UI/UX Engineer – Front-End Development"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Full Stack Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (HiredBuddy)): Web Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Spécialiste en ingénierie logiciel iOS senior"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Developer, Family Products"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Frontend Engineer"
       },
       {
         "step": "verify",
-        "msg": "0 of 0 new LinkedIn jobs added"
+        "msg": "5 of 20 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -143,19 +227,35 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Salesforce Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android & iOS Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): 12 Android testers who know some Quran, 14 days (Google Play closed test)"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 6: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
