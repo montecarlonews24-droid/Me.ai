@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T00:25:10.456Z",
+  "generatedAt": "2026-12-30T02:24:24.923Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -36,6 +36,14 @@
   ],
   "rejected": [
     {
+      "title": "USA Android App Functionality Test",
+      "url": "https://www.freelancer.com/projects/android-app-development/USA-Android-App-Functionality-Test",
+      "reason": {
+        "ar": "الطلب عبارة عن اختبار تطبيق يتطلب التواجد الجسدي حصراً في الولايات المتحدة الأمريكية وبدون استخدام VPN، وهو غير متاح لـ مو من الأردن.",
+        "en": "The request is for app testing requiring physical presence in the USA without a VPN, which does not fit Moe's remote profile."
+      }
+    },
+    {
       "title": "استكمال وتطوير تطبيق رياضي اجتماعي قائم (iOS & Android) وإطلاقه رسميًا",
       "url": "https://mostaql.com/project/1301633",
       "reason": {
@@ -59,7 +67,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (260 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 20 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (271 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 102 skipped: not app/AI work, 18 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -75,7 +83,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 4 hours ago: 60 projects on the lists, 0 sent (HTTP 200 162488ch 28 links; HTTP 200 131264ch 21 links; HTTP 200 167077ch 25 links; )"
+        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 1 sent (err Software caused connection abort; HTTP 200 131264ch 21 links; HTTP 200 167705ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -83,15 +91,15 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 16 (start 8, open 4, push 4), longest gap 60 min, last 4 hours ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 15 (start 6, open 4, push 5), longest gap 334 min, last less than an hour ago (push, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 15:53*startz 16:43*startz 17:43*startz! 18:33*start 18:33*open 18:34*push 18:34*open 19:24*start 19:53*startz! 20:41*open! 20:41*start 21:12*push 21:48*start 21:48*open 22:41*pushz 23:31*pushz"
+        "msg": "times (Amman): 17:43*startz! 18:33*start 18:33*open 18:34*push 18:34*open 19:24*start 19:53*startz! 20:41*open! 20:41*start 21:12*push 21:48*start 21:48*open 22:41*pushz 23:31*pushz 05:05*pushz"
       },
       {
         "step": "keeper",
@@ -99,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 4 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6374ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -119,19 +127,15 @@
       },
       {
         "step": "linkedin",
-        "msg": "569 jobs from Gmail alerts (last 5 days)"
+        "msg": "559 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4506257200: HTTP 429"
+        "msg": "Mobile App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "1 of 1 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -139,19 +143,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full-Stack Product Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
+        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
