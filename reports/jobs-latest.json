@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:26:29.676Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2026-12-31T04:09:16.224Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -63,7 +63,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -75,7 +75,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (221 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 50 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (213 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 152 skipped: not app/AI work, 37 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -91,7 +91,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 162466ch 28 links; HTTP 200 135154ch 22 links; HTTP 200 166615ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 162472ch 28 links; HTTP 200 135154ch 22 links; HTTP 200 166618ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -107,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6375ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -127,23 +127,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "514 jobs from Gmail alerts (last 5 days)"
+        "msg": "516 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / United States: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4507028876: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4507065010: The operation was aborted due to timeout"
+        "msg": "post 4491112627: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "2 of 2 new LinkedIn jobs added"
+        "msg": "1 of 1 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -151,27 +147,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Developer (Remote)"
+        "msg": "skipped (not an app or AI agent project): Applied AI Software Engineer III"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Connect Apps to Website Backend"
-      },
-      {
-        "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
