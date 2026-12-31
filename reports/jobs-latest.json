@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T16:31:43.852Z",
+  "generatedAt": "2026-12-31T18:25:37.943Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Test TikTok Shop US Checkout",
+      "url": "https://www.freelancer.com/projects/tiktok/Test-TikTok-Shop-Checkout",
+      "reason": {
+        "ar": "المشروع عبارة عن اختبار تسوق سريع ويطلب شخصاً موجوداً في أمريكا بحساب أمريكي حقيقي، وهو خارج خدمات تطوير التطبيقات.",
+        "en": "The lead is a quick checkout test requiring physical presence in the US and a genuine US TikTok account, which is outside app development."
+      }
+    },
+    {
+      "title": "تطوير وكلاء ذكاء اصطناعي في مجال هندسي",
+      "url": "https://mostaql.com/project/1301903",
+      "reason": {
+        "ar": "المشروع يطلب مطور وكلاء ذكاء اصطناعي باستخدام Python, LangGraph, n8n, Make وبرمجيات هندسية مثل AutoCAD و Revit، وهي تقنيات لا يستخدمها Moe.",
+        "en": "The project requires an AI agent developer using Python, LangGraph, n8n, Make, and engineering software like AutoCAD and Revit, which Moe does not use."
+      }
+    },
+    {
+      "title": "Mobile Application Developer",
+      "url": "https://www.linkedin.com/jobs/view/4506599611/",
+      "reason": {
+        "ar": "منصة LinkedIn وخلف تسجيل الدخول، والمسمى الوظيفي 'Staff Connect UAE' لا يعطي تفاصيل كافية ومحددة لطلب تطوير تطبيقات محددة.",
+        "en": "LinkedIn lead behind login, and the company/title 'Staff Connect UAE' does not provide clear specific app development requirements."
+      }
+    },
     {
       "title": "إدارة ومتابعة بسيطة جداً على تطبيق الواتس آب",
       "url": "https://mostaql.com/project/1301886",
@@ -119,7 +143,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -131,7 +155,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (267 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 153 skipped: not app/AI work, 33 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (239 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 144 skipped: not app/AI work, 32 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -147,15 +171,15 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 162508ch 28 links; HTTP 200 127815ch 19 links; HTTP 200 165177ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 1 sent (HTTP 200 162830ch 28 links; HTTP 200 131391ch 20 links; HTTP 200 164978ch 27 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "15 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
-        "msg": "2 new Mostaql projects added from the phone"
+        "msg": "1 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -163,7 +187,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6373ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -183,75 +207,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "473 jobs from Gmail alerts (last 5 days)"
+        "msg": "461 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Frontend Developer"
+        "msg": "skipped (recruitment agency (Randstad Türkiye)): Full Stack Engineer – JS/TS (ANKARA)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
+        "msg": "skipped (10+ years required): Software Engineer - New Grad"
       },
       {
         "step": "linkedin",
-        "msg": "post 4507360531: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full Stack Software Developer – Web Content Management"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): IT Business Analyst"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Full Stack Developer (Java)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4507590726: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (10+ years required): Mobile Application Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Application Builder, Device Software Product Builders"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4455935094: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4492277085: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Software Engineer, Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer – Android"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Staff Android TV UI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
+        "msg": "post 4506599611: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "4 of 15 new LinkedIn jobs added"
+        "msg": "1 of 3 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -259,35 +235,19 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Application Builder, Device Software Product Builders"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Developer (Remote)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Salesforce Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): مطلوب مبرمج تطبيقات لمتابعة وإدارة وتطوير مشروعين"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "0 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 19: active market americas, 0 prime leads"
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
