@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T18:25:37.943Z",
+  "generatedAt": "2026-12-31T20:24:34.522Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,38 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Kostikkostik Project Support",
+      "url": "https://www.freelancer.com/projects/project-management/Kostikkostik-Project-Support",
+      "reason": {
+        "ar": "المشروع عبارة عن طلب دعم عام غير محدد ولم يتم توضيح متطلبات تطبيق أو تطوير واضحة.",
+        "en": "The project is a vague support request without clear app development or software requirements."
+      }
+    },
+    {
+      "title": "Mobile Application Developer — Partner Apps",
+      "url": "https://www.linkedin.com/jobs/view/4492009127/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل لشركة في رومانيا وليست مشروعاً مستقلاً أو عقداً عن بعد مناسباً لمو.",
+        "en": "This is a full-time job for a company in Romania, not a remote freelance project or contract suitable for Moe."
+      }
+    },
+    {
+      "title": "Android Software Developer, Lyft Urban Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4492094055/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل في كندا وليست مشروعاً مستقلاً عن بعد.",
+        "en": "This is a full-time job in Canada, not a remote freelance project."
+      }
+    },
+    {
+      "title": "Mobile Engineer (iOS / Android)",
+      "url": "https://www.linkedin.com/jobs/view/4506753271/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل لمهندس موبايل في سان دييغو وليست مشروعاً مستقلاً.",
+        "en": "This is a full-time mobile engineer job in San Diego, not a freelance project."
+      }
+    },
     {
       "title": "Test TikTok Shop US Checkout",
       "url": "https://www.freelancer.com/projects/tiktok/Test-TikTok-Shop-Checkout",
@@ -143,7 +175,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 4,
     "steps": [
       {
         "step": "memory",
@@ -155,7 +187,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (239 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 144 skipped: not app/AI work, 32 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (224 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 143 skipped: not app/AI work, 37 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -171,7 +203,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 1 sent (HTTP 200 162830ch 28 links; HTTP 200 131391ch 20 links; HTTP 200 164978ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 0 sent (err timeout; HTTP 200 131388ch 20 links; HTTP 200 164916ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -179,15 +211,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 27 (push 9, start 15, open 3), longest gap 60 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 12:52*startz 13:22*pushz 13:42*pushz! 14:11*pushz 14:51*startz 15:24*startz 15:53*startz 16:24*startz 17:01*start 17:20*push 17:20*open 17:34*push 17:34*open 17:34*open 18:34*startz 19:13*startz 19:27*start 19:56*startz 20:16*start 20:56*startz 21:26*pushz 21:46*startz 22:25*startz 23:05*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 13:42 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6373ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -207,27 +247,67 @@
       },
       {
         "step": "linkedin",
-        "msg": "461 jobs from Gmail alerts (last 5 days)"
+        "msg": "465 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (recruitment agency (Randstad Türkiye)): Full Stack Engineer – JS/TS (ANKARA)"
+        "msg": "skipped (3+ years required): Experienced iOS developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (10+ years required): Software Engineer - New Grad"
+        "msg": "skipped (10+ years required): iOS Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4506599611: HTTP 429"
+        "msg": "post 4492009127: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Software Engineer - Mobile"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4492094055: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Application Developer, Mobile (Flutter)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Flutter Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4506753271: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): Mobile Engineer (iOS / Android)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile App Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Sr. Front-End Mobile Engineer, Aza & PXT AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4490879615: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "1 of 3 new LinkedIn jobs added"
+        "msg": "8 of 17 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -235,19 +315,39 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Application Developer-Mobile"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Native Mobile Developer (iOS / Android)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer, Android, Level 4 Bitmoji"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): (Junior) iOS Engineer (m/f/x)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile App Platform Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 3 to judge"
+        "msg": "1 new Freelancer projects added, 4 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
+        "msg": "Amman hour 23: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 4 via gemini-2.5-flash"
       }
     ]
   }
