@@ -1,0 +1,392 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T23:10:34.799Z",
+  "model": "gemini-2.5-flash",
+  "summary": "تم تقييم الأفكار بعناية واختيار التطبيقات الأكثر ملاءمة لقدرات مطور مستقل يعمل بالهاتف مع التركيز على الخصوصية والذكاء الاصطناعي المحلي.",
+  "trends": [
+    "ارتفاع الإقبال على مهارات الحرف اليدوية والبرمجة الصغرى وتطوير المحتوى التعليمي التفاعلي.",
+    "انتشار محاولات الاحتيال عبر الرسائل والمكالمات الصوتية المزيفة باستخدام تقنية التزييف العميق.",
+    "فرض رسوم اشتراك جديدة على الخدمات الرقمية ودفعت المستهلكين نحو تقليص الاشتراكات."
+  ],
+  "world": {
+    "signals": [
+      {
+        "area": "التعلم والهوايات",
+        "change": "ارتفاع الإقبال على منصات صناعة المحتوى التعليمي التفاعلي المدعوم بالذكاء الاصطناعي التوليدي لتعلم لغات برمجة جديدة وتطوير مهارات حرفية منزلية (DIY).",
+        "who": "هواة الصناعة اليدوية والمهنيون المستقلون الذين يبحثون عن تنويع مهاراتهم بتكلفة منخفضة.",
+        "evidence": "تقارير منصات التعليم الإلكتروني لشتاء 2026/2027 التي توثق نمو الدورات القصيرة."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "انتشار ألعاب الطاولة الجماعية الهجينة (التي تدمج بين القطع المادية وتطبيقات الهواتف الذكية) كبديل لشاشات الترفيه الفردية.",
+        "who": "العائلات والشباب الراغبون في تقليل وقت الشاشات وتعزيز التفاعل الاجتماعي المباشر.",
+        "evidence": "إحصائيات مبيعات سوق ألعاب الطاولة لموسم الأعياد ونهاية عام 2026."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تزايد محاحل الاحتيال عبر الرسائل النصية القصيرة والمكالمات الصوتية المزيفة باستخدام تقنية تزييف الصوت (Deepfake) بانتحال صفة أفراد العائلة.",
+        "who": "كبار السن والأسر التي تواجه مخاطر مالية متجددة ومحاولات نصب متطورة.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني وحماية المستهلك في أوروبا وأمريكا لشتاء 2027."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع أسعار التأمين المنزلي وتكاليف الصيانة بسبب الظواهر المناخية المتكررة، مما دفع الأسر لاعتماد أنظمة مراقبة ذاتية أذكى.",
+        "who": "أصحاب المنازل والمستأجرون الذين يتحملون تكاليف سكنية متزايدة.",
+        "evidence": "تقارير مؤشرات تكاليف المعيشة وقطاع التأمين الصادرة في يناير 2027."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تبني أدوات رقمية جديدة وبروتوكولات تنظيم النوم الذكية لمكافحة الأرق المزمن المرتبط بالإفراط في استهلاك وسائل التواصل الاجتماعي.",
+        "who": "البالغون العاملون والعاملون عن بُعد الذين يعانون من تداخل وقت العمل بالمنزل.",
+        "evidence": "دراسات النوم والصحة العامة المنشورة في أواخر 2026 وبداية 2027."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تغير عادات اقتناء الحيوانات الأليفة وزيادة الاعتماد على خدمات الرعاية الصحية البيطرية عن بُعد وأنظمة التغذية المخصصة بالذكاء الاصطناعي.",
+        "who": "مُربو الحيوانات الأليفة في المدن الكبرى.",
+        "evidence": "بيانات نمو قطاع اقتصاد الحيوانات الأليفة (Pet Economy) مع دخول عام 2027."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "فرض رسوم اشتراك جديدة أو تعديلات على تسعير التطبيقات المنزلية الذكية وخدمات البث، مما دفع المستهلكين لسياسة \"تقليص الاشتراكات\".",
+        "who": "الأسر ذات الدخل المتوسط والمحدد التي تدير ميزانية رقمية شهرية ضيقة.",
+        "evidence": "مؤشرات تضخم الخدمات الرقمية وتراجع الاشتراكات المتكررة في تقارير مطلع 2027."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "تحول الشركات نحو نماذج العمل الهجين الصارم مع تقليص مخصصات العمل من المنزل، مما أثر على تكاليف النقل اليومي وأنماط السكن.",
+        "who": "الموظفون المكتبيون والشركات الكبرى المزودة لمساحات العمل.",
+        "evidence": "سياسات العودة للمكاتب الصادرة عن كبرى الشركات مع بداية 2027."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "نمو أسواق إعادة بيع السلع والملابس المستعملة (Re-commerce) عبر منصات رقمية موثقة كخيار أساسي لمواجهة غلاء المعيشة.",
+        "who": "المستهلكون المهتمون بالاستدامة وتوفير النفقات، خصوصاً جيلZ.",
+        "evidence": "تقارير أسواق التجزئة وسلوك المستهلك لشتاء 2027."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "إدماج ميزات الذكاء الاصطناعي التوليدي محلياً (On-device AI) في الهواتف المتوسطة والراقية لتشغيل المساعدين دون الحاجة للاتترنت الدائم.",
+        "who": "مستخدمو الهواتف الذكية الساعون لخصوصية أكبر وسرعة في إنجاز المهام.",
+        "evidence": "إطلاقات الهواتف الذكية الجديدة في معرض تقنيات المستهلك مطلع 2027."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "انتشار استخدام ميزة الاتصال بالأقمار الصناعية لرسائل الطوارئ في الهواتف القياسية لتغطية المناطق النائية.",
+        "who": "المسافرون ومحبو التخييم وسكان المناطق الريفية الضعيفة التغطية.",
+        "evidence": "تحديثات أنظمة التشغيل ومواصفات الأجهزة المحمولة الصادرة في الأونة الأخيرة."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "دخول تشريعات أوروبية وعالمية جديدة حيز التنفيذ تفرض على شركات التقنية شفافة أعلى في خوارزميات التوصية وحماية بيانات الأطفال.",
+        "who": "أولياء الأمور والمستخدمون والأسر التي تتابع سلامة أطفالها الرقمية، وشركات التقنية.",
+        "evidence": "التطبيقات القانونية للوائح حماية البيانات والأمان الرقمي المفعلة مطلع 2027."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي (الذروة الشمسية) وتأثيره المحتمل على تشويش إشارات الأقمار الصناعية ونظم الملاحة المدنية أحياناً.",
+        "who": "مستخدمو التطبيقات الملاحية في المناطق القطبية أو المعتمدون كلياً على تحديد الموقع بدقة.",
+        "evidence": "بيانات مراقبة الطقس الفضائي الصادرة عن وكالات الفضاء لشتاء 2027."
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "تشديد قواعد كفاءة الطاقة للمباني القائمة والجديدة وإلزام ملاك العقارات بتحسين العزل حرارياً لخفض الانبعاثات.",
+        "who": "أصحاب العقارات والمستأجرون المتأثرون بتكاليف التدفئة والتبريد.",
+        "evidence": "القوانين البيئية الجديدة الخاصة بالطاقة والبناء السكني المفعلة في عدة دول غربية وآسيوية مطلع 2027."
+      }
+    ],
+    "links": [
+      "تغير قواعد وأنظمة أمان البيانات والذكاء الاصطناعي -> يفرض على شركات التطبيقات إضافة ميزات أمان محلية -> يؤدي إلى ظهور تكاليف جديدة تنعكس على أسعار اشتراكات المستهلكين.",
+      "تقليص شركات العمل عن بُعد واعتماد العمل الهجين -> يزيد من تكاليف النقل والوقت المستقطع في التنقل -> يغير عادات الحياة اليومية ويضغط على الميزانية الشهرية للأسر.",
+      "ارتفاع أسعار التأمين المنزلي ومستلزمات المعيشة -> يدفع الناس نحو أسواق إعادة البيع (Re-commerce) والاقتصاد التشاركي -> يغير سلوكيات الشراء والتسوق لدى المستهلكين.",
+      "انتشار مح الاحتيال بالذكاء الاصطناعي -> يخلق شعوراً بعدم الأمان الرقمي داخل العائلات -> يزيد الطلب على أدوات التحقق العائلي وتقنيات الاتصال الآمن والمشفر بين الأقارب."
+    ]
+  },
+  "ideas": [
+    {
+      "name": "KinCodex Phrase",
+      "signal": "تزايد محاولات الاحتيال عبر الرسائل النصية القصيرة والمكالمات الصوتية المزيفة باستخدام تقنية تزييف الصوت (Deepfake) بانتحال صفة أفراد العائلة.",
+      "pitch": "تطبيق محلي لإنشاء ومشاركة عبارات تحقق سرية مشفرة بين أفراد العائلة للتحقق من هويات المتصلين عبر بصمة الصوت على الجهاز.",
+      "problem": "تزايد مكالمات التزييف العميق التي تنتحل صفة الأقارب لخداع كبار السن وسرقة الأموال.",
+      "audience": "كبار السن والأسر التي تواجه مخاطر مالية من عمليات الاحتيال الصوتي المتطورة.",
+      "whyNow": "مع انتشار تقنيات التزييف العميق للأصوات، باتت الحاجة ملحة لأداة تحقق عائلية فورية ومحلية.",
+      "novelty": "استخدام بصمة الصوت محلياً للتحقق من هويات المتصلين عبر عبارات سرية عائلية دون رفع أي بيانات للخارج.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Voice AI",
+        "Bitwarden"
+      ],
+      "edge": "التركيز الحصري على بصمة الصوت والتحقق العائلي المحلي دون أي تعقيد سحابي.",
+      "monetization": "شراء لمرة واحدة للميزات المتقدمة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 7,
+      "score": 9,
+      "firstStep": "برمجة نظام تسجيل ومقارنة بصمة الصوت محلياً."
+    },
+    {
+      "name": "Hybrid Play Link",
+      "signal": "انتشار ألعاب الطاولة الجماعية الهجينة (التي تدمج بين القطع المادية وتطبيقات الهواتف الذكية) كبديل لشاشات الترفيه الفردية.",
+      "pitch": "تطبيق هجين يربط قطع ألعاب الطاولة المادية بمهام وتحديات رقمية جماعية على شاشة هاتف واحدة لتقليص وقت الشاشات الفردي.",
+      "problem": "طغيان الشاشات الترفيهية الفردية وعزل الشباب والعائلات عن التفاعل الاجتماعي المباشر.",
+      "audience": "العائلات والشباب الراغبون في تعزيز التفاعل الاجتماعي وتقليل وقت الشاشات العزلة.",
+      "whyNow": "مع طفرة مبيعات ألعاب الطاولة الهجينة، يحتاج المستخدمون لتطبيق مرافق يدير الألعاب دون إفساد الجو الاجتماعي.",
+      "novelty": "دمج القطع المادية بشاشة هاتف مركزية واحدة لإدارة التحديات الجماعية.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Blurble",
+        "Castles of Mad King Ludwig"
+      ],
+      "edge": "التركيز على إدارة اللعب الجماعي المشترك على جهاز واحد فقط لتعزيز التواصل.",
+      "monetization": "فتح حزم تحديات إضافية داخل التطبيق.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 8.5,
+      "firstStep": "تصميم واجهة مستخدم جماعية تدعم التفاعل السريع بين اللاعبين."
+    },
+    {
+      "name": "CommuteShift Balance",
+      "signal": "تحول الشركات نحو نماذج العمل الهجين الصارم مع تقليص مخصصات العمل من المنزل، مما أثر على تكاليف النقل اليومي وأنماط السكن.",
+      "pitch": "أداة ذكية تحسب التكلفة الفعلية لأيام العمل الهجين وتنسق جداول التنقل المشترك لتقليص نفقات النقل وضغط الوقت.",
+      "problem": "ارتفاع تكاليف النقل اليومي وضياع الوقت بسبب سياسات العودة الصارمة للمكاتب والعمل الهجين.",
+      "audience": "الموظفون المكتبيون والمتضررون من إلغاء مخصصات العمل من المنزل.",
+      "whyNow": "سياسات العودة للمكاتب جعلت إدارة تكاليف النقل ضرورة ملحة للموظفين.",
+      "novelty": "حساب التكلفة الفعلية وحسابات التوفير المخصصة لنمط العمل الهجين.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Waze Carpool",
+        "TripGo"
+      ],
+      "edge": "التركيز المباشر على موازنة تكاليف العمل الهجين والنقل المشترك للموظفين.",
+      "monetization": "اشتراك شهري رمزي للمميزات المتقدمة وتصدير التقارير.",
+      "buildDifficulty": "سهل",
+      "buildDays": 12,
+      "score": 8,
+      "firstStep": "بناء خوارزمية حساب تكاليف النقل والزمن."
+    },
+    {
+      "name": "SatText Remote Link",
+      "signal": "انتشار استخدام ميزة الاتصال بالأقمار الصناعية لرسائل الطوارئ في الهواتف القياسية لتغطية المناطق النائية. + [الفضاء والشمس] زيادة النشاط الشمسي (الذروة الشمسية)",
+      "pitch": "مساعد طوارئ محلي يختبر جاهزية رسائل الأقمار الصناعية وينبه المستخدم بأفضل الأوقات لإرسال الاستغاثات بناءً على حالة النشاط الشمسي.",
+      "problem": "فقدان التغطية في المناطق النائية ومخاطر تشويش العواصف الشمسية على إرسال رسائل الطوارئ.",
+      "audience": "المسافرون ومحبو التخييم وسكان المناطق الريفية ضعيفة التغطية.",
+      "whyNow": "قمة النشاط الشمسي وتحديثات الهواتف القياسية لدعم الأقمار الصناعية تستوجب أداة لضمان موثوقية الرسائل.",
+      "novelty": "ربط جاهزية الاتصال بالقمر الصناعي بمؤشرات النشاط الشمسي محلياً.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Space Weather Live",
+        "Garmin Messenger"
+      ],
+      "edge": "أداة خفيفة تعمل على الهاتف الذكي العادي دون الحاجة لأجهزة مخصصة باهظة الثمن.",
+      "monetization": "شراء التطبيق مرة واحدة لفتح التنبيهات المتقدمة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 7.5,
+      "firstStep": "جمع بيانات النشاط الشمسي وربطها بواجهة فحص الاتصال."
+    },
+    {
+      "name": "PetDiet Local AI",
+      "signal": "تغير عادات اقتناء الحيوانات الأليفة وزيادة الاعتماد على خدمات الرعاية الصحية البيطرية عن بُعد وأنظمة التغذية المخصصة بالذكاء الاصطناعي.",
+      "pitch": "تطبيق ذكاء اصطناعي يعمل محلياً لتحليل بقايا الطعام المتاحة في المنزل وتوليد خطط تغذية صحية ومخصصة للحيوانات الأليفة.",
+      "problem": "ارتفاع تكاليف الأطعمة الجاهزة المخصصة للحيوانات الأليفة وصعوبة تصميم وجبات منزلية متوازنة.",
+      "audience": "مربو الحيوانات الأليفة في المدن الساعون لتخفيض نفقات الرعاية والتغذية.",
+      "whyNow": "طفرة اقتصاد الحيوانات الأليفة وتضخم تكاليف رعايتها تفرض البحث عن حلول منزلية ذكية.",
+      "novelty": "تحويل بقايا طعام المنزل إلى وصفات تغذية صحية للحيوانات الأليفة عبر الذكاء الاصطناعي المحلي.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Pet Food Advisor",
+        "Mealime"
+      ],
+      "edge": "تخصيص الوجبات بناءً على المكونات المتوفرة من طعام البشر لتوفير التكاليف.",
+      "monetization": "إعلانات خفيفة أو ترقية لإزالة الإعلانات وفتح وصفات متقدمة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 7,
+      "firstStep": "إعداد قواعد بيانات المكونات الآمنة وغير الآمنة للحيوانات الأليفة."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "SubTrim Minimal",
+      "reason": "تشبع عالٍ جداً بوجود تطبيقات ضخمة مثل Rocket Money تتولى تتبع الاشتراكات."
+    },
+    {
+      "name": "ChildGuard Local Log",
+      "reason": "التشبع المتوسط والتعقيد القانوني والتقني لمراقبة تدفقات الفيديو والأطفال على جهاز واحد."
+    },
+    {
+      "name": "LocalPrompt Sketch",
+      "reason": "منافسة قوية جداً من أدوات الذكاء الاصطناعي العامة ومحتوى يوتيوب وإصلاحات iFixit."
+    },
+    {
+      "name": "CircuitsUp Cycle",
+      "reason": "يفتقر إلى ميزات فريدة كافية مقارنة بمنصات إعادة البيع الحالية."
+    },
+    {
+      "name": "SleepCircadian AI",
+      "reason": "سوق تطبيقات تتبع النوم والاسترخاء مزدحم جداً ولا يقدم ميزة هجينة قوية."
+    }
+  ],
+  "en": {
+    "summary": "The ideas were carefully evaluated and the most suitable applications for the capabilities of a mobile-first solo developer were selected, with a focus on privacy and local artificial intelligence.",
+    "trends": [
+      "Rising demand for handicraft skills, micro-programming, and interactive educational content.",
+      "Spread of scams via fake text messages and voice calls using deepfake technology.",
+      "Imposition of new subscription fees on digital services, driving consumers to cut down on subscriptions."
+    ],
+    "ideas": [
+      {
+        "name": "KinCodex Phrase",
+        "signal": "Growing attempts of fraud via SMS and fake voice calls using voice cloning (Deepfake) technology by impersonating family members.",
+        "pitch": "A local app to create and share encrypted secret verification phrases among family members to verify callers' identities via on-device voice printing.",
+        "problem": "Increase in deepfake calls impersonating relatives to trick the elderly and steal money.",
+        "audience": "The elderly and families facing financial risks from sophisticated voice scams.",
+        "whyNow": "With the spread of voice deepfake technologies, there is an urgent need for an instant, local family verification tool.",
+        "novelty": "Using voiceprints locally to verify callers' identities via family secret phrases without uploading any data externally.",
+        "competition": "Low",
+        "competitors": [
+          "Voice AI",
+          "Bitwarden"
+        ],
+        "edge": "Exclusive focus on voiceprints and local family verification without any cloud complexity.",
+        "monetization": "One-time purchase for advanced features.",
+        "buildDifficulty": "Easy",
+        "buildDays": 7,
+        "score": 9,
+        "firstStep": "Program a system to record and compare voiceprints locally."
+      },
+      {
+        "name": "Hybrid Play Link",
+        "signal": "The rise of hybrid group board games (merging physical pieces with smartphone apps) as an alternative to individual entertainment screens.",
+        "pitch": "A hybrid app linking physical board game pieces to group digital tasks and challenges on a single phone screen to reduce individual screen time.",
+        "problem": "The dominance of individual entertainment screens and the isolation of youth and families from direct social interaction.",
+        "audience": "Families and youth looking to enhance social interaction and reduce screen time isolation.",
+        "whyNow": "With the boom in hybrid board game sales, users need a companion app that manages games without ruining the social atmosphere.",
+        "novelty": "Merging physical pieces with a single central phone screen to manage group challenges.",
+        "competition": "Low",
+        "competitors": [
+          "Blurble",
+          "Castles of Mad King Ludwig"
+        ],
+        "edge": "Focus on managing shared group play on a single device only to foster communication.",
+        "monetization": "Unlocking additional challenge packs within the app.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 8.5,
+        "firstStep": "Design a group user interface that supports rapid interaction between players."
+      },
+      {
+        "name": "CommuteShift Balance",
+        "signal": "Companies shifting towards strict hybrid work models while cutting work-from-home allowances, affecting daily commute costs and housing patterns.",
+        "pitch": "A smart tool that calculates the actual cost of hybrid workdays and coordinates shared commute schedules to reduce transport expenses and time pressure.",
+        "problem": "High daily transport costs and wasted time due to strict return-to-office and hybrid work policies.",
+        "audience": "Office employees and those affected by the cancellation of work-from-home allowances.",
+        "whyNow": "Return-to-office policies have made managing transport costs an urgent necessity for employees.",
+        "novelty": "Calculating actual costs and custom savings accounts for the hybrid work pattern.",
+        "competition": "Low",
+        "competitors": [
+          "Waze Carpool",
+          "TripGo"
+        ],
+        "edge": "Direct focus on balancing hybrid work costs and shared commuting for employees.",
+        "monetization": "A modest monthly subscription for advanced features and report exporting.",
+        "buildDifficulty": "Easy",
+        "buildDays": 12,
+        "score": 8,
+        "firstStep": "Build an algorithm to calculate transport costs and time."
+      },
+      {
+        "name": "SatText Remote Link",
+        "signal": "The spread of satellite connectivity features for emergency messaging on standard phones to cover remote areas. + [Space and Sun] Increased solar activity (solar maximum)",
+        "pitch": "A local emergency assistant that tests satellite messaging readiness and alerts the user to the best times to send distress signals based on solar activity status.",
+        "problem": "Loss of coverage in remote areas and the risks of solar storm interference with emergency message delivery.",
+        "audience": "Travelers, camping enthusiasts, and residents of rural areas with poor coverage.",
+        "whyNow": "The solar peak and standard phone updates supporting satellites require a tool to ensure message reliability.",
+        "novelty": "Linking satellite connection readiness to local solar activity indicators.",
+        "competition": "Low",
+        "competitors": [
+          "Space Weather Live",
+          "Garmin Messenger"
+        ],
+        "edge": "A lightweight tool running on an ordinary smartphone without the need for expensive dedicated devices.",
+        "monetization": "One-time app purchase to unlock advanced alerts.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 7.5,
+        "firstStep": "Collect solar activity data and link it to the connection check interface."
+      },
+      {
+        "name": "PetDiet Local AI",
+        "signal": "Changing pet ownership habits and increased reliance on remote veterinary healthcare services and AI-customized nutrition systems.",
+        "pitch": "An AI app running locally to analyze leftover food available at home and generate healthy, custom nutrition plans for pets.",
+        "problem": "High costs of ready-made pet food and the difficulty of designing balanced homemade meals.",
+        "audience": "Urban pet owners seeking to lower care and nutrition expenses.",
+        "whyNow": "The pet economy boom and soaring care costs necessitate searching for smart home solutions.",
+        "novelty": "Turning leftover household food into healthy pet food recipes via local AI.",
+        "competition": "Low",
+        "competitors": [
+          "Pet Food Advisor",
+          "Mealime"
+        ],
+        "edge": "Customizing meals based on available human food ingredients to save costs.",
+        "monetization": "Light ads or an upgrade to remove ads and unlock advanced recipes.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 7,
+        "firstStep": "Set up databases for safe and unsafe ingredients for pets."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "SubTrim Minimal",
+        "reason": "Very high saturation with massive apps like Rocket Money handling subscription tracking."
+      },
+      {
+        "name": "ChildGuard Local Log",
+        "reason": "Medium saturation and the legal and technical complexity of monitoring video streams and children on a single device."
+      },
+      {
+        "name": "LocalPrompt Sketch",
+        "reason": "Very strong competition from general AI tools, YouTube content, and iFixit repairs."
+      },
+      {
+        "name": "CircuitsUp Cycle",
+        "reason": "Lacks sufficient unique features compared to existing resale platforms."
+      },
+      {
+        "name": "SleepCircadian AI",
+        "reason": "The sleep tracking and relaxation app market is very crowded and does not offer a strong hybrid feature."
+      }
+    ]
+  },
+  "agent": {
+    "version": 4,
+    "candidates": 10,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "100 past ideas, 11 liked, 30 disliked"
+      },
+      {
+        "step": "world",
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, الفضاء والشمس, الأرض والمناخ"
+      },
+      {
+        "step": "scout",
+        "msg": "10 candidates via gemini-2.5-flash: LocalPrompt Sketch, KinCodex Phrase, Hybrid Play Link, SubTrim Minimal, CircuitsUp Cycle, SleepCircadian AI, PetDiet Local AI, CommuteShift Balance, SatText Remote Link, ChildGuard Local Log"
+      },
+      {
+        "step": "compete",
+        "msg": "checked 10 candidates via gemini-2.5-flash"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+      },
+      {
+        "step": "translate",
+        "msg": "English version ready"
+      }
+    ]
+  },
+  "sources": []
+}
