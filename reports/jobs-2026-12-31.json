@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T10:27:44.720Z",
+  "generatedAt": "2026-12-31T12:26:43.876Z",
   "model": "gemini-2.5-flash",
   "summary": {
-    "ar": "تم مراجعة الفرص اليوم، وتم قبول طلب واحد مناسب على مستقل ورفض العروض الأخرى لعدم توفر تفاصيل كافية أو لأنها وظائف شركات.",
-    "en": "Reviewed today's leads, accepting one suitable project on Mostaql and rejecting the others due to lack of details or being corporate vacancies."
+    "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 1 open leads from the last 3 days."
   },
-  "fresh": 1,
+  "fresh": 0,
   "leads": [
     {
       "title": "مبرمج محترف لتطبيق على منصة لوفل",
@@ -31,10 +31,18 @@
       "proposal": "أهلاً بك، فهمت أنك أكملت تطبيقك على منصة لوفل وتحتاج لشخص يساعدك في مراجعة النواقص، ربط بوابات الدفع، وإتمام النشر على متجر جوجل بلاي وأبل ستور.\n\nأنا أعمل في بناء وتجهيز التطبيقات والنشر على المتاجر باستخدام أدوات التطوير المدعومة بالذكاء الاصطناعي. إن كنت تحتاج نسختي أندرويد وأيفون معا، فأنا أبني تطبيق أندرويد بنفسي، ولدي شريك موثوق يطور وينشر نسخة الآيوس على حساب المطور الخاص بك لتحصل على الاثنين من مكان واحد.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل بوابات الدفع التي تريد ربطها تدعم المستخدمين في منطقتك بشكل مباشر؟",
       "prime": false,
       "foundAt": "2026-12-31T10:27:44.719Z",
-      "fresh": true
+      "fresh": false
     }
   ],
   "rejected": [
+    {
+      "title": "Mobile Product Engineer",
+      "url": "https://www.linkedin.com/jobs/view/4507382661/",
+      "reason": {
+        "ar": "الوظيفة بمستوى متقدم (Mid-Senior level) وليست عملاً حراً أو عقداً مستقلاً، وتتطلب دوراً واسعاً في إدارة المنتج وهندسة الأجهزة التفاعلية والواقع الافتراضي.",
+        "en": "The role is a mid-senior level position rather than a freelance or contract project, and requires extensive product management and immersive hardware engineering responsibilities."
+      }
+    },
     {
       "title": "Kotlin Engineer",
       "url": "https://www.linkedin.com/jobs/view/4473070326/",
@@ -79,7 +87,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -91,7 +99,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (239 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 182 skipped: not app/AI work, 37 skipped: not English/Arabic)"
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (254 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 132 skipped: not app/AI work, 31 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -107,7 +115,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 42 projects on the lists, 0 sent (err timeout; HTTP 200 131779ch 20 links; HTTP 200 165384ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 162747ch 28 links; HTTP 200 131777ch 20 links; HTTP 200 164992ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -115,19 +123,23 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 22 (start 16, push 5, open 1), longest gap 74 min, last less than an hour ago (push, v2.1.2)"
+        "msg": "phone checks in last 12h: 25 (start 17, push 7, open 1), longest gap 62 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 03:09*start 04:24*startz 05:26*start 05:52*startz 06:22*pushz 06:42*startz 07:11*startz 07:31*start 07:51*push 08:20*start 08:44*start 08:44*open 09:13*startz 09:43*startz 10:24*startz 10:53*startz 11:13*startz 11:25*pushz 11:53*startz 12:13*pushz 12:52*startz 13:22*pushz"
+        "msg": "times (Amman): 05:26*start 05:52*startz 06:22*pushz 06:42*startz 07:11*startz 07:31*start 07:51*push 08:20*start 08:44*start 08:44*open 09:13*startz 09:43*startz 10:24*startz 10:53*startz 11:13*startz 11:25*pushz 11:53*startz 12:13*pushz 12:52*startz 13:22*pushz 13:42*pushz! 14:11*pushz 14:51*startz 15:24*startz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 13:42 💼 1 فرص شغل جديدة"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -147,47 +159,27 @@
       },
       {
         "step": "linkedin",
-        "msg": "504 jobs from Gmail alerts (last 5 days)"
+        "msg": "501 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / EMEA: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4473070326: HTTP 429"
+        "msg": "skipped (title): Android Developer (Senior)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4507329990: HTTP 429"
+        "msg": "post 4465289214: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Contractor"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Software Developer - Senior"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer — Kotlin/Jetpack Compose | Social, Messaging & Video"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4490847372: HTTP 429"
+        "msg": "post 4506565547: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "3 of 8 new LinkedIn jobs added"
+        "msg": "5 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -195,23 +187,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II - Java/Kafka/Cloud"
+        "msg": "skipped (automation (not an app)): Junior Software Developer – AI, Automation & Data"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Associate Store Operations Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Operations Tech Analyst, Sydney"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): iOS Developer | Freelance | Full Remote"
+      },
+      {
+        "step": "filter",
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 3 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 13: active market europe, 0 prime leads"
+        "msg": "Amman hour 15: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 1, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
