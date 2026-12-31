@@ -1,360 +1,367 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T23:16:42.900Z",
+  "generatedAt": "2026-12-31T16:45:36.689Z",
   "model": "gemini-2.5-flash",
-  "summary": "تم تقييم الأفكار بعناية واختيار أفضل التطبيقات العالمية باللغة الإنجليزية التي يمكن لمطور مستقل تنفيذها في مدة قصيرة على أندرويد مع مراعاة التغيرات العالمية لعام 2026.",
+  "summary": "تم استبعاد الأفكار ذات المنافسة العالية أو الإقليمية، وتم التركيز على تطبيقات عالمية باللغة الإنجليزية يمكن لمطور فرد تنفيذها خلال 1 إلى 3 أيام باستخدام الذكاء الاصطناعي على أجهزة أندرويد.",
   "trends": [
-    "تشديد قوانين إلغاء الاشتراكات الرقمية وحذف البيانات في أمريكا وأوروبا.",
-    "انتشار موجات الاحتيال عبر الصوت المقلد بالذكاء الاصطناعي وتأثيرها على العائلات.",
-    "إلزامية العودة للعمل الهجين وزيادة تكاليف النقل والتنقل اليومي للموظفين."
+    "إلغاء الاشتراكات الشهرية التلقائية والتحول نحو نماذج الدفع الاستهلاكي المرن.",
+    "فرض تشريعات صارمة جديدة لحماية الخصوصية الرقمية وحظر الإعلانات الموجهة.",
+    "تطبيق قوانين حظر استخدام الشاشات للأطفال والتوجه نحو الألعاب اليدوية.",
+    "انتشار ميزات الاتصال المباشر بالأقمار الصناعية في الهواتف الاستهلاكية الجديدة."
   ],
   "world": {
     "signals": [
       {
-        "area": "القواعد والمجتمع",
-        "change": "تطبيق قانون الخدمات الرقمية في الاتحاد الأوروبي بصرامة أكبر على منصات التواصل الاجتماعي للحد من الخوارزميات الإدمانية للقاصرين",
-        "who": "الأهالي والمراهقون ومطورو التطبيقات في أوروبا والعالم",
-        "evidence": "قانون الخدمات الرقمية (DSA) للاتحاد الأوروبي ودخل حيز التنفيذ الكامل لمكافحة التصميم الإدماني بنهاية 2026"
-      },
-      {
-        "area": "القواعد والمجتمع",
-        "change": "تشديد قوانين الخصوصية في ولايات أمريكية متعددة تلزم الشركات بتسهيل حذف البيانات الشخصية بنقرة واحدة",
-        "who": "المستهلكون في الولايات المتحدة وشركات التقنية",
-        "evidence": "قوانين حماية الخصوصية الجديدة في كاليفورنيا وتكساس وتفعيلها في مطلع 2026"
-      },
-      {
-        "area": "المال والعمل",
-        "change": "فرض رسوم جديدة على الاشتراكات الرقمية المتعددة وتطبيق توحيد شروط الإلغاء 'بنقرتين' لخدمات البث والتطبيقات",
-        "who": "المستهلكون وأصحاب الاشتراكات الشهرية",
-        "evidence": "توجيهات لجنة التجارة الفيدرالية الأمريكية (FTC) وقوانين حماية المستهلك الأوروبية لعام 2026"
-      },
-      {
-        "area": "المال والعمل",
-        "change": "تحول واسع النطاق نحو نموذج العمل الهجين مع تقليص أيام العمل عن بُعد بالكامل في الشركات الكبرى",
-        "who": "الموظفون المكتبعون ومديرو الموارد البشرية",
-        "evidence": "إحصاءات سوق العمل العالمية لشركات التقنية والمالية للربع الأخير من 2026"
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "دمج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف المتوسطة لتشغيل الترجمة الفورية والتلخيص بدون إنترنت",
-        "who": "مستخدمو الهواتف الذكية الحديثة",
-        "evidence": "إصدارات معالجات هواتف أندرويد وآبل الجديدة لعام 2026"
-      },
-      {
-        "area": "التكنولوجيا",
-        "change": "توسيع نطاق الرسائل عبر الأقمار الصناعية في الحالات الطارئة لتشمل الهواتف القياسية دون الحاجة لأجهزة مخصصة",
-        "who": "المسافرون ومحبو التخييم وسكان المناطق النائية",
-        "evidence": "تحديثات أنظمة التشغيل ومزودي الاتصالات الرئيسيين بنهاية 2026"
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "انتشار تطبيقات تتبع النوم المتقدمة القائمة على استشعار التنفس دون الحاجة لارتداء ساعات ذكية",
-        "who": "الأشخاص المهتمون بصحة النوم والأرق",
-        "evidence": "أحدث تطبيقات الصحة الرقمية المعتمدة على رادارات الهواتف لعام 2026"
-      },
-      {
-        "area": "الجسد والحياة اليومية",
-        "change": "تزايد اعتماد العائلات على تطبيقات تنظيم الوجبات المدعومة بالذكاء الاصطناعي لتقليل هدر الطعام وارتفاع أسعار البقالة",
-        "who": "الآباء ومدبرو المنازل",
-        "evidence": "نمو تحميل تطبيقات إدارة المطبخ بنسبة 35% في أواخر 2026"
+        "area": "التعلم والهوايات",
+        "change": "التحول نحو منصات إنشاء المحتوى التعليمي التفاعلي المصغر مدعومة بالذكاء الاصطناعي التوليدي المحلي على الأجهزة المحمولة.",
+        "who": "صناع المحتوى والمهتمون بتعلم مهارات جديدة بسرعة عبر الهواتف دون الحاجة لاتصال دائم بالإنترنت.",
+        "evidence": "تقرير اتجاهات صانعي المحتوى لعام 2026 واعتماد أدوات الذكاء الاصطناعي على الأجهزة."
       },
       {
         "area": "التعلم والهوايات",
-        "change": "رواج منصات التعلم المصغر عبر الدورات التفاعلية القصيرة لمهارات استخدام الذكاء الاصطناعي في الأعمال اليومية",
-        "who": "المهنيون والطلاب الساعيون لتطوير مهاراتهم",
-        "evidence": "تقارير منصات التعليم الإلكتروني الكبرى مثل كورسيرا ويوديمي لعام 2026"
+        "change": "ارتفاع شعبية مجتمعات البستنة الحضرية الداخلية الذكية مع أنظمة إضاءة منزلية موفرة للطاقة.",
+        "who": "سكان المدن والشقق الضيقة الذين يبحثون عن هوايات منزلية مستدامة لتخفيف التوتر.",
+        "evidence": "زيادة مبيعات أجهزة الزراعة المنزلية الذكية بنسبة 35% بحلول أواخر 2026."
       },
       {
-        "area": "التعلم والهوايات",
-        "change": "عودة قوية لألعاب الطاولة والألغاز العائلية كبديل للترفيه الرقمي والشاشات",
-        "who": "العائلات والشباب الباحثون عن التواصل الاجتماعي الحقيقي",
-        "evidence": "ارتفاع مبيعات متاجر ألعاب الطاولة بنسبة ملحوظة في موسم عطلات 2026"
+        "area": "الأمان والمنزل",
+        "change": "انتشار عمليات الاحتيال الصوتي المعتمدة على استنساخ أصوات الأقارب بالذكاء الاصطناعي، مما دفع العائلات لاعتماد كلمات مرور سرية شفهية.",
+        "who": "كبار السن والعائلات التي تتواصل عبر الهاتف بشكل متكرر.",
+        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية من الاحتيال الصوتي المتقدم في أواخر 2026."
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "انتشار موجة جديدة من الاحتيال عبر الصوت المقلد بالذكاء الاصطناعي (Deepfake Voice) تستهدف أفراد العائلة",
-        "who": "كبار السن والعائلات غير المتيقظة",
-        "evidence": "تحذيرات وكالات الأمن السيبراني العالمية والبنوك في أواخر 2026"
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع تكاليف التأمين المنزلي وصيانة الأنظمة الذكية وسط تغيرات السوق العقاري.",
+        "who": "أصحاب المنازل والمستأجرون الذين يواجهون أعباء مالية إضافية لحماية ممتلكاتهم.",
+        "evidence": "بيانات مؤشر أسعار الخدمات المنزلية في المدن الكبرى لشتاء 2026."
       },
       {
-        "area": "السلامة والمنزل",
-        "change": "ارتفاع تكاليف التأمين المنزلي بسبب تغير أنماط الطقس، مما يدفع أصحاب المنازل لتركيب أنظمة حماية ذكية",
-        "who": "أصحاب المنازل وشركات التأمين",
-        "evidence": "تقارير أسواق التأمين العقاري العالمية لعام 2026"
+        "area": "الجسم والحياة اليومية",
+        "change": "فرض حدود صارمة على استخدام الشاشات للأطفال في المدارس العامة والخاصة مع عودة الألعاب اليدوية الجماعية.",
+        "who": "الآباء والأطفال في سن المدرسة، حيث تتغير روتيناتهم المسائية واليومية.",
+        "evidence": "تطبيق تشريعات جديدة في عدة دول أوروبية وأمريكية مع بداية العام الدراسي 2026/2027."
       },
       {
-        "area": "الفضاء والشمس (ثانوي)",
-        "change": "زيادة النشاط الشمسي مطلع 2026 تؤدي إلى ظهور الشقط الشمالي في خطوط عرض أدنى، مع تشويش محتمل على بعض اتصالات الأقمار الصناعية",
-        "who": "هواة الفلك ومستخدمو الملاحة الفضائية",
-        "evidence": "بيانات وكالة الفضاء الأمريكية ناسا ومرصد الإضاءة الشمسية لعام 2026"
+        "area": "الجسم والحياة اليومية",
+        "change": "زيادة الاعتماد على تطبيقات إدارة النوم التي تتكامل مع الأجهزة القابلة للارتداء لتحليل جودة الهواء والضوضاء المحيطة.",
+        "who": "الأشخاص الذين يعانون من الأرق وضغوط العمل اليومية.",
+        "evidence": "تحديثات أنظمة التشغيل الرئيسية في خريف 2026 لدمج مقاييس بيئة النوم."
       },
       {
-        "area": "المناخ والطقس (ثانوي)",
-        "change": "فرض مدن كبرى قواعد جديدة لترشيد استهلاك المياه بسبب موجات الجفاف الشتوية غير المعتادة",
-        "who": "سكان المدن المتضررة في جنوب أوروبا ومنطقة الشرق الأوسط",
-        "evidence": "قرارات البلديات المحلية لترشيد المياه الصادرة في شتاء 2026"
+        "area": "المال والعمل",
+        "change": "نمو نماذج العمل الهجين المدفوعة بضرورات خفض فواتير الطاقة المكتبية للشركات.",
+        "who": "الموظفون المكتبيون والعاملون عن بعد الذين يعيدون تنظيم مساحتهم المنزلية للعمل.",
+        "evidence": "تقارير سوق العمل العالمي للربع الأخير من عام 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "إلغاء الاشتراكات الشهرية التلقائية المتعددة للمستهلكين والتحول نحو الدفع حسب الاستخدام الفعلي.",
+        "who": "المستهلكون العاديون الساعون لتقليص النفقات الشهرية الثابتة.",
+        "evidence": "استطلاعات سلوك المستهلك ونمو خدمات الدفع المرن في أواخر 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "ازدهار أسواق إعادة بيع وتصليح الأجهزة الإلكترونية الشخصية لمواجهة ارتفاع أسعار الأجهزة الجديدة.",
+        "who": "المشترين ذوي الدخل المحدود والمهتمين بالاستدامة المالية.",
+        "evidence": "نمو منصات التجارة الإلكترونية لإعادة التدوير بنسبة ملحوظة في شتاء 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "دمج ميزات المراسلة عبر الأقمار الصناعية مباشرة في الهواتف الذكية الاستهلاكية دون الحاجة لأجهزة إضافية.",
+        "who": "المسافرون وعشاق الرحلات والذين يعيشون في مناطق نائية.",
+        "evidence": "إطلاق الجيل الجديد من معالجات الهواتف الذكية المدعومة باتصال الأقمار الصناعية في أواخر 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "انتشار المستشعرات البيومترية المتقدمة في الساعات الذكية لقياس المؤشرات الحيوية دون الحاجة لوخز أو معدات معقدة.",
+        "who": "المهتمون بصحتهم اليومية ومراقبة اللياقة البدنية.",
+        "evidence": "إصدارات الأجهزة القابلة للارتداء لشتاء 2026 المعتمدة من الجهات التنظيمية."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "تطبيق قوانين الاتحاد الأوروبي والدول الكبرى الجديدة للخصوصية الرقمية وحظر الإعلانات الموجهة القائمة على التتبع المفرط.",
+        "who": "مستخدمو الإنترنت والمعلنون والشركات التقنية التي اضطرت لتغيير واجهاتها.",
+        "evidence": "بدء الغرامات التنظيمية الصارمة على منصات التواصل الاجتماعي في ديسمبر 2026."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "تشريعات جديدة تلزم الشركات بتسهيل إelغاء الاشتراكات الرقمية بنقرة واحدة تماماً مثل طريقة الاشتراك.",
+        "who": "المستهلكون الذين عانوا سابقاً من صعوبة إلغاء الخدمات المدفوعة.",
+        "evidence": "قوانين حماية المستهلك الجديدة التي دخلت حيز التنفيذ في أواخر 2026."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "زيادة النشاط الشمسي المتطرف مما يؤدي إلى ظهور أضواء قطبية في خطوط عرض غير معتادة واضطرابات طفيفة في الاتصالات اللاسلكية.",
+        "who": "هواة الفلك والمسافرون جواً ومحطبو الأرقام القياسية للسياحة القطبية.",
+        "evidence": "تقارير وكالة الفضاء الأمريكية ناسا ومرصد الطقس الفضائي لعام 2026."
+      },
+      {
+        "area": "المناخ",
+        "change": "تغير مواسم الزراعة المنزلية والمحلية نتيجة تقلبات درجات الحرارة غير الموسمية في فصل الشتاء.",
+        "who": "المزارعون المحليون وهواة الزراعة المنزلية.",
+        "evidence": "بيانات مراصد المناخ العالمية لشتاء 2026."
       }
     ],
     "links": [
-      "قوانين حماية المستهلك الجديدة التي تجبر الشركات على تسهيل إلغاء الاشتراكات الرقمية (القواعد) تؤدي إلى تغيير نمط إدارة الميزانية الشهرية وتقليل المصاريف التلقائية للأسر (المال والعمل).",
-      "انتشار احتيال الصوت المقلد بالذكاء الاصطناعي (السلامة والمنزل) يدفع العائلات للبحث عن كلمات مرور شفهية سرية لتأكيد الهوية (الحياة اليومية).",
-      "تحديثات الذكاء الاصطناعي المحلي في الهواتف الذكية (التكنولوجيا) تخفض تكلفة استهلاك البيانات وتسمح للمتعلمين باستخدام أدوات الترجمة والتلخيص دون إنترنت أثناء التنقل (التعلم والهوايات).",
-      "ارتفاع أسعار البقالة وتكلفة المعيشة (المال والعمل) يحفز نمو مهارات DIY المنزلية وتطبيقات إدارة المطبخ للحد من الهدر (الجسد والحياة اليومية)."
+      "قوانين إلغاء الاشتراكات الرقمية السريعة -> تغير في سلوك المستهلك المالي -> تراجع الإيرادات الثابتة لشركات التطبيقات ودفعها لابتكار مصادر دخل بديلة.",
+      "انتشار عمليات الاحتيال الصوتي بالذكاء الاصطناعي -> زيادة القلق العائلي -> اعتماد كلمات مرور شفهية جديدة بين أفراد العائلة لتأكيد الهوية.",
+      "تحديد استخدام الشاشات للأطفال في المدارس -> تأثير مباشر على الروتين اليومي المسائي والعائلي -> زيادة اللجوء إلى الألعاب اليدوية والهوايات المنزلية غير الرقمية."
     ]
   },
   "ideas": [
     {
-      "name": "KinCode Verify",
-      "signal": "السلامة والمال: انتشار موجة الاحتيال عبر الصوت المقلد بالذكاء الاصطناعي (Deepfake Voice) التي تستهدف كبار السن والعائلات.",
-      "pitch": "تطبيق يقوم بتوليد وحفظ كلمة مرور شفهية سرية ومحفوظة محلياً بين أفراد العائلة للتحقق الفوري من هوية المتصل أثناء أي مكالمة مشبوهة.",
-      "problem": "الاحتيال الصوتي المقلد أصبح يخدع العائلات لدفع أموال طارئة، وغياب طريقة سريعة وموثوقة للتحقق من هوية المتصل الحقيقي.",
-      "audience": "كبار السن والعائلات غير المتيقظة عالمياً",
-      "whyNow": "تحذيرات وكالات الأمن السيبراني العالمية في أواخر 2026 من طفرة احتيالات الصوت المقلد تستدعي حلاً فورياً على الهواتف.",
-      "novelty": "نظام كلمات مرور عائلية شفهية يعمل بشكل محلي وبدون الحاجة لربط سحابي معقد.",
+      "name": "MicroUsage Pay",
+      "signal": "إلغاء الاشتراكات الشهرية التلقائية والتحول نحو الدفع حسب الاستخدام الفعلي",
+      "pitch": "تطبيق أندرويد ينظم فواتير البرمجيات عبر توليد رموز دفع مؤقتة تقتطع فقط عند فتح التطبيق بالدقائق بناءً على القوانين الجديدة.",
+      "problem": "معاناة المستهلكين من دفع اشتراكات شهرية ثابتة لتطبيقات لا يستخدمونها بانتظام رغم التشريعات الحديثة.",
+      "audience": "المستهلكون العالميون الساعون لتقليص النفقات الرقمية الثابتة.",
+      "whyNow": "تزامن مع قوانين حماية المستهلك الجديدة في أواخر 2026 التي تمنع الاشتراكات المعقدة وتدعم المرونة المالية.",
+      "novelty": "توليد رموز دفع ديناميكية مرتبطة بدقائق الاستخدام الفعلي للاشتراكات الرقمية.",
       "competition": "منخفضة",
       "competitors": [
-        "Truecaller",
-        "Should I Answer?"
+        "Subaio",
+        "Mobills"
       ],
-      "edge": "الاعتماد على رموز أمان شفهية خاصة بين أفراد العائلة لمواجهة التزييف العميق بدلاً من قواعد بيانات الأرقام العامة.",
-      "monetization": "نسخة مجانية مع ميزات أمان متقدمة مدفوعة لمرة واحدة.",
-      "buildDifficulty": "سهل",
-      "buildDays": 7,
-      "score": 9,
-      "firstStep": "بناء واجهة إدخال وتخزين الكلمات السرية المشفرة محلياً على أندرويد."
-    },
-    {
-      "name": "CommuteCycle Share",
-      "signal": "المال والعمل: التحول نحو العمل الهجين مع تقليص أيام العمل عن بُعد بالكامل في الشركات الكبرى، وازدحام وسائل النقل.",
-      "pitch": "تطبيق يربط الزملاء العائدين للمكاتب ضمن نموذج العمل الهجين لتنظيم رحلات التنقل المشتركة وتخفيف تكاليف النقل المرتفعة.",
-      "problem": "تكاليف التنقل اليومي العالية وزيادة الازدحام المروري مع إجبار الشركات للموظفين على العودة للمكاتب.",
-      "audience": "الموظفون المكتبيون في المدن الكبرى عالمياً",
-      "whyNow": "إحصاءات سوق العمل العالمية للربع الأخير من 2026 التي تؤكد تقليص العمل عن بُعد وزيادة التكاليف على الموظفين.",
-      "novelty": "تركيز خاص على الزملاء داخل نفس الشركات أو المناطق المتقاربة للعمل الهجين.",
-      "competition": "منخفضة",
-      "competitors": [
-        "Waze Carpool",
-        "BlaBlaCar"
-      ],
-      "edge": "استهداف دقيق لموظفي العمل الهجين وجدولة الأيام المكتبية المشتركة بدلاً من الرحلات الطويلة بين المدن.",
-      "monetization": "اشتراك شهري رمزي لتنظيم الرحلات وحماية الخصوصية.",
+      "edge": "دعم الدفع الديناميكي بالدقيقة عبر توليد رموز دفع برمجية مخصصة للاشتراكات بدلاً من الإدارة اليدوية التقليدية.",
+      "monetization": "اشتراك شهري رمزي أو نسبة مئوية صغيرة من المبالغ المُوَفَّرة.",
       "buildDifficulty": "متوسط",
       "buildDays": 14,
-      "score": 8.5,
-      "firstStep": "تصميم نظام مطابقة الجداول الزمنية البسيطة للموظفين."
+      "score": 9,
+      "firstStep": "تصميم واجهة ربط إشعارات الحساب البنكي محلياً مع مولد الرموز المؤقتة."
     },
     {
-      "name": "Analog Dinner Mode",
-      "signal": "التعلم والهوايات: عودة قوية لألعاب الطاولة والألغاز العائلية كبديل للترفيه الرقمي والشاشات خلال موسم عطلات 2026.",
-      "pitch": "تطبيق يحول الهاتف إلى حَكَم ومؤقت رقمي جماعي لألعاب الطاولة والألغاز العائلية المباشرة مع قفل الإشعارات لجلسات خالية من الشاشات.",
-      "problem": "طغيان الهواتف والشاشات على التواصل العائلي الحقيقي رغم رغبة الشباب والعائلات في العودة للأنشطة الواقعية.",
-      "audience": "العائلات والشباب الباحثون عن التواصل الاجتماعي الحقيقي",
-      "whyNow": "الارتفاع الملحوظ في مبيعات ألعاب الطاولة والتوجه العالمي نحو تقليل وقت الشاشات في عطلات 2026.",
-      "novelty": "دمج قفل الإشعارات مع أدوات إدارة ألعاب الطاولة الجماعية في تطبيق واحد.",
+      "name": "MicroSkill Snap",
+      "signal": "التحول نحو منصات إنشاء المحتوى التعليمي التفاعلي المصغر مدعومة بالذكاء الاصطناعي المحلي",
+      "pitch": "صانع محتوى تعليمي مصغر محلي يولد دورات مدتها دقيقة واحدة تعمل بدون إنترنت تماماً على هاتفك باستخدام نماذج محلية.",
+      "problem": "حاجة المهتمين بتعلم مهارات جديدة لبيئة تعليمية خالية من تشتيت الإنترنت وبدون اشتراكات طويلة.",
+      "audience": "المهتمون بتعلم مهارات سريعة عبر الهواتف دون الحاجة لاتصال دائم بالإنترنت.",
+      "whyNow": "تقرير اتجاهات صانعي المحتوى لعام 2026 واعتماد أدوات الذكاء الاصطناعي على الأجهزة (On-Device AI).",
+      "novelty": "توليد دورات تعليمية مصغرة مدتها دقيقة واحدة بالكامل على الجهاز بدون اتصال بالإنترنت.",
       "competition": "منخفضة",
       "competitors": [
-        "Forest",
-        "SPACE"
+        "Anki",
+        "Pocket"
       ],
-      "edge": "التحول من أداة إنتاجية فردية إلى حَكَم ومؤقت جماعي تفاعلي لجلسات الألعاب العائلية.",
-      "monetization": "إلغاء الإعلانات عبر شراء داخل التطبيق لمرة واحدة.",
-      "buildDifficulty": "سهل",
-      "buildDays": 8,
-      "score": 8,
-      "firstStep": "تطوير مؤقت الألعاب التفاعلي مع واجهة حظر الإشعارات المؤقتة."
-    },
-    {
-      "name": "OnDevice PromptLab",
-      "signal": "التكنولوجيا والتعلم: دمج ميزات الذكاء الاصطناعي التوليدي المحلي (On-device AI) في الهواتف المتوسطة لعام 2026 وتوفر الترجمة والتلخيص دون إنترنت.",
-      "pitch": "منصة تعليم مصغر تفاعلية تعمل بالكامل وبشكل محلي على معالج الهاتف لتدريب المهنيين على هندسة الأوامر الذكية دون استهلاك بيانات أو إنترنت.",
-      "problem": "صعوبة تعلم مهارات الذكاء الاصطناعي أثناء التنقل بسبب الحاجة المستمرة للإنترنت وتكلفة البيانات العالية.",
-      "audience": "المهنيون والطلاب الساعيون لتطوير مهاراتهم في العمل اليومي",
-      "whyNow": "إصدارات معالجات أندرويد لعام 2026 التي تدعم الذكاء الاصطناعي المحلي تتيح تشغيل دورات التدريب بسلاسة دون إنترنت.",
-      "novelty": "محتوى تعليمي مصغر مصمم للتشغيل المحلي بالكامل على أجهزة أندرويد الحديثة.",
-      "competition": "متوسطة",
-      "competitors": [
-        "ChatGPT",
-        "PromptBase"
-      ],
-      "edge": "العمل بالكامل بدون إنترنت والاستفادة من عتاد الذكاء الاصطناعي المحلي للهواتف المتوسطة.",
-      "monetization": "حزم دورات تدريبية متقدمة للشراء داخل التطبيق.",
+      "edge": "الاعتماد الكامل على نماذج ذكاء اصطناعي محلية على الهاتف لإنشاء دورات مصغرة جاهزة دون إنترنت.",
+      "monetization": "بيع م حزم دورات متقدمة لمرة واحدة داخل التطبيق.",
       "buildDifficulty": "متوسط",
       "buildDays": 12,
-      "score": 7.5,
-      "firstStep": "إنشاء هيكل الدروس المصغرة وقاعدة بيانات محلية للأوامر التدريبية."
+      "score": 8.5,
+      "firstStep": "دمج نموذج ذكاء اصطناعي محلي خفيف لتوليد النصوص التعليمية القصيرة."
     },
     {
-      "name": "SolarGPS Guard",
-      "signal": "الفضاء والشمس: زيادة النشاط الشمسي مطلع 2026 وتشويش محتمل على بعض اتصالات الأقمار الصناعية والملاحة الفضائية.",
-      "pitch": "تطبيق مراقبة وتنبيه يعتمد على بيانات الطقس الفضائي لتنبيه السائقين والملاحين لاحتمال تشويش إشارات الملاحة والأقمار الصناعية.",
-      "problem": "المفاجأة بانقطاع أو دقة إشارات الملاحة GPS بسبب التقلبات والتوهجات الشمسية المفاجئة في الغلاف الجوي.",
-      "audience": "هواة الملاحة البرية والسفاري ومستخدمو الخرائط في المناطق المفتوحة",
-      "whyNow": "النشاط الشمسي المرتفع وتأثيراته المرصودة على الملاحة والأقمار الصناعية في مطلع وفترات 2026.",
-      "novelty": "ترجمة بيانات الطقس الشمسي المعقدة إلى تنبيهات عملية واضحة لسائقي الطرق والملاحين.",
+      "name": "Analog Play Deck",
+      "signal": "فرض حدود صارمة على استخدام الشاشات للأطفال في المدارس مع عودة الألعاب اليدوية الجماعية",
+      "pitch": "تطبيق أندرويد يولد بطاقات ألعاب يدوية وتحديات عائلية جماعية مسائية بدون شاشات بناءً على روتين أفراد العائلة.",
+      "problem": "حيرة الآباء في إيجاد أنشطة بديلة ممتعة وملائمة لأطفالهم بعد تطبيق حظر الشاشات المدرسي.",
+      "audience": "الآباء والأطفال في سن المدرسة الساعون لتنظيم روتينهم المسائي.",
+      "whyNow": "تطبيق تشريعات حظر الشاشات المدرسية مع بداية العام الدراسي 2026/2027.",
+      "novelty": "توليد ألعاب وتحديات يدوية مخصصة للابتعاد عن الشاشات بناءً على روتين العائلة.",
       "competition": "منخفضة",
       "competitors": [
-        "Space Weather Live",
-        "NOAA Space Weather"
+        "Aha! Family",
+        "Houseparty"
       ],
-      "edge": "تقديم تنبيهات تشويش GPS سهلة ومباشرة موجهة للسائقين العاديين وليست لعلماء الفلك.",
-      "monetization": "إشعارات تنبيه مبكرة مدفوعة وميزات إضافية.",
+      "edge": "توفير بطاقات ألعاب يدوية واقعية بالكامل بدون شاشات وتوليدها ذكياً بناءً على وقت الفراغ المتاح.",
+      "monetization": "شراء حزم ألعاب إضافية متميزة لمرة واحدة.",
       "buildDifficulty": "سهل",
-      "buildDays": 6,
+      "buildDays": 7,
+      "score": 8,
+      "firstStep": "تصميم قاعدة بيانات محلية لأفكار الألعاب اليدوية وبناء واجهة البطاقات العشوائية."
+    },
+    {
+      "name": "ThriftCycle Hub",
+      "signal": "ازدهار أسواق إعادة بيع وتصليح الأجهزة الإلكترونية الشخصية لمواجهة ارتفاع أسعار الأجهزة الجديدة",
+      "pitch": "تطبيق أندرويد يربط قطع الأجهزة الإلكترونية القابلة لإعادة التدوير بأسواق التصليح المحلية بناءً على أرقام القطع ورموزها.",
+      "problem": "صعوبة مطابقة القطع الإلكترونية التالفة مع بدائل مستعملة مناسبة وسط ارتفاع أسعار الأجهزة الجديدة.",
+      "audience": "المشترون ذوو الدخل المحدود والمهتمون بالاستدامة المالية وعمليات الإصلاح الشخصي.",
+      "whyNow": "نمو منصات التجارة الإلكترونية لإعادة التدوير بنسبة ملحوظة في شتاء 2026.",
+      "novelty": "مطابقة القطع الإلكترونية التالفة برمز القطعة مباشرة مع شبكة التصليح المحلية.",
+      "competition": "منخفضة",
+      "competitors": [
+        "iFixit",
+        "eBay"
+      ],
+      "edge": "التركيز على مطابقة أرقام القطع بدقة فورية مع أسواق إعادة التدوير المحلية عبر الكاميرا.",
+      "monetization": "عمولة بسيطة على عمليات مطابقة وبيع القطع الناجحة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 7.5,
+      "firstStep": "بناء أداة التعرف البصري على أرقام القطع الإلكترونية عبر كاميرا الهاتف."
+    },
+    {
+      "name": "DeskShift Split",
+      "signal": "نمو نماذج العمل الهجين المدفوعة بضرورات خفض فواتير الطاقة المكتبية للشركات",
+      "pitch": "تطبيق ينظم جداول التناوب على المكاتب المنزلية والمشاركة الذكية لمساحات العمل لخفض استهلاك الطاقة الفردي.",
+      "problem": "العشوائية في إدارة مساحات العمل الهجين وارتفاع الفواتير المنزلية المرتبطة بالعمل عن بعد.",
+      "audience": "الموظفون المكتبيون والعاملون عن بعد الذين يعيدون تنظيم مساحتهم المنزلية للعمل.",
+      "whyNow": "تقارير سوق العمل العالمي للربع الأخير من عام 2026 التي توثق التوسع في سياسات خفض الطاقة.",
+      "novelty": "إدارة تناوب مساحات العمل المنزلية والمشاركة الذكية خصيصاً لخفض استهلاك الطاقة الفردي.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Deskbird",
+        "Robin"
+      ],
+      "edge": "التركيز على خفض استهلاك الطاقة الفردي والمشاركين في العمل الهجين بدلاً من إدارة الشركات الكبرى المعقدة.",
+      "monetization": "نموذج اشتراك ميسر للمجموعات الصغيرة وفرق العمل المستقلة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
       "score": 7,
-      "firstStep": "جلب واختبار جلب بيانات الطقس الشمسي العامة وعرضها بمؤشر مبسط."
+      "firstStep": "تطوير تقويم تعاوني محلي لتنظيم جداول التناوب ومشاركة مساحات العمل."
     }
   ],
   "rejected": [
     {
-      "name": "SubTrim Flow",
-      "reason": "مستوى المنافسة مرتفع جداً مع وجود تطبيقات ضخمة مثل Rocket Money وBobby، وصعوبة ربط الإلغاء 'بنقرتين' تقنياً وبشكل موثوق عبر الأجهزة المختلفة لمطور واحد."
+      "name": "BioSensor Sync",
+      "reason": "مستوى المنافسة في قطاع الساعات الذكية وتطبيقات قياس الإجهاد مرتفع للغاية ومكتظ بالشركات الكبرى."
     },
     {
-      "name": "ThriftPart Finder",
-      "reason": "يعتمد بشكل كبير على توفر قواعد بيانات محلية ضخمة لقطع الغيار ومتاجر إعادة التدوير في كل مدينة، وهو أمر صعب جداً لمطور يعمل بمفرده على الهاتف."
+      "name": "OptOut Pass",
+      "reason": "تشبع سوق متصفحات وحلول الخصوصية الرقمية (مثل أدوات حجب التتبع المضمنة في المتصفحات الشهيرة)."
     },
     {
-      "name": "EUData Check",
-      "reason": "يتطلب تفاعلاً قانونياً معقدة مع واجهات برمجة التطبيقات وسياسات الشركات وحذف البيانات التلقائي قد يخالف شروط متجر جوجل بلاي."
+      "name": "AeroAir Sleep",
+      "reason": "يوجد العديد من تطبيقات تحليل النوم ومراقبة جودة الهواء القائمة على الأجهزة الذكية القائمة بالفعل."
     },
     {
-      "name": "MicroGreen Planner",
-      "reason": "سوق تطبيقات إدارة المطبخ والوصفات مشبع جداً ويحتوي على منافسين أقوياء يصعب التفوق عليهم بجهد فردي محدود."
+      "name": "SatText Direct",
+      "reason": "ميزات الاتصال بالأقمار الصناعية أصبحت مدمجة بشكل أساسي في أنظمة التشغيل الحديثة، والحلول الخارجية صعبة التطوير لمطور فرد."
     },
     {
-      "name": "SatText Emergency Companion",
-      "reason": "يتطلب دعماً عميقاً لبرمجيات الأقمار الصناعية الخاصة ومحددات العتاد في نظام أندرويد والتي تختلف كثيراً بين الشركات المصنعة للهواتف."
+      "name": "Aurora Notice",
+      "reason": "الجمهور المستهدف ضيق جداً (هواة الفلك والمسافرون قطبياً) وسوقه المالي محدود."
     }
   ],
   "en": {
-    "summary": "The ideas were carefully evaluated and the best global English-language apps were selected that an independent developer can implement in a short time on Android, taking into account global changes for 2026.",
+    "summary": "High-competition or regional ideas were excluded, focusing instead on global English-language applications that a solo developer can build within 1 to 3 days using AI on Android devices.",
     "trends": [
-      "Stricter laws on digital subscription cancellations and data deletion in America and Europe.",
-      "The spread of AI voice-cloning scam waves and their impact on families.",
-      "The mandate to return to hybrid work and the increase in transportation and daily commuting costs for employees."
+      "Cancellations of automatic monthly subscriptions and a shift toward flexible consumption-based payment models.",
+      "Enforcement of new strict regulations to protect digital privacy and ban targeted ads.",
+      "Implementation of laws banning screen time for children and a shift toward hands-on games.",
+      "Spread of direct satellite communication features in new consumer phones."
     ],
     "ideas": [
       {
-        "name": "KinCode Verify",
-        "signal": "Safety and Money: The spread of the AI Deepfake Voice scam wave targeting the elderly and families.",
-        "pitch": "An app that generates and stores a secret verbal password saved locally among family members to instantly verify the caller's identity during any suspicious call.",
-        "problem": "Cloned voice scams are tricking families into paying emergency money, and there is a lack of a fast and reliable way to verify the real caller's identity.",
-        "audience": "Seniors and unwary families globally",
-        "whyNow": "Warnings from global cybersecurity agencies in late 2026 regarding a surge in voice-cloning scams necessitate an immediate mobile solution.",
-        "novelty": "A verbal family password system that works locally without the need for complex cloud synchronization.",
+        "name": "MicroUsage Pay",
+        "signal": "Cancellation of automatic monthly subscriptions and a shift toward pay-as-you-go based on actual usage",
+        "pitch": "An Android app that organizes software billing by generating temporary payment codes that deduct charges only when the app is opened by the minute, in accordance with new regulations.",
+        "problem": "Consumers struggle with paying fixed monthly subscriptions for apps they do not use regularly, despite modern legislation.",
+        "audience": "Global consumers seeking to cut fixed digital expenses.",
+        "whyNow": "Coinciding with new consumer protection laws in late 2026 that prevent complex subscriptions and support financial flexibility.",
+        "novelty": "Generating dynamic payment codes linked to actual usage minutes for digital subscriptions.",
         "competition": "Low",
         "competitors": [
-          "Truecaller",
-          "Should I Answer?"
+          "Subaio",
+          "Mobills"
         ],
-        "edge": "Reliance on private verbal security codes among family members to counter deepfakes instead of public number databases.",
-        "monetization": "Free version with advanced one-time paid security features.",
-        "buildDifficulty": "Easy",
-        "buildDays": 7,
-        "score": 9,
-        "firstStep": "Build an input interface and locally encrypted password storage on Android."
-      },
-      {
-        "name": "CommuteCycle Share",
-        "signal": "Money and Work: The shift towards hybrid work with a reduction in fully remote work days in major companies, and crowded transportation.",
-        "pitch": "An app that connects colleagues returning to offices under the hybrid work model to organize shared commuting trips and alleviate high transportation costs.",
-        "problem": "High daily commuting costs and increased traffic congestion as companies force employees to return to the offices.",
-        "audience": "Office employees in major cities globally",
-        "whyNow": "Global labor market statistics for the final quarter of 2026 confirming the reduction of remote work and increased costs for employees.",
-        "novelty": "Special focus on colleagues within the same companies or nearby areas for hybrid work.",
-        "competition": "Low",
-        "competitors": [
-          "Waze Carpool",
-          "BlaBlaCar"
-        ],
-        "edge": "Precise targeting of hybrid workers and scheduling shared office days instead of long inter-city trips.",
-        "monetization": "A nominal monthly subscription to organize trips and protect privacy.",
+        "edge": "Support for dynamic pay-per-minute billing via generated programmatic payment codes customized for subscriptions instead of traditional manual management.",
+        "monetization": "A nominal monthly subscription or a small percentage of the saved amounts.",
         "buildDifficulty": "Medium",
         "buildDays": 14,
-        "score": 8.5,
-        "firstStep": "Design a simple schedule-matching system for employees."
+        "score": 9,
+        "firstStep": "Design an interface to locally link bank account notifications with the temporary code generator."
       },
       {
-        "name": "Analog Dinner Mode",
-        "signal": "Learning and Hobbies: A strong return to board games and family puzzles as an alternative to digital entertainment and screens during the 2026 holiday season.",
-        "pitch": "An app that turns the phone into a collective digital referee and timer for live board games and family puzzles with notification blocking for screen-free sessions.",
-        "problem": "The dominance of phones and screens over real family communication despite the desire of youth and families to return to real-world activities.",
-        "audience": "Families and youth looking for real social connection",
-        "whyNow": "The noticeable increase in board game sales and the global trend towards reducing screen time during the 2026 holidays.",
-        "novelty": "Integrating notification blocking with group board game management tools in a single app.",
+        "name": "MicroSkill Snap",
+        "signal": "Shift toward micro-interactive educational content creation platforms powered by local AI",
+        "pitch": "A local micro-educational content creator that generates one-minute courses that work completely offline on your phone using local models.",
+        "problem": "The need for individuals interested in learning new skills for an internet-distraction-free learning environment without long subscriptions.",
+        "audience": "People interested in learning quick skills via mobile phones without the need for a constant internet connection.",
+        "whyNow": "Content creator trend report for 2026 and the adoption of On-Device AI tools.",
+        "novelty": "Generating one-minute micro-learning courses entirely on the device without internet connection.",
         "competition": "Low",
         "competitors": [
-          "Forest",
-          "SPACE"
+          "Anki",
+          "Pocket"
         ],
-        "edge": "Shifting from an individual productivity tool to an interactive group referee and timer for family game sessions.",
-        "monetization": "Ad removal via a one-time in-app purchase.",
-        "buildDifficulty": "Easy",
-        "buildDays": 8,
-        "score": 8,
-        "firstStep": "Develop the interactive game timer with a temporary notification-blocking interface."
-      },
-      {
-        "name": "OnDevice PromptLab",
-        "signal": "Technology and Learning: The integration of on-device generative AI features in mid-range phones for 2026 and the availability of translation and summarization without internet.",
-        "pitch": "An interactive micro-learning platform running entirely and locally on the phone's processor to train professionals in smart prompt engineering without consuming data or internet.",
-        "problem": "The difficulty of learning AI skills on the go due to the continuous need for internet and high data costs.",
-        "audience": "Professionals and students seeking to develop their skills for daily work",
-        "whyNow": "Android processor releases for 2026 supporting local AI allow training courses to run smoothly without internet.",
-        "novelty": "Micro-learning content designed for fully local execution on modern Android devices.",
-        "competition": "Medium",
-        "competitors": [
-          "ChatGPT",
-          "PromptBase"
-        ],
-        "edge": "Working entirely offline and utilizing local AI hardware for mid-range phones.",
-        "monetization": "Advanced training course bundles via in-app purchase.",
+        "edge": "Complete reliance on local AI models on the phone to create ready-made micro-courses without internet.",
+        "monetization": "One-time in-app purchase of advanced course bundles.",
         "buildDifficulty": "Medium",
         "buildDays": 12,
-        "score": 7.5,
-        "firstStep": "Create the micro-lesson structure and a local database for training prompts."
+        "score": 8.5,
+        "firstStep": "Integrate a lightweight local AI model to generate short educational texts."
       },
       {
-        "name": "SolarGPS Guard",
-        "signal": "Space and Sun: Increased solar activity in early 2026 and potential interference with some satellite communications and space navigation.",
-        "pitch": "A monitoring and alert app based on space weather data to warn drivers and navigators of potential navigation signal and satellite interference.",
-        "problem": "Being surprised by outages or inaccurate GPS navigation signals due to sudden fluctuations and solar flares in the atmosphere.",
-        "audience": "Off-road and safari navigation enthusiasts and map users in open areas",
-        "whyNow": "High solar activity and its observed effects on navigation and satellites in early and throughout 2026.",
-        "novelty": "Translating complex solar weather data into clear, practical alerts for road drivers and navigators.",
+        "name": "Analog Play Deck",
+        "signal": "Enforcement of strict screen time limits for children in schools with a return to group hands-on games",
+        "pitch": "An Android app that generates hands-on game cards and evening group family challenges without screens based on family members routines.",
+        "problem": "Parents are confused about finding fun and suitable alternative activities for their children after the implementation of school screen bans.",
+        "audience": "Parents and school-age children looking to organize their evening routine.",
+        "whyNow": "Implementation of school screen ban legislation with the start of the 2026/2027 academic year.",
+        "novelty": "Generating customized hands-on games and challenges to stay away from screens based on family routine.",
         "competition": "Low",
         "competitors": [
-          "Space Weather Live",
-          "NOAA Space Weather"
+          "Aha! Family",
+          "Houseparty"
         ],
-        "edge": "Providing easy and direct GPS interference alerts aimed at everyday drivers rather than astronomers.",
-        "monetization": "Paid early warning notifications and additional features.",
+        "edge": "Providing completely realistic hands-on game cards without screens and generating them intelligently based on available free time.",
+        "monetization": "One-time purchase of premium additional game packs.",
         "buildDifficulty": "Easy",
-        "buildDays": 6,
+        "buildDays": 7,
+        "score": 8,
+        "firstStep": "Design a local database for hands-on game ideas and build the random card interface."
+      },
+      {
+        "name": "ThriftCycle Hub",
+        "signal": "Boom in resale and repair markets for personal electronics to cope with rising new device prices",
+        "pitch": "An Android app that connects recyclable electronics parts with local repair markets based on part numbers and codes.",
+        "problem": "The difficulty of matching damaged electronic parts with suitable used alternatives amid rising new device prices.",
+        "audience": "Low-income buyers interested in financial sustainability and personal repair processes.",
+        "whyNow": "Growth of ecommerce recycling platforms by a noticeable margin in winter 2026.",
+        "novelty": "Matching damaged electronic parts by part code directly with the local repair network.",
+        "competition": "Low",
+        "competitors": [
+          "iFixit",
+          "eBay"
+        ],
+        "edge": "Focusing on matching part numbers instantly and accurately with local recycling markets via the camera.",
+        "monetization": "A small commission on successful part matching and sales transactions.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 7.5,
+        "firstStep": "Build an optical recognition tool for electronic part numbers via the phone camera."
+      },
+      {
+        "name": "DeskShift Split",
+        "signal": "Growth of hybrid work models driven by the need to lower office energy bills for companies",
+        "pitch": "An app that organizes home office rotation schedules and smart sharing of workspaces to reduce individual energy consumption.",
+        "problem": "Randomness in managing hybrid workspaces and high home bills associated with remote work.",
+        "audience": "Office employees and remote workers reorganizing their home workspace.",
+        "whyNow": "Global labor market reports for the fourth quarter of 2026 documenting the expansion of energy reduction policies.",
+        "novelty": "Managing home workspace rotation and smart sharing specifically to lower individual energy consumption.",
+        "competition": "Low",
+        "competitors": [
+          "Deskbird",
+          "Robin"
+        ],
+        "edge": "Focusing on reducing individual energy consumption and hybrid work participants rather than complex enterprise management.",
+        "monetization": "An affordable subscription model for small groups and independent work teams.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
         "score": 7,
-        "firstStep": "Fetch and test public space weather data retrieval and display it with a simplified indicator."
+        "firstStep": "Develop a local collaborative calendar to organize rotation schedules and workspace sharing."
       }
     ],
     "rejected": [
       {
-        "name": "SubTrim Flow",
-        "reason": "The level of competition is very high with the presence of huge apps like Rocket Money and Bobby, and the technical difficulty of linking cancellation with 'two taps' reliably across different devices for a single developer."
+        "name": "BioSensor Sync",
+        "reason": "The level of competition in the smartwatch and stress-tracking apps sector is extremely high and crowded with major corporations."
       },
       {
-        "name": "ThriftPart Finder",
-        "reason": "It relies heavily on the availability of huge local databases for spare parts and recycling stores in every city, which is very difficult for a solo developer working on a phone."
+        "name": "OptOut Pass",
+        "reason": "Saturation of the digital privacy browsers and solutions market, such as tracking protection tools built into popular browsers."
       },
       {
-        "name": "EUData Check",
-        "reason": "It requires complex legal interaction with APIs and corporate policies, and automated data deletion might violate Google Play Store terms."
+        "name": "AeroAir Sleep",
+        "reason": "There are already many sleep analysis and air quality monitoring apps based on smart devices existing in the market."
       },
       {
-        "name": "MicroGreen Planner",
-        "reason": "The kitchen management and recipe app market is very saturated and contains strong competitors that are hard to beat with limited individual effort."
+        "name": "SatText Direct",
+        "reason": "Satellite communication features are becoming fundamentally integrated into modern operating systems, and external solutions are difficult for a solo developer to build."
       },
       {
-        "name": "SatText Emergency Companion",
-        "reason": "It requires deep support for proprietary satellite software and hardware specifiers in the Android system which vary greatly among phone manufacturers."
+        "name": "Aurora Notice",
+        "reason": "The target audience is very narrow (astronomy enthusiasts and polar travelers) and its financial market is limited."
       }
     ]
   },
@@ -364,15 +371,15 @@
     "steps": [
       {
         "step": "memory",
-        "msg": "100 past ideas, 0 liked, 0 disliked"
+        "msg": "100 past ideas, 11 liked, 30 disliked"
       },
       {
         "step": "world",
-        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: القواعد والمجتمع, المال والعمل, التكنولوجيا, الجسد والحياة اليومية, التعلم والهوايات, السلامة والمنزل, الفضاء والشمس (ثانوي), المناخ والطقس (ثانوي)"
+        "msg": "15 world changes, 3 cross-links via gemini-2.5-flash: التعلم والهوايات, الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, الفضاء والشمس, المناخ"
       },
       {
         "step": "scout",
-        "msg": "10 candidates via gemini-2.5-flash: SubTrim Flow, KinCode Verify, OnDevice PromptLab, ThriftPart Finder, EUData Check, MicroGreen Planner, SatText Emergency Companion, Analog Dinner Mode, CommuteCycle Share, SolarGPS Guard"
+        "msg": "10 candidates via gemini-2.5-flash: MicroUsage Pay, OptOut Pass, BioSensor Sync, MicroSkill Snap, Analog Play Deck, AeroAir Sleep, SatText Direct, ThriftCycle Hub, DeskShift Split, Aurora Notice"
       },
       {
         "step": "compete",
