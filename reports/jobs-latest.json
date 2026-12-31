@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T23:54:23.699Z",
+  "generatedAt": "2026-12-31T02:26:29.676Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -36,6 +36,14 @@
   ],
   "rejected": [
     {
+      "title": "iOS Developer (Fully Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4507065010/",
+      "reason": {
+        "ar": "المشروع مخصص لمطور آي أو إس فقط (iOS Developer)، ومعه قاعدة كود سويفت موجودة مسبقاً، بينما موه يركز على أندرويد وتطوير التطبيقات من الصفر.",
+        "en": "The project is for an iOS-only developer working within an existing Swift codebase, which Moe does not accept."
+      }
+    },
+    {
       "title": "Intermediate Agentic AI Engineer (C11)",
       "url": "https://www.linkedin.com/jobs/view/4506528212/",
       "reason": {
@@ -67,7 +75,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (256 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 73 skipped: not app/AI work, 54 skipped: not English/Arabic)"
+        "msg": "3 open projects from the last 5 days worldwide with budget 100+ USD (221 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 79 skipped: not app/AI work, 50 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -83,7 +91,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162034ch 28 links; HTTP 200 135151ch 22 links; HTTP 200 166617ch 27 links; )"
+        "msg": "phone relay last read less than an hour ago: 59 projects on the lists, 0 sent (HTTP 200 162466ch 28 links; HTTP 200 135154ch 22 links; HTTP 200 166615ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -99,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -119,43 +127,23 @@
       },
       {
         "step": "linkedin",
-        "msg": "519 jobs from Gmail alerts (last 5 days)"
+        "msg": "514 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4499026986: HTTP 429"
+        "msg": "post 4507028876: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. AI/ML Engineer - Digital Experience - Remote"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4491121276: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Generative AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): AI Engineer Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer / Agent Development Lead"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4506528212: HTTP 429"
+        "msg": "post 4507065010: The operation was aborted due to timeout"
       },
       {
         "step": "verify",
-        "msg": "4 of 8 new LinkedIn jobs added"
+        "msg": "2 of 2 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -163,27 +151,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI/ML Engineer- Digital Experience - Remote"
+        "msg": "skipped (not an app or AI agent project): iOS Developer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Software Engineer III"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Connect Apps to Website Backend"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "3 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 2: active market americas, 0 prime leads"
+        "msg": "Amman hour 5: active market arab-east, 0 prime leads"
       },
       {
         "step": "judge",
