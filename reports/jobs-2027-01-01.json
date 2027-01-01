@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T08:46:43.346Z",
+  "generatedAt": "2027-01-01T10:26:23.992Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Software Engineer - Android",
+      "url": "https://www.linkedin.com/jobs/view/4476935325/",
+      "reason": {
+        "ar": "هذه وظيفة دوام كامل في شركة كبرى (PayPal) وليست مشروعاً حراً أو عقداً مستقلاً، ومحمد يعمل كمستقل من منزله.",
+        "en": "This is a full-time corporate job at PayPal rather than an independent freelance or contract project."
+      }
+    },
     {
       "title": "Kotlin Engineer",
       "url": "https://www.linkedin.com/jobs/view/4475551227/",
@@ -139,7 +147,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (269 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 107 skipped: not app/AI work, 27 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (311 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 80 skipped: not app/AI work, 23 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -155,7 +163,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 161539ch 29 links; HTTP 200 127229ch 19 links; HTTP 200 164659ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 56 projects on the lists, 0 sent (HTTP 200 161539ch 29 links; HTTP 200 127225ch 19 links; HTTP 200 164662ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -167,11 +175,19 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 20 (start 11, push 7, worker 1, open 1), longest gap 130 min, last less than an hour ago (push, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 01:28*start 02:39*pushz 04:49*pushz 06:26*startz 07:03*startz 07:33*worker 08:02*start! 08:13*push 08:13*open 08:15*start 08:32*push 09:02*startz 09:41*startz 10:11*push 10:41*startz 11:24*startz 11:46*pushz 12:13*start 12:43*startz 13:24*pushz"
+      },
+      {
+        "step": "keeper",
+        "msg": "alerts posted: 08:02 🟢 مشروع جديد على Freelancer"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6375ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -191,19 +207,39 @@
       },
       {
         "step": "linkedin",
-        "msg": "479 jobs from Gmail alerts (last 5 days)"
+        "msg": "478 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / United States: busy (429), stopping search this run"
+        "msg": "Mobile App Developer / EMEA: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4475551227: HTTP 429"
+        "msg": "skipped (title): Senior Android Contractor"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile App Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Mobile Engineer 4 (Android, Kotlin, JetPack Compose)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Lead Software Engineer - iOS Lead"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507882433: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507859942: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "1 of 1 new LinkedIn jobs added"
+        "msg": "3 of 7 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -211,7 +247,15 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Mobile Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Mobile Engineer 4"
+      },
+      {
+        "step": "filter",
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
@@ -219,7 +263,7 @@
       },
       {
         "step": "market",
-        "msg": "Amman hour 11: active market arab-east, 0 prime leads"
+        "msg": "Amman hour 13: active market europe, 0 prime leads"
       },
       {
         "step": "judge",
