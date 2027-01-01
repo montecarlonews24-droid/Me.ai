@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T22:27:26.764Z",
-  "model": "",
+  "generatedAt": "2027-01-01T00:27:30.882Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -34,11 +34,36 @@
       "fresh": false
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "title": "Certify Our CMMS App",
+      "url": "https://www.freelancer.com/projects/documentation/Certify-Our-CMMS-App",
+      "reason": {
+        "ar": "المشروع عبارة عن استشارات وتجهيز للحصول على شهادات آيزو (ISO 27001 و ISO 25000) لتطبيق CMMS وليس بناء تطبيق أندرويد.",
+        "en": "The project is about ISO certification preparation for a CMMS app, not building an Android app."
+      }
+    },
+    {
+      "title": "Futuristic Desert Base-Building Game -- 2",
+      "url": "https://www.freelancer.com/projects/game-development/Futuristic-Desert-Base-Building-Game-40891726",
+      "reason": {
+        "ar": "المشروع عبارة عن لعبة استراتيجية ثلاثية الأبعاد واسعة النطاق تشبه Clash of Clans، وهذا خارج نطاق الألعاب البسيطة التي يمكن تنفيذها.",
+        "en": "The project is a large-scale 3D strategy game similar to Clash of Clans, which is beyond simple casual games."
+      }
+    },
+    {
+      "title": "Graduate Programme 2027: Software Engineer (Android)",
+      "url": "https://www.linkedin.com/jobs/view/4418832556/",
+      "reason": {
+        "ar": "برنامج تخرج دوام كامل (Graduate Programme) لشركة Revolut في البرتغال، وهو وظيفة وليست عملاً حراً أو عقداً عن بُعد بالمتطلبات المحددة.",
+        "en": "This is a full-time graduate program for Revolut in Portugal, not a freelance or remote contract project."
+      }
+    }
+  ],
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -50,7 +75,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (219 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 134 skipped: not app/AI work, 40 skipped: not English/Arabic)"
+        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (210 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 124 skipped: not app/AI work, 36 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -62,11 +87,11 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 2 hours ago: 56 projects on the lists, 0 sent (HTTP 200 162509ch 28 links; HTTP 200 131390ch 20 links; HTTP 200 165103ch 27 links; )"
+        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162517ch 28 links; HTTP 200 135095ch 21 links; HTTP 200 164842ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -82,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (err timeout; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -106,47 +131,51 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / EMEA: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (5+ years required): GIS & Web .NET Developer"
+        "msg": "skipped (title): Senior Software Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (3+ years required): Front-End Developer (React / Next.js) – AI-Assisted Development"
+        "msg": "skipped (US-based full-time (needs US residence)): Software Dev Engineer II, Denied Party Screening, Onboarding Tech"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Software Engineer II - Full-stack Developer with Anthropic Experience"
+        "msg": "skipped (on-site/hybrid): Java Services Developer, IT Applications Engineer IV - Greensboro, NC"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer, Software Engineering – Associate"
+        "msg": "post 4506755056: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4492025325: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): Java backend Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Agentic AI Developer"
+        "msg": "skipped (title): Senior Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500403885: HTTP 429"
+        "msg": "skipped (title): Senior Backend Software Engineer with Kotlin"
       },
       {
         "step": "linkedin",
-        "msg": "post 4458116051: HTTP 429"
+        "msg": "skipped (title): Senior Android SW Developer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (needs US work authorization): AI Software Engineer (Proposal Tools)"
+        "msg": "post 4418832556: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Ingénieur IA Senior/Lead Back& Mobile (H/F) Nearshore"
       },
       {
         "step": "verify",
-        "msg": "5 of 11 new LinkedIn jobs added"
+        "msg": "5 of 13 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -154,47 +183,35 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Builder, Emerging Talent"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): JVM Software Engineer (java + kotlin)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): SDE III, WW Speed & AI Tech, Same Day Delivery - LLM & Agentic workflows"
+        "msg": "skipped (not in English or Arabic): Seniorutvikler – Java og Kotlin"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Builder, Emerging Talent"
+        "msg": "skipped (not in English or Arabic): Développeur Android TV – Android Studio - Paris, France (H/F)"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Engineer II - Full-stack Developer with Anthropic Experience"
+        "msg": "skipped (not in English or Arabic): IT Applications Engineer IV, Java, API, Karate, Quarkus, CI/CD"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): GIS Developer & Data Analyst"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (design only (not development)): Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers |"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Test Video Editor With Raw Footage"
-      },
-      {
-        "step": "filter",
-        "msg": "9 skipped by the app-only filter"
+        "msg": "4 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 0 to judge"
+        "msg": "2 new Freelancer projects added, 3 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 3: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
