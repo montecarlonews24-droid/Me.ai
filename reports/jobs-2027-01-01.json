@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T00:27:30.882Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2027-01-01T01:29:04.975Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -63,7 +63,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -75,7 +75,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (210 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 124 skipped: not app/AI work, 36 skipped: not English/Arabic)"
+        "msg": "7 open projects from the last 5 days worldwide with budget 100+ USD (219 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 124 skipped: not app/AI work, 35 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -91,7 +91,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162517ch 28 links; HTTP 200 135095ch 21 links; HTTP 200 164842ch 27 links; )"
+        "msg": "phone relay last read 2 hours ago: 59 projects on the lists, 0 sent (HTTP 200 162517ch 28 links; HTTP 200 135095ch 21 links; HTTP 200 164842ch 27 links; )"
       },
       {
         "step": "mostaql",
@@ -107,7 +107,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
+        "msg": "phone relay last read 2 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -131,51 +131,11 @@
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Software Dev Engineer II, Denied Party Screening, Onboarding Tech"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Java Services Developer, IT Applications Engineer IV - Greensboro, NC"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4506755056: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Java backend Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Backend Software Engineer with Kotlin"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Android SW Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4418832556: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Ingénieur IA Senior/Lead Back& Mobile (H/F) Nearshore"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "verify",
-        "msg": "5 of 13 new LinkedIn jobs added"
+        "msg": "0 of 0 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -183,35 +143,15 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): JVM Software Engineer (java + kotlin)"
+        "msg": "skipped (testers/reviews (not development)): 15 Android Testers for Wirdi"
       },
       {
         "step": "filter",
-        "msg": "skipped (not in English or Arabic): Seniorutvikler – Java og Kotlin"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): Développeur Android TV – Android Studio - Paris, France (H/F)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not in English or Arabic): IT Applications Engineer IV, Java, API, Karate, Quarkus, CI/CD"
-      },
-      {
-        "step": "filter",
-        "msg": "4 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 3 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 3: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "1 new Freelancer projects added, 0 to judge"
       }
     ]
   }
