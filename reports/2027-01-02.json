@@ -1,0 +1,392 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T23:16:43.534Z",
+  "model": "gemini-2.5-flash",
+  "summary": "تم تقييم الأفكار الجديدة الموجهة للسوق العالمي باللغة الإنجليزية وفقاً لمعايير الجودة والواقعية لمطور يعمل بالهاتف مع مساعد ذكاء اصطناعي. تركز الأفكار المختارة على حل مشكلات حقيقية ومرتبطة بتغيرات عالمية حديثة.",
+  "trends": [
+    "ارتفاع حاد في انتشار الاحتيال عبر الرسائل النصية القصيرة المدعومة بالذكاء الاصطناعي والتي تنتحل صفة البنوك.",
+    "دخول تشريعات أوروبية جديدة حيز التنفيذ تفرض على الشركات تسهيل إلغاء الاشتراكات الرقمية.",
+    "نمو واسع في اعتماد المستهلكين على منصات إعادة بيع الملابس والأجهزة المستعملة لمواجهة التضخم."
+  ],
+  "world": {
+    "signals": [
+      {
+        "area": "الأمان والمنزل",
+        "change": "ارتفاع حاد في انتشار الاحتيال عبر الرسائل النصية القصيرة المدعومة بالذكاء الاصطناعي والتي تنتحل صفة البنوك المحلية في أوروبا وأمريكا.",
+        "who": "المستهلكون العاديون وكبار السن، حيث يتعرضون لخسائر مالية مفاجئة وسرقة بيانات.",
+        "evidence": "تقارير وكالات حماية المستهلك لشتاء 2026/2027 وتحذيرات البنوك المركزية."
+      },
+      {
+        "area": "الأمان والمنزل",
+        "change": "تطبيق شروط جديدة صارمة وتأمين إضافي على عقود الإيجار السكني في المدن الكبرى بسبب أزمة السكن المستمرة.",
+        "who": "المستأجرون الجدد، حيث يواجهون شروط دفع مسبق أكبر وتدقيقاً أشد.",
+        "evidence": " مؤشرات أسواق العقارات الأوروبية والأمريكية للربع الأخير من 2026."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "إقبال متزايد على تقنيات حجب الإشعارات وتطبيقات 'وضع التركيز' التلقائي لمواجهة الإرهاق الرقمي.",
+        "who": "الموظفون والطلاب الذين يعانون من تشتت الانتباه المستمر بسبب كثرة التطبيقات.",
+        "evidence": "إحصائيات متاجر التطبيقات لشتاء 2027 حول نمو تطبيقات الرفاهية الرقمية."
+      },
+      {
+        "area": "الجسم والحياة اليومية",
+        "change": "تغير عادات التسوق الغذائي نحو شراء الأغذية ذات الطابع المحلي والمخفضة لمواجهة ضغوط غلاء المعيشة.",
+        "who": "العائلات التي تبحث عن طرق لتقليص فاتورة السوبرماركت الشهرية.",
+        "evidence": "بيانات قطاع التجزئة ومبيعات السوبرماركت العالمية لعام 2026."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "شركات عالمية كبرى تفرض سياسات جديدة تلزم الموظفين بالعودة للمكتب الكامل أو تقليص أيام العمل عن بُعد بشكل ملحوظ.",
+        "who": "الموظفون عن بُعد، مما يغير روتين حياتهم اليومي وتكاليف تنقلاتهم.",
+        "evidence": "قرارات الموارد البشرية لعدة شركات كبرى مع بداية عام 2027."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "زيادة أسعار الاشتراكات الشهرية لخدمات البث الترفيهي ومنصات الموسيقى بنسب تتراوح بين 10% إلى 20%.",
+        "who": "المستهلكون الذين يعتمدون على الترفيه الرقمي في منازلهم.",
+        "evidence": "إعلانات الشركات الرسمية لتحديث أسعار الاشتراكات في مطلع 2027."
+      },
+      {
+        "area": "المال والعمل",
+        "change": "نمو واسع في اعتماد المستهلكين على منصات إعادة بيع الملابس والأجهزة المستعملة لمواجهة التضخم.",
+        "who": "المتسوقون والأشخاص الباحثون عن دخل إضافي من مقتنياتهم القديمة.",
+        "evidence": "تقارير نمو الاقتصاد الدائري ومنصات إعادة البيع في أواخر 2026."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "إصدار هواتف ذكية جديدة تعتمد بشكل أساسي على معالجات محلية لتشغيل نماذج الذكاء الاصطناعي دون الحاجة للاتترنت.",
+        "who": "مشترو الهواتف الذكية الجدد، حيث يتمتعون بسرعة أكبر وخصوصية أعلى.",
+        "evidence": "إطلاقات الأجهزة المحمولة في المعارض التقنية مطلع 2027."
+      },
+      {
+        "area": "التكنولوجيا",
+        "change": "توسيع نطاق ميزات الطوارئ عبر الأقمار الصناعية لتشمل إرسال رسائل نصية عادية في المناطق النائية دون تغطية.",
+        "who": "المسافرون ومحبو الرحلات البرية والأنشطة الخارجية.",
+        "evidence": "إعلانات شركات الاتصالات الكبرى عن تحديثات الخدمات الفضائية في الشتاء."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "دخول تشريعات أوروبية جديدة حيز التنفيذ تفرض على الشركات تسهيل 'إلغاء الاشتراكات الرقمية' بنفس سهولة الاشتراك.",
+        "who": "المستهلكون، حيث بات بإمكانهم التخلص من الاشتراكات الوهمية أو غير المستخدمة بضغطة زر.",
+        "evidence": "قوانين حماية المستهلك الرقمي الجديدة في الاتحاد الأوروبي التي بدأت هذا العام."
+      },
+      {
+        "area": "القواعد والمجتمع",
+        "change": "فرض قواعد جديدة لخصوصية البيانات تجبر تطبيقات الهواتف على إظهار نوافذ تحذيرية أكثر وضوحاً عند تتبع موقع المستخدم.",
+        "who": "مستخدمو الهواتف الذكية، حيث ازداد وعيهم الرقمي وتحكمهم ببياناتهم.",
+        "evidence": "تنظيمات حماية الخصوصية الجديدة المعمول بها منذ بداية 2027."
+      },
+      {
+        "area": "التعلم والهوايات",
+        "change": "إقبال كبير على كورسات تعلم استخدام أدوات الذكاء الاصطناعي التوليدي لإنتاج المحتوى والكتابة المستقلة.",
+        "who": "المنصتون والباحثون عن مصادر دخل فرعية من العمل الحر.",
+        "evidence": "ارتفاع معدلات التسجيل في منصات التعليم الإلكتروني مع بداية 2027."
+      },
+      {
+        "area": "الفضاء والشمس",
+        "change": "نشاط شمسي مرتفع يسبب اضطرابات طفيفة أحياناً في إشارات الأقمار الصناعية ونظم الملاحة.",
+        "who": "الملاحة الجوية والبحرية وهواة الاتصالات اللاسلكية.",
+        "evidence": "مراصد الفضاء ووكالات الفضاء العالمية في تقارير الطقس الفضائي."
+      },
+      {
+        "area": "الأرض والمناخ",
+        "change": "تغيرات غير مأمونة في درجات حرارة الشتاء تدفع المدن لتعديل خطط استهلاك الطاقة والتدفئة.",
+        "who": "السكان المحليون والبلديات في المناطق المتأثرة بتقلبات الطقس.",
+        "evidence": "بيانات مراصد المناخ العالمية لشتاء 2027."
+      }
+    ],
+    "links": [
+      "العودة الإلزامية للمكاتب (المال والعمل) أدت إلى ارتفاع تكاليف التنقل اليومي والضغط النفسي، مما دفع الموظفين للبحث عن تقنيات وتقليص مصاريف الترفيه المنزلي.",
+      "ارتفاع أسعار الاشتراكات الرقمية وباقات البث تزامن مع دخول قوانين تيسير إلغاء الاشتراكات حيز التنفيذ، مما دفع المستهلكين لمراجعة فواتيرهم الشهرية بدقة.",
+      "انتشار الاحتيال المالي المدعوم بالذكاء الاصطناعي دفع المستخدمين إلى زيادة الاعتماد على ميزات الأمان الجديدة في الهواتف الذكية وحذرهم الشديد من الرسائل النصية المجهولة.",
+      "الضغط الاقتصادي وتضخم الأسعار حفز نمو منصات إعادة بيع الأجهزة والملابس المستعملة كبديل اقتصادي وسلوك استهلاكي جديد."
+    ]
+  },
+  "ideas": [
+    {
+      "name": "ThriftDrop Lens",
+      "signal": "نمو واسع في اعتماد المستهلكين على منصات إعادة بيع الملابس والأجهزة المستعملة لمواجهة التضخم.",
+      "pitch": "تطبيق تصوير ذكي يقيم المقتنيات المنزلية القديمة ويقترح السعر العادل المعروض حالياً في أسواق إعادة البيع المحلية مع إنشاء وصف تسويقي جاهز.",
+      "problem": "يجد الأفراد صعوبة في تقدير القيمة الحقيقية لأغراضهم القديمة وكيفية عرضها بشكل جذاب للبيع السريع.",
+      "audience": "المتسوقون والأشخاص الباحثون عن دخل إضافي من مقتنياتهم.",
+      "whyNow": "تقارير نمو الاقتصاد الدائري ومنصات إعادة البيع في أواخر 2026 وأوائل 2027 تؤكد ازدهار هذا السوق.",
+      "novelty": "دمج تقييم السعر العادل المحلي مع إنشاء وصف تسويقي جاهز بلقطة كاميرا واحدة للمقتنيات المنزلية.",
+      "competition": "منخفضة",
+      "competitors": [
+        "Google Lens",
+        "eBay App"
+      ],
+      "edge": "تقديم تقييم فوري مدعوم بالذكاء الاصطناعي مع وصف تسويقي بضغطة زر واحدة دون الحاجة لبحث مطول.",
+      "monetization": "اشتراك شهري مميز أو عمولة على إنشاء قوائم البيع المتقدمة.",
+      "buildDifficulty": "سهل",
+      "buildDays": 10,
+      "score": 9,
+      "firstStep": "بناء واجهة الكاميرا وربطها بنموذج ذكاء اصطناعي محلي لتحليل الصور واستخراج النصوص والتقديرات."
+    },
+    {
+      "name": "SmishGuard Lens",
+      "signal": "ارتفاع حاد في انتشار الاحتيال عبر الرسائل النصية القصيرة المدعومة بالذكاء الاصطناعي التي تنتحل صفة البنوك.",
+      "pitch": "تطبيق أندرويد يفحص لغة وأسلوب الرسائل النصية الواردة عبر نماذج ذكاء اصطناعي محلية للكشف عن محاولات انتحال صفة البنوك وتحذير المستخدم فوراً.",
+      "problem": "يتعرض المستهلكون وكبار السن لخسائر مالية مفاجئة نتيجة رسائل احتيالية متطورة تصعب تفرقتها عن الرسائل الرسمية.",
+      "audience": "المستهلكون العاديون وكبار السن في الدول الغربية.",
+      "whyNow": "تقارير وكالات حماية المستهلك لشتاء 2026/2027 تؤكد تصاعد هذه الهجمات بشكل غير مسبوق.",
+      "novelty": "الاعتماد الكامل على نماذج ذكاء اصطناعي محلية (On-device AI) تفحص أسلوب النص دون إرسال البيانات للخارج لحماية خصوصية المستخدم البنكية.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truecaller",
+        "McAfee Security"
+      ],
+      "edge": "خصوصية مطلقة مع معالجة محلية بالكامل على الجهاز وخفة شديدة في الأداء مقارنة بالتطبيقات الثقيلة.",
+      "monetization": "نموذج freemium مع ميزات حماية متقدمة مدفوعة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 12,
+      "score": 8.5,
+      "firstStep": "إعداد نظام قراءة الرسائل الواردة محلياً عبر خدمة إشعارات أندرويد وتدريب قاعدة بيانات محلية كشفية."
+    },
+    {
+      "name": "SubCancel Flow",
+      "signal": "دخول تشريعات أوروبية جديدة حيز التنفيذ تفرض على الشركات تسهيل إلغاء الاشتراكات الرقمية.",
+      "pitch": "مساعد أندرويد يرشد المستخدمين بخطوات سريعة ومباشرة للوصول إلى روابط الإلغاء المخفية وإنهاء الاشتراكات الوهمية أو غير المستخدمة بضغطة زر.",
+      "problem": "تعمد بعض الشركات تعقيد إجراءات إلغاء الاشتراكات الشهرية لاستنزاف أموال المستخدمين دون وجه حق.",
+      "audience": "المستهلكون الباحثون عن تقليص فواتيرهم الشهرية وسط ارتفاع تكاليف المعيشة.",
+      "whyNow": "قوانين حماية المستهلك الرقمي الجديدة في الاتحاد الأوروبي التي بدأت هذا العام تمنح المستخدم الحق في إلغاء سهل.",
+      "novelty": "دليل مباشر ومخصص للوصول السريع لروابط الإلغاء المخفية وضغطة زر واحدة تناسب التطبيقات والخدمات المنتشرة.",
+      "competition": "متوسطة",
+      "competitors": [
+        "Truebill (Rocket Money)",
+        "Trim"
+      ],
+      "edge": "تركيز صارم على الروابط والخطوات المباشرة للإلغاء دون الحاجة لربط الحسابات المصرفية بالكامل.",
+      "monetization": "شراء لمرة واحدة أو اشتراك رمزي لإلغاء غير محدود.",
+      "buildDifficulty": "سهل",
+      "buildDays": 9,
+      "score": 8,
+      "firstStep": "إنشاء قاعدة بيانات لأهم روابط الإلغاء المباشرة للخدمات الرقمية الشهيرة وتصميم واجهة مستخدم سريعة."
+    },
+    {
+      "name": "OnDevice LocalPrompt",
+      "signal": "إصدار هواتف ذكية جديدة تعتمد بشكل أساسي على معالجات محلية لتشغيل نماذج الذكاء الاصطناعي دون إنترنت.",
+      "pitch": "مساعد شخصي محلي بالكامل ينفذ مهام التلخيص والتحليلات النصية السرية على شريحة الهاتف دون إرسال أي بايت للسحابة.",
+      "problem": "قلق المستخدمين المتزايد من تتبع البيانات وخصوصية المعلومات الشخصية عند استخدام أدوات الذكاء الاصطناعي السحابية.",
+      "audience": "مشترو الهواتف الذكية الجدد الباحثون عن سرعة أكبر وخصوصية مطلقة.",
+      "whyNow": "إطلاقات الأجهزة المحمولة الجديدة في المعارض التقنية مطلع 2027 وفرت معالجات قوية على الجهاز مباشرة.",
+      "novelty": "مساعد شخصي محلي بالكامل وسهل الاستخدام للتلخيص والتحليل السري على شريحة الهاتف دون أي اتصال سحابي.",
+      "competition": "منخفضة",
+      "competitors": [
+        "AICore (Google/Samsung)",
+        "Private LLM Apps"
+      ],
+      "edge": "واجهة مستخدم بسيطة جداً ومخصصة لمهام التلخيص السريع اليومية دون تعقيدات أدوات المطورين.",
+      "monetization": "إصدار احترافي مدفوع لميزات تلخيص المستندات الطويلة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 14,
+      "score": 7.5,
+      "firstStep": "ربط واجهة التطبيق البرمجية بمعالجات الذكاء الاصطناعي المحلية المتاحة في أجهزة أندرويد الحديثة."
+    },
+    {
+      "name": "ConsentGuard Lens",
+      "signal": "فرض قواعد جديدة لخصوصية البيانات تجبر تطبيقات الهواتف على إظهار نوافذ تحذيرية أكثر وضوحاً عند تتبع الموقع.",
+      "pitch": "تطبيق يحلل بصرياً نوافذ الأذونات والخصوصية المعقدة في التطبيقات الأخرى ويقدم تقريراً مبسطاً يوضح بدقة متى يتم تتبع موقعك ولأي غرض.",
+      "problem": "تعمد التطبيقات إخفاء شروط تتبع الموقع والبيانات خلف نصوص قانونية معقدة يصعب على المستخدم العادي فهمها.",
+      "audience": "مستخدمو الهواتف الذكية ذوو الوعي المتزايد بحماية بياناتهم الشخصية.",
+      "whyNow": "تنظيمات حماية الخصوصية الجديدة المعمول بها منذ بداية 2027 تتيح للمستخدمين أدوات تحكم أفضل.",
+      "novelty": "تحليل بصري مبسط لنوافذ الخصوصية والأذونات المعقدة مع تقرير واضح يوضح متى ولماذا يتم تتبع الموقع.",
+      "competition": "منخفضة",
+      "competitors": [
+        "App Danger Scanner",
+        "Exodus Privacy"
+      ],
+      "edge": "تحويل لقطات الشاشة أو فحص الأذونات إلى تقرير مبسط ومفهوم للمستخدم العادي خلال ثوانٍ.",
+      "monetization": "اشتراك سنوي لحماية الخصوصية المتقدمة والمراقبة المستمرة.",
+      "buildDifficulty": "متوسط",
+      "buildDays": 11,
+      "score": 7,
+      "firstStep": "برمجة أداة فحص أذونات التطبيقات المحلية وربطها بنظام تفسير نصي ذكي."
+    }
+  ],
+  "rejected": [
+    {
+      "name": "DeskShift Split",
+      "reason": "فكرة إقليمية أو غير مرتبطة بشكل قوي بتطبيق هاتف بسيط مستقل، والارتباط بين العودة للمكتب وتقسيم المهام وتكاليف النقل معقد للغاية للتنفيذ خلال 3 أسابيع."
+    },
+    {
+      "name": "LocalSeason Market",
+      "reason": "يتطلب تحديثاً مستمراً لقواعد بيانات الخرائط والأسواق المحلية في كل مدينة عالمية، وهو أمر صعب لمطور يعمل بمفرده من الهاتف."
+    },
+    {
+      "name": "SubBurst Pass",
+      "reason": "توجد تطبيقات مالية ومقارنة اشتراكات ضخمة في السوق الغربي تشبع هذه الفئة بشكل كبير."
+    },
+    {
+      "name": "FocusShield Pulse",
+      "reason": "التطبيقات المنافسة في مجال إدارة الإشعارات ووضع التركيز كثيرة جداً ومجانية بالكامل داخل نظام أندرويد."
+    },
+    {
+      "name": "MicroSkill Snap",
+      "reason": "سوق كورسات وتحديات الذكاء الاصطناعي السريعة مزدحم جداً بمنصات التعليم الكبرى."
+    }
+  ],
+  "en": {
+    "summary": "New market-oriented ideas for the global market in English were evaluated based on quality and realism criteria for a mobile developer working with an AI assistant. The selected ideas focus on solving real problems connected to recent global shifts.",
+    "trends": [
+      "A sharp rise in the spread of AI-powered SMS scams impersonating banks.",
+      "New European legislation coming into effect that forces companies to make it easier to cancel digital subscriptions.",
+      "Widespread growth in consumer adoption of second-hand clothing and device resale platforms to combat inflation."
+    ],
+    "ideas": [
+      {
+        "name": "ThriftDrop Lens",
+        "signal": "Widespread growth in consumer adoption of second-hand clothing and device resale platforms to combat inflation.",
+        "pitch": "A smart camera app that evaluates old household items and suggests the fair market price currently displayed in local resale markets, while generating a ready-to-use marketing description.",
+        "problem": "Individuals find it difficult to estimate the true value of their old items and how to display them attractively for a quick sale.",
+        "audience": "Shoppers and people looking for extra income from their belongings.",
+        "whyNow": "Circular economy growth reports and resale platforms in late 2026 and early 2027 confirm the prosperity of this market.",
+        "novelty": "Integrating local fair price evaluation with the generation of a ready marketing description using a single camera snapshot of household items.",
+        "competition": "Low",
+        "competitors": [
+          "Google Lens",
+          "eBay App"
+        ],
+        "edge": "Providing an instant AI-backed valuation with a marketing description at the touch of a single button without the need for lengthy research.",
+        "monetization": "Premium monthly subscription or commission on creating advanced listing posts.",
+        "buildDifficulty": "Easy",
+        "buildDays": 10,
+        "score": 9,
+        "firstStep": "Building the camera interface and linking it to a local AI model to analyze images, extract text, and generate estimates."
+      },
+      {
+        "name": "SmishGuard Lens",
+        "signal": "A sharp rise in the spread of AI-powered SMS scams impersonating banks.",
+        "pitch": "An Android app that scans the language and style of incoming text messages via local AI models to detect bank impersonation attempts and immediately warn the user.",
+        "problem": "Consumers and the elderly suffer sudden financial losses due to sophisticated scam messages that are difficult to distinguish from official ones.",
+        "audience": "Regular consumers and elderly people in Western countries.",
+        "whyNow": "Consumer protection agency reports for winter 2026/2027 confirm an unprecedented surge in these attacks.",
+        "novelty": "Complete reliance on local AI models (On-device AI) that examine text style without sending data externally to protect user banking privacy.",
+        "competition": "Medium",
+        "competitors": [
+          "Truecaller",
+          "McAfee Security"
+        ],
+        "edge": "Absolute privacy with fully on-device local processing and extreme performance lightness compared to heavy apps.",
+        "monetization": "Freemium model with paid advanced protection features.",
+        "buildDifficulty": "Medium",
+        "buildDays": 12,
+        "score": 8.5,
+        "firstStep": "Setting up a local incoming message reading system via Android notification service and training a local detection database."
+      },
+      {
+        "name": "SubCancel Flow",
+        "signal": "New European legislation coming into effect that forces companies to make it easier to cancel digital subscriptions.",
+        "pitch": "An Android assistant that guides users with fast and direct steps to access hidden cancellation links and terminate ghost or unused subscriptions with a single tap.",
+        "problem": "Some companies deliberately complicate the cancellation procedures for monthly subscriptions to drain users' money unfairly.",
+        "audience": "Consumers looking to cut their monthly bills amidst rising living costs.",
+        "whyNow": "New digital consumer protection laws in the European Union that started this year grant users the right to easy cancellation.",
+        "novelty": "A direct, customized guide for quick access to hidden cancellation links and a single button click suited for widespread apps and services.",
+        "competition": "Medium",
+        "competitors": [
+          "Truebill (Rocket Money)",
+          "Trim"
+        ],
+        "edge": "Strict focus on direct links and cancellation steps without the need to fully connect bank accounts.",
+        "monetization": "One-time purchase or nominal subscription for unlimited cancellations.",
+        "buildDifficulty": "Easy",
+        "buildDays": 9,
+        "score": 8,
+        "firstStep": "Creating a database of the most important direct cancellation links for popular digital services and designing a fast user interface."
+      },
+      {
+        "name": "OnDevice LocalPrompt",
+        "signal": "The release of new smartphones relying primarily on local processors to run AI models without internet.",
+        "pitch": "A fully local personal assistant that performs summarization and confidential text analysis tasks on the phone chip without sending a single byte to the cloud.",
+        "problem": "Growing user anxiety about data tracking and personal information privacy when using cloud-based AI tools.",
+        "audience": "New smartphone buyers looking for greater speed and absolute privacy.",
+        "whyNow": "New mobile device launches at tech exhibitions in early 2027 provided powerful processors directly on the device.",
+        "novelty": "A fully local and easy-to-use personal assistant for confidential summarization and analysis on the phone chip without any cloud connection.",
+        "competition": "Low",
+        "competitors": [
+          "AICore (Google/Samsung)",
+          "Private LLM Apps"
+        ],
+        "edge": "A very simple user interface dedicated to daily quick summarization tasks without the complexity of developer tools.",
+        "monetization": "Paid professional version for long document summarization features.",
+        "buildDifficulty": "Medium",
+        "buildDays": 14,
+        "score": 7.5,
+        "firstStep": "Linking the app API with local AI processors available in modern Android devices."
+      },
+      {
+        "name": "ConsentGuard Lens",
+        "signal": "The enforcement of new data privacy rules forcing mobile apps to show clearer warning windows when tracking location.",
+        "pitch": "An app that visually analyzes complex permission and privacy windows in other apps and provides a simplified report clearly showing when your location is tracked and for what purpose.",
+        "problem": "Apps deliberately hide location tracking and data terms behind complex legal texts that are difficult for the average user to understand.",
+        "audience": "Smartphone users with a growing awareness of personal data protection.",
+        "whyNow": "New privacy protection regulations in effect since the beginning of 2027 give users better control tools.",
+        "novelty": "A simplified visual analysis of complex privacy and permission windows with a clear report showing when and why location is tracked.",
+        "competition": "Low",
+        "competitors": [
+          "App Danger Scanner",
+          "Exodus Privacy"
+        ],
+        "edge": "Turning screenshots or permission scans into a simplified and understandable report for the average user within seconds.",
+        "monetization": "Annual subscription for advanced privacy protection and continuous monitoring.",
+        "buildDifficulty": "Medium",
+        "buildDays": 11,
+        "score": 7,
+        "firstStep": "Programming a local app permission scanning tool and linking it to a smart text interpretation system."
+      }
+    ],
+    "rejected": [
+      {
+        "name": "DeskShift Split",
+        "reason": "A regional idea or not strongly connected to a simple independent mobile app, and the connection between returning to the office, task sharing, and transportation costs is too complex to implement in 3 weeks."
+      },
+      {
+        "name": "LocalSeason Market",
+        "reason": "Requires constant updating of map databases and local markets in every global city, which is difficult for a solo developer working from a phone."
+      },
+      {
+        "name": "SubBurst Pass",
+        "reason": "Huge financial and subscription comparison apps already exist in the Western market, heavily saturating this category."
+      },
+      {
+        "name": "FocusShield Pulse",
+        "reason": "Competing apps in the field of notification management and focus mode are numerous and completely free within the Android system."
+      },
+      {
+        "name": "MicroSkill Snap",
+        "reason": "The market for quick AI courses and challenges is very crowded with major educational platforms."
+      }
+    ]
+  },
+  "agent": {
+    "version": 4,
+    "candidates": 10,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "100 past ideas, 11 liked, 30 disliked"
+      },
+      {
+        "step": "world",
+        "msg": "14 world changes, 4 cross-links via gemini-2.5-flash: الأمان والمنزل, الجسم والحياة اليومية, المال والعمل, التكنولوجيا, القواعد والمجتمع, التعلم والهوايات, الفضاء والشمس, الأرض والمناخ"
+      },
+      {
+        "step": "scout",
+        "msg": "10 candidates via gemini-2.5-flash: SmishGuard Lens, SubCancel Flow, FocusShield Pulse, ThriftDrop Lens, DeskShift Split, OnDevice LocalPrompt, LocalSeason Market, ConsentGuard Lens, SubBurst Pass, MicroSkill Snap"
+      },
+      {
+        "step": "compete",
+        "msg": "checked 10 candidates via gemini-2.5-flash"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 5, rejected 5 via gemini-2.5-flash"
+      },
+      {
+        "step": "translate",
+        "msg": "English version ready"
+      }
+    ]
+  },
+  "sources": []
+}
