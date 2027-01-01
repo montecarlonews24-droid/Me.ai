@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:30:18.989Z",
+  "generatedAt": "2027-01-01T14:26:52.062Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Full Stack Software Engineer (Kotlin Multiplatform)",
+      "url": "https://www.linkedin.com/jobs/view/4507816583/",
+      "reason": {
+        "ar": "مطلوب مطور Kotlin Multiplatform بينما موه يطور بتطبيقات Android الأصلية (Kotlin) أو Hybrid",
+        "en": "Kotlin Multiplatform is required while Moe builds native Android (Kotlin) or hybrid apps"
+      }
+    },
     {
       "title": "Kotlin Engineer",
       "url": "https://www.linkedin.com/jobs/view/4473055788/",
@@ -151,7 +159,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 2,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -163,7 +171,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (305 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 98 skipped: not app/AI work, 15 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (266 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 64 skipped: not app/AI work, 10 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -179,7 +187,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 55 projects on the lists, 1 sent (HTTP 200 161703ch 28 links; HTTP 200 127226ch 19 links; HTTP 200 164669ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 55 projects on the lists, 0 sent (HTTP 200 161705ch 28 links; HTTP 200 127226ch 19 links; HTTP 200 164500ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -187,7 +195,7 @@
       },
       {
         "step": "verify",
-        "msg": "1 new Mostaql projects added from the phone"
+        "msg": "0 new Mostaql projects added from the phone"
       },
       {
         "step": "keeper",
@@ -195,7 +203,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -215,47 +223,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "470 jobs from Gmail alerts (last 5 days)"
+        "msg": "456 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4473055788: HTTP 429"
+        "msg": "post 4507816583: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4490325853: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): SVC Software Engineer - Android"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Graduate AGV Software Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): Android Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4484466223: HTTP 429"
+        "msg": "post 4505768272: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4483215483: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (4+ years required): Software Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4495233383: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4490830118: HTTP 429"
+        "msg": "post 4455933434: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "12 of 14 new LinkedIn jobs added"
+        "msg": "3 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -263,63 +259,27 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Fullstack Developer - AI Workflows"
+        "msg": "skipped (not an app or AI agent project): Software Development Graduate, AWS, 2027 Sydney"
       },
       {
         "step": "filter",
-        "msg": "skipped (AI engineering (not an app)): Machine Learning Engineer II - Generative & Agentic AI"
+        "msg": "skipped (not an app or AI agent project): Application Programmer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer , Customer Service Experience (CSX)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed AI Engineer, Canada - BCG X"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Solution Developer, Power Platform & D365"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer, AWS Forward Deployed Engineering"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer, AWS Forward Deployed Engineering"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Software Development Engineer II, Ads AI Core Infra"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Android Software Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): برمجة تطبيق أذكار المنير لأندرويد وآيفون"
-      },
-      {
-        "step": "filter",
-        "msg": "11 skipped by the app-only filter"
+        "msg": "2 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 2 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 2 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
