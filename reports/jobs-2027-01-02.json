@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T21:25:44.803Z",
+  "model": "gemini-2.5-flash",
+  "summary": {
+    "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
+    "en": "No new leads this run. Here are 1 open leads from the last 3 days."
+  },
+  "fresh": 0,
+  "leads": [
+    {
+      "title": "مبرمج محترف لتطبيق على منصة لوفل",
+      "url": "https://mostaql.com/project/1301844",
+      "platform": "Mostaql",
+      "market": "arab",
+      "country": "",
+      "budget": "",
+      "posted": "",
+      "proposals": "",
+      "language": "ar",
+      "summary": "تفاصيل المشروع صباح الخير يارواد منصه مستقل ممكن استفسار. أنا أكملت وفعلت تطبيق في منصه لوفل. والان أريد مبرمج محترف يشوف ماهو ناقص وكيف ربط بنكوك دفع عالمي واين اربط وكيف تستلم وانزل في متجر ابل وجوجل. وكيف اشوف له وكيف",
+      "fit": 7,
+      "why": {
+        "ar": "المشروع يطلب ربط تطبيق ومتابعة النشر في متجر جوجل وأبل، ومحمد يمكنه تولي جانب أندرويد وتقديم شريكه للآيوس والنشر.",
+        "en": "The project asks for app setup and publishing on Google and Apple stores, and Moe can handle Android and provide his iOS partner."
+      },
+      "watch": {
+        "ar": "تأكد من تفاصيل منصة لوفل والميزانية المحدودة مقارنة بحجم الطلب.",
+        "en": "Make sure to check the Lovable platform details and the low budget compared to the scope."
+      },
+      "proposal": "أهلاً بك، فهمت أنك أكملت تطبيقك على منصة لوفل وتحتاج لشخص يساعدك في مراجعة النواقص، ربط بوابات الدفع، وإتمام النشر على متجر جوجل بلاي وأبل ستور.\n\nأنا أعمل في بناء وتجهيز التطبيقات والنشر على المتاجر باستخدام أدوات التطوير المدعومة بالذكاء الاصطناعي. إن كنت تحتاج نسختي أندرويد وأيفون معا، فأنا أبني تطبيق أندرويد بنفسي، ولدي شريك موثوق يطور وينشر نسخة الآيوس على حساب المطور الخاص بك لتحصل على الاثنين من مكان واحد.\n\nتطبيقاتي المنشورة على Google Play موجودة بمعرض أعمالي على ملفي الشخصي.\n\nهل بوابات الدفع التي تريد ربطها تدعم المستخدمين في منطقتك بشكل مباشر؟",
+      "prime": false,
+      "foundAt": "2026-12-31T10:27:44.719Z",
+      "fresh": false
+    }
+  ],
+  "rejected": [
+    {
+      "title": "اختبار تطبيقين على أجهزة أبل",
+      "url": "https://mostaql.com/project/1302023",
+      "reason": {
+        "ar": "المشروع يطلب اختبار تطبيقات على أجهزة أبل (iOS) وليست عملية تطوير تطبيق أندرويد أو نشر على جوجل بلاي.",
+        "en": "The project asks for iOS app testing rather than building an Android app or publishing on Google Play."
+      }
+    }
+  ],
+  "agent": {
+    "version": 2,
+    "found": 0,
+    "verified": 1,
+    "steps": [
+      {
+        "step": "memory",
+        "msg": "1500 leads seen before"
+      },
+      {
+        "step": "verify",
+        "msg": "0 found, 0 real and new"
+      },
+      {
+        "step": "freelancer",
+        "msg": "4 open projects from the last 5 days worldwide with budget 100+ USD (132 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 83 skipped: not app/AI work, 6 skipped: not English/Arabic)"
+      },
+      {
+        "step": "reddit",
+        "msg": "0 [Hiring] posts from the phone relay (last 5 days)"
+      },
+      {
+        "step": "hn",
+        "msg": "33 relevant posts | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (December 2026)\" 20 replies, 0 want a freelancer, 0 app/AI | freelancer: \"Ask HN: Freelancer? Seeking freelancer? (November 2026)\" too old | hiring: \"Ask HN: Who is hiring? (December 2026)\" 224 replies, 115 want a freelancer, 33 app/AI"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Hacker News posts added"
+      },
+      {
+        "step": "mostaql",
+        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 162066ch 28 links; HTTP 200 130632ch 21 links; HTTP 200 164960ch 26 links; )"
+      },
+      {
+        "step": "mostaql",
+        "msg": "15 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+      },
+      {
+        "step": "verify",
+        "msg": "1 new Mostaql projects added from the phone"
+      },
+      {
+        "step": "keeper",
+        "msg": "no phone checks in the last 12 hours"
+      },
+      {
+        "step": "khamsat",
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
+      },
+      {
+        "step": "khamsat",
+        "msg": "0 projects from the phone relay (last 4 days, 0 skipped: over 30 offers, 0 skipped: not app/AI work)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Khamsat requests added from the phone"
+      },
+      {
+        "step": "kafiil",
+        "msg": "0 open app projects (last 3 days; 1 skipped: not app/AI, 0 skipped: over 15 offers, 2 skipped: older)"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Kafiil projects added"
+      },
+      {
+        "step": "linkedin",
+        "msg": "450 jobs from Gmail alerts (last 5 days)"
+      },
+      {
+        "step": "linkedin-search",
+        "msg": "Android Developer / United States: busy (429), stopping search this run"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): Forward Deployed Engineer (TypeScript / Node.js / React)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): Full-Stack Developer - Core"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4491844981: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Staff Engineer, Android"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Android Engineer"
+      },
+      {
+        "step": "verify",
+        "msg": "2 of 6 new LinkedIn jobs added"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Reddit posts added"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Developer (Mobile Application)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Full-stack Software Engineer - Canada"
+      },
+      {
+        "step": "filter",
+        "msg": "2 skipped by the app-only filter"
+      },
+      {
+        "step": "verify",
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 0: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+      }
+    ]
+  }
+}
