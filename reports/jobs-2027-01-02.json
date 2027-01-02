@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T07:31:32.825Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2027-01-02T09:26:07.174Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -103,7 +103,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -115,7 +115,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (128 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 48 skipped: not app/AI work, 21 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (151 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 69 skipped: not app/AI work, 14 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -127,11 +127,11 @@
       },
       {
         "step": "verify",
-        "msg": "2 new Hacker News posts added"
+        "msg": "0 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 0 sent (HTTP 200 161699ch 28 links; HTTP 200 130415ch 21 links; HTTP 200 164873ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 161699ch 28 links; HTTP 200 130414ch 21 links; HTTP 200 164427ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -147,7 +147,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -167,87 +167,31 @@
       },
       {
         "step": "linkedin",
-        "msg": "448 jobs from Gmail alerts (last 5 days)"
+        "msg": "452 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
+        "msg": "Freelance Android Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4468792918: HTTP 429"
+        "msg": "post 4505793503: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4484931906: HTTP 429"
+        "msg": "post 4507111941: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4501082501: HTTP 429"
+        "msg": "skipped (3+ years required): Security Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer 3 (AI Foundations)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Developer – Agentic AI / AWS AgentCore"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): AI Agent Developer & Integration Specialist"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Engineer, Sr Engineer, IT AI"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): (USA) Senior, Software Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4484960161: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4371311309: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Applied AIML Lead-Platform AI Acceleration"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Principal AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior AI Engineer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4484929534: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Forward Deployed Engineer, AWS Forward Deployed Engineering"
+        "msg": "skipped (title): Senior Integration Engineer / Domain Integration Engineer"
       },
       {
         "step": "verify",
-        "msg": "13 of 25 new LinkedIn jobs added"
+        "msg": "3 of 5 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -255,83 +199,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer"
+        "msg": "skipped (not an app or AI agent project): Full Stack Engineer EOI"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI & Software Infra Engineer"
+        "msg": "skipped (not an app or AI agent project): Dynamics 365 Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): .NET Software Developer - Windows and POS"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Engineer (Core Harness)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Copilot & AI Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Vice President, AI/ML Software Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Development Engineer II, AWS Identity - IAM Identity Center"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer (React Native)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Engineer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (not an app or AI agent project): AI Applied Software Engineer (iOS)"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU — My team is loo"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (marketing/sales/content (not development)): Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $400"
-      },
-      {
-        "step": "filter",
-        "msg": "skipped (testers/reviews (not development)): Android app testers needed: family safety app (GPS, SOS, alarms), 2 real phones"
-      },
-      {
-        "step": "filter",
-        "msg": "16 skipped by the app-only filter"
+        "msg": "3 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "2 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
