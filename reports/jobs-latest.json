@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T12:27:44.581Z",
+  "generatedAt": "2027-01-02T14:30:40.163Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Software Engineer - Android",
+      "url": "https://www.linkedin.com/jobs/view/4476934430/",
+      "reason": {
+        "ar": "وظيفة دوام كامل في شركة PayPal تتطلب التواجد في سان خوسيه، كاليفورنيا وليست مشروع عمل حر عن بعد.",
+        "en": "Full-time corporate job at PayPal requiring presence in San Jose, CA, not a remote freelance project."
+      }
+    },
+    {
+      "title": "Software Developer, Android (Growth)",
+      "url": "https://www.linkedin.com/jobs/view/4500533715/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة TextNow في سان فرانسيسكو، وليست مشروع عمل حر.",
+        "en": "Full-time job posting for TextNow in San Francisco, not a freelance project."
+      }
+    },
+    {
+      "title": "Experienced Android/iOS Developer (m/f/n)",
+      "url": "https://www.linkedin.com/jobs/view/4499156390/",
+      "reason": {
+        "ar": "وظيفة دوام كامل لشركة ESET في سلوفاكيا وليست مشروع عمل حر عن بعد.",
+        "en": "Full-time job posting for ESET in Slovakia, not a remote freelance project."
+      }
+    },
     {
       "title": "Software Developer, Android (Growth)",
       "url": "https://www.linkedin.com/jobs/view/4500520988/",
@@ -111,7 +135,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -123,7 +147,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (137 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 43 skipped: not app/AI work, 7 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (136 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 37 skipped: not app/AI work, 8 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -139,11 +163,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 161997ch 28 links; HTTP 200 130417ch 21 links; HTTP 200 164298ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 0 sent (err timeout; HTTP 200 130417ch 21 links; HTTP 200 164829ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -151,11 +175,15 @@
       },
       {
         "step": "keeper",
-        "msg": "no phone checks in the last 12 hours"
+        "msg": "phone checks in last 12h: 27 (start 23, push 4), longest gap 40 min, last less than an hour ago (start, v2.1.2)"
+      },
+      {
+        "step": "keeper",
+        "msg": "times (Amman): 07:22*start 07:41*start 07:51*push 08:11*start 08:31*push 08:51*push 09:24*start 09:53*start 10:34*startz 11:13*startz 11:53*startz 12:13*startz 12:33*startz 12:54*startz 13:13*startz 13:42*startz 14:02*startz 14:41*startz 15:01*pushz 15:27*startz 15:41*startz 16:10*startz 16:44*startz 17:13*start"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6374ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -175,23 +203,11 @@
       },
       {
         "step": "linkedin",
-        "msg": "409 jobs from Gmail alerts (last 5 days)"
+        "msg": "402 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Android iOS Developer / EMEA: busy (429), stopping search this run"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4507885642: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4500520988: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (job board (HiredBuddy)): Back End Developer"
+        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
@@ -199,27 +215,51 @@
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior iOS Software Engineer, Consumer Engineering"
+        "msg": "post 4500533715: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (on-site/hybrid): Mobile Engineer"
+        "msg": "post 4475457672: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4507964009: HTTP 429"
+        "msg": "skipped (title): Sr. Software Engineer - B2C Mobile (Onsite Role)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Lead Software Engineer Mobile"
+        "msg": "post 4466641398: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Mobile Developer - Manager - Project, Lead Software Engineer II"
+        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Mobile App Developer – iOS/Android - Bournemouth"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4497526176: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4485247801: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Mobile Engineer (React Native) (09EF970)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499156390: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Mobile Android Developer (Senior-Lead)"
       },
       {
         "step": "verify",
-        "msg": "3 of 9 new LinkedIn jobs added"
+        "msg": "8 of 14 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -227,27 +267,39 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Engineer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Developer (Remote)"
+        "msg": "skipped (not an app or AI agent project): Mobile Developer"
       },
       {
         "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur Mobile - React Native H/F"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): iOS Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "5 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "0 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 15: active market europe, 0 prime leads"
+        "msg": "Amman hour 17: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
