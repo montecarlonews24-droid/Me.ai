@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T16:42:38.316Z",
-  "model": "",
+  "generatedAt": "2027-01-02T18:25:56.498Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Android Engineer (m/f/x)",
+      "url": "https://www.linkedin.com/jobs/view/4483541592/",
+      "reason": {
+        "ar": "الوظيفة تتطلب التواجد في المكتب (on-site) في برلين، ومو يعمل عن بُعد فقط.",
+        "en": "The job requires on-site work in Berlin, and Moe only works remotely."
+      }
+    },
     {
       "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
       "url": "https://news.ycombinator.com/item?id=50717119",
@@ -175,7 +183,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -187,7 +195,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (143 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 53 skipped: not app/AI work, 10 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (135 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 9 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -203,11 +211,11 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 162894ch 27 links; HTTP 200 134228ch 22 links; HTTP 200 164833ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 163951ch 26 links; HTTP 200 134230ch 22 links; HTTP 200 165651ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "13 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "12 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -215,15 +223,11 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 28 (start 23, push 5), longest gap 40 min, last less than an hour ago (start, v2.1.2)"
-      },
-      {
-        "step": "keeper",
-        "msg": "times (Amman): 08:51*push 09:24*start 09:53*start 10:34*startz 11:13*startz 11:53*startz 12:13*startz 12:33*startz 12:54*startz 13:13*startz 13:42*startz 14:02*startz 14:41*startz 15:01*pushz 15:27*startz 15:41*startz 16:10*startz 16:44*startz 17:13*start 17:36*start 18:03*pushz 18:43*start 19:23*start 19:32*start"
+        "msg": "no phone checks in the last 12 hours"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6375ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -243,15 +247,19 @@
       },
       {
         "step": "linkedin",
-        "msg": "403 jobs from Gmail alerts (last 5 days)"
+        "msg": "386 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4477418105: HTTP 429"
+        "msg": "post 4456848701: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4483541592: HTTP 429"
       },
       {
         "step": "verify",
@@ -263,19 +271,23 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Software Developer"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Developer – React Native | iOS & Android"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Full Stack Developer"
-      },
-      {
-        "step": "filter",
-        "msg": "2 skipped by the app-only filter"
+        "msg": "1 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 0 to judge"
+        "msg": "0 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 21: active market americas, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
