@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T14:30:40.163Z",
+  "generatedAt": "2027-01-02T16:27:01.271Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,46 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
+      "url": "https://news.ycombinator.com/item?id=50717119",
+      "reason": {
+        "ar": "وظيفة دوام كامل لمهندس ذكاء اصطناعي (TypeScript/Mastra) وليس بناء تطبيقات أندرويد.",
+        "en": "Full-time AI Engineer role focusing on TypeScript and Mastra framework, not Android app development."
+      }
+    },
+    {
+      "title": "We The Flywheel | Agentic QA Engineer | REMOTE (worldwide) | Contract, hourly, 10-20 h/week — We run a portfolio of 500+ sites and products, built and maintaine",
+      "url": "https://news.ycombinator.com/item?id=50716636",
+      "reason": {
+        "ar": "وظيفة اختبار وضمان جودة (QA) تعتمد على تشغيل واختبار منصة مواقع وليس تطوير تطبيقات.",
+        "en": "QA Engineer role focusing on testing a portfolio of 500+ websites and products, not app development."
+      }
+    },
+    {
+      "title": "Tasig | Founding engineer, as an owner | REMOTE (US; East Coast time preferred) | Starting when our first funding closes, likely 2027 — AI agent launching in sm",
+      "url": "https://news.ycombinator.com/item?id=50716612",
+      "reason": {
+        "ar": "دور مؤسس شريك (Founding Engineer) يتطلب التواجد في الولايات المتحدة الأمريكية وبدء العمل في 2027.",
+        "en": "Founding engineer role requiring US work authorization and starting in 2027."
+      }
+    },
+    {
+      "title": "Programista Android (Kotlin Multiplatform) - Warszawa (Mazowieckie), Polska K/M",
+      "url": "https://www.linkedin.com/jobs/view/4499166910/",
+      "reason": {
+        "ar": "وظيفة دوام حضوري أو هجين في وارسو، بولندا (موقع جغرافي غير مناسب)، وتتطلب خبرة متقدمة.",
+        "en": "On-site or hybrid job in Warsaw, Poland, which does not match Moe's remote-only criteria."
+      }
+    },
+    {
+      "title": "Android Engineer, WhatsApp",
+      "url": "https://www.linkedin.com/jobs/view/4491922097/",
+      "reason": {
+        "ar": "وظيفة دوام كامل كمهندس أندرويد في شركة واتساب (Menlo Park, CA) وليست مشروعاً مستقلاً أو عملاً عن بُعد حر.",
+        "en": "Full-time Android Engineer position at WhatsApp in Menlo Park, CA, not a freelance project."
+      }
+    },
     {
       "title": "Software Engineer - Android",
       "url": "https://www.linkedin.com/jobs/view/4476934430/",
@@ -135,7 +175,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 3,
+    "verified": 5,
     "steps": [
       {
         "step": "memory",
@@ -147,7 +187,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (136 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 37 skipped: not app/AI work, 8 skipped: not English/Arabic)"
+        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (141 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 62 skipped: not app/AI work, 11 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -159,11 +199,11 @@
       },
       {
         "step": "verify",
-        "msg": "0 new Hacker News posts added"
+        "msg": "7 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read 1 hours ago: 42 projects on the lists, 0 sent (err timeout; HTTP 200 130417ch 21 links; HTTP 200 164829ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 162893ch 27 links; HTTP 200 134227ch 22 links; HTTP 200 164832ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -175,15 +215,15 @@
       },
       {
         "step": "keeper",
-        "msg": "phone checks in last 12h: 27 (start 23, push 4), longest gap 40 min, last less than an hour ago (start, v2.1.2)"
+        "msg": "phone checks in last 12h: 27 (start 22, push 5), longest gap 40 min, last less than an hour ago (start, v2.1.2)"
       },
       {
         "step": "keeper",
-        "msg": "times (Amman): 07:22*start 07:41*start 07:51*push 08:11*start 08:31*push 08:51*push 09:24*start 09:53*start 10:34*startz 11:13*startz 11:53*startz 12:13*startz 12:33*startz 12:54*startz 13:13*startz 13:42*startz 14:02*startz 14:41*startz 15:01*pushz 15:27*startz 15:41*startz 16:10*startz 16:44*startz 17:13*start"
+        "msg": "times (Amman): 08:31*push 08:51*push 09:24*start 09:53*start 10:34*startz 11:13*startz 11:53*startz 12:13*startz 12:33*startz 12:54*startz 13:13*startz 13:42*startz 14:02*startz 14:41*startz 15:01*pushz 15:27*startz 15:41*startz 16:10*startz 16:44*startz 17:13*start 17:36*start 18:03*pushz 18:43*start 19:23*start"
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -203,63 +243,35 @@
       },
       {
         "step": "linkedin",
-        "msg": "402 jobs from Gmail alerts (last 5 days)"
+        "msg": "401 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Mobile App Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI App Developer / United States: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (US-based full-time (needs US residence)): Mobile Developer - Project Software Engineer III"
+        "msg": "skipped (on-site/hybrid): Android Full-stack AI Engineer - Remote (Europe)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4500533715: HTTP 429"
+        "msg": "post 4492469083: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "post 4475457672: HTTP 429"
+        "msg": "post 4499166910: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Sr. Software Engineer - B2C Mobile (Onsite Role)"
+        "msg": "skipped (US-based full-time (needs US residence)): Android App Developer"
       },
       {
         "step": "linkedin",
-        "msg": "post 4466641398: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (recruitment agency (Mayflower Recruitment Ltd)): Mobile App Developer – iOS/Android - Bournemouth"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Developer"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4497526176: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4485247801: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Senior Mobile Engineer (React Native) (09EF970)"
-      },
-      {
-        "step": "linkedin",
-        "msg": "post 4499156390: HTTP 429"
-      },
-      {
-        "step": "linkedin",
-        "msg": "skipped (title): Mobile Android Developer (Senior-Lead)"
+        "msg": "post 4491922097: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "8 of 14 new LinkedIn jobs added"
+        "msg": "4 of 6 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -267,39 +279,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer"
+        "msg": "skipped (not an app or AI agent project): Software Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Developer"
+        "msg": "skipped (not an app or AI agent project): Graduate Software Engineer (July 2027 Intake)"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Développeur Mobile - React Native H/F"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AW"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Mobile Developer"
+        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Prophet Town LLC | Various Software Engineering Roles | US – Remote and Hybrid |"
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): iOS Engineer"
+        "msg": "skipped (not an app or AI agent project): Hand | Founding Systems Engineers | SYDNEY, AU (In-Person), potentially remote f"
       },
       {
         "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "skipped (AI engineering (not an app)): Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-tim"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): 14 adult Android phone testers for a 14-day Google Play closed test -- 2"
+      },
+      {
+        "step": "filter",
+        "msg": "7 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 3 to judge"
+        "msg": "1 new Freelancer projects added, 5 to judge"
       },
       {
         "step": "market",
-        "msg": "Amman hour 17: active market americas, 0 prime leads"
+        "msg": "Amman hour 19: active market americas, 0 prime leads"
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 5 via gemini-2.5-flash"
       }
     ]
   }
