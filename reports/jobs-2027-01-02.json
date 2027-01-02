@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T02:25:22.186Z",
+  "generatedAt": "2027-01-02T03:08:50.022Z",
   "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
@@ -35,6 +35,30 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Facebook Selfie Verification Guidance",
+      "url": "https://www.freelancer.com/projects/facebook-developer/Facebook-Selfie-Verification-Guidance",
+      "reason": {
+        "ar": "المشروع عبارة عن طلب استفسار أو إرشاد حول التحقق من الهوية في فيسبوك، وليس بناء تطبيق أو مشروع برمجي.",
+        "en": "The lead is a request for guidance on Facebook selfie verification, not a software development project."
+      }
+    },
+    {
+      "title": "AI Agentic Developer",
+      "url": "https://www.linkedin.com/jobs/view/4491317532/",
+      "reason": {
+        "ar": "وظيفة دوام كامل تتطلب العمل بنظام هجين (Hybrid) وخبرة لسنوات طويلة في تقنيات مثل بايثون و .NET.",
+        "en": "Full-time job requiring a hybrid work model and several years of professional experience in Python and .NET."
+      }
+    },
+    {
+      "title": "AI Agentic Developer",
+      "url": "https://www.linkedin.com/jobs/view/4491307988/",
+      "reason": {
+        "ar": "وظيفة دوام كامل تتطلب العمل بنظام هجين (Hybrid) وخبرة لسنوات طويلة في تقنيات مثل بايثون و .NET.",
+        "en": "Full-time job requiring a hybrid work model and several years of professional experience in Python and .NET."
+      }
+    },
     {
       "title": "Android Developer",
       "url": "https://www.linkedin.com/jobs/view/4506794258/",
@@ -71,7 +95,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 3,
     "steps": [
       {
         "step": "memory",
@@ -83,7 +107,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (95 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 82 skipped: not app/AI work, 6 skipped: not English/Arabic)"
+        "msg": "5 open projects from the last 5 days worldwide with budget 100+ USD (106 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 77 skipped: not app/AI work, 18 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -99,7 +123,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 56 projects on the lists, 0 sent (HTTP 200 161719ch 28 links; HTTP 200 130633ch 21 links; HTTP 200 164252ch 26 links; )"
+        "msg": "phone relay last read 1 hours ago: 56 projects on the lists, 0 sent (HTTP 200 161719ch 28 links; HTTP 200 130633ch 21 links; HTTP 200 164252ch 26 links; )"
       },
       {
         "step": "mostaql",
@@ -115,7 +139,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
+        "msg": "phone relay last read 1 hours ago: 0 projects on the lists, 0 sent (HTTP 200 6376ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -135,23 +159,95 @@
       },
       {
         "step": "linkedin",
-        "msg": "451 jobs from Gmail alerts (last 5 days)"
+        "msg": "445 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "AI App Developer / United States: busy (429), stopping search this run"
+        "msg": "50 Remote jobs (contract, part-time or full-time) found by searching LinkedIn directly"
       },
       {
         "step": "linkedin",
-        "msg": "post 4506794258: HTTP 429"
+        "msg": "skipped (on-site/hybrid): Software Engineer II - Full-stack Developer with Anthropic Experience"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (closed): Android Full-stack AI Engineer - Remote (Europe)"
+        "msg": "skipped (on-site/hybrid): Software Engineer II - Full-stack Developer with Anthropic Experience"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Associate AI Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4498731249: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer - Life Sciences.AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4491631511: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499782573: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer, AI Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4505774475: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4492469181: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4500879360: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507110662: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499144284: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Agentic AI & Python"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Staff Engineer 1, PEG AI and Machine Learning Engineering"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4392443474: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (5+ years required): AI Engineer | AI-Powered Commerce Platform"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI & Automation Lead"
       },
       {
         "step": "verify",
-        "msg": "1 of 2 new LinkedIn jobs added"
+        "msg": "14 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -159,11 +255,59 @@
       },
       {
         "step": "filter",
-        "msg": "0 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed AI Engineer, United Arab Emirates - BCG X"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Forward Deployed AI Engineer, Egypt - BCG X"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not in English or Arabic): Software Engineer – Agentic & AI - F/H/NB"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): GenAI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Associate GenAI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Applied AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Application Engineering Associate"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer III-Python/AI"
+      },
+      {
+        "step": "filter",
+        "msg": "12 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
+        "msg": "1 new Freelancer projects added, 3 to judge"
       },
       {
         "step": "market",
@@ -171,7 +315,7 @@
       },
       {
         "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "kept 0, rejected 3 via gemini-2.5-flash"
       }
     ]
   }
