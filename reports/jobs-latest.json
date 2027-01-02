@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T18:25:56.498Z",
-  "model": "gemini-2.5-flash",
+  "generatedAt": "2027-01-02T20:33:40.795Z",
+  "model": "",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -183,7 +183,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 1,
+    "verified": 0,
     "steps": [
       {
         "step": "memory",
@@ -195,7 +195,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "2 open projects from the last 5 days worldwide with budget 100+ USD (135 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 78 skipped: not app/AI work, 9 skipped: not English/Arabic)"
+        "msg": "1 open projects from the last 5 days worldwide with budget 100+ USD (96 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 64 skipped: not app/AI work, 38 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -211,7 +211,7 @@
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 163951ch 26 links; HTTP 200 134230ch 22 links; HTTP 200 165651ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 58 projects on the lists, 0 sent (HTTP 200 163446ch 26 links; HTTP 200 134230ch 22 links; HTTP 200 164776ch 25 links; )"
       },
       {
         "step": "mostaql",
@@ -227,7 +227,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6379ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6377ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -247,23 +247,115 @@
       },
       {
         "step": "linkedin",
-        "msg": "386 jobs from Gmail alerts (last 5 days)"
+        "msg": "375 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / United States: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Australia: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "post 4456848701: HTTP 429"
+        "msg": "skipped (office days / must live nearby): Full Stack Engineer – LangGraph, FastAPI & React for AI Products (Los Altos)"
       },
       {
         "step": "linkedin",
-        "msg": "post 4483541592: HTTP 429"
+        "msg": "skipped (on-site/hybrid): AI Platform Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4497546443: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4499536190: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Software Engineer III-Gen AI/RAG/Python (Consumer & Community Banking - Wealth Management)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer I"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4492902606: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): Applied AI Engineer I"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (HiredBuddy)): Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI Lead Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4465907689: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): AI/ML Senior Lead Software Engineer - Agentic Pricing"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (needs US work authorization): AI/ML Engineer (sign-on bonus eligible)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Forward Deployed Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507987614: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (US-based full-time (needs US residence)): AI Application Developer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (HiredBuddy)): Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507970897: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (job board (HiredBuddy)): Generative AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (on-site/hybrid): AI/ML Software Engineer, Enterprise AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4449624560: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Software Engineer – Python, NLP & Agentic AI (d/m/w) (80–100%)"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4506022899: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4507154059: HTTP 429"
       },
       {
         "step": "verify",
-        "msg": "2 of 2 new LinkedIn jobs added"
+        "msg": "9 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -271,23 +363,47 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Full Stack Developer – React Native | iOS & Android"
+        "msg": "skipped (not in English or Arabic): AI/GenAI Fejlesztő I AI/GenAI Engineer"
       },
       {
         "step": "filter",
-        "msg": "1 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): (Junior) AI Engineer (w/m/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (training/consulting (not a delivered app)): AI Developer - Tieto Tech Consulting (m/f/d)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Generative AI Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Innovation AI Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Engineer I"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Platform Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "9 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "0 new Freelancer projects added, 1 to judge"
-      },
-      {
-        "step": "market",
-        "msg": "Amman hour 21: active market americas, 0 prime leads"
-      },
-      {
-        "step": "judge",
-        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
+        "msg": "0 new Freelancer projects added, 0 to judge"
       }
     ]
   }
