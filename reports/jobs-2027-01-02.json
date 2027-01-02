@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T05:25:39.033Z",
-  "model": "",
+  "generatedAt": "2027-01-02T07:31:32.825Z",
+  "model": "gemini-2.5-flash",
   "summary": {
     "ar": "ما في فرص جديدة بهالجولة. هاي 1 فرص من آخر 3 أيام لسا مفتوحة.",
     "en": "No new leads this run. Here are 1 open leads from the last 3 days."
@@ -35,6 +35,14 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Full-Stack Software Engineer | Web Apps, APIs, Payment Integration & Custom Platforms",
+      "url": "https://www.freelancer.com/projects/dot-net-core/Full-Stack-Software-Engineer-Web",
+      "reason": {
+        "ar": "المحتوى عبارة عن نبذة تعريفية لمطور وليس طلب مشروع من عميل.",
+        "en": "The page text is a freelancer's self-introduction and portfolio, not a client hiring for a project."
+      }
+    },
     {
       "title": "Facebook Selfie Verification Guidance",
       "url": "https://www.freelancer.com/projects/facebook-developer/Facebook-Selfie-Verification-Guidance",
@@ -95,7 +103,7 @@
   "agent": {
     "version": 2,
     "found": 0,
-    "verified": 0,
+    "verified": 1,
     "steps": [
       {
         "step": "memory",
@@ -107,7 +115,7 @@
       },
       {
         "step": "freelancer",
-        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (112 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 30 skipped: not app/AI work, 25 skipped: not English/Arabic)"
+        "msg": "6 open projects from the last 5 days worldwide with budget 100+ USD (128 skipped: India/Pakistan/Bangladesh under 150 USD, 0 skipped: budget under 100 USD, 48 skipped: not app/AI work, 21 skipped: not English/Arabic)"
       },
       {
         "step": "reddit",
@@ -119,15 +127,15 @@
       },
       {
         "step": "verify",
-        "msg": "3 new Hacker News posts added"
+        "msg": "2 new Hacker News posts added"
       },
       {
         "step": "mostaql",
-        "msg": "phone relay last read less than an hour ago: 55 projects on the lists, 0 sent (HTTP 200 161662ch 28 links; HTTP 200 126771ch 20 links; HTTP 200 164257ch 26 links; )"
+        "msg": "phone relay last read less than an hour ago: 57 projects on the lists, 0 sent (HTTP 200 161699ch 28 links; HTTP 200 130415ch 21 links; HTTP 200 164873ch 26 links; )"
       },
       {
         "step": "mostaql",
-        "msg": "15 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
+        "msg": "14 projects from the phone relay (last 4 days, 0 skipped: over 30 offers)"
       },
       {
         "step": "verify",
@@ -139,7 +147,7 @@
       },
       {
         "step": "khamsat",
-        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6374ch 0 links; )"
+        "msg": "phone relay last read less than an hour ago: 0 projects on the lists, 0 sent (HTTP 200 6381ch 0 links; )"
       },
       {
         "step": "khamsat",
@@ -159,51 +167,87 @@
       },
       {
         "step": "linkedin",
-        "msg": "443 jobs from Gmail alerts (last 5 days)"
+        "msg": "448 jobs from Gmail alerts (last 5 days)"
       },
       {
         "step": "linkedin-search",
-        "msg": "Kotlin Developer / Middle East: busy (429), stopping search this run"
+        "msg": "AI Agent Developer / Canada: busy (429), stopping search this run"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "post 4468792918: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer (m/f/x)"
+        "msg": "post 4484931906: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer (m/f/x)"
+        "msg": "post 4501082501: HTTP 429"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (title): Agentic AI Engineer, Senior - Anthropic/Claude"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Engineer 3 (AI Foundations)"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Entwickler (m/w/d)"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Developer – Agentic AI / AWS AgentCore"
       },
       {
         "step": "linkedin",
-        "msg": "post 4506025373: HTTP 429"
+        "msg": "skipped (US-based full-time (needs US residence)): AI Agent Developer & Integration Specialist"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Senior Android Engineer"
+        "msg": "skipped (title): Senior AI Engineer"
       },
       {
         "step": "linkedin",
-        "msg": "skipped (title): Lead Dev Android Kotlin - Nantes F/H"
+        "msg": "skipped (title): Engineer, Sr Engineer, IT AI"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): (USA) Senior, Software Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4484960161: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4371311309: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Applied AIML Lead-Platform AI Acceleration"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Principal AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior AI Engineer"
+      },
+      {
+        "step": "linkedin",
+        "msg": "post 4484929534: HTTP 429"
+      },
+      {
+        "step": "linkedin",
+        "msg": "skipped (title): Senior Forward Deployed Engineer, AWS Forward Deployed Engineering"
       },
       {
         "step": "verify",
-        "msg": "1 of 9 new LinkedIn jobs added"
+        "msg": "13 of 25 new LinkedIn jobs added"
       },
       {
         "step": "verify",
@@ -211,31 +255,83 @@
       },
       {
         "step": "filter",
-        "msg": "skipped (not an app or AI agent project): Junior Data Platform Engineer | Fraud & Integration"
+        "msg": "skipped (not an app or AI agent project): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Coveo | Multiple roles | Canada, US | Full-time | Hybrid/Remote — At Coveo, we b"
+        "msg": "skipped (not an app or AI agent project): AI & Software Infra Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (on-site or hybrid work (Moe works from home only)): Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: re"
+        "msg": "skipped (not an app or AI agent project): Forward Deployed Engineer (Remote)"
       },
       {
         "step": "filter",
-        "msg": "skipped (sales/project-management/operations (not development)): *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development"
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): AI Engineer"
       },
       {
         "step": "filter",
-        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Travel Distribution / GDS API Sourcing Consultant (Flight Hold + Cancel API Acce"
+        "msg": "skipped (not an app or AI agent project): AI Engineer (Core Harness)"
       },
       {
         "step": "filter",
-        "msg": "5 skipped by the app-only filter"
+        "msg": "skipped (not an app or AI agent project): Copilot & AI Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Vice President, AI/ML Software Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Software Development Engineer II, AWS Identity - IAM Identity Center"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Software Engineer (React Native)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): React Native Engineer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (not an app or AI agent project): AI Applied Software Engineer (iOS)"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Mobile Developer"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (needs Flutter/React Native/PHP/Unity (not Moe's stack)): Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU — My team is loo"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (marketing/sales/content (not development)): Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $400"
+      },
+      {
+        "step": "filter",
+        "msg": "skipped (testers/reviews (not development)): Android app testers needed: family safety app (GPS, SOS, alarms), 2 real phones"
+      },
+      {
+        "step": "filter",
+        "msg": "16 skipped by the app-only filter"
       },
       {
         "step": "verify",
-        "msg": "1 new Freelancer projects added, 0 to judge"
+        "msg": "2 new Freelancer projects added, 1 to judge"
+      },
+      {
+        "step": "market",
+        "msg": "Amman hour 10: active market arab-east, 0 prime leads"
+      },
+      {
+        "step": "judge",
+        "msg": "kept 0, rejected 1 via gemini-2.5-flash"
       }
     ]
   }
